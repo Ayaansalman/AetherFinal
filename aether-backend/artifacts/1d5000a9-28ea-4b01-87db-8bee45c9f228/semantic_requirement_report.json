@@ -1,0 +1,100 @@
+{
+  "behavior_preserved": true,
+  "control_preserved": true,
+  "arcade_constraints": {},
+  "unsupported_core": [
+    "req_bee241c75c33"
+  ],
+  "overall": "FAIL",
+  "requirements": [
+    {
+      "source": "frozen mountain pass",
+      "id": "req_944632772aa6",
+      "meaning": "Frozen mountain environment with snow and ice biomes",
+      "capability": "visual_theme",
+      "status": "approximated",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [
+        "snow"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation",
+      "requested_capability": "visual_theme",
+      "bound_biomes": [
+        "snow"
+      ],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "theme",
+      "runtime_check": null,
+      "runtime_verified": false
+    },
+    {
+      "source": "slippery ledges",
+      "id": "req_2310b791aa37",
+      "meaning": "Ledges with slippery momentum affecting player movement",
+      "capability": "slippery_platforms",
+      "status": "constructed_unverified",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "slippery_platforms",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "slippery",
+      "runtime_check": "slippery_momentum",
+      "runtime_verified": false
+    },
+    {
+      "source": "falling icicles",
+      "id": "req_bd5da6a60185",
+      "meaning": "Hazardous icicles that drop down from above",
+      "capability": "falling_icicles",
+      "status": "constructed_unverified",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "falling_icicles",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "entities",
+      "runtime_check": "falling_icicle_cycle",
+      "runtime_verified": false
+    },
+    {
+      "source": "relics hidden in side paths",
+      "id": "req_bee241c75c33",
+      "meaning": "Collectible relics placed in exploration side paths",
+      "capability": "unsupported",
+      "status": "unsupported",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "unsupported",
+      "bound_biomes": [],
+      "constructed": false,
+      "failure_stage": "construction",
+      "ir_path": "unsupported",
+      "runtime_check": null,
+      "runtime_verified": false
+    }
+  ],
+  "scope": "Structured construction witnesses plus specific runtime checks; visual style needs human review."
+}

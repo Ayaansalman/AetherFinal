@@ -1,0 +1,187 @@
+{
+  "genre": "adventure",
+  "title": "The Five Chambers of Trial",
+  "premise": "Explore the five distinct dungeon chambers, evade patrolling guards and ranged archers, solve the switch-and-door puzzle, and claim the final treasure.",
+  "theme": "dark",
+  "art_style": "ninja_adventure",
+  "combat": true,
+  "gameplay": {
+    "feedback": "clear",
+    "health": 5,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "quests",
+    "scoring": "none",
+    "archetypes": [
+      {
+        "id": "patrol_guard",
+        "name": "Patrol Guard",
+        "behavior": "patrol",
+        "speed": 60,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "ranged_shooter",
+        "name": "Ranged Archer",
+        "behavior": "shooter",
+        "speed": 40,
+        "health": 2,
+        "attack": {
+          "interval_ms": 2000,
+          "shots": 3,
+          "windup_ms": 400,
+          "projectile_speed": 150,
+          "after": "repeat"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "dungeon_spawn",
+        "archetypes": [
+          "patrol_guard",
+          "ranged_shooter"
+        ],
+        "interval_ms": 4000,
+        "max_alive": 3,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "areas": [
+    {
+      "name": "Five Chambers Dungeon",
+      "environment": "dungeon",
+      "layout": "chambers",
+      "regions": [
+        {
+          "id": "intro_chamber",
+          "name": "Introductory Chamber",
+          "biome": "dark",
+          "x": 2,
+          "y": 2,
+          "width": 8,
+          "height": 8
+        },
+        {
+          "id": "patrol_chamber",
+          "name": "Patrol Chamber",
+          "biome": "dark",
+          "x": 12,
+          "y": 2,
+          "width": 8,
+          "height": 8
+        },
+        {
+          "id": "ranged_chamber",
+          "name": "Ranged Chamber",
+          "biome": "dark",
+          "x": 22,
+          "y": 2,
+          "width": 8,
+          "height": 8
+        },
+        {
+          "id": "puzzle_chamber",
+          "name": "Puzzle Chamber",
+          "biome": "dark",
+          "x": 32,
+          "y": 2,
+          "width": 8,
+          "height": 8
+        },
+        {
+          "id": "treasure_chamber",
+          "name": "Treasure Chamber",
+          "biome": "dark",
+          "x": 40,
+          "y": 12,
+          "width": 7,
+          "height": 7,
+          "slippery": false
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "id": "intro_landmark",
+      "kind": "landmark",
+      "name": "Chamber Entrance",
+      "region": "intro_chamber",
+      "area": 0
+    },
+    {
+      "id": "patrol_landmark",
+      "kind": "landmark",
+      "name": "Patrol Halls",
+      "region": "patrol_chamber",
+      "area": 0
+    },
+    {
+      "id": "ranged_landmark",
+      "kind": "landmark",
+      "name": "Archer Gallery",
+      "region": "ranged_chamber",
+      "area": 0
+    },
+    {
+      "id": "dungeon_switch",
+      "kind": "switch",
+      "name": "Puzzle Switch",
+      "region": "puzzle_chamber",
+      "area": 0
+    },
+    {
+      "id": "chamber_door",
+      "kind": "door",
+      "name": "Sealed Gate",
+      "region": "puzzle_chamber",
+      "requires": [
+        "dungeon_switch"
+      ],
+      "area": 0
+    },
+    {
+      "id": "final_treasure",
+      "kind": "treasure",
+      "name": "Sanctum Treasure",
+      "region": "treasure_chamber",
+      "area": 0
+    }
+  ],
+  "quests": [
+    {
+      "kind": "explore",
+      "target": "intro_landmark",
+      "text": "Step forth from the introductory chamber into the dungeon."
+    },
+    {
+      "kind": "explore",
+      "target": "patrol_landmark",
+      "text": "Navigate through the hall of patrolling guards."
+    },
+    {
+      "kind": "explore",
+      "target": "ranged_landmark",
+      "text": "Survive the archer gallery filled with ranged enemies."
+    },
+    {
+      "kind": "activate",
+      "target": "dungeon_switch",
+      "text": "Activate the puzzle switch to unlock the sealed gate."
+    },
+    {
+      "kind": "unlock",
+      "target": "chamber_door",
+      "text": "Pass through the unlocked sealed gate."
+    },
+    {
+      "kind": "explore",
+      "target": "final_treasure",
+      "text": "Reach the final treasure chamber and claim the prize."
+    }
+  ],
+  "unsupported": []
+}

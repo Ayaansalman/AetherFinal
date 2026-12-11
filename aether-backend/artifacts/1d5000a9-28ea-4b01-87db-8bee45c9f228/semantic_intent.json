@@ -1,0 +1,409 @@
+{
+  "genre": "platformer",
+  "loop": "Explore the frozen mountain pass, navigate slippery ledges while avoiding falling icicles, and find hidden relics in side paths.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "frozen mountain pass",
+      "id": "req_944632772aa6",
+      "meaning": "Frozen mountain environment with snow and ice biomes",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [
+        "snow"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "slippery ledges",
+      "id": "req_2310b791aa37",
+      "meaning": "Ledges with slippery momentum affecting player movement",
+      "capability": "slippery_platforms",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "falling icicles",
+      "id": "req_bd5da6a60185",
+      "meaning": "Hazardous icicles that drop down from above",
+      "capability": "falling_icicles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "relics hidden in side paths",
+      "id": "req_bee241c75c33",
+      "meaning": "Collectible relics placed in exploration side paths",
+      "capability": "unsupported",
+      "status": "unsupported",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "collection"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "Capability/control mismatch: [{\"capability\": \"quest_collect\", \"reason\": \"Capability requires controls top_down\"}]"
+          }
+        ],
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Explore the frozen mountain pass, navigate slippery ledges while avoiding falling icicles, and find hidden relics in side paths.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "collection"
+          ],
+          "requirements": [
+            {
+              "source": "frozen mountain pass",
+              "meaning": "Frozen mountain environment with snow and ice biomes",
+              "capability": "visual_theme",
+              "status": "planned",
+              "biomes": [
+                "snow",
+                "frozen_lake"
+              ],
+              "category": "presentation"
+            },
+            {
+              "source": "slippery ledges",
+              "meaning": "Ledges with slippery momentum affecting player movement",
+              "capability": "slippery_platforms",
+              "status": "planned",
+              "biomes": [
+                "snow",
+                "icy_ruins"
+              ],
+              "category": "mechanic"
+            },
+            {
+              "source": "falling icicles",
+              "meaning": "Hazardous icicles that drop down from above",
+              "capability": "falling_icicles",
+              "status": "planned",
+              "biomes": [
+                "snow"
+              ],
+              "count": 5,
+              "category": "mechanic"
+            },
+            {
+              "source": "relics hidden in side paths",
+              "meaning": "Collectible relics placed in exploration side paths",
+              "capability": "quest_collect",
+              "status": "planned",
+              "count": 3,
+              "category": "mechanic"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Explore the frozen mountain pass, navigate slippery ledges while avoiding falling icicles, and find hidden relics in side paths.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "collection"
+          ],
+          "requirements": [
+            {
+              "source": "frozen mountain pass",
+              "meaning": "Frozen mountain environment with snow and ice biomes",
+              "capability": "visual_theme",
+              "status": "planned",
+              "biomes": [
+                "snow",
+                "frozen_lake"
+              ],
+              "category": "presentation"
+            },
+            {
+              "source": "slippery ledges",
+              "meaning": "Ledges with slippery momentum affecting player movement",
+              "capability": "slippery_platforms",
+              "status": "planned",
+              "biomes": [
+                "snow",
+                "icy_ruins"
+              ],
+              "category": "mechanic"
+            },
+            {
+              "source": "falling icicles",
+              "meaning": "Hazardous icicles that drop down from above",
+              "capability": "falling_icicles",
+              "status": "planned",
+              "biomes": [
+                "snow"
+              ],
+              "count": 5,
+              "category": "mechanic"
+            },
+            {
+              "source": "relics hidden in side paths",
+              "meaning": "Collectible relics placed in exploration side paths",
+              "capability": "unsupported",
+              "status": "unsupported",
+              "count": 3,
+              "category": "mechanic"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "frozen mountain pass",
+          "meaning": "Frozen mountain environment with snow and ice biomes",
+          "capability": "visual_theme",
+          "status": "planned",
+          "biomes": [
+            "snow",
+            "frozen_lake"
+          ],
+          "category": "presentation"
+        },
+        "after": {
+          "source": "frozen mountain pass",
+          "meaning": "Frozen mountain environment with snow and ice biomes",
+          "capability": "visual_theme",
+          "status": "planned",
+          "biomes": [
+            "snow"
+          ],
+          "category": "presentation",
+          "id": "req_944632772aa6"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "slippery ledges",
+          "meaning": "Ledges with slippery momentum affecting player movement",
+          "capability": "slippery_platforms",
+          "status": "planned",
+          "biomes": [
+            "snow",
+            "icy_ruins"
+          ],
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "slippery ledges",
+          "meaning": "Ledges with slippery momentum affecting player movement",
+          "capability": "slippery_platforms",
+          "status": "planned",
+          "biomes": [],
+          "category": "mechanic",
+          "id": "req_2310b791aa37",
+          "mandatory": true
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "falling icicles",
+          "meaning": "Hazardous icicles that drop down from above",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "biomes": [
+            "snow"
+          ],
+          "count": 5,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "falling icicles",
+          "meaning": "Hazardous icicles that drop down from above",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "biomes": [],
+          "count": null,
+          "category": "mechanic",
+          "id": "req_bd5da6a60185",
+          "mandatory": true
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "relics hidden in side paths",
+          "meaning": "Collectible relics placed in exploration side paths",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": 3,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "relics hidden in side paths",
+          "meaning": "Collectible relics placed in exploration side paths",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": null,
+          "category": "mechanic",
+          "id": "req_6fe5a5af4269",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "frozen mountain pass",
+          "meaning": "Frozen mountain environment with snow and ice biomes",
+          "capability": "visual_theme",
+          "status": "planned",
+          "biomes": [
+            "snow",
+            "frozen_lake"
+          ],
+          "category": "presentation"
+        },
+        "after": {
+          "source": "frozen mountain pass",
+          "meaning": "Frozen mountain environment with snow and ice biomes",
+          "capability": "visual_theme",
+          "status": "planned",
+          "biomes": [
+            "snow"
+          ],
+          "category": "presentation",
+          "id": "req_944632772aa6"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "slippery ledges",
+          "meaning": "Ledges with slippery momentum affecting player movement",
+          "capability": "slippery_platforms",
+          "status": "planned",
+          "biomes": [
+            "snow",
+            "icy_ruins"
+          ],
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "slippery ledges",
+          "meaning": "Ledges with slippery momentum affecting player movement",
+          "capability": "slippery_platforms",
+          "status": "planned",
+          "biomes": [],
+          "category": "mechanic",
+          "id": "req_2310b791aa37",
+          "mandatory": true
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "falling icicles",
+          "meaning": "Hazardous icicles that drop down from above",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "biomes": [
+            "snow"
+          ],
+          "count": 5,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "falling icicles",
+          "meaning": "Hazardous icicles that drop down from above",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "biomes": [],
+          "count": null,
+          "category": "mechanic",
+          "id": "req_bd5da6a60185",
+          "mandatory": true
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "relics hidden in side paths",
+          "meaning": "Collectible relics placed in exploration side paths",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "count": 3,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "relics hidden in side paths",
+          "meaning": "Collectible relics placed in exploration side paths",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "count": null,
+          "category": "mechanic",
+          "id": "req_bee241c75c33",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "original_prompt": "Create a top-down adventure that combines a frozen landscape with an abandoned industrial facility.\nGameplay:\n* The player starts in a forest.\n* The player travels through an icy region.\n* The icy region affects movement.\n* The player enters an industrial facility.\n* Inside, the player must activate a switch to open a locked door.\n* Include a simple collection objective.\n* End the game when the player reaches the facility exit.\nMake the environments visually different and ensure the player can understand how to navigate between them.\nDo not require animated transitions between environments.",
+  "genre": "adventure",
+  "routing": "Semantic control selection; modern top-down adapter"
+}

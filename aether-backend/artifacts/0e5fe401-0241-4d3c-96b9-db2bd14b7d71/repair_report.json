@@ -1,0 +1,44 @@
+{
+  "attempts": [
+    {
+      "category": "dependency_order",
+      "changes": [
+        {
+          "field": "game.interactions.1",
+          "before": {
+            "trigger": "interact",
+            "section": 6,
+            "door_section": 5,
+            "gate": "factory_gate"
+          },
+          "after": {
+            "trigger": "interact",
+            "section": 4,
+            "door_section": 5,
+            "gate": "factory_gate"
+          },
+          "invariant": "0 <= switch.section < shared door.section < section count",
+          "reason": "Relocated prerequisite before its gate on the forward traversal route"
+        },
+        {
+          "field": "levels.0.interactions.1",
+          "before": {
+            "trigger": "interact",
+            "section": 6,
+            "door_section": 5,
+            "gate": "factory_gate"
+          },
+          "after": {
+            "trigger": "interact",
+            "section": 4,
+            "door_section": 5,
+            "gate": "factory_gate"
+          },
+          "invariant": "0 <= switch.section < shared door.section < section count",
+          "reason": "Relocated prerequisite before its gate on the forward traversal route"
+        }
+      ]
+    }
+  ],
+  "maximum": 2
+}

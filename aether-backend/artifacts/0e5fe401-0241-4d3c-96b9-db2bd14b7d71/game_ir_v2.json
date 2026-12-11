@@ -1,0 +1,1121 @@
+{
+  "boss": null,
+  "title": "Factory Lockdown",
+  "width": 2448,
+  "height": 828,
+  "spawn": {
+    "x": 90.0,
+    "y": 620.0
+  },
+  "objective": {
+    "type": "reach_exit",
+    "required": 0,
+    "total": 0
+  },
+  "platforms": [
+    {
+      "activation_sources": [],
+      "x": 0,
+      "y": 18,
+      "width": 8,
+      "kind": "journey",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 9,
+      "y": 18,
+      "width": 6,
+      "kind": "factory",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [
+        "L1_trigger_0"
+      ],
+      "x": 10,
+      "y": 16,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 64,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 17,
+      "y": 17,
+      "width": 8,
+      "kind": "factory",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 27,
+      "y": 17,
+      "width": 6,
+      "kind": "factory",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [
+        "L1_trigger_0"
+      ],
+      "x": 28,
+      "y": 15,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 64,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 36,
+      "y": 16,
+      "width": 7,
+      "kind": "factory",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 45,
+      "y": 16,
+      "width": 5,
+      "kind": "factory",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [
+        "L1_trigger_0"
+      ],
+      "x": 46,
+      "y": 14,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 64,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 52,
+      "y": 15,
+      "width": 6,
+      "kind": "factory",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 59,
+      "y": 15,
+      "width": 7,
+      "kind": "factory",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [
+        "L1_trigger_0"
+      ],
+      "x": 60,
+      "y": 13,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 64,
+        "period_ms": 3000
+      }
+    }
+  ],
+  "entities": [
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_enemy_0",
+      "x": 727.1999999999999,
+      "y": 590.0,
+      "kind": "enemy",
+      "platform": 3,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_checkpoint_1",
+      "x": 504.0,
+      "y": 618.0,
+      "kind": "checkpoint",
+      "platform": 1,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [
+        "L1_trigger_1"
+      ],
+      "boss": null,
+      "id": "L1_timed_hazard_2",
+      "x": 1112.3999999999999,
+      "y": 596.0,
+      "kind": "timed_hazard",
+      "platform": 4,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2000,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_checkpoint_3",
+      "x": 864.0,
+      "y": 582.0,
+      "kind": "checkpoint",
+      "platform": 3,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_enemy_4",
+      "x": 1396.8,
+      "y": 554.0,
+      "kind": "enemy",
+      "platform": 6,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_enemy_5",
+      "x": 1958.3999999999999,
+      "y": 518.0,
+      "kind": "enemy",
+      "platform": 9,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [
+        "L1_trigger_1"
+      ],
+      "boss": null,
+      "id": "L1_timed_hazard_6",
+      "x": 2012.3999999999999,
+      "y": 524.0,
+      "kind": "timed_hazard",
+      "platform": 9,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2000,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_exit_7",
+      "x": 2340.0,
+      "y": 504.0,
+      "kind": "exit",
+      "platform": 10,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_trigger_0",
+      "x": 1011.6,
+      "y": 588.0,
+      "kind": "switch",
+      "platform": 4,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_door_0",
+      "x": 2034.0,
+      "y": 450.0,
+      "kind": "door",
+      "platform": 9,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_trigger_1",
+      "x": 1659.6000000000001,
+      "y": 552.0,
+      "kind": "switch",
+      "platform": 7,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    }
+  ],
+  "camera_mode": "follow",
+  "theme": "industrial",
+  "slippery": false,
+  "exit_style": "gate",
+  "exit_indicator": "pulse",
+  "collectible": "crystals",
+  "difficulty": "balanced",
+  "briefing": "Navigate the automated assembly wing, evade robot guards, and trigger both control switches to open the security gate.",
+  "topology": "journey",
+  "goals": [
+    {
+      "kind": "unlock",
+      "count": 0,
+      "seconds": 30,
+      "enemy_behavior": null,
+      "id": "L1_goal_0",
+      "targets": [
+        "L1_door_0"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "sources": [
+        "L1_trigger_0",
+        "L1_trigger_1"
+      ],
+      "target": "L1_door_0",
+      "condition": "all",
+      "action": "open_door"
+    }
+  ],
+  "player_attack": "stomp",
+  "schema_version": "2.0",
+  "genre": "platformer",
+  "seed": 7,
+  "tile_size": 36,
+  "player": {
+    "speed": 250,
+    "jump": 490,
+    "gravity": 1100,
+    "health": 3,
+    "abilities": [
+      "double_jump"
+    ]
+  },
+  "levels": [
+    {
+      "boss": null,
+      "title": "Automated Assembly Wing",
+      "width": 2448,
+      "height": 828,
+      "spawn": {
+        "x": 90.0,
+        "y": 620.0
+      },
+      "objective": {
+        "type": "reach_exit",
+        "required": 0,
+        "total": 0
+      },
+      "platforms": [
+        {
+          "activation_sources": [],
+          "x": 0,
+          "y": 18,
+          "width": 8,
+          "kind": "journey",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 9,
+          "y": 18,
+          "width": 6,
+          "kind": "factory",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [
+            "L1_trigger_0"
+          ],
+          "x": 10,
+          "y": 16,
+          "width": 4,
+          "kind": "bridge",
+          "moving": true,
+          "route": "optional",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 64,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 17,
+          "y": 17,
+          "width": 8,
+          "kind": "factory",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 27,
+          "y": 17,
+          "width": 6,
+          "kind": "factory",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [
+            "L1_trigger_0"
+          ],
+          "x": 28,
+          "y": 15,
+          "width": 4,
+          "kind": "bridge",
+          "moving": true,
+          "route": "optional",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 64,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 36,
+          "y": 16,
+          "width": 7,
+          "kind": "factory",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 45,
+          "y": 16,
+          "width": 5,
+          "kind": "factory",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [
+            "L1_trigger_0"
+          ],
+          "x": 46,
+          "y": 14,
+          "width": 4,
+          "kind": "bridge",
+          "moving": true,
+          "route": "optional",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 64,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 52,
+          "y": 15,
+          "width": 6,
+          "kind": "factory",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 59,
+          "y": 15,
+          "width": 7,
+          "kind": "factory",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [
+            "L1_trigger_0"
+          ],
+          "x": 60,
+          "y": 13,
+          "width": 4,
+          "kind": "bridge",
+          "moving": true,
+          "route": "optional",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 64,
+            "period_ms": 3000
+          }
+        }
+      ],
+      "entities": [
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_enemy_0",
+          "x": 727.1999999999999,
+          "y": 590.0,
+          "kind": "enemy",
+          "platform": 3,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_checkpoint_1",
+          "x": 504.0,
+          "y": 618.0,
+          "kind": "checkpoint",
+          "platform": 1,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [
+            "L1_trigger_1"
+          ],
+          "boss": null,
+          "id": "L1_timed_hazard_2",
+          "x": 1112.3999999999999,
+          "y": 596.0,
+          "kind": "timed_hazard",
+          "platform": 4,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2000,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_checkpoint_3",
+          "x": 864.0,
+          "y": 582.0,
+          "kind": "checkpoint",
+          "platform": 3,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_enemy_4",
+          "x": 1396.8,
+          "y": 554.0,
+          "kind": "enemy",
+          "platform": 6,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_enemy_5",
+          "x": 1958.3999999999999,
+          "y": 518.0,
+          "kind": "enemy",
+          "platform": 9,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [
+            "L1_trigger_1"
+          ],
+          "boss": null,
+          "id": "L1_timed_hazard_6",
+          "x": 2012.3999999999999,
+          "y": 524.0,
+          "kind": "timed_hazard",
+          "platform": 9,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2000,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_exit_7",
+          "x": 2340.0,
+          "y": 504.0,
+          "kind": "exit",
+          "platform": 10,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_trigger_0",
+          "x": 1011.6,
+          "y": 588.0,
+          "kind": "switch",
+          "platform": 4,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_door_0",
+          "x": 2034.0,
+          "y": 450.0,
+          "kind": "door",
+          "platform": 9,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_trigger_1",
+          "x": 1659.6000000000001,
+          "y": 552.0,
+          "kind": "switch",
+          "platform": 7,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        }
+      ],
+      "camera_mode": "follow",
+      "theme": "industrial",
+      "slippery": false,
+      "exit_style": "gate",
+      "exit_indicator": "pulse",
+      "collectible": "crystals",
+      "difficulty": "balanced",
+      "briefing": "Navigate the automated assembly wing, evade robot guards, and trigger both control switches to open the security gate.",
+      "topology": "journey",
+      "goals": [
+        {
+          "kind": "unlock",
+          "count": 0,
+          "seconds": 30,
+          "enemy_behavior": null,
+          "id": "L1_goal_0",
+          "targets": [
+            "L1_door_0"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "sources": [
+            "L1_trigger_0",
+            "L1_trigger_1"
+          ],
+          "target": "L1_door_0",
+          "condition": "all",
+          "action": "open_door"
+        }
+      ],
+      "player_attack": "stomp"
+    }
+  ],
+  "campaign_goals": [],
+  "requirements": [
+    {
+      "id": "factory_environment",
+      "source": "industrial",
+      "span": [
+        12,
+        22
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "environment_composition",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "factory_environment",
+        "qa": "environment_composition"
+      }
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        458,
+        468
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "enemy_patrol",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "patrol",
+        "qa": "enemy_patrol"
+      }
+    },
+    {
+      "id": "moving_platforms",
+      "source": "moving platforms",
+      "span": [
+        272,
+        288
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "moving_platform_motion",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "moving_platforms",
+        "qa": "moving_platform_motion"
+      }
+    },
+    {
+      "id": "timed_hazards",
+      "source": "dangerous machinery",
+      "span": [
+        309,
+        328
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "timed_hazard_cycle",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "timed_hazards",
+        "qa": "timed_hazard_cycle"
+      }
+    },
+    {
+      "id": "switches",
+      "source": "switches",
+      "span": [
+        194,
+        202
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "switch_door",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "switches",
+        "qa": "switch_door"
+      }
+    },
+    {
+      "source": "I am trapped inside a dangerous automated factory.",
+      "id": "req_2a8a592e7797",
+      "meaning": "Visual industrial factory theme for the platformer environment",
+      "capability": "visual_theme",
+      "status": "approximated",
+      "depends_on": [],
+      "verification": "Factory visual theme applied to platforms and background",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation",
+      "requested_capability": "visual_theme",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "theme",
+      "runtime_check": null,
+      "runtime_verified": false
+    },
+    {
+      "source": "To escape, I must activate TWO separate switches located in different parts of the level.",
+      "id": "req_e7251c35a7d7",
+      "meaning": "Two switches must be activated to progress",
+      "capability": "switch_gate",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "Both switches must be toggled to open the gate",
+      "biomes": [],
+      "count": 2,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "switch_gate",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "links",
+      "runtime_check": "shared_gate_dependency",
+      "runtime_verified": true
+    },
+    {
+      "source": "The first switch activates moving platforms that let me cross a dangerous machinery pit.",
+      "id": "req_3a45c7622833",
+      "meaning": "Moving platforms span across pits when activated by the first switch",
+      "capability": "moving_platforms",
+      "status": "approximated",
+      "depends_on": [],
+      "verification": "Moving platforms appear or activate upon triggering switch 1",
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "moving_platforms",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "platforms.moving",
+      "runtime_check": "switch_world_effects",
+      "runtime_verified": true
+    },
+    {
+      "source": "Add patrolling robot guards and environmental hazards, but keep combat optional. I should be able to avoid enemies instead of fighting them.",
+      "id": "req_b2f24efd4fa2",
+      "meaning": "Patrolling enemy guards roam the platforms",
+      "capability": "patrol_enemies",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "Enemies patrol back and forth on platforms, avoidable without combat",
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "patrol_enemies",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "entities.behavior",
+      "runtime_check": "enemy_patrol",
+      "runtime_verified": true
+    }
+  ],
+  "asset_pack": "kenney_pixel_platformer"
+}

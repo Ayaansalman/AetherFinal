@@ -1,0 +1,90 @@
+{
+  "original_prompt": "Create a peaceful top-down fantasy adventure called The Frozen Garden.\n\nThe entire adventure takes place on ONE continuous map.\n\nHalf of the world is a lush magical forest full of trees, flowers, small ponds, and wooden pathways. The other half is a frozen landscape with snowy trees, slippery ice, and ancient ruins.\n\nThere should be a beautiful natural transition between the two environments, not an abrupt straight line.\n\nA healer living in the forest asks me to retrieve two magical flowers from the snowy ruins.\n\nWalking on ice should feel slippery, while walking through the forest should have normal movement.\n\nAdd animated environmental details, NPC dialogue, an understandable quest system, and appropriate interactions.\n\nNo enemies or combat. The game ends when I return the flowers to the healer.",
+  "genre": "adventure",
+  "setting": "fantasy",
+  "gameplay": {
+    "combat": false,
+    "quests": [
+      {
+        "kind": "talk",
+        "target": "healer_elena",
+        "count": 1,
+        "text": "Speak with Elena the Healer in the forest.",
+        "item": "",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "magical_flower_one",
+        "count": 1,
+        "text": "Collect the Frost Blossom from the icy ruins.",
+        "item": "frost_blossom",
+        "delivery_items": {}
+      },
+      {
+        "kind": "collect",
+        "target": "magical_flower_two",
+        "count": 1,
+        "text": "Collect the Ice Petal from the icy ruins.",
+        "item": "ice_petal",
+        "delivery_items": {}
+      },
+      {
+        "kind": "deliver",
+        "target": "healer_elena",
+        "count": 2,
+        "text": "Return both magical flowers to Elena the Healer.",
+        "item": "",
+        "delivery_items": {
+          "frost_blossom": 1,
+          "ice_petal": 1
+        }
+      }
+    ]
+  },
+  "areas": [
+    {
+      "regions": [
+        {
+          "id": "mystic_forest",
+          "name": "Mystic Forest",
+          "biome": "forest",
+          "x": 1,
+          "y": 1,
+          "width": 24,
+          "height": 30,
+          "slippery": false
+        },
+        {
+          "id": "icy_ruins",
+          "name": "Icy Ruins",
+          "biome": "icy_ruins",
+          "x": 25,
+          "y": 1,
+          "width": 22,
+          "height": 30,
+          "slippery": true
+        }
+      ],
+      "name": "The Continuous Realm",
+      "environment": "forest"
+    }
+  ],
+  "unsupported": [
+    "Animated environmental transition effects beyond biome rendering"
+  ],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "initial_latency_ms": 3578,
+    "normalizations": [],
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  }
+}

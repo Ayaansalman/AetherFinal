@@ -1,0 +1,414 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            1,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        },
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            2,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        },
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            7,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        },
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            8,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        },
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            9,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        },
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            10,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        },
+        {
+          "type": "value_error",
+          "loc": [
+            "gameplay",
+            "archetypes",
+            0
+          ],
+          "msg": "Value error, Only shooter behavior requires an attack sequence"
+        }
+      ],
+      "candidate": {
+        "genre": "platformer",
+        "loop": "Boss battle against a powerful knight in a single ruined medieval castle arena.",
+        "control": "platform",
+        "perspective": "side_scrolling",
+        "structure": "arena",
+        "loops": [
+          "combat",
+          "boss",
+          "survival"
+        ],
+        "requirements": [
+          {
+            "source": "single-level 2D platformer called The Last Knight",
+            "meaning": "The game consists of a single level with standard platform movement.",
+            "capability": "platform_movement",
+            "status": "planned",
+            "verification": "mandatory_route_edges",
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "ruined medieval castle arena",
+            "meaning": "Set in a single arena environment with visual theme.",
+            "capability": "visual_theme",
+            "status": "planned",
+            "verification": null,
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "exactly ONE enemy: a powerful knight boss. No smaller enemies.",
+            "meaning": "No ordinary enemies are spawned in the arena, only the boss.",
+            "capability": "no_ordinary_enemies",
+            "status": "planned",
+            "verification": null,
+            "biomes": [],
+            "count": 0,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "boss should have three recognizable attacks: a charging attack, a ranged attack, and a powerful attack with a clear warning before it happens. When the boss falls below half health, increase the attack intensity.",
+            "meaning": "Boss duel with multiple volley patterns and health-dependent phase scaling.",
+            "capability": "boss_patterns",
+            "status": "planned",
+            "verification": "boss_volley",
+            "biomes": [],
+            "count": 3,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "Give the boss a large visible health bar.",
+            "meaning": "Boss health bar displayed on screen during the duel.",
+            "capability": "boss_health_bar",
+            "status": "planned",
+            "verification": "boss_arena",
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "I win only by defeating the boss.",
+            "meaning": "Boss defeat condition grants victory.",
+            "capability": "boss_defeat",
+            "status": "planned",
+            "verification": "boss_duel",
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "Give my character a usable combat ability",
+            "meaning": "Player can execute a projectile or melee attack.",
+            "capability": "projectile_attack",
+            "status": "planned",
+            "verification": "player_attack_damage",
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "No collectibles",
+            "meaning": "No collectible items in the arena.",
+            "capability": "no_collectibles",
+            "status": "planned",
+            "verification": null,
+            "biomes": [],
+            "count": 0,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "no quests",
+            "meaning": "No quests to complete.",
+            "capability": "no_quests",
+            "status": "planned",
+            "verification": null,
+            "biomes": [],
+            "count": 0,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "no exit gate to reach",
+            "meaning": "No exit door or portal needed to finish.",
+            "capability": "no_exit",
+            "status": "planned",
+            "verification": null,
+            "biomes": [],
+            "count": 0,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "no additional levels",
+            "meaning": "Single level layout.",
+            "capability": "single_level",
+            "status": "planned",
+            "verification": null,
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true
+          }
+        ],
+        "arcade": null,
+        "gameplay": {
+          "feedback": "clear",
+          "health": 5,
+          "invulnerability_ms": 1000,
+          "player_attack": true,
+          "outcome": "quests",
+          "duration_seconds": null,
+          "scoring": "none",
+          "archetypes": [
+            {
+              "id": "knight_boss",
+              "name": "The Last Knight",
+              "behavior": "chase",
+              "speed": 80,
+              "health": 30,
+              "attack": {
+                "interval_ms": 1500,
+                "shots": 5,
+                "windup_ms": 400,
+                "projectile_speed": 220,
+                "after": "repeat"
+              }
+            }
+          ],
+          "spawns": []
+        }
+      }
+    },
+    {
+      "attempt": 2,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "value_error",
+          "loc": [
+            "gameplay"
+          ],
+          "msg": "Value error, Every enemy archetype must be referenced by a spawn rule"
+        }
+      ],
+      "candidate": {
+        "genre": "platformer",
+        "loop": "Boss battle against a powerful knight in a single ruined medieval castle arena.",
+        "control": "platform",
+        "perspective": "side_scrolling",
+        "structure": "arena",
+        "loops": [
+          "combat",
+          "boss",
+          "survival"
+        ],
+        "requirements": [
+          {
+            "source": "single-level 2D platformer called The Last Knight",
+            "meaning": "The game consists of a single level with standard platform movement.",
+            "capability": "platform_movement",
+            "status": "planned",
+            "verification": "mandatory_route_edges",
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "ruined medieval castle arena",
+            "meaning": "Set in a single arena environment with visual theme.",
+            "capability": "visual_theme",
+            "status": "planned",
+            "verification": "visual_theme",
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "exactly ONE enemy: a powerful knight boss. No smaller enemies.",
+            "meaning": "No ordinary enemies are spawned in the arena, only the boss.",
+            "capability": "no_ordinary_enemies",
+            "status": "planned",
+            "verification": "no_ordinary_enemies",
+            "biomes": [],
+            "count": 0,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "boss should have three recognizable attacks: a charging attack, a ranged attack, and a powerful attack with a clear warning before it happens. When the boss falls below half health, increase the attack intensity.",
+            "meaning": "Boss duel with multiple volley patterns and health-dependent phase scaling.",
+            "capability": "boss_patterns",
+            "status": "planned",
+            "verification": "boss_volley",
+            "biomes": [],
+            "count": 3,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "Give the boss a large visible health bar.",
+            "meaning": "Boss health bar displayed on screen during the duel.",
+            "capability": "boss_health_bar",
+            "status": "planned",
+            "verification": "boss_arena",
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "I win only by defeating the boss.",
+            "meaning": "Boss defeat condition grants victory.",
+            "capability": "boss_defeat",
+            "status": "planned",
+            "verification": "boss_duel",
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "Give my character a usable combat ability",
+            "meaning": "Player can execute a projectile or melee attack.",
+            "capability": "projectile_attack",
+            "status": "planned",
+            "verification": "player_attack_damage",
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "No collectibles",
+            "meaning": "No collectible items in the arena.",
+            "capability": "no_collectibles",
+            "status": "planned",
+            "verification": "no_collectibles",
+            "biomes": [],
+            "count": 0,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "no quests",
+            "meaning": "No quests to complete.",
+            "capability": "no_quests",
+            "status": "planned",
+            "verification": "no_quests",
+            "biomes": [],
+            "count": 0,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "no exit gate to reach",
+            "meaning": "No exit door or portal needed to finish.",
+            "capability": "no_exit",
+            "status": "planned",
+            "verification": "no_exit",
+            "biomes": [],
+            "count": 0,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "no additional levels",
+            "meaning": "Single level layout.",
+            "capability": "single_level",
+            "status": "planned",
+            "verification": "single_level",
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true
+          }
+        ],
+        "arcade": null,
+        "gameplay": {
+          "feedback": "clear",
+          "health": 5,
+          "invulnerability_ms": 1000,
+          "player_attack": true,
+          "outcome": "quests",
+          "duration_seconds": null,
+          "scoring": "none",
+          "archetypes": [
+            {
+              "id": "knight_boss",
+              "name": "The Last Knight",
+              "behavior": "shooter",
+              "speed": 80,
+              "health": 30,
+              "attack": {
+                "interval_ms": 1500,
+                "shots": 5,
+                "windup_ms": 400,
+                "projectile_speed": 220,
+                "after": "repeat"
+              }
+            }
+          ],
+          "spawns": []
+        }
+      }
+    }
+  ],
+  "maximum_corrections": 1,
+  "original_prompt": "Create a single-level 2D platformer called The Last Knight.\n\nThe entire game takes place in a ruined medieval castle arena.\n\nThere is exactly ONE enemy: a powerful knight boss. No smaller enemies.\n\nThe boss should have three recognizable attacks: a charging attack, a ranged attack, and a powerful attack with a clear warning before it happens.\n\nWhen the boss falls below half health, increase the attack intensity.\n\nGive the boss a large visible health bar. Give my character a usable combat ability, responsive movement, and clear attack and damage animations.\n\nI win only by defeating the boss.\n\nNo collectibles, no quests, no exit gate to reach, and no additional levels.\n\nMake the fight dramatic, challenging, and visually cohesive."
+}

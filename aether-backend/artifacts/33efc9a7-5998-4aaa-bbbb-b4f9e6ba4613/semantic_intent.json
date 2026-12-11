@@ -1,0 +1,189 @@
+{
+  "genre": "platformer",
+  "loop": "Industrial puzzle-platformer loop with switches, moving platforms, and machinery hazards.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "The player must activate multiple switches.",
+      "id": "multi_switch_activation",
+      "meaning": "Player activates multiple switches to progress through gated areas.",
+      "capability": "switch_gate",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "shared_gate_dependency",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Switches control different doors.",
+      "id": "switch_door_links",
+      "meaning": "Each switch opens a specific corresponding door.",
+      "capability": "switch_gate",
+      "status": "planned",
+      "depends_on": [
+        "multi_switch_activation"
+      ],
+      "verification": "shared_gate_dependency",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include pressure plates and moving platforms.",
+      "id": "moving_platforms_feature",
+      "meaning": "Platforms move across gaps and routes to aid traversal.",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "moving_platform_motion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Add timed machinery hazards.",
+      "id": "timed_machinery_hazards",
+      "meaning": "Active timing hazards challenge the player's navigation.",
+      "capability": "falling_icicles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "falling_icicle_cycle",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "2D industrial puzzle-platformer",
+      "id": "industrial_visual_theme",
+      "meaning": "Industrial aesthetic styling for the puzzle-platformer environment.",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "interaction",
+    "avoidance"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Industrial puzzle-platformer loop with switches, moving platforms, and machinery hazards.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "interaction",
+            "avoidance"
+          ],
+          "requirements": [
+            {
+              "source": "The player must activate multiple switches.",
+              "id": "multi_switch_activation",
+              "meaning": "Player activates multiple switches to progress through gated areas.",
+              "capability": "switch_gate",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "shared_gate_dependency",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Switches control different doors.",
+              "id": "switch_door_links",
+              "meaning": "Each switch opens a specific corresponding door.",
+              "capability": "switch_gate",
+              "status": "planned",
+              "depends_on": [
+                "multi_switch_activation"
+              ],
+              "verification": "shared_gate_dependency",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include pressure plates and moving platforms.",
+              "id": "moving_platforms_feature",
+              "meaning": "Platforms move across gaps and routes to aid traversal.",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "moving_platform_motion",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Add timed machinery hazards.",
+              "id": "timed_machinery_hazards",
+              "meaning": "Active timing hazards challenge the player's navigation.",
+              "capability": "falling_icicles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "falling_icicle_cycle",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "2D industrial puzzle-platformer",
+              "id": "industrial_visual_theme",
+              "meaning": "Industrial aesthetic styling for the puzzle-platformer environment.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": []
+  }
+}

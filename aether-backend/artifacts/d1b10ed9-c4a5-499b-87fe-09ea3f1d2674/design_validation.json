@@ -1,0 +1,165 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "title": "Tower of Ascendant Heights",
+        "premise": "Climb the vertical tiers of an ancient tower, mastering precise jumps, moving platforms, and avoiding periodic timed hazards.",
+        "genre": "platformer",
+        "theme": "forest",
+        "difficulty": "balanced",
+        "objective": "reach_exit",
+        "abilities": [
+          "double_jump"
+        ],
+        "checkpoints": true,
+        "moving_platforms": true,
+        "platform_motion": {
+          "axis": "vertical",
+          "pattern": "sine",
+          "distance": 64,
+          "period_ms": 3000
+        },
+        "player_attack": "stomp",
+        "slippery": false,
+        "falling_icicles": false,
+        "icicle_trigger": "mixed",
+        "hazard_period_ms": 2200,
+        "timed_hazards": true,
+        "exit_indicator": "glow",
+        "exit_style": "beacon",
+        "collectible": "crystals",
+        "collectibles_enabled": false,
+        "level_count": 1,
+        "topology": "ascent",
+        "sections": [
+          {
+            "kind": "ascent",
+            "length": 5,
+            "elevation": 1,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 2,
+            "gap": 2,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "precision"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 2,
+            "gap": 2,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "turret",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1200,
+              "telegraph_ms": 400,
+              "radius": 350
+            },
+            "challenge": "moving"
+          },
+          {
+            "kind": "ascent",
+            "length": 7,
+            "elevation": 2,
+            "gap": 3,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "chase",
+            "ai": {
+              "health": 2,
+              "cooldown_ms": 1000,
+              "telegraph_ms": 350,
+              "radius": 400
+            },
+            "challenge": "hazards"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 2,
+            "gap": 2,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "ambusher",
+            "ai": {
+              "health": 2,
+              "cooldown_ms": 1000,
+              "telegraph_ms": 300,
+              "radius": 400
+            },
+            "challenge": "precision"
+          }
+        ],
+        "unsupported": [],
+        "design_notes": [
+          "The layout uses ascending topology exclusively to create a vertical tower climbing experience.",
+          "Difficulty increases progressively across sections with introduction of moving platforms and timed hazards."
+        ],
+        "requested_features": [
+          {
+            "source": "vertical 2D platformer",
+            "capability": "moving_platforms",
+            "description": "Platforms moving vertically to aid climbing."
+          },
+          {
+            "source": "Moving platforms",
+            "capability": "moving_platforms",
+            "description": "Movable platform elements within vertical ascending sections."
+          },
+          {
+            "source": "Gaps requiring accurate jumps",
+            "capability": "double_jump",
+            "description": "Precise platform gaps scaled for jump distance."
+          },
+          {
+            "source": "Timed hazards",
+            "capability": "timed_hazards",
+            "description": "Hazards operating on periodic intervals."
+          },
+          {
+            "source": "Checkpoints",
+            "capability": "checkpoints",
+            "description": "Progress checkpoints along the vertical climb."
+          },
+          {
+            "source": "Increasing difficulty across three sections",
+            "capability": "timed_hazards",
+            "description": "Escalating challenge levels across structural progression."
+          },
+          {
+            "source": "Avoid a long flat horizontal level",
+            "capability": "moving_platforms",
+            "description": "Exclusively vertical ascent topology preventing flat horizontal layouts."
+          }
+        ]
+      }
+    }
+  ],
+  "maximum_corrections": 1
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "browser_execution",
+    "passed": false,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "error": "'example'",
+      "page_errors": []
+    }
+  }
+]

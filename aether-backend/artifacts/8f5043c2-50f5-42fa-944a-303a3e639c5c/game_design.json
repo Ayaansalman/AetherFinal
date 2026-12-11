@@ -1,0 +1,120 @@
+{
+  "genre": "adventure",
+  "title": "The Woodland Remedy",
+  "premise": "Arrive in a peaceful forest village and help Elena the healer by exploring the woods to find and collect three rare magical flowers, then return them to complete the remedy.",
+  "theme": "woodland",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "layout": "woodland",
+      "regions": [
+        {
+          "id": "village_square",
+          "name": "Village Square",
+          "biome": "garden",
+          "x": 1,
+          "y": 1,
+          "width": 20,
+          "height": 14,
+          "slippery": false
+        },
+        {
+          "id": "deep_forest",
+          "name": "Deep Forest",
+          "biome": "forest",
+          "x": 21,
+          "y": 1,
+          "width": 26,
+          "height": 30,
+          "slippery": false
+        }
+      ],
+      "name": "Whispering Woods and Village",
+      "environment": "forest"
+    }
+  ],
+  "actors": [
+    {
+      "region": "village_square",
+      "id": "elena",
+      "kind": "npc",
+      "name": "Elena",
+      "area": 0,
+      "role": "Village Healer",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome to our village, traveler. I am Elena, the village healer.",
+          "I am preparing a special remedy, but I am missing essential ingredients."
+        ],
+        "active": [
+          "Please search the deep forest and bring back three magical flowers.",
+          "Look closely among the trees and bushes where the magical flora grows."
+        ],
+        "completed": [
+          "Thank you so much! With these magical flowers, the remedy is complete.",
+          "You have brought great peace and health to our village today."
+        ]
+      }
+    },
+    {
+      "region": "deep_forest",
+      "id": "flower_one",
+      "kind": "item",
+      "name": "Magical Flower",
+      "area": 0,
+      "role": "",
+      "item": "magical_flower",
+      "quantity": 3,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "talk",
+      "target": "elena",
+      "count": 1,
+      "text": "Speak with Elena the healer in the village square to learn about her request.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "flower_one",
+      "count": 3,
+      "text": "Explore the deep forest and collect three magical flowers.",
+      "item": "magical_flower",
+      "delivery_items": {}
+    },
+    {
+      "kind": "deliver",
+      "target": "elena",
+      "count": 3,
+      "text": "Return to Elena and deliver the three magical flowers to complete the remedy.",
+      "item": "magical_flower",
+      "delivery_items": {
+        "magical_flower": 3
+      }
+    }
+  ],
+  "gameplay": null,
+  "combat": false,
+  "unsupported": [
+    "no_combat"
+  ]
+}

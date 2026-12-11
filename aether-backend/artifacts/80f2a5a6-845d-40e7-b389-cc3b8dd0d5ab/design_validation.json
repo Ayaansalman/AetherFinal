@@ -1,0 +1,84 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "genre": "adventure",
+        "title": "Arena Survival",
+        "premise": "Survive waves of chasing, patrolling, and ranged enemies in a single-screen combat arena for 90 seconds to achieve victory.",
+        "theme": "fantasy",
+        "art_style": "ninja_adventure",
+        "combat": true,
+        "areas": [
+          {
+            "name": "Combat Arena",
+            "environment": "dungeon",
+            "layout": "open",
+            "regions": []
+          }
+        ],
+        "actors": [],
+        "quests": [],
+        "gameplay": {
+          "feedback": "clear",
+          "health": 5,
+          "invulnerability_ms": 1000,
+          "player_attack": true,
+          "outcome": "survive",
+          "duration_seconds": 90,
+          "scoring": "survival_time",
+          "archetypes": [
+            {
+              "id": "chaser",
+              "name": "Chasing Fiend",
+              "behavior": "chase",
+              "speed": 75,
+              "health": 2,
+              "attack": null
+            },
+            {
+              "id": "patroller",
+              "name": "Patrol Guard",
+              "behavior": "patrol",
+              "speed": 50,
+              "health": 3,
+              "attack": null
+            },
+            {
+              "id": "shooter",
+              "name": "Ranged Lurker",
+              "behavior": "shooter",
+              "speed": 40,
+              "health": 2,
+              "attack": {
+                "interval_ms": 1800,
+                "shots": 5,
+                "windup_ms": 350,
+                "projectile_speed": 180,
+                "after": "repeat"
+              }
+            }
+          ],
+          "spawns": [
+            {
+              "id": "arena_spawns",
+              "archetypes": [
+                "chaser",
+                "patroller",
+                "shooter"
+              ],
+              "interval_ms": 2500,
+              "max_alive": 12,
+              "safe_radius": 160
+            }
+          ]
+        },
+        "unsupported": []
+      }
+    }
+  ],
+  "maximum_corrections": 1,
+  "original_prompt": "Create a single-screen 2D combat arena.\nThe player must survive multiple enemy encounters.\nInclude:\n* Chasing enemies.\n* Patrolling enemies.\n* Ranged enemies.\n* Player health.\n* Enemy health.\n* A visible victory condition.\nKeep the arena layout compact and make enemy encounters progressively more difficult."
+}

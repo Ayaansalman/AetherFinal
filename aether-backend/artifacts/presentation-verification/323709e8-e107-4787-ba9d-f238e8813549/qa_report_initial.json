@@ -1,0 +1,17 @@
+{
+  "overall": "FAIL",
+  "checks": [
+    {
+      "id": "browser_execution",
+      "passed": false,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "error": "'example'",
+        "page_errors": []
+      }
+    }
+  ],
+  "page_errors": [],
+  "scope": "Controlled placement, real keyboard movement/collision/interactions/projectiles. Not autonomous navigation or arbitrary prompt fidelity certification."
+}

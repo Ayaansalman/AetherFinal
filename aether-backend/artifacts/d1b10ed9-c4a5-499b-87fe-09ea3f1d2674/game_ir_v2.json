@@ -1,0 +1,345 @@
+{
+  "boss": null,
+  "title": "Tower of Ascendant Heights",
+  "width": 1836,
+  "height": 684,
+  "spawn": {
+    "x": 90.0,
+    "y": 476.0
+  },
+  "objective": {
+    "type": "reach_exit",
+    "required": 0,
+    "total": 0
+  },
+  "platforms": [
+    {
+      "activation_sources": [],
+      "x": 0,
+      "y": 14,
+      "width": 8,
+      "kind": "ascent",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 9,
+      "y": 13,
+      "width": 5,
+      "kind": "ascent",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 10,
+      "y": 9,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "vertical",
+        "pattern": "sine",
+        "distance": 64,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 16,
+      "y": 11,
+      "width": 6,
+      "kind": "ascent",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 24,
+      "y": 9,
+      "width": 6,
+      "kind": "ascent",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 33,
+      "y": 7,
+      "width": 8,
+      "kind": "ascent",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 43,
+      "y": 5,
+      "width": 6,
+      "kind": "ascent",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    }
+  ],
+  "entities": [
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_enemy_0",
+      "x": 662.4,
+      "y": 374.0,
+      "kind": "enemy",
+      "platform": 3,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_checkpoint_1",
+      "x": 468.0,
+      "y": 438.0,
+      "kind": "checkpoint",
+      "platform": 1,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_enemy_2",
+      "x": 950.4,
+      "y": 302.0,
+      "kind": "enemy",
+      "platform": 4,
+      "behavior": "turret",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1200,
+        "telegraph_ms": 400,
+        "radius": 350
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_timed_hazard_3",
+      "x": 1004.4,
+      "y": 308.0,
+      "kind": "timed_hazard",
+      "platform": 4,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_enemy_4",
+      "x": 1303.2,
+      "y": 230.0,
+      "kind": "enemy",
+      "platform": 5,
+      "behavior": "chase",
+      "ai": {
+        "health": 2,
+        "cooldown_ms": 1000,
+        "telegraph_ms": 350,
+        "radius": 400
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_enemy_5",
+      "x": 1634.3999999999999,
+      "y": 158.0,
+      "kind": "enemy",
+      "platform": 6,
+      "behavior": "ambusher",
+      "ai": {
+        "health": 2,
+        "cooldown_ms": 1000,
+        "telegraph_ms": 300,
+        "radius": 400
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_exit_6",
+      "x": 1728.0,
+      "y": 144.0,
+      "kind": "exit",
+      "platform": 6,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    }
+  ],
+  "camera_mode": "vertical",
+  "theme": "forest",
+  "slippery": false,
+  "exit_style": "beacon",
+  "exit_indicator": "glow",
+  "collectible": "crystals",
+  "difficulty": "balanced",
+  "briefing": "",
+  "topology": "ascent",
+  "goals": [],
+  "links": [],
+  "player_attack": "stomp",
+  "schema_version": "2.0",
+  "genre": "platformer",
+  "seed": 958880350,
+  "tile_size": 36,
+  "player": {
+    "speed": 250,
+    "jump": 490,
+    "gravity": 1100,
+    "health": 3,
+    "abilities": [
+      "double_jump"
+    ]
+  },
+  "levels": [],
+  "campaign_goals": [],
+  "requirements": [
+    {
+      "id": "moving_platforms",
+      "source": "Moving platforms",
+      "span": [
+        121,
+        137
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "moving_platform_motion",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "moving_platforms",
+        "qa": null
+      }
+    },
+    {
+      "id": "timed_hazards",
+      "source": "Timed hazards",
+      "span": [
+        174,
+        187
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "timed_hazard_cycle",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "timed_hazards",
+        "qa": null
+      }
+    },
+    {
+      "id": "checkpoints",
+      "source": "Checkpoints",
+      "span": [
+        191,
+        202
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "checkpoint_respawn",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "checkpoints",
+        "qa": null
+      }
+    }
+  ],
+  "asset_pack": "kenney_pixel_platformer"
+}

@@ -1,0 +1,286 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "title": "Factory Lockdown",
+        "premise": "Trapped inside an automated factory, the worker must navigate machinery rooms and activate two switches to unlock the final security gate.",
+        "genre": "platformer",
+        "theme": "industrial",
+        "difficulty": "balanced",
+        "objective": "reach_exit",
+        "abilities": [],
+        "checkpoints": true,
+        "moving_platforms": true,
+        "platform_motion": {
+          "axis": "horizontal",
+          "pattern": "ping_pong",
+          "distance": 64,
+          "period_ms": 3000
+        },
+        "player_attack": "stomp",
+        "interactions": [
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "interact",
+            "section": 2,
+            "door_section": 5,
+            "gate": "sec_alpha"
+          },
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "pressure",
+            "section": 6,
+            "door_section": 9,
+            "gate": "sec_beta"
+          }
+        ],
+        "objectives": [
+          {
+            "kind": "activate",
+            "count": 2,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "campaign_objectives": [],
+        "slippery": false,
+        "falling_icicles": false,
+        "icicle_trigger": "mixed",
+        "hazard_period_ms": 2200,
+        "timed_hazards": true,
+        "exit_indicator": "glow",
+        "exit_style": "gate",
+        "collectible": "crystals",
+        "level_count": 1,
+        "topology": "journey",
+        "sections": [
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "traversal"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "hazards"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "exploration"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "moving"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "hazards"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "traversal"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "precision"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 1,
+            "gap": 3,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "moving"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "hazards"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "traversal"
+          }
+        ],
+        "collectibles_enabled": false,
+        "unsupported": [],
+        "design_notes": [
+          "No combat or ordinary enemies are present as requested.",
+          "Collectibles are disabled as requested.",
+          "Puzzle elements rely strictly on switch activation, pressure plates, moving platforms, and timed machinery hazards."
+        ],
+        "requested_features": [
+          {
+            "source": "Create a 2D industrial puzzle-platformer called Factory Lockdown.",
+            "capability": "factory_environment",
+            "description": "Industrial factory setting and theme."
+          },
+          {
+            "source": "The player must find and activate two switches.",
+            "capability": "switches",
+            "description": "Two interactive switches used to unlock security doors."
+          },
+          {
+            "source": "Each switch opens its corresponding security door.",
+            "capability": "switches",
+            "description": "Mapped interactions between switches and security doors."
+          },
+          {
+            "source": "Add moving platforms and timed machinery hazards.",
+            "capability": "moving_platforms",
+            "description": "Moving platforms traversing gaps in the factory."
+          },
+          {
+            "source": "Add moving platforms and timed machinery hazards.",
+            "capability": "timed_hazards",
+            "description": "Timed machinery hazards placed throughout the industrial sections."
+          },
+          {
+            "source": "Include pressure plates where appropriate.",
+            "capability": "pressure_plates",
+            "description": "Pressure plates used as trigger mechanisms for doors."
+          },
+          {
+            "source": "Make switches visible and place them before the doors they control.",
+            "capability": "switches",
+            "description": "Proper sequencing of switch triggers preceding door sections."
+          },
+          {
+            "source": "Show clear visual feedback when a switch or door is activated.",
+            "capability": "exit_indicator",
+            "description": "Visual indicators highlighting active states."
+          },
+          {
+            "source": "No boss fight, collectibles, or unrelated quests.",
+            "capability": "no_collectibles",
+            "description": "Collectibles disabled as requested."
+          },
+          {
+            "source": "No boss fight, collectibles, or unrelated quests.",
+            "capability": "unsupported",
+            "description": "Exclusion of boss fights and combat systems."
+          }
+        ]
+      }
+    }
+  ],
+  "maximum_corrections": 1
+}

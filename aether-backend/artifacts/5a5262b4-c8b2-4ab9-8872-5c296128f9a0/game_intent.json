@@ -1,0 +1,156 @@
+{
+  "original_prompt": "Create an industrial endless runner.\nThe player is escaping from a collapsing automated factory.\nGameplay:\n* Automatic forward movement.\n* Jump to avoid obstacles.\n* Include varied obstacle spacing and combinations.\n* Gradually increase speed and difficulty.\n* Display distance travelled.\n* Provide instant restart after collision.\nVisual design:\n* Industrial factory environment.\n* Machinery, pipes, warning lights, and factory-themed backgrounds.\n* Make the setting visually distinct from a forest or neon runner.\nFocus on a readable obstacle course and increasingly challenging progression.",
+  "genre": "runner",
+  "control": "ground",
+  "endless": true,
+  "semantic": {
+    "genre": "runner",
+    "loop": "Automatic forward movement through an industrial factory obstacle course, jumping over obstacles while speed and difficulty gradually increase, with instant restart upon collision.",
+    "control": "auto_jump",
+    "requirements": [
+      {
+        "source": "Automatic forward movement.",
+        "id": "req_942929e84bfc",
+        "meaning": "Player moves forward automatically without manual horizontal input.",
+        "capability": "auto_run",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "runner_input",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Jump to avoid obstacles.",
+        "id": "req_f1eab617a186",
+        "meaning": "Player can jump over obstacles blocking the path.",
+        "capability": "endless_obstacles",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "endless_bounded_state",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Include varied obstacle spacing and combinations.",
+        "id": "req_cb68edd6cf1a",
+        "meaning": "Procedurally generated obstacle configurations featuring varied spacing.",
+        "capability": "endless_obstacles",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "endless_bounded_state",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Gradually increase speed and difficulty.",
+        "id": "req_ef9d077d4c54",
+        "meaning": "Game speed and obstacle intensity scale progressively over time.",
+        "capability": "endless_obstacles",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "endless_bounded_state",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Display distance travelled.",
+        "id": "req_da814caa5112",
+        "meaning": "UI tracks and displays the distance the player has covered.",
+        "capability": "distance_score",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "score_once",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Provide instant restart after collision.",
+        "id": "req_b48c945b73ac",
+        "meaning": "Colliding with an obstacle immediately restarts the run.",
+        "capability": "restart",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "rapid_restart",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Industrial factory environment.",
+        "id": "req_6cb84951c724",
+        "meaning": "Visual theme set inside an industrial factory.",
+        "capability": "visual_theme",
+        "status": "planned",
+        "depends_on": [],
+        "verification": null,
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "presentation"
+      },
+      {
+        "source": "Machinery, pipes, warning lights, and factory-themed backgrounds.",
+        "id": "req_1328968efa3e",
+        "meaning": "Backgrounds and foreground props feature industrial machinery, pipes, and warning lights.",
+        "capability": "visual_theme",
+        "status": "planned",
+        "depends_on": [],
+        "verification": null,
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "presentation"
+      },
+      {
+        "source": "Make the setting visually distinct from a forest or neon runner.",
+        "id": "req_e17258711169",
+        "meaning": "Art assets and color palette adhere strictly to industrial factory aesthetics.",
+        "capability": "visual_theme",
+        "status": "planned",
+        "depends_on": [],
+        "verification": null,
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "presentation"
+      }
+    ],
+    "arcade": {
+      "difficulty": "hard",
+      "progression": "gradual",
+      "theme": "factory",
+      "player": "robot",
+      "endless": true,
+      "exclusions": [
+        "barrier"
+      ]
+    },
+    "perspective": "side_scrolling",
+    "structure": "endless",
+    "loops": [
+      "survival",
+      "avoidance"
+    ],
+    "gameplay": null
+  }
+}

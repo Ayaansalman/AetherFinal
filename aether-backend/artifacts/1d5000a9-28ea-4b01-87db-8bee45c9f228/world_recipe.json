@@ -1,0 +1,87 @@
+{
+  "design_hash": "44c37901942c953e",
+  "source": "model",
+  "cards": [
+    {
+      "id": "setting",
+      "title": "Mountain Setting",
+      "icon": "setting",
+      "summary": "Explore a frosty cavern across slippery stages.",
+      "tags": [
+        "Ice",
+        "Cavern"
+      ],
+      "controls": [
+        "theme",
+        "difficulty",
+        "topology",
+        "level_count"
+      ]
+    },
+    {
+      "id": "traversal",
+      "title": "Movement",
+      "icon": "traversal",
+      "summary": "Leap across chasms with slippery physics and moving platforms.",
+      "tags": [
+        "Jumping",
+        "Platforms"
+      ],
+      "controls": [
+        "double_jump",
+        "dash",
+        "gap_size",
+        "moving_platforms",
+        "slippery"
+      ]
+    },
+    {
+      "id": "enemies",
+      "title": "Adversaries",
+      "icon": "enemies",
+      "summary": "Fend off roaming foes with quick footwork.",
+      "tags": [
+        "Combat",
+        "Dangers"
+      ],
+      "controls": [
+        "enemy_density",
+        "enemy_types",
+        "player_attack"
+      ]
+    },
+    {
+      "id": "hazards",
+      "title": "Perils",
+      "icon": "hazards",
+      "summary": "Evade sharp spikes and falling icicles in the pass.",
+      "tags": [
+        "Traps",
+        "Ice"
+      ],
+      "controls": [
+        "spikes",
+        "falling_icicles",
+        "timed_hazards"
+      ]
+    },
+    {
+      "id": "rewards",
+      "title": "Treasures & Goals",
+      "icon": "rewards",
+      "summary": "Hunt for hidden relics and reach the glowing shrine.",
+      "tags": [
+        "Relics",
+        "Quest"
+      ],
+      "controls": [
+        "collectibles_enabled",
+        "collectible",
+        "objective",
+        "checkpoints",
+        "exit_style",
+        "exit_indicator"
+      ]
+    }
+  ]
+}

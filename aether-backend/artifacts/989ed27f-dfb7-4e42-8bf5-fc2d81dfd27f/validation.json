@@ -1,0 +1,52 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "Realm of Two Seasons",
+      "passed": true,
+      "reachable_tiles": 1362,
+      "destinations": 7
+    },
+    {
+      "id": "Speak with Herbalist Elanor in the forest.",
+      "passed": true,
+      "target": "herbalist_elanor",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Gather the golden Sunbloom flower in the forest.",
+      "passed": true,
+      "target": "sunbloom",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Follow the trail into the frozen valley.",
+      "passed": true,
+      "target": "frost_pass",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Gather the icy Frostlily flower on the slippery ice.",
+      "passed": true,
+      "target": "frostlily",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Deliver both magical flowers to Herbalist Elanor.",
+      "passed": true,
+      "target": "herbalist_elanor",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    }
+  ],
+  "scope": "Flood-fill destinations and ordered resource prerequisites; browser verifies actual gameplay."
+}

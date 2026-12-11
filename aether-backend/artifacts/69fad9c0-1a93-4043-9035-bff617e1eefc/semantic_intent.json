@@ -1,0 +1,778 @@
+{
+  "genre": "adventure",
+  "loop": "Explore dark chambers, defeat enemies, collect key, unlock sealed doors, and recover the ancient artifact.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "top-down dungeon adventure",
+      "id": "req_6529ed43a797",
+      "meaning": "Player navigates the dungeon in top-down view",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "top_down_horizontal_movement",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Explore connected dungeon chambers.",
+      "id": "req_941d4ffe232f",
+      "meaning": "Navigate through interconnected rooms, corridors, and dead ends",
+      "capability": "quest_explore",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement"
+      ],
+      "verification": "quest_explore",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Find a key",
+      "id": "req_fd8489dec7f8",
+      "meaning": "Locate and pick up a key needed for progression",
+      "capability": "quest_collect",
+      "status": "planned",
+      "depends_on": [
+        "quest_explore"
+      ],
+      "verification": "quest_collect",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "unlock a sealed door.",
+      "id": "req_7eb5ddbb8645",
+      "meaning": "Use collected key to unlock sealed exit door",
+      "capability": "quest_unlock",
+      "status": "planned",
+      "depends_on": [
+        "quest_collect"
+      ],
+      "verification": "quest_unlock",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include patrolling and chasing enemies.",
+      "id": "req_3e918cbebecb",
+      "meaning": "Combat against patrolling and aggressive chasing monsters",
+      "capability": "adventure_combat",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement"
+      ],
+      "verification": "adventure_combat",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "ancient underground crypt",
+      "id": "req_7307c91b476b",
+      "meaning": "Set in a dark underground crypt environment",
+      "capability": "biome_regions",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "biome_regions",
+      "biomes": [
+        "dark"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The final room contains the artifact.",
+      "id": "req_5a2ef03966b3",
+      "meaning": "Retrieve the lost artifact in the final chamber to complete the adventure",
+      "capability": "treasure_finish",
+      "status": "planned",
+      "depends_on": [
+        "quest_unlock"
+      ],
+      "verification": "adventure_completion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "combat",
+    "quest",
+    "collection"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "requirements.6.source must quote an exact contiguous substring of the original prompt; invalid source: 'The final room contains the artifact. The objective is to recover the artifact and reach the exit.'"
+          }
+        ],
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore dark chambers, defeat enemies, collect key, unlock sealed doors, and recover the ancient artifact.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "combat",
+            "quest",
+            "collection"
+          ],
+          "arcade": null,
+          "gameplay": null,
+          "requirements": [
+            {
+              "source": "top-down dungeon adventure",
+              "meaning": "Player navigates the dungeon in top-down view",
+              "capability": "top_down_movement",
+              "verification": "top_down_horizontal_movement",
+              "status": "planned",
+              "depends_on": [],
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "Explore connected dungeon chambers",
+              "meaning": "Navigate through interconnected rooms, corridors, and dead ends",
+              "capability": "quest_explore",
+              "verification": "quest_explore",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement"
+              ],
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "Find a key",
+              "meaning": "Locate and pick up a key needed for progression",
+              "capability": "quest_collect",
+              "verification": "quest_collect",
+              "count": 1,
+              "status": "planned",
+              "depends_on": [
+                "quest_explore"
+              ],
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "unlock a sealed door",
+              "meaning": "Use collected key to unlock sealed exit door",
+              "capability": "quest_unlock",
+              "verification": "quest_unlock",
+              "count": 1,
+              "status": "planned",
+              "depends_on": [
+                "quest_collect"
+              ],
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "Include patrolling and chasing enemies",
+              "meaning": "Combat against patrolling and aggressive chasing monsters",
+              "capability": "adventure_combat",
+              "verification": "adventure_combat",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement"
+              ],
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "ancient underground crypt",
+              "meaning": "Set in a dark underground crypt environment",
+              "capability": "biome_regions",
+              "verification": "biome_regions",
+              "biomes": [
+                "dark"
+              ],
+              "status": "planned",
+              "depends_on": [],
+              "category": "presentation",
+              "mandatory": true
+            },
+            {
+              "source": "The final room contains the artifact. The objective is to recover the artifact and reach the exit.",
+              "meaning": "Retrieve the lost artifact in the final chamber to complete the adventure",
+              "capability": "treasure_finish",
+              "verification": "adventure_completion",
+              "status": "planned",
+              "depends_on": [
+                "quest_unlock"
+              ],
+              "category": "mechanic",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore dark chambers, defeat enemies, collect key, unlock sealed doors, and recover the ancient artifact.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "combat",
+            "quest",
+            "collection"
+          ],
+          "arcade": null,
+          "gameplay": null,
+          "requirements": [
+            {
+              "source": "top-down dungeon adventure",
+              "meaning": "Player navigates the dungeon in top-down view",
+              "capability": "top_down_movement",
+              "verification": "top_down_horizontal_movement",
+              "status": "planned",
+              "depends_on": [],
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "Explore connected dungeon chambers.",
+              "meaning": "Navigate through interconnected rooms, corridors, and dead ends",
+              "capability": "quest_explore",
+              "verification": "quest_explore",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement"
+              ],
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "Find a key",
+              "meaning": "Locate and pick up a key needed for progression",
+              "capability": "quest_collect",
+              "verification": "quest_collect",
+              "count": 1,
+              "status": "planned",
+              "depends_on": [
+                "quest_explore"
+              ],
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "unlock a sealed door.",
+              "meaning": "Use collected key to unlock sealed exit door",
+              "capability": "quest_unlock",
+              "verification": "quest_unlock",
+              "count": 1,
+              "status": "planned",
+              "depends_on": [
+                "quest_collect"
+              ],
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "Include patrolling and chasing enemies.",
+              "meaning": "Combat against patrolling and aggressive chasing monsters",
+              "capability": "adventure_combat",
+              "verification": "adventure_combat",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement"
+              ],
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "ancient underground crypt",
+              "meaning": "Set in a dark underground crypt environment",
+              "capability": "biome_regions",
+              "verification": "biome_regions",
+              "biomes": [
+                "dark"
+              ],
+              "status": "planned",
+              "depends_on": [],
+              "category": "presentation",
+              "mandatory": true
+            },
+            {
+              "source": "The final room contains the artifact.",
+              "meaning": "Retrieve the lost artifact in the final chamber to complete the adventure",
+              "capability": "treasure_finish",
+              "verification": "adventure_completion",
+              "status": "planned",
+              "depends_on": [
+                "quest_unlock"
+              ],
+              "category": "mechanic",
+              "mandatory": true
+            }
+          ]
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "top-down dungeon adventure",
+          "meaning": "Player navigates the dungeon in top-down view",
+          "capability": "top_down_movement",
+          "verification": "top_down_horizontal_movement",
+          "status": "planned",
+          "depends_on": [],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "top-down dungeon adventure",
+          "meaning": "Player navigates the dungeon in top-down view",
+          "capability": "top_down_movement",
+          "verification": "top_down_horizontal_movement",
+          "status": "planned",
+          "depends_on": [],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_6529ed43a797",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Explore connected dungeon chambers",
+          "meaning": "Navigate through interconnected rooms, corridors, and dead ends",
+          "capability": "quest_explore",
+          "verification": "quest_explore",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Explore connected dungeon chambers",
+          "meaning": "Navigate through interconnected rooms, corridors, and dead ends",
+          "capability": "quest_explore",
+          "verification": "quest_explore",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_0be88d4d1825",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Find a key",
+          "meaning": "Locate and pick up a key needed for progression",
+          "capability": "quest_collect",
+          "verification": "quest_collect",
+          "count": 1,
+          "status": "planned",
+          "depends_on": [
+            "quest_explore"
+          ],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Find a key",
+          "meaning": "Locate and pick up a key needed for progression",
+          "capability": "quest_collect",
+          "verification": "quest_collect",
+          "count": null,
+          "status": "planned",
+          "depends_on": [
+            "quest_explore"
+          ],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_fd8489dec7f8",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "unlock a sealed door",
+          "meaning": "Use collected key to unlock sealed exit door",
+          "capability": "quest_unlock",
+          "verification": "quest_unlock",
+          "count": 1,
+          "status": "planned",
+          "depends_on": [
+            "quest_collect"
+          ],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "unlock a sealed door",
+          "meaning": "Use collected key to unlock sealed exit door",
+          "capability": "quest_unlock",
+          "verification": "quest_unlock",
+          "count": null,
+          "status": "planned",
+          "depends_on": [
+            "quest_collect"
+          ],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_199401fdf662",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Include patrolling and chasing enemies",
+          "meaning": "Combat against patrolling and aggressive chasing monsters",
+          "capability": "adventure_combat",
+          "verification": "adventure_combat",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Include patrolling and chasing enemies",
+          "meaning": "Combat against patrolling and aggressive chasing monsters",
+          "capability": "adventure_combat",
+          "verification": "adventure_combat",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_fb6f389cdf23",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "ancient underground crypt",
+          "meaning": "Set in a dark underground crypt environment",
+          "capability": "biome_regions",
+          "verification": "biome_regions",
+          "biomes": [
+            "dark"
+          ],
+          "status": "planned",
+          "depends_on": [],
+          "category": "presentation",
+          "mandatory": true
+        },
+        "after": {
+          "source": "ancient underground crypt",
+          "meaning": "Set in a dark underground crypt environment",
+          "capability": "biome_regions",
+          "verification": "biome_regions",
+          "biomes": [
+            "dark"
+          ],
+          "status": "planned",
+          "depends_on": [],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_7307c91b476b"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "The final room contains the artifact. The objective is to recover the artifact and reach the exit.",
+          "meaning": "Retrieve the lost artifact in the final chamber to complete the adventure",
+          "capability": "treasure_finish",
+          "verification": "adventure_completion",
+          "status": "planned",
+          "depends_on": [
+            "quest_unlock"
+          ],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "The final room contains the artifact. The objective is to recover the artifact and reach the exit.",
+          "meaning": "Retrieve the lost artifact in the final chamber to complete the adventure",
+          "capability": "treasure_finish",
+          "verification": "adventure_completion",
+          "status": "planned",
+          "depends_on": [
+            "quest_unlock"
+          ],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_aa58717eb584",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "top-down dungeon adventure",
+          "meaning": "Player navigates the dungeon in top-down view",
+          "capability": "top_down_movement",
+          "verification": "top_down_horizontal_movement",
+          "status": "planned",
+          "depends_on": [],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "top-down dungeon adventure",
+          "meaning": "Player navigates the dungeon in top-down view",
+          "capability": "top_down_movement",
+          "verification": "top_down_horizontal_movement",
+          "status": "planned",
+          "depends_on": [],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_6529ed43a797",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Explore connected dungeon chambers.",
+          "meaning": "Navigate through interconnected rooms, corridors, and dead ends",
+          "capability": "quest_explore",
+          "verification": "quest_explore",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Explore connected dungeon chambers.",
+          "meaning": "Navigate through interconnected rooms, corridors, and dead ends",
+          "capability": "quest_explore",
+          "verification": "quest_explore",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_941d4ffe232f",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Find a key",
+          "meaning": "Locate and pick up a key needed for progression",
+          "capability": "quest_collect",
+          "verification": "quest_collect",
+          "count": 1,
+          "status": "planned",
+          "depends_on": [
+            "quest_explore"
+          ],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Find a key",
+          "meaning": "Locate and pick up a key needed for progression",
+          "capability": "quest_collect",
+          "verification": "quest_collect",
+          "count": null,
+          "status": "planned",
+          "depends_on": [
+            "quest_explore"
+          ],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_fd8489dec7f8",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "unlock a sealed door.",
+          "meaning": "Use collected key to unlock sealed exit door",
+          "capability": "quest_unlock",
+          "verification": "quest_unlock",
+          "count": 1,
+          "status": "planned",
+          "depends_on": [
+            "quest_collect"
+          ],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "unlock a sealed door.",
+          "meaning": "Use collected key to unlock sealed exit door",
+          "capability": "quest_unlock",
+          "verification": "quest_unlock",
+          "count": null,
+          "status": "planned",
+          "depends_on": [
+            "quest_collect"
+          ],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_7eb5ddbb8645",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Include patrolling and chasing enemies.",
+          "meaning": "Combat against patrolling and aggressive chasing monsters",
+          "capability": "adventure_combat",
+          "verification": "adventure_combat",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Include patrolling and chasing enemies.",
+          "meaning": "Combat against patrolling and aggressive chasing monsters",
+          "capability": "adventure_combat",
+          "verification": "adventure_combat",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_3e918cbebecb",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "ancient underground crypt",
+          "meaning": "Set in a dark underground crypt environment",
+          "capability": "biome_regions",
+          "verification": "biome_regions",
+          "biomes": [
+            "dark"
+          ],
+          "status": "planned",
+          "depends_on": [],
+          "category": "presentation",
+          "mandatory": true
+        },
+        "after": {
+          "source": "ancient underground crypt",
+          "meaning": "Set in a dark underground crypt environment",
+          "capability": "biome_regions",
+          "verification": "biome_regions",
+          "biomes": [
+            "dark"
+          ],
+          "status": "planned",
+          "depends_on": [],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_7307c91b476b"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "The final room contains the artifact.",
+          "meaning": "Retrieve the lost artifact in the final chamber to complete the adventure",
+          "capability": "treasure_finish",
+          "verification": "adventure_completion",
+          "status": "planned",
+          "depends_on": [
+            "quest_unlock"
+          ],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "The final room contains the artifact.",
+          "meaning": "Retrieve the lost artifact in the final chamber to complete the adventure",
+          "capability": "treasure_finish",
+          "verification": "adventure_completion",
+          "status": "planned",
+          "depends_on": [
+            "quest_unlock"
+          ],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_5a2ef03966b3",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

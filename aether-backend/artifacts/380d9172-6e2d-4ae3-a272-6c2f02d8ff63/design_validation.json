@@ -1,0 +1,234 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            1,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        },
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            6,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        }
+      ],
+      "candidate": {
+        "genre": "adventure",
+        "loop": "explore the forest, cross into the snowy ruins, collect the two magical flowers, and return them to the healer to complete the peaceful quest",
+        "control": "top_down",
+        "perspective": "top_down",
+        "structure": "connected_levels",
+        "loops": [
+          "exploration",
+          "quest",
+          "interaction"
+        ],
+        "requirements": [
+          {
+            "source": "top-down fantasy adventure called The Frozen Garden",
+            "meaning": "Top-down movement for adventure exploration",
+            "capability": "top_down_movement",
+            "verification": "top_down_horizontal_movement",
+            "status": "planned",
+            "mandatory": true
+          },
+          {
+            "source": "The entire adventure takes place on ONE continuous map",
+            "meaning": "Single contiguous level without scene transitions",
+            "capability": "single_level",
+            "verification": null,
+            "status": "planned",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "Half of the world is a lush magical forest... The other half is a frozen landscape with snowy trees, slippery ice, and ancient ruins",
+            "meaning": "Distinct biome regions across the map",
+            "capability": "biome_regions",
+            "verification": "biome_regions",
+            "biomes": [
+              "garden",
+              "dark",
+              "snow",
+              "icy_ruins"
+            ],
+            "status": "planned",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "Walking on ice should feel slippery",
+            "meaning": "Slippery physics region in the frozen landscape",
+            "capability": "slippery_region",
+            "verification": "localized_slippery",
+            "biomes": [
+              "snow",
+              "icy_ruins"
+            ],
+            "status": "planned",
+            "mandatory": true
+          },
+          {
+            "source": "A healer living in the forest asks me to retrieve two magical flowers from the snowy ruins",
+            "meaning": "Quest to collect items from an NPC",
+            "capability": "quest_collect",
+            "verification": "quest_collect",
+            "count": 2,
+            "status": "planned",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "The game ends when I return the flowers to the healer",
+            "meaning": "Quest delivery and completion ending",
+            "capability": "quest_delivery",
+            "verification": "adventure_completion",
+            "status": "planned",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "No enemies or combat",
+            "meaning": "No combat systems or enemies present",
+            "capability": "no_combat",
+            "verification": null,
+            "status": "planned",
+            "mandatory": true
+          }
+        ],
+        "gameplay": {
+          "feedback": "clear",
+          "health": 1,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "quests",
+          "duration_seconds": null,
+          "scoring": "none",
+          "archetypes": [],
+          "spawns": []
+        }
+      }
+    },
+    {
+      "attempt": 2,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "loc": [],
+          "msg": "requirements.2.source must quote an exact contiguous substring of the original prompt; invalid source: 'Half of the world is a lush magical forest... The other half is a frozen landscape with snowy trees, slippery ice, and ancient ruins'"
+        }
+      ],
+      "candidate": {
+        "genre": "adventure",
+        "loop": "explore the forest, cross into the snowy ruins, collect the two magical flowers, and return them to the healer to complete the peaceful quest",
+        "control": "top_down",
+        "perspective": "top_down",
+        "structure": "connected_levels",
+        "loops": [
+          "exploration",
+          "quest",
+          "interaction"
+        ],
+        "requirements": [
+          {
+            "source": "top-down fantasy adventure called The Frozen Garden",
+            "meaning": "Top-down movement for adventure exploration",
+            "capability": "top_down_movement",
+            "verification": "top_down_horizontal_movement",
+            "status": "planned",
+            "mandatory": true
+          },
+          {
+            "source": "The entire adventure takes place on ONE continuous map",
+            "meaning": "Single contiguous level without scene transitions",
+            "capability": "single_level",
+            "verification": "single_level_continuity",
+            "status": "planned",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "Half of the world is a lush magical forest... The other half is a frozen landscape with snowy trees, slippery ice, and ancient ruins",
+            "meaning": "Distinct biome regions across the map",
+            "capability": "biome_regions",
+            "verification": "biome_regions",
+            "biomes": [
+              "garden",
+              "dark",
+              "snow",
+              "icy_ruins"
+            ],
+            "status": "planned",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "Walking on ice should feel slippery",
+            "meaning": "Slippery physics region in the frozen landscape",
+            "capability": "slippery_region",
+            "verification": "localized_slippery",
+            "biomes": [
+              "snow",
+              "icy_ruins"
+            ],
+            "status": "planned",
+            "mandatory": true
+          },
+          {
+            "source": "A healer living in the forest asks me to retrieve two magical flowers from the snowy ruins",
+            "meaning": "Quest to collect items from an NPC",
+            "capability": "quest_collect",
+            "verification": "quest_collect",
+            "count": 2,
+            "status": "planned",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "The game ends when I return the flowers to the healer",
+            "meaning": "Quest delivery and completion ending",
+            "capability": "quest_delivery",
+            "verification": "adventure_completion",
+            "status": "planned",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "No enemies or combat",
+            "meaning": "No combat systems or enemies present",
+            "capability": "no_combat",
+            "verification": "no_combat_present",
+            "status": "planned",
+            "mandatory": true
+          }
+        ],
+        "gameplay": {
+          "feedback": "clear",
+          "health": 1,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "quests",
+          "duration_seconds": null,
+          "scoring": "none",
+          "archetypes": [],
+          "spawns": []
+        }
+      }
+    }
+  ],
+  "maximum_corrections": 1,
+  "original_prompt": "Create a peaceful top-down fantasy adventure called The Frozen Garden.\n\nThe entire adventure takes place on ONE continuous map.\n\nHalf of the world is a lush magical forest full of trees, flowers, small ponds, and wooden pathways. The other half is a frozen landscape with snowy trees, slippery ice, and ancient ruins.\n\nThere should be a beautiful natural transition between the two environments, not an abrupt straight line.\n\nA healer living in the forest asks me to retrieve two magical flowers from the snowy ruins.\n\nWalking on ice should feel slippery, while walking through the forest should have normal movement.\n\nAdd animated environmental details, NPC dialogue, an understandable quest system, and appropriate interactions.\n\nNo enemies or combat. The game ends when I return the flowers to the healer."
+}

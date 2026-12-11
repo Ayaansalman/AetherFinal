@@ -1,0 +1,70 @@
+{
+  "genre": "adventure",
+  "title": "Last Stand",
+  "premise": "Survive waves of relentless chasers and precise shooters in a hazardous futuristic arena, lasting as many seconds as possible.",
+  "theme": "fantasy",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "layout": "open",
+      "regions": [],
+      "name": "Futuristic Arena",
+      "environment": "dungeon"
+    }
+  ],
+  "actors": [],
+  "quests": [],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 3,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "endless",
+    "duration_seconds": null,
+    "scoring": "survival_time",
+    "archetypes": [
+      {
+        "id": "chaser",
+        "name": "Chaser",
+        "behavior": "chase",
+        "speed": 80,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "shooter",
+        "name": "Shooter",
+        "behavior": "shooter",
+        "speed": 45,
+        "health": 1,
+        "attack": {
+          "interval_ms": 1000,
+          "shots": 5,
+          "windup_ms": 350,
+          "projectile_speed": 180,
+          "after": "despawn"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "arena_spawn",
+        "archetypes": [
+          "chaser",
+          "shooter"
+        ],
+        "interval_ms": 1800,
+        "max_alive": 16,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "combat": true,
+  "unsupported": [
+    "inventory",
+    "quests",
+    "collectibles",
+    "npc_conversations",
+    "exit_gates"
+  ]
+}

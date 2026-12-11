@@ -1,0 +1,153 @@
+{
+  "boss": null,
+  "collectibles_enabled": false,
+  "title": "Factory Lockdown",
+  "premise": "Trapped inside a dangerous automated factory, you must navigate industrial hazards, avoid patrolling robot guards, and activate two separate switches to unlock the final security gate.",
+  "genre": "platformer",
+  "theme": "industrial",
+  "difficulty": "balanced",
+  "objective": "reach_exit",
+  "abilities": [],
+  "checkpoints": true,
+  "moving_platforms": true,
+  "platform_motion": {
+    "axis": "horizontal",
+    "pattern": "sine",
+    "distance": 64,
+    "period_ms": 3000
+  },
+  "player_attack": "stomp",
+  "interactions": [
+    {
+      "enable_platforms": true,
+      "disable_hazards": false,
+      "trigger": "interact",
+      "section": 1,
+      "door_section": 4,
+      "gate": "sec_gate"
+    },
+    {
+      "enable_platforms": false,
+      "disable_hazards": true,
+      "trigger": "interact",
+      "section": 3,
+      "door_section": 4,
+      "gate": "sec_gate"
+    }
+  ],
+  "objectives": [
+    {
+      "kind": "activate",
+      "count": 2,
+      "seconds": 30,
+      "enemy_behavior": null
+    },
+    {
+      "kind": "unlock",
+      "count": 0,
+      "seconds": 30,
+      "enemy_behavior": null
+    }
+  ],
+  "campaign_objectives": [],
+  "slippery": false,
+  "falling_icicles": false,
+  "icicle_trigger": "mixed",
+  "hazard_period_ms": 2000,
+  "timed_hazards": true,
+  "exit_indicator": "glow",
+  "exit_style": "gate",
+  "collectible": "crystals",
+  "level_count": 1,
+  "levels": [],
+  "topology": "terraces",
+  "sections": [
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "traversal"
+    },
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 2000,
+        "telegraph_ms": 500,
+        "radius": 250
+      },
+      "challenge": "combat"
+    },
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": false,
+      "hazards": true,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 2000,
+        "telegraph_ms": 500,
+        "radius": 250
+      },
+      "challenge": "hazards"
+    },
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "moving"
+    },
+    {
+      "kind": "factory",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "exploration"
+    }
+  ],
+  "unsupported": [],
+  "design_notes": [
+    "Combat is optional; enemies can be entirely avoided through careful timing and platforming.",
+    "Two independent switches link to the shared security gate using the 'sec_gate' ID, requiring both activations to open the exit.",
+    "Approximation: switches enable moving alternate paths; the static main route remains traversable. Timed machinery represents the requested security barrier."
+  ],
+  "requested_features": []
+}

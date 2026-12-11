@@ -1,0 +1,5 @@
+{
+  "original_prompt": "Create a top-down dungeon adventure called Forgotten Crypt.\nThe player enters an ancient underground crypt to recover a lost artifact.\nGameplay:\n* Explore connected dungeon chambers.\n* Find a key needed to unlock a sealed door.\n* Include patrolling and chasing enemies.\n* Add a ranged enemy in a separate chamber.\n* Include environmental hazards.\n* Use the inventory for collected items.\n* The final room contains the artifact.\nWorld design:\n* Create different room shapes and layouts.\n* Include narrow corridors, larger chambers, and dead ends.\n* Make the final chamber feel distinct from the starting area.\nThe objective is to recover the artifact and reach the exit.",
+  "genre": "adventure",
+  "routing": "Semantic control selection; modern top-down adapter"
+}

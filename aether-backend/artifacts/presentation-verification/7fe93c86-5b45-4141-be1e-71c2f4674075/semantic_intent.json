@@ -1,0 +1,15 @@
+{
+  "genre": "adventure",
+  "loop": "Deterministic fixture interpretation",
+  "control": "top_down",
+  "requirements": [],
+  "arcade": null,
+  "perspective": null,
+  "structure": null,
+  "loops": [],
+  "gameplay": null,
+  "provenance": {
+    "provider": "fixture",
+    "live": false
+  }
+}

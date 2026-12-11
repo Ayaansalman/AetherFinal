@@ -1,0 +1,938 @@
+{
+  "genre": "adventure",
+  "loop": "Explore both regions, collect the two magical flowers, and return them to the NPC to complete the quest.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "top-down adventure",
+      "id": "req_c143709ba080",
+      "meaning": "Top-down adventure gameplay perspective and controls",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "two distinct environments: a lush forest and a frozen winter region",
+      "id": "req_ec882874cf4d",
+      "meaning": "Two biome regions present in the game world",
+      "capability": "biome_regions",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [
+        "forest",
+        "snow"
+      ],
+      "count": 2,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player starts in the forest",
+      "id": "req_23d0ab097acf",
+      "meaning": "Player starting location in the forest biome",
+      "capability": "biome_regions",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [
+        "forest"
+      ],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "An NPC requests two magical flowers",
+      "id": "req_2825022295f7",
+      "meaning": "NPC present to give a quest requesting items",
+      "capability": "quest_delivery",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player must explore both regions and collect the flowers",
+      "id": "req_fbeb6d1bdf47",
+      "meaning": "Collect two quest items spread across the regions",
+      "capability": "quest_collect",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Ice should affect player movement",
+      "id": "req_b4f7033f4b8f",
+      "meaning": "Slippery movement mechanics in the icy region",
+      "capability": "slippery_region",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [
+        "snow"
+      ],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player must return to the NPC to complete the quest",
+      "id": "req_974ac57a42f5",
+      "meaning": "Return collected items to the NPC to finish the quest",
+      "capability": "quest_delivery",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Both environments should exist on the same map",
+      "id": "req_a8f56b9aa551",
+      "meaning": "Single level containing both biome regions",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Use distinct terrain, colors, and environmental assets for each region",
+      "id": "req_e4b4c530f4cb",
+      "meaning": "Visual theme and distinct assets for the regions",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "Include a meaningful route connecting the two areas",
+      "id": "req_4dcfbf006bd2",
+      "meaning": "Exploration route linking the forest and frozen region",
+      "capability": "quest_explore",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "quest",
+    "collection"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "requirements.4.source must quote an exact contiguous substring of the original prompt; invalid source: 'One flower is located in the forest. The other is located in the icy region. The player must explore both regions and collect the flowers'"
+          }
+        ],
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore both regions, collect the two magical flowers, and return them to the NPC to complete the quest.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "quest",
+            "collection"
+          ],
+          "requirements": [
+            {
+              "source": "top-down adventure",
+              "meaning": "Top-down adventure gameplay perspective and controls",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "two distinct environments: a lush forest and a frozen winter region",
+              "meaning": "Two biome regions present in the game world",
+              "capability": "biome_regions",
+              "status": "planned",
+              "biomes": [
+                "forest",
+                "snow"
+              ],
+              "count": 2,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "The player starts in the forest",
+              "meaning": "Player starting location in the forest biome",
+              "capability": "biome_regions",
+              "status": "planned",
+              "biomes": [
+                "forest"
+              ],
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "An NPC requests two magical flowers",
+              "meaning": "NPC present to give a quest requesting items",
+              "capability": "quest_delivery",
+              "status": "planned",
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "One flower is located in the forest. The other is located in the icy region. The player must explore both regions and collect the flowers",
+              "meaning": "Collect two quest items spread across the regions",
+              "capability": "quest_collect",
+              "status": "planned",
+              "count": 2,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Ice should affect player movement",
+              "meaning": "Slippery movement mechanics in the icy region",
+              "capability": "slippery_region",
+              "status": "planned",
+              "biomes": [
+                "snow"
+              ],
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The player must return to the NPC to complete the quest",
+              "meaning": "Return collected items to the NPC to finish the quest",
+              "capability": "quest_delivery",
+              "status": "planned",
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Both environments should exist on the same map",
+              "meaning": "Single level containing both biome regions",
+              "capability": "single_level",
+              "status": "planned",
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Use distinct terrain, colors, and environmental assets for each region",
+              "meaning": "Visual theme and distinct assets for the regions",
+              "capability": "visual_theme",
+              "status": "planned",
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "Include a meaningful route connecting the two areas",
+              "meaning": "Exploration route linking the forest and frozen region",
+              "capability": "quest_explore",
+              "status": "planned",
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            }
+          ],
+          "gameplay": null
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore both regions, collect the two magical flowers, and return them to the NPC to complete the quest.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "quest",
+            "collection"
+          ],
+          "requirements": [
+            {
+              "source": "top-down adventure",
+              "meaning": "Top-down adventure gameplay perspective and controls",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "two distinct environments: a lush forest and a frozen winter region",
+              "meaning": "Two biome regions present in the game world",
+              "capability": "biome_regions",
+              "status": "planned",
+              "biomes": [
+                "forest",
+                "snow"
+              ],
+              "count": 2,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "The player starts in the forest",
+              "meaning": "Player starting location in the forest biome",
+              "capability": "biome_regions",
+              "status": "planned",
+              "biomes": [
+                "forest"
+              ],
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "An NPC requests two magical flowers",
+              "meaning": "NPC present to give a quest requesting items",
+              "capability": "quest_delivery",
+              "status": "planned",
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The player must explore both regions and collect the flowers",
+              "meaning": "Collect two quest items spread across the regions",
+              "capability": "quest_collect",
+              "status": "planned",
+              "count": 2,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Ice should affect player movement",
+              "meaning": "Slippery movement mechanics in the icy region",
+              "capability": "slippery_region",
+              "status": "planned",
+              "biomes": [
+                "snow"
+              ],
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The player must return to the NPC to complete the quest",
+              "meaning": "Return collected items to the NPC to finish the quest",
+              "capability": "quest_delivery",
+              "status": "planned",
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Both environments should exist on the same map",
+              "meaning": "Single level containing both biome regions",
+              "capability": "single_level",
+              "status": "planned",
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Use distinct terrain, colors, and environmental assets for each region",
+              "meaning": "Visual theme and distinct assets for the regions",
+              "capability": "visual_theme",
+              "status": "planned",
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "Include a meaningful route connecting the two areas",
+              "meaning": "Exploration route linking the forest and frozen region",
+              "capability": "quest_explore",
+              "status": "planned",
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            }
+          ],
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "top-down adventure",
+          "meaning": "Top-down adventure gameplay perspective and controls",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "top-down adventure",
+          "meaning": "Top-down adventure gameplay perspective and controls",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_c143709ba080",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "two distinct environments: a lush forest and a frozen winter region",
+          "meaning": "Two biome regions present in the game world",
+          "capability": "biome_regions",
+          "status": "planned",
+          "biomes": [
+            "forest",
+            "snow"
+          ],
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "two distinct environments: a lush forest and a frozen winter region",
+          "meaning": "Two biome regions present in the game world",
+          "capability": "biome_regions",
+          "status": "planned",
+          "biomes": [
+            "forest",
+            "snow"
+          ],
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_ec882874cf4d"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "The player starts in the forest",
+          "meaning": "Player starting location in the forest biome",
+          "capability": "biome_regions",
+          "status": "planned",
+          "biomes": [
+            "forest"
+          ],
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "The player starts in the forest",
+          "meaning": "Player starting location in the forest biome",
+          "capability": "biome_regions",
+          "status": "planned",
+          "biomes": [
+            "forest"
+          ],
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_23d0ab097acf"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "An NPC requests two magical flowers",
+          "meaning": "NPC present to give a quest requesting items",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "An NPC requests two magical flowers",
+          "meaning": "NPC present to give a quest requesting items",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_2825022295f7",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "One flower is located in the forest. The other is located in the icy region. The player must explore both regions and collect the flowers",
+          "meaning": "Collect two quest items spread across the regions",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "One flower is located in the forest. The other is located in the icy region. The player must explore both regions and collect the flowers",
+          "meaning": "Collect two quest items spread across the regions",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_7033a2872cee",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Ice should affect player movement",
+          "meaning": "Slippery movement mechanics in the icy region",
+          "capability": "slippery_region",
+          "status": "planned",
+          "biomes": [
+            "snow"
+          ],
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Ice should affect player movement",
+          "meaning": "Slippery movement mechanics in the icy region",
+          "capability": "slippery_region",
+          "status": "planned",
+          "biomes": [
+            "snow"
+          ],
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_b4f7033f4b8f"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "The player must return to the NPC to complete the quest",
+          "meaning": "Return collected items to the NPC to finish the quest",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The player must return to the NPC to complete the quest",
+          "meaning": "Return collected items to the NPC to finish the quest",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_974ac57a42f5",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "Both environments should exist on the same map",
+          "meaning": "Single level containing both biome regions",
+          "capability": "single_level",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Both environments should exist on the same map",
+          "meaning": "Single level containing both biome regions",
+          "capability": "single_level",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_a8f56b9aa551",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "Use distinct terrain, colors, and environmental assets for each region",
+          "meaning": "Visual theme and distinct assets for the regions",
+          "capability": "visual_theme",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Use distinct terrain, colors, and environmental assets for each region",
+          "meaning": "Visual theme and distinct assets for the regions",
+          "capability": "visual_theme",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_e4b4c530f4cb",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.9",
+        "before": {
+          "source": "Include a meaningful route connecting the two areas",
+          "meaning": "Exploration route linking the forest and frozen region",
+          "capability": "quest_explore",
+          "status": "planned",
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include a meaningful route connecting the two areas",
+          "meaning": "Exploration route linking the forest and frozen region",
+          "capability": "quest_explore",
+          "status": "planned",
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_4dcfbf006bd2",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "top-down adventure",
+          "meaning": "Top-down adventure gameplay perspective and controls",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "top-down adventure",
+          "meaning": "Top-down adventure gameplay perspective and controls",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_c143709ba080",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "two distinct environments: a lush forest and a frozen winter region",
+          "meaning": "Two biome regions present in the game world",
+          "capability": "biome_regions",
+          "status": "planned",
+          "biomes": [
+            "forest",
+            "snow"
+          ],
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "two distinct environments: a lush forest and a frozen winter region",
+          "meaning": "Two biome regions present in the game world",
+          "capability": "biome_regions",
+          "status": "planned",
+          "biomes": [
+            "forest",
+            "snow"
+          ],
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_ec882874cf4d"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "The player starts in the forest",
+          "meaning": "Player starting location in the forest biome",
+          "capability": "biome_regions",
+          "status": "planned",
+          "biomes": [
+            "forest"
+          ],
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "The player starts in the forest",
+          "meaning": "Player starting location in the forest biome",
+          "capability": "biome_regions",
+          "status": "planned",
+          "biomes": [
+            "forest"
+          ],
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_23d0ab097acf"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "An NPC requests two magical flowers",
+          "meaning": "NPC present to give a quest requesting items",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "An NPC requests two magical flowers",
+          "meaning": "NPC present to give a quest requesting items",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_2825022295f7",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "The player must explore both regions and collect the flowers",
+          "meaning": "Collect two quest items spread across the regions",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The player must explore both regions and collect the flowers",
+          "meaning": "Collect two quest items spread across the regions",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_fbeb6d1bdf47",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Ice should affect player movement",
+          "meaning": "Slippery movement mechanics in the icy region",
+          "capability": "slippery_region",
+          "status": "planned",
+          "biomes": [
+            "snow"
+          ],
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Ice should affect player movement",
+          "meaning": "Slippery movement mechanics in the icy region",
+          "capability": "slippery_region",
+          "status": "planned",
+          "biomes": [
+            "snow"
+          ],
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_b4f7033f4b8f"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "The player must return to the NPC to complete the quest",
+          "meaning": "Return collected items to the NPC to finish the quest",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The player must return to the NPC to complete the quest",
+          "meaning": "Return collected items to the NPC to finish the quest",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_974ac57a42f5",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "Both environments should exist on the same map",
+          "meaning": "Single level containing both biome regions",
+          "capability": "single_level",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Both environments should exist on the same map",
+          "meaning": "Single level containing both biome regions",
+          "capability": "single_level",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_a8f56b9aa551",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "Use distinct terrain, colors, and environmental assets for each region",
+          "meaning": "Visual theme and distinct assets for the regions",
+          "capability": "visual_theme",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Use distinct terrain, colors, and environmental assets for each region",
+          "meaning": "Visual theme and distinct assets for the regions",
+          "capability": "visual_theme",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_e4b4c530f4cb",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.9",
+        "before": {
+          "source": "Include a meaningful route connecting the two areas",
+          "meaning": "Exploration route linking the forest and frozen region",
+          "capability": "quest_explore",
+          "status": "planned",
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include a meaningful route connecting the two areas",
+          "meaning": "Exploration route linking the forest and frozen region",
+          "capability": "quest_explore",
+          "status": "planned",
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_4dcfbf006bd2",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

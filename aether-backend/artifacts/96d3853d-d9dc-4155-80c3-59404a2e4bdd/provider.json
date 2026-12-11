@@ -1,0 +1,462 @@
+{
+  "provider": "OpenAICompatProvider",
+  "model": "gemini-3.5-flash-lite",
+  "live": true,
+  "initial_latency_ms": 4545,
+  "fallbacks": [],
+  "validation_attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "model_type",
+          "loc": [
+            "platform_motion"
+          ],
+          "msg": "Input should be a valid dictionary or instance of Motion"
+        },
+        {
+          "type": "too_short",
+          "loc": [
+            "sections"
+          ],
+          "msg": "List should have at least 5 items after validation, not 3"
+        }
+      ],
+      "candidate": {
+        "title": "The Last Knight",
+        "premise": "A grueling one-on-one duel against a legendary ruined castle sentinel in a bounded medieval arena.",
+        "genre": "platformer",
+        "theme": "industrial",
+        "difficulty": "challenging",
+        "objective": "reach_exit",
+        "abilities": [],
+        "checkpoints": false,
+        "moving_platforms": false,
+        "platform_motion": null,
+        "player_attack": "projectile",
+        "interactions": [],
+        "objectives": [],
+        "campaign_objectives": [],
+        "slippery": false,
+        "falling_icicles": false,
+        "icicle_trigger": "mixed",
+        "hazard_period_ms": 2200,
+        "timed_hazards": false,
+        "exit_indicator": "none",
+        "exit_style": "gate",
+        "collectible": "crystals",
+        "level_count": 1,
+        "levels": [],
+        "topology": "journey",
+        "sections": [
+          {
+            "kind": "ruins",
+            "length": 8,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 8,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 8,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "traversal"
+          }
+        ],
+        "boss": {
+          "name": "Knight Sentinel",
+          "health": 24,
+          "telegraph_ms": 700,
+          "cooldown_ms": 1200,
+          "patterns": [
+            "charge",
+            "volley",
+            "slam"
+          ],
+          "victory": "boss_defeat",
+          "ordinary_enemies": 0
+        },
+        "collectibles_enabled": false,
+        "unsupported": [
+          "No quests",
+          "No exit gate to reach",
+          "No additional levels"
+        ],
+        "design_notes": [
+          "Projectile combat represents the player's usable ranged combat ability (F/X keys).",
+          "Boss battle takes place in a closed castle arena with no ordinary minions or collectibles.",
+          "Victory is achieved solely by depleting the boss's health bar."
+        ],
+        "requested_features": [
+          {
+            "source": "The Last Knight",
+            "capability": "boss_duel",
+            "description": "Platformer genre set in a single ruined medieval castle arena with a boss duel."
+          },
+          {
+            "source": "exactly ONE enemy: a powerful knight boss. No smaller enemies.",
+            "capability": "boss_duel",
+            "description": "Exactly one boss opponent with zero ordinary minions."
+          },
+          {
+            "source": "a charging attack, a ranged attack, and a powerful attack with a clear warning before it happens",
+            "capability": "boss_duel",
+            "description": "Three telegraphed boss attack patterns including charge, volley, and slam."
+          },
+          {
+            "source": "When the boss falls below half health, increase the attack intensity.",
+            "capability": "boss_duel",
+            "description": "Dynamic boss aggression increase under 50% health."
+          },
+          {
+            "source": "Give my character a usable combat ability",
+            "capability": "player_projectiles",
+            "description": "Player projectile combat ability."
+          },
+          {
+            "source": "No collectibles",
+            "capability": "collectibles",
+            "description": "Collectible items disabled for the duel."
+          },
+          {
+            "source": "no quests",
+            "capability": "unsupported",
+            "description": "Quest system explicitly omitted."
+          },
+          {
+            "source": "no exit gate to reach",
+            "capability": "unsupported",
+            "description": "Exit gate omitted; victory is strictly boss defeat."
+          },
+          {
+            "source": "no additional levels",
+            "capability": "multiple_levels",
+            "description": "Restricted strictly to a single arena level."
+          }
+        ]
+      }
+    },
+    {
+      "attempt": 2,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "title": "The Last Knight",
+        "premise": "A grueling one-on-one duel against a legendary ruined castle sentinel in a bounded medieval arena.",
+        "genre": "platformer",
+        "theme": "industrial",
+        "difficulty": "challenging",
+        "objective": "reach_exit",
+        "abilities": [],
+        "checkpoints": false,
+        "moving_platforms": false,
+        "platform_motion": {
+          "axis": "horizontal",
+          "pattern": "sine",
+          "distance": 54,
+          "period_ms": 3000
+        },
+        "player_attack": "projectile",
+        "interactions": [],
+        "objectives": [],
+        "campaign_objectives": [],
+        "slippery": false,
+        "falling_icicles": false,
+        "icicle_trigger": "mixed",
+        "hazard_period_ms": 2200,
+        "timed_hazards": false,
+        "exit_indicator": "none",
+        "exit_style": "gate",
+        "collectible": "crystals",
+        "level_count": 1,
+        "levels": [],
+        "topology": "journey",
+        "sections": [
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "traversal"
+          }
+        ],
+        "boss": {
+          "name": "Knight Sentinel",
+          "health": 24,
+          "telegraph_ms": 700,
+          "cooldown_ms": 1200,
+          "patterns": [
+            "charge",
+            "volley",
+            "slam"
+          ],
+          "victory": "boss_defeat",
+          "ordinary_enemies": 0
+        },
+        "collectibles_enabled": false,
+        "unsupported": [
+          "No quests",
+          "No exit gate to reach",
+          "No additional levels"
+        ],
+        "design_notes": [
+          "Projectile combat represents the player's usable ranged combat ability (F/X keys).",
+          "Boss battle takes place in a closed castle arena with no ordinary minions or collectibles.",
+          "Victory is achieved solely by depleting the boss's health bar."
+        ],
+        "requested_features": [
+          {
+            "source": "The Last Knight",
+            "capability": "boss_duel",
+            "description": "Platformer genre set in a single ruined medieval castle arena with a boss duel."
+          },
+          {
+            "source": "exactly ONE enemy: a powerful knight boss. No smaller enemies.",
+            "capability": "boss_duel",
+            "description": "Exactly one boss opponent with zero ordinary minions."
+          },
+          {
+            "source": "a charging attack, a ranged attack, and a powerful attack with a clear warning before it happens",
+            "capability": "boss_duel",
+            "description": "Three telegraphed boss attack patterns including charge, volley, and slam."
+          },
+          {
+            "source": "When the boss falls below half health, increase the attack intensity.",
+            "capability": "boss_duel",
+            "description": "Dynamic boss aggression increase under 50% health."
+          },
+          {
+            "source": "Give my character a usable combat ability",
+            "capability": "player_projectiles",
+            "description": "Player projectile combat ability."
+          },
+          {
+            "source": "No collectibles",
+            "capability": "collectibles",
+            "description": "Collectible items disabled for the duel."
+          },
+          {
+            "source": "no quests",
+            "capability": "unsupported",
+            "description": "Quest system explicitly omitted."
+          },
+          {
+            "source": "no exit gate to reach",
+            "capability": "unsupported",
+            "description": "Exit gate omitted; victory is strictly boss defeat."
+          },
+          {
+            "source": "no additional levels",
+            "capability": "multiple_levels",
+            "description": "Restricted strictly to a single arena level."
+          }
+        ]
+      }
+    }
+  ],
+  "requirement_authority": "semantic_intent.json",
+  "advisory_designer_requirements": [
+    {
+      "source": "The Last Knight",
+      "capability": "boss_duel",
+      "description": "Platformer genre set in a single ruined medieval castle arena with a boss duel."
+    },
+    {
+      "source": "exactly ONE enemy: a powerful knight boss. No smaller enemies.",
+      "capability": "boss_duel",
+      "description": "Exactly one boss opponent with zero ordinary minions."
+    },
+    {
+      "source": "a charging attack, a ranged attack, and a powerful attack with a clear warning before it happens",
+      "capability": "boss_duel",
+      "description": "Three telegraphed boss attack patterns including charge, volley, and slam."
+    },
+    {
+      "source": "When the boss falls below half health, increase the attack intensity.",
+      "capability": "boss_duel",
+      "description": "Dynamic boss aggression increase under 50% health."
+    },
+    {
+      "source": "Give my character a usable combat ability",
+      "capability": "player_projectiles",
+      "description": "Player projectile combat ability."
+    },
+    {
+      "source": "No collectibles",
+      "capability": "collectibles",
+      "description": "Collectible items disabled for the duel."
+    },
+    {
+      "source": "no quests",
+      "capability": "unsupported",
+      "description": "Quest system explicitly omitted."
+    },
+    {
+      "source": "no exit gate to reach",
+      "capability": "unsupported",
+      "description": "Exit gate omitted; victory is strictly boss defeat."
+    },
+    {
+      "source": "no additional levels",
+      "capability": "multiple_levels",
+      "description": "Restricted strictly to a single arena level."
+    },
+    {
+      "source": "The Last Knight",
+      "capability": "boss_duel",
+      "description": "Platformer genre set in a single ruined medieval castle arena with a boss duel."
+    },
+    {
+      "source": "exactly ONE enemy: a powerful knight boss. No smaller enemies.",
+      "capability": "boss_duel",
+      "description": "Exactly one boss opponent with zero ordinary minions."
+    },
+    {
+      "source": "a charging attack, a ranged attack, and a powerful attack with a clear warning before it happens",
+      "capability": "boss_duel",
+      "description": "Three telegraphed boss attack patterns including charge, volley, and slam."
+    },
+    {
+      "source": "When the boss falls below half health, increase the attack intensity.",
+      "capability": "boss_duel",
+      "description": "Dynamic boss aggression increase under 50% health."
+    },
+    {
+      "source": "Give my character a usable combat ability",
+      "capability": "player_projectiles",
+      "description": "Player projectile combat ability."
+    },
+    {
+      "source": "No collectibles",
+      "capability": "collectibles",
+      "description": "Collectible items disabled for the duel."
+    },
+    {
+      "source": "no quests",
+      "capability": "unsupported",
+      "description": "Quest system explicitly omitted."
+    },
+    {
+      "source": "no exit gate to reach",
+      "capability": "unsupported",
+      "description": "Exit gate omitted; victory is strictly boss defeat."
+    },
+    {
+      "source": "no additional levels",
+      "capability": "multiple_levels",
+      "description": "Restricted strictly to a single arena level."
+    }
+  ],
+  "normalizations": []
+}

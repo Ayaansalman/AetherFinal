@@ -1,0 +1,187 @@
+{
+  "provider": "OpenAICompatProvider",
+  "model": "gemini-3.5-flash-lite",
+  "live": true,
+  "initial_latency_ms": 4495,
+  "normalizations": [
+    {
+      "field": "gameplay",
+      "before": {
+        "feedback": "clear",
+        "health": 5,
+        "invulnerability_ms": 1000,
+        "player_attack": true,
+        "outcome": "quests",
+        "scoring": "none",
+        "archetypes": [
+          {
+            "id": "skeleton_guard",
+            "name": "Skeleton Guard",
+            "behavior": "chase",
+            "speed": 60,
+            "health": 2,
+            "attack": null
+          }
+        ],
+        "spawns": [
+          {
+            "id": "crypt_spawn",
+            "archetypes": [
+              "skeleton_guard"
+            ],
+            "interval_ms": 3000,
+            "max_alive": 6,
+            "safe_radius": 220
+          }
+        ]
+      },
+      "after": {
+        "feedback": "clear",
+        "health": 5,
+        "invulnerability_ms": 1000,
+        "player_attack": true,
+        "outcome": "quests",
+        "duration_seconds": null,
+        "scoring": "none",
+        "archetypes": [
+          {
+            "id": "skeleton_guard",
+            "name": "Skeleton Guard",
+            "behavior": "chase",
+            "speed": 60,
+            "health": 2,
+            "attack": null
+          }
+        ],
+        "spawns": [
+          {
+            "id": "crypt_spawn",
+            "archetypes": [
+              "skeleton_guard"
+            ],
+            "interval_ms": 3000,
+            "max_alive": 6,
+            "safe_radius": 220
+          }
+        ]
+      },
+      "reason": "Typed semantic behavior contract binds construction"
+    }
+  ],
+  "validation_attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "genre": "adventure",
+        "title": "Crypt of the Ancient Kings",
+        "premise": "Explore the shadowy halls of a forgotten crypt, battle relentless skeleton guards, secure the crypt key, unlock the sealed burial chamber, and claim the magical relic within.",
+        "theme": "dark",
+        "art_style": "ninja_adventure",
+        "combat": true,
+        "gameplay": {
+          "feedback": "clear",
+          "health": 5,
+          "invulnerability_ms": 1000,
+          "player_attack": true,
+          "outcome": "quests",
+          "scoring": "none",
+          "archetypes": [
+            {
+              "id": "skeleton_guard",
+              "name": "Skeleton Guard",
+              "behavior": "chase",
+              "speed": 60,
+              "health": 2,
+              "attack": null
+            }
+          ],
+          "spawns": [
+            {
+              "id": "crypt_spawn",
+              "archetypes": [
+                "skeleton_guard"
+              ],
+              "interval_ms": 3000,
+              "max_alive": 6,
+              "safe_radius": 220
+            }
+          ]
+        },
+        "areas": [
+          {
+            "name": "Ancient Crypt",
+            "environment": "dungeon",
+            "layout": "chambers",
+            "regions": [
+              {
+                "id": "crypt_depths",
+                "name": "Crypt Depths",
+                "biome": "dark",
+                "x": 1,
+                "y": 1,
+                "width": 46,
+                "height": 30,
+                "slippery": false
+              }
+            ]
+          }
+        ],
+        "actors": [
+          {
+            "id": "crypt_key",
+            "kind": "item",
+            "name": "Crypt Key",
+            "area": 0,
+            "region": "crypt_depths",
+            "item": "crypt_key",
+            "quantity": 1
+          },
+          {
+            "id": "sealed_chamber_door",
+            "kind": "door",
+            "name": "Sealed Chamber Door",
+            "area": 0,
+            "region": "crypt_depths",
+            "requires": [
+              "crypt_key"
+            ]
+          },
+          {
+            "id": "magical_relic",
+            "kind": "treasure",
+            "name": "Magical Relic",
+            "area": 0,
+            "region": "crypt_depths",
+            "item": "magical_relic",
+            "quantity": 1
+          }
+        ],
+        "quests": [
+          {
+            "kind": "collect",
+            "target": "crypt_key",
+            "count": 1,
+            "item": "crypt_key",
+            "text": "Discover the hidden key tucked away in the shadowy crypt chambers."
+          },
+          {
+            "kind": "unlock",
+            "target": "sealed_chamber_door",
+            "count": 1,
+            "text": "Use the crypt key to unlock the sealed chamber door."
+          },
+          {
+            "kind": "collect",
+            "target": "magical_relic",
+            "count": 1,
+            "item": "magical_relic",
+            "text": "Claim the magical relic deep inside the burial chamber to complete your quest."
+          }
+        ],
+        "unsupported": []
+      }
+    }
+  ]
+}

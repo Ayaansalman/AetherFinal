@@ -1,0 +1,605 @@
+{
+  "genre": "adventure",
+  "loop": "Survive waves of chasing, patrolling, and ranged enemies in a single-screen combat arena until achieving the victory condition.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "single-screen 2D combat arena",
+      "id": "req_d7d1a0f964c9",
+      "meaning": "Compact single-screen level layout for arena combat",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Chasing enemies.",
+      "id": "req_cecbfc9ff415",
+      "meaning": "Enemies that pursue the player directly",
+      "capability": "enemy_roles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_enemy_roles",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Patrolling enemies.",
+      "id": "req_6b95ed23b2ab",
+      "meaning": "Enemies that move along patrol routes",
+      "capability": "enemy_roles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_enemy_roles",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Ranged enemies.",
+      "id": "req_88cd7bd5e6ca",
+      "meaning": "Enemies that attack from a distance with projectiles",
+      "capability": "attack_sequence",
+      "status": "planned",
+      "depends_on": [
+        "enemy_roles",
+        "health_damage"
+      ],
+      "verification": "composition_attack_sequence",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Player health.",
+      "id": "req_4c8479fa3708",
+      "meaning": "Player has a health pool and takes damage from enemies",
+      "capability": "health_damage",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_health_loss",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Enemy health.",
+      "id": "req_405bcff8e368",
+      "meaning": "Enemies feature explicit health pools",
+      "capability": "enemy_roles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_enemy_roles",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "A visible victory condition.",
+      "id": "req_a445dafb2469",
+      "meaning": "Survival timer or finite duration serving as the visible win condition",
+      "capability": "survival_time",
+      "status": "planned",
+      "depends_on": [
+        "health_damage"
+      ],
+      "verification": "composition_survival_score",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "survive multiple enemy encounters",
+      "id": "req_1116f8d42900",
+      "meaning": "Enemies spawn continuously over time into the arena",
+      "capability": "enemy_spawning",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement",
+        "health_damage"
+      ],
+      "verification": "composition_safe_spawning",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "arena",
+  "loops": [
+    "combat",
+    "survival"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 5,
+    "invulnerability_ms": 1000,
+    "player_attack": true,
+    "outcome": "survive",
+    "duration_seconds": 90,
+    "scoring": "survival_time",
+    "archetypes": [
+      {
+        "id": "chaser",
+        "name": "Chasing Fiend",
+        "behavior": "chase",
+        "speed": 75,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "patroller",
+        "name": "Patrol Guard",
+        "behavior": "patrol",
+        "speed": 50,
+        "health": 3,
+        "attack": null
+      },
+      {
+        "id": "shooter",
+        "name": "Ranged Lurker",
+        "behavior": "shooter",
+        "speed": 40,
+        "health": 2,
+        "attack": {
+          "interval_ms": 1800,
+          "shots": 5,
+          "windup_ms": 350,
+          "projectile_speed": 180,
+          "after": "repeat"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "arena_spawns",
+        "archetypes": [
+          "chaser",
+          "patroller",
+          "shooter"
+        ],
+        "interval_ms": 2500,
+        "max_alive": 12,
+        "safe_radius": 160
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Survive waves of chasing, patrolling, and ranged enemies in a single-screen combat arena until achieving the victory condition.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "arena",
+          "loops": [
+            "combat",
+            "survival"
+          ],
+          "requirements": [
+            {
+              "source": "single-screen 2D combat arena",
+              "meaning": "Compact single-screen level layout for arena combat",
+              "capability": "single_level",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "mandatory": true,
+              "category": "mechanic",
+              "scope": "game"
+            },
+            {
+              "source": "Chasing enemies.",
+              "meaning": "Enemies that pursue the player directly",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "composition_enemy_roles",
+              "mandatory": true,
+              "category": "mechanic",
+              "scope": "game"
+            },
+            {
+              "source": "Patrolling enemies.",
+              "meaning": "Enemies that move along patrol routes",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "composition_enemy_roles",
+              "mandatory": true,
+              "category": "mechanic",
+              "scope": "game"
+            },
+            {
+              "source": "Ranged enemies.",
+              "meaning": "Enemies that attack from a distance with projectiles",
+              "capability": "attack_sequence",
+              "status": "planned",
+              "depends_on": [
+                "enemy_roles",
+                "health_damage"
+              ],
+              "verification": "composition_attack_sequence",
+              "mandatory": true,
+              "category": "mechanic",
+              "scope": "game"
+            },
+            {
+              "source": "Player health.",
+              "meaning": "Player has a health pool and takes damage from enemies",
+              "capability": "health_damage",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "composition_health_loss",
+              "mandatory": true,
+              "category": "mechanic",
+              "scope": "game"
+            },
+            {
+              "source": "Enemy health.",
+              "meaning": "Enemies feature explicit health pools",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "composition_enemy_roles",
+              "mandatory": true,
+              "category": "mechanic",
+              "scope": "game"
+            },
+            {
+              "source": "A visible victory condition.",
+              "meaning": "Survival timer or finite duration serving as the visible win condition",
+              "capability": "survival_time",
+              "status": "planned",
+              "depends_on": [
+                "health_damage"
+              ],
+              "verification": "composition_survival_score",
+              "mandatory": true,
+              "category": "mechanic",
+              "scope": "game"
+            },
+            {
+              "source": "survive multiple enemy encounters",
+              "meaning": "Enemies spawn continuously over time into the arena",
+              "capability": "enemy_spawning",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement",
+                "health_damage"
+              ],
+              "verification": "composition_safe_spawning",
+              "mandatory": true,
+              "category": "mechanic",
+              "scope": "game"
+            }
+          ],
+          "gameplay": {
+            "feedback": "clear",
+            "health": 5,
+            "invulnerability_ms": 1000,
+            "player_attack": true,
+            "outcome": "survive",
+            "duration_seconds": 90,
+            "scoring": "survival_time",
+            "archetypes": [
+              {
+                "id": "chaser",
+                "name": "Chasing Fiend",
+                "behavior": "chase",
+                "speed": 75,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "patroller",
+                "name": "Patrol Guard",
+                "behavior": "patrol",
+                "speed": 50,
+                "health": 3,
+                "attack": null
+              },
+              {
+                "id": "shooter",
+                "name": "Ranged Lurker",
+                "behavior": "shooter",
+                "speed": 40,
+                "health": 2,
+                "attack": {
+                  "interval_ms": 1800,
+                  "shots": 5,
+                  "windup_ms": 350,
+                  "projectile_speed": 180,
+                  "after": "repeat"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "arena_spawns",
+                "archetypes": [
+                  "chaser",
+                  "patroller",
+                  "shooter"
+                ],
+                "interval_ms": 2500,
+                "max_alive": 12,
+                "safe_radius": 160
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "single-screen 2D combat arena",
+          "meaning": "Compact single-screen level layout for arena combat",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game"
+        },
+        "after": {
+          "source": "single-screen 2D combat arena",
+          "meaning": "Compact single-screen level layout for arena combat",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game",
+          "id": "req_d7d1a0f964c9",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Chasing enemies.",
+          "meaning": "Enemies that pursue the player directly",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game"
+        },
+        "after": {
+          "source": "Chasing enemies.",
+          "meaning": "Enemies that pursue the player directly",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game",
+          "id": "req_cecbfc9ff415",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Patrolling enemies.",
+          "meaning": "Enemies that move along patrol routes",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game"
+        },
+        "after": {
+          "source": "Patrolling enemies.",
+          "meaning": "Enemies that move along patrol routes",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game",
+          "id": "req_6b95ed23b2ab",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Ranged enemies.",
+          "meaning": "Enemies that attack from a distance with projectiles",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "depends_on": [
+            "enemy_roles",
+            "health_damage"
+          ],
+          "verification": "composition_attack_sequence",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game"
+        },
+        "after": {
+          "source": "Ranged enemies.",
+          "meaning": "Enemies that attack from a distance with projectiles",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "depends_on": [
+            "enemy_roles",
+            "health_damage"
+          ],
+          "verification": "composition_attack_sequence",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game",
+          "id": "req_88cd7bd5e6ca",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Player health.",
+          "meaning": "Player has a health pool and takes damage from enemies",
+          "capability": "health_damage",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_health_loss",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game"
+        },
+        "after": {
+          "source": "Player health.",
+          "meaning": "Player has a health pool and takes damage from enemies",
+          "capability": "health_damage",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_health_loss",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game",
+          "id": "req_4c8479fa3708",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Enemy health.",
+          "meaning": "Enemies feature explicit health pools",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game"
+        },
+        "after": {
+          "source": "Enemy health.",
+          "meaning": "Enemies feature explicit health pools",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game",
+          "id": "req_405bcff8e368",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "A visible victory condition.",
+          "meaning": "Survival timer or finite duration serving as the visible win condition",
+          "capability": "survival_time",
+          "status": "planned",
+          "depends_on": [
+            "health_damage"
+          ],
+          "verification": "composition_survival_score",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game"
+        },
+        "after": {
+          "source": "A visible victory condition.",
+          "meaning": "Survival timer or finite duration serving as the visible win condition",
+          "capability": "survival_time",
+          "status": "planned",
+          "depends_on": [
+            "health_damage"
+          ],
+          "verification": "composition_survival_score",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game",
+          "id": "req_a445dafb2469",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "survive multiple enemy encounters",
+          "meaning": "Enemies spawn continuously over time into the arena",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement",
+            "health_damage"
+          ],
+          "verification": "composition_safe_spawning",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game"
+        },
+        "after": {
+          "source": "survive multiple enemy encounters",
+          "meaning": "Enemies spawn continuously over time into the arena",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement",
+            "health_damage"
+          ],
+          "verification": "composition_safe_spawning",
+          "mandatory": true,
+          "category": "mechanic",
+          "scope": "game",
+          "id": "req_1116f8d42900",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

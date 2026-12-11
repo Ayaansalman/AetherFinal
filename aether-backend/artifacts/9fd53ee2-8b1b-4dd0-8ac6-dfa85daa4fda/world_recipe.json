@@ -1,0 +1,79 @@
+{
+  "design_hash": "13fbb40d9edd3564",
+  "source": "model",
+  "cards": [
+    {
+      "id": "environment",
+      "title": "Environment",
+      "icon": "setting",
+      "summary": "Explore a treacherous frozen cavern filled with icy ledges and scattered ancient relics.",
+      "tags": [
+        "ice",
+        "cavern",
+        "platformer"
+      ],
+      "controls": [
+        "theme",
+        "difficulty",
+        "topology",
+        "level_count"
+      ]
+    },
+    {
+      "id": "movement",
+      "title": "Traversal",
+      "icon": "traversal",
+      "summary": "Master slippery surfaces and nimble jumps across moving platforms.",
+      "tags": [
+        "slippery",
+        "platforms",
+        "agility"
+      ],
+      "controls": [
+        "double_jump",
+        "dash",
+        "gap_size",
+        "moving_platforms",
+        "slippery"
+      ]
+    },
+    {
+      "id": "combat_and_hazards",
+      "title": "Hazards & Foes",
+      "icon": "hazards",
+      "summary": "Evade falling icicles and spikes while dealing with hostile patrollers.",
+      "tags": [
+        "icicles",
+        "spikes",
+        "danger"
+      ],
+      "controls": [
+        "enemy_density",
+        "enemy_types",
+        "player_attack",
+        "spikes",
+        "falling_icicles",
+        "timed_hazards"
+      ]
+    },
+    {
+      "id": "goals_and_rewards",
+      "title": "Mission & Loot",
+      "icon": "rewards",
+      "summary": "Collect all scattered relics and reach the glowing beacon exit to complete the stage.",
+      "tags": [
+        "relics",
+        "beacon",
+        "objective"
+      ],
+      "controls": [
+        "collectibles_enabled",
+        "collectible",
+        "objective",
+        "checkpoints",
+        "exit_style",
+        "exit_indicator"
+      ]
+    }
+  ]
+}

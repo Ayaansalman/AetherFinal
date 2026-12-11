@@ -1,0 +1,125 @@
+{
+  "boss": null,
+  "collectibles_enabled": true,
+  "title": "Frostpeak Pass",
+  "premise": "Navigate the treacherous frozen mountain pass, dodging falling icicles across slippery ledges while collecting scattered relics.",
+  "genre": "platformer",
+  "theme": "ice",
+  "difficulty": "balanced",
+  "objective": "collect_and_exit",
+  "abilities": [
+    "double_jump"
+  ],
+  "checkpoints": false,
+  "moving_platforms": true,
+  "platform_motion": {
+    "axis": "vertical",
+    "pattern": "sine",
+    "distance": 48,
+    "period_ms": 3000
+  },
+  "player_attack": "stomp",
+  "interactions": [],
+  "objectives": [],
+  "campaign_objectives": [],
+  "slippery": true,
+  "falling_icicles": true,
+  "icicle_trigger": "mixed",
+  "hazard_period_ms": 2000,
+  "timed_hazards": false,
+  "exit_indicator": "glow",
+  "exit_style": "beacon",
+  "collectible": "relics",
+  "level_count": 1,
+  "levels": [],
+  "topology": "cavern",
+  "sections": [
+    {
+      "kind": "ascent",
+      "length": 6,
+      "elevation": 1,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "traversal"
+    },
+    {
+      "kind": "cavern",
+      "length": 6,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "hazards"
+    },
+    {
+      "kind": "terraces",
+      "length": 8,
+      "elevation": 2,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "shooter",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1800,
+        "telegraph_ms": 500,
+        "radius": 350
+      },
+      "challenge": "combat"
+    },
+    {
+      "kind": "bridge",
+      "length": 6,
+      "elevation": 0,
+      "gap": 3,
+      "enemies": false,
+      "hazards": true,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "precision"
+    },
+    {
+      "kind": "ascent",
+      "length": 6,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "exploration"
+    }
+  ],
+  "unsupported": [],
+  "design_notes": [
+    "Slippery terrain physics applied to all platforms to create ice momentum challenges.",
+    "Falling icicles create timing hazards throughout the ascent.",
+    "Relics are placed as collectibles requiring platforming precision."
+  ],
+  "requested_features": []
+}

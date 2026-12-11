@@ -1,0 +1,11 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite"
+    }
+  ],
+  "maximum_corrections": 1,
+  "original_prompt": "Create a top-down bullet-survival game called Last Stand.\n\nI control a character with exactly 3 health points. Enemies continuously spawn at random valid locations around the arena.\n\nEach enemy is randomly assigned one of two behaviors:\n\n- Chaser: Pursues me and deals damage on contact.\n- Shooter: Stays at a distance, fires exactly 5 bullets with 1 second between shots, and disappears immediately after firing the fifth bullet.\n\nI must dodge enemies and projectiles for as long as possible. My score is the number of seconds I survive.\n\nMake enemies gradually spawn more frequently as time passes.\n\nThe game ends only when my health reaches zero.\n\nDo not include inventory, quests, collectibles, NPC conversations, or exit gates.\n\nUse proper animated sprites, projectile effects, damage feedback, and a visually appealing futuristic arena."
+}

@@ -1,0 +1,133 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "runner_input",
+      "passed": true,
+      "critical": true,
+      "details": [
+        {
+          "mode": "flap",
+          "state": "playing",
+          "score": 0,
+          "distance": 6.500416666666666,
+          "y": 250.5,
+          "vy": 30,
+          "active": 1,
+          "serial": 5,
+          "generation": 2
+        },
+        {
+          "mode": "flap",
+          "state": "playing",
+          "score": 0,
+          "distance": 45.516041666666666,
+          "y": 223,
+          "vy": -160,
+          "active": 1,
+          "serial": 5,
+          "generation": 2
+        }
+      ]
+    },
+    {
+      "id": "repeatable_flap",
+      "passed": true,
+      "critical": true,
+      "details": "Real keyboard airborne flap"
+    },
+    {
+      "id": "pointer_flap",
+      "passed": true,
+      "critical": true,
+      "details": "Pointer event applies impulse"
+    },
+    {
+      "id": "bounds_death",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "mode": "flap",
+        "state": "lost",
+        "score": 0,
+        "distance": 2.166736111111111,
+        "y": 10.083333333333334,
+        "vy": 10,
+        "active": 0,
+        "serial": 5,
+        "generation": 3
+      }
+    },
+    {
+      "id": "rapid_restart",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "mode": "flap",
+        "state": "playing",
+        "score": 0,
+        "distance": 8.667361111111111,
+        "y": 250.83333333333334,
+        "vy": 40,
+        "active": 1,
+        "serial": 5,
+        "generation": 4
+      }
+    },
+    {
+      "id": "toolbar_restart_focus",
+      "passed": true,
+      "critical": true,
+      "details": "Actual toolbar remount restores canvas focus and real Space input"
+    },
+    {
+      "id": "typing_isolation",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "method": "Real R in a focused native textarea; temporary field only when the creator prompt is disabled during generation",
+        "temporary_field": true
+      }
+    },
+    {
+      "id": "body_focus_restart",
+      "passed": true,
+      "critical": true,
+      "details": "After engagement, R recovers from canvas focus loss to the page body"
+    },
+    {
+      "id": "score_once",
+      "passed": true,
+      "critical": true,
+      "details": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "obstacle_collision",
+      "passed": true,
+      "critical": true,
+      "details": "lost"
+    },
+    {
+      "id": "endless_bounded_state",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "active": 3,
+        "serial": 1710,
+        "endless": true,
+        "stopped": true,
+        "pending": 2
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "details": []
+    }
+  ],
+  "scope": "Real keyboard/pointer input plus disclosed controlled state for collision/scoring and accelerated generation; not autonomous survival."
+}

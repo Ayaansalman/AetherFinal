@@ -1,0 +1,127 @@
+{
+  "scope": "Explicit phrase extraction plus model-enumerated requests; subjective style requires human review.",
+  "requirements": [
+    {
+      "id": "factory_environment",
+      "source": "industrial",
+      "span": [
+        12,
+        22
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "environment_composition"
+    },
+    {
+      "id": "moving_platforms",
+      "source": "moving platforms",
+      "span": [
+        271,
+        287
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "moving_platform_motion"
+    },
+    {
+      "id": "switches",
+      "source": "switches",
+      "span": [
+        202,
+        210
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "switch_door"
+    },
+    {
+      "id": "pressure_plates",
+      "source": "pressure plates",
+      "span": [
+        327,
+        342
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "pressure_plate"
+    }
+  ],
+  "changes": [
+    {
+      "field": "topology",
+      "before": "journey",
+      "after": "terraces",
+      "reason": "Explicit requested capability"
+    },
+    {
+      "field": "gameplay",
+      "before": {
+        "objectives": [
+          {
+            "kind": "activate",
+            "count": 2,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "interact",
+            "section": 2,
+            "door_section": 5,
+            "gate": "sec_alpha"
+          },
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "pressure",
+            "section": 6,
+            "door_section": 9,
+            "gate": "sec_beta"
+          }
+        ],
+        "player_attack": "stomp"
+      },
+      "after": {
+        "objectives": [
+          {
+            "kind": "activate",
+            "count": 2,
+            "seconds": 30,
+            "enemy_behavior": null
+          },
+          {
+            "kind": "unlock",
+            "count": 0,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "interact",
+            "section": 2,
+            "door_section": 5,
+            "gate": "sec_alpha"
+          },
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "pressure",
+            "section": 6,
+            "door_section": 9,
+            "gate": "sec_beta"
+          }
+        ],
+        "player_attack": "stomp"
+      },
+      "reason": "Explicit gameplay requirements composed into registered components"
+    }
+  ],
+  "unsupported": [],
+  "overall": "PASS"
+}

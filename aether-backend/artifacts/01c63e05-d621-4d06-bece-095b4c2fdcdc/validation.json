@@ -1,0 +1,42 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "Forgotten Crypt",
+      "passed": true,
+      "reachable_tiles": 533,
+      "destinations": 5
+    },
+    {
+      "id": "spawn_clearance",
+      "passed": true,
+      "valid_positions": 271,
+      "scope": "Connected 3x3 body clearance and initial spawn exclusion radius; runtime rechecks player/enemy distance"
+    },
+    {
+      "id": "Find the brass key hidden in the outer crypt chambers.",
+      "passed": true,
+      "target": "brass_key",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Use the brass key to open the sealed door leading to the inner vault.",
+      "passed": true,
+      "target": "crypt_door",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Recover the lost artifact from the final chamber of the crypt.",
+      "passed": true,
+      "target": "lost_artifact",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    }
+  ],
+  "scope": "Flood-fill destinations and ordered resource prerequisites; browser verifies actual gameplay."
+}

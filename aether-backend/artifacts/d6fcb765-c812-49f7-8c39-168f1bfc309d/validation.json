@@ -1,0 +1,50 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "Ancient Crypt",
+      "passed": true,
+      "reachable_tiles": 546,
+      "destinations": 6
+    },
+    {
+      "id": "spawn_clearance",
+      "passed": true,
+      "valid_positions": 287,
+      "scope": "Connected 3x3 body clearance and initial spawn exclusion radius; runtime rechecks player/enemy distance"
+    },
+    {
+      "id": "Explore the ancient crypt and navigate its halls.",
+      "passed": true,
+      "target": "crypt_entrance",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Discover the hidden key within the crypt.",
+      "passed": true,
+      "target": "crypt_key",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Unlock the sealed chamber using the crypt key.",
+      "passed": true,
+      "target": "sealed_chamber_door",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Claim the magical relic to complete your adventure.",
+      "passed": true,
+      "target": "magical_relic",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    }
+  ],
+  "scope": "Flood-fill destinations and ordered resource prerequisites; browser verifies actual gameplay."
+}

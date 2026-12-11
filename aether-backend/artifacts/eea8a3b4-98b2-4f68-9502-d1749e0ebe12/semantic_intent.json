@@ -1,0 +1,504 @@
+{
+  "genre": "runner",
+  "loop": "flap through obstacles and increase score by surviving",
+  "control": "flap",
+  "requirements": [
+    {
+      "source": "The player controls a flying character",
+      "id": "req_ee58b9d15ce1",
+      "meaning": "Player can flap to fly",
+      "capability": "flap",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Pressing Space or tapping applies an upward impulse",
+      "id": "req_f9be692fd345",
+      "meaning": "Flap input applies upward velocity",
+      "capability": "auto_run",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Gravity continuously pulls the player down",
+      "id": "req_c0bd39126ac3",
+      "meaning": "Continuous downward gravity pull",
+      "capability": "endless_obstacles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player must navigate through gaps between obstacles",
+      "id": "req_88b95cb1f1d5",
+      "meaning": "Navigate through obstacles with gaps",
+      "capability": "endless_obstacles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Each successfully crossed gap increases the score",
+      "id": "req_7388275610fe",
+      "meaning": "Gap score increments on passing obstacles",
+      "capability": "gap_score",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Collision ends the game",
+      "id": "req_4ff51066943d",
+      "meaning": "Collision with obstacles triggers game over",
+      "capability": "endless_obstacles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player can restart immediately",
+      "id": "req_313760887ee1",
+      "meaning": "Immediate restart after game over",
+      "capability": "restart",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Neon futuristic environment",
+      "id": "req_16d4d26de82c",
+      "meaning": "Neon futuristic visual theme",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "Distinct obstacle colors and background elements",
+      "id": "req_a4816604fba2",
+      "meaning": "Distinct obstacle colors and background",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "Make the obstacle spacing and difficulty progressively more challenging",
+      "id": "req_9e7e715ca6e4",
+      "meaning": "Progressively challenging obstacle spacing",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    }
+  ],
+  "arcade": {
+    "difficulty": "hard",
+    "progression": "gradual",
+    "theme": "neon",
+    "player": "bird",
+    "endless": true,
+    "exclusions": [
+      "spike",
+      "barrier"
+    ]
+  },
+  "perspective": "side_scrolling",
+  "structure": "endless",
+  "loops": [
+    "survival",
+    "avoidance"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "runner",
+          "loop": "flap through obstacles and increase score by surviving",
+          "control": "flap",
+          "perspective": "side_scrolling",
+          "structure": "endless",
+          "loops": [
+            "survival",
+            "avoidance"
+          ],
+          "arcade": {
+            "difficulty": "hard",
+            "progression": "gradual",
+            "theme": "neon",
+            "player": "bird",
+            "endless": true,
+            "exclusions": [
+              "spike",
+              "barrier"
+            ]
+          },
+          "requirements": [
+            {
+              "source": "The player controls a flying character",
+              "meaning": "Player can flap to fly",
+              "capability": "flap",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "Pressing Space or tapping applies an upward impulse",
+              "meaning": "Flap input applies upward velocity",
+              "capability": "auto_run",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "Gravity continuously pulls the player down",
+              "meaning": "Continuous downward gravity pull",
+              "capability": "endless_obstacles",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "The player must navigate through gaps between obstacles",
+              "meaning": "Navigate through obstacles with gaps",
+              "capability": "endless_obstacles",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "Each successfully crossed gap increases the score",
+              "meaning": "Gap score increments on passing obstacles",
+              "capability": "gap_score",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "Collision ends the game",
+              "meaning": "Collision with obstacles triggers game over",
+              "capability": "endless_obstacles",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "The player can restart immediately",
+              "meaning": "Immediate restart after game over",
+              "capability": "restart",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "Neon futuristic environment",
+              "meaning": "Neon futuristic visual theme",
+              "capability": "visual_theme",
+              "status": "planned",
+              "category": "presentation",
+              "mandatory": true
+            },
+            {
+              "source": "Distinct obstacle colors and background elements",
+              "meaning": "Distinct obstacle colors and background",
+              "capability": "visual_theme",
+              "status": "planned",
+              "category": "presentation",
+              "mandatory": true
+            },
+            {
+              "source": "Make the obstacle spacing and difficulty progressively more challenging",
+              "meaning": "Progressively challenging obstacle spacing",
+              "capability": "visual_theme",
+              "status": "planned",
+              "category": "presentation",
+              "mandatory": true
+            }
+          ],
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "The player controls a flying character",
+          "meaning": "Player can flap to fly",
+          "capability": "flap",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "The player controls a flying character",
+          "meaning": "Player can flap to fly",
+          "capability": "flap",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_ee58b9d15ce1",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Pressing Space or tapping applies an upward impulse",
+          "meaning": "Flap input applies upward velocity",
+          "capability": "auto_run",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Pressing Space or tapping applies an upward impulse",
+          "meaning": "Flap input applies upward velocity",
+          "capability": "auto_run",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_f9be692fd345",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Gravity continuously pulls the player down",
+          "meaning": "Continuous downward gravity pull",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Gravity continuously pulls the player down",
+          "meaning": "Continuous downward gravity pull",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_c0bd39126ac3",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "The player must navigate through gaps between obstacles",
+          "meaning": "Navigate through obstacles with gaps",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "The player must navigate through gaps between obstacles",
+          "meaning": "Navigate through obstacles with gaps",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_88b95cb1f1d5",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Each successfully crossed gap increases the score",
+          "meaning": "Gap score increments on passing obstacles",
+          "capability": "gap_score",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Each successfully crossed gap increases the score",
+          "meaning": "Gap score increments on passing obstacles",
+          "capability": "gap_score",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_7388275610fe",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Collision ends the game",
+          "meaning": "Collision with obstacles triggers game over",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Collision ends the game",
+          "meaning": "Collision with obstacles triggers game over",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_4ff51066943d",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "The player can restart immediately",
+          "meaning": "Immediate restart after game over",
+          "capability": "restart",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "The player can restart immediately",
+          "meaning": "Immediate restart after game over",
+          "capability": "restart",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_313760887ee1",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "Neon futuristic environment",
+          "meaning": "Neon futuristic visual theme",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Neon futuristic environment",
+          "meaning": "Neon futuristic visual theme",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": true,
+          "id": "req_16d4d26de82c",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "Distinct obstacle colors and background elements",
+          "meaning": "Distinct obstacle colors and background",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Distinct obstacle colors and background elements",
+          "meaning": "Distinct obstacle colors and background",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": true,
+          "id": "req_a4816604fba2",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.9",
+        "before": {
+          "source": "Make the obstacle spacing and difficulty progressively more challenging",
+          "meaning": "Progressively challenging obstacle spacing",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Make the obstacle spacing and difficulty progressively more challenging",
+          "meaning": "Progressively challenging obstacle spacing",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": true,
+          "id": "req_9e7e715ca6e4",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

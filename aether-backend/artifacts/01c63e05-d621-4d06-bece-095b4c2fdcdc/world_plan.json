@@ -1,0 +1,70 @@
+{
+  "seed": 1179581199,
+  "areas": [
+    {
+      "name": "Forgotten Crypt",
+      "layout": "chambers",
+      "method": "chambers survival grammar",
+      "zones": [
+        {
+          "name": "Entrance hall",
+          "x": 8,
+          "y": 23
+        },
+        {
+          "name": "Guard chamber",
+          "x": 7,
+          "y": 9
+        },
+        {
+          "name": "Forgotten archive",
+          "x": 24,
+          "y": 7
+        },
+        {
+          "name": "Reliquary approach",
+          "x": 23,
+          "y": 23
+        },
+        {
+          "name": "Sealed sanctum",
+          "x": 39,
+          "y": 23
+        }
+      ],
+      "buildings": 0,
+      "trees": 0,
+      "relationships": [
+        {
+          "actor": "brass_key",
+          "role": "item",
+          "location": {
+            "x": 11,
+            "y": 12
+          },
+          "requires": []
+        },
+        {
+          "actor": "crypt_door",
+          "role": "door",
+          "location": {
+            "x": 37,
+            "y": 15
+          },
+          "requires": [
+            "brass_key"
+          ]
+        },
+        {
+          "actor": "lost_artifact",
+          "role": "treasure",
+          "location": {
+            "x": 39,
+            "y": 16
+          },
+          "requires": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "genre": "platformer",
+  "loop": "Explore the frozen temple ruins, traverse platforms and hazards, activate two switches to drop the ice guardian's shield, defeat the boss in combat to win.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "2D fantasy platformer",
+      "meaning": "Manual platformer controls and physics",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "mandatory_route_edges",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "slippery ice",
+      "meaning": "Slippery ice terrain region",
+      "capability": "slippery_region",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "localized_slippery",
+      "biomes": [
+        "frozen_lake",
+        "snow"
+      ],
+      "count": 1,
+      "scope": "same_level",
+      "mandatory": true
+    },
+    {
+      "source": "moving platforms",
+      "meaning": "Moving platforms in the level",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "moving_platform_motion",
+      "biomes": [
+        "icy_ruins"
+      ],
+      "count": 3,
+      "scope": "same_level",
+      "mandatory": true
+    },
+    {
+      "source": "dangerous falling icicles",
+      "meaning": "Patrolling or hazard entities representing falling icicles",
+      "capability": "patrol_enemies",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "enemy_patrol",
+      "biomes": [
+        "dark"
+      ],
+      "count": 4,
+      "scope": "same_level",
+      "mandatory": true
+    },
+    {
+      "source": "sealed arena containing one powerful ice guardian",
+      "meaning": "Boss duel in an arena",
+      "capability": "boss_duel",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "boss_duel",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "Use appropriate ice and forest artwork, animated attacks, a visible boss health bar, shield-breaking effects, and clear visual feedback.",
+      "meaning": "Boss health bar display",
+      "capability": "boss_health_bar",
+      "status": "planned",
+      "depends_on": [
+        "boss_duel"
+      ],
+      "verification": "boss_arena",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "It should use projectile attacks and a charging attack",
+      "meaning": "Boss attack patterns",
+      "capability": "boss_patterns",
+      "status": "planned",
+      "depends_on": [
+        "boss_duel"
+      ],
+      "verification": "boss_volley",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "I win only after defeating the guardian",
+      "meaning": "Boss defeat victory condition",
+      "capability": "boss_defeat",
+      "status": "planned",
+      "depends_on": [
+        "boss_duel"
+      ],
+      "verification": "boss_duel",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "TWO magical switches. I must activate both switches to disable the guardian's shield",
+      "meaning": "Two switches linked to the gate/shield",
+      "capability": "switch_gate",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "shared_gate_dependency",
+      "biomes": [],
+      "count": 2,
+      "scope": "same_level",
+      "mandatory": true
+    },
+    {
+      "source": "Do not add collectibles",
+      "meaning": "No collectible items in the game",
+      "capability": "no_collectibles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "no_collectibles",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "Do not add collectibles or ordinary enemies.",
+      "meaning": "No ordinary enemies outside the boss",
+      "capability": "no_ordinary_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "no_ordinary_enemies",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "Use appropriate ice and forest artwork",
+      "meaning": "Visual theme applied",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "visual_theme",
+      "biomes": [
+        "frozen_lake",
+        "forest",
+        "icy_ruins"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "I am a warrior exploring a frozen temple",
+      "meaning": "Player attack capability",
+      "capability": "projectile_attack",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "player_attack_damage",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "combat",
+    "boss",
+    "interaction"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "type": "string_type",
+            "loc": [
+              "requirements",
+              9,
+              "verification"
+            ],
+            "msg": "Input should be a valid string"
+          },
+          {
+            "type": "string_type",
+            "loc": [
+              "requirements",
+              10,
+              "verification"
+            ],
+            "msg": "Input should be a valid string"
+          },
+          {
+            "type": "string_type",
+            "loc": [
+              "requirements",
+              11,
+              "verification"
+            ],
+            "msg": "Input should be a valid string"
+          }
+        ],
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Explore the frozen temple ruins, traverse platforms and hazards, activate two switches to drop the ice guardian's shield, defeat the boss in combat to win.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "combat",
+            "boss",
+            "interaction"
+          ],
+          "requirements": [
+            {
+              "source": "2D fantasy platformer",
+              "meaning": "Manual platformer controls and physics",
+              "capability": "platform_movement",
+              "status": "planned",
+              "verification": "mandatory_route_edges",
+              "mandatory": true
+            },
+            {
+              "source": "slippery ice",
+              "meaning": "Slippery ice terrain region",
+              "capability": "slippery_region",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "localized_slippery",
+              "biomes": [
+                "frozen_lake",
+                "snow"
+              ],
+              "count": 1,
+              "scope": "same_level",
+              "mandatory": true
+            },
+            {
+              "source": "moving platforms",
+              "meaning": "Moving platforms in the level",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "moving_platform_motion",
+              "biomes": [
+                "icy_ruins"
+              ],
+              "count": 3,
+              "scope": "same_level",
+              "mandatory": true
+            },
+            {
+              "source": "dangerous falling icicles",
+              "meaning": "Patrolling or hazard entities representing falling icicles",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "enemy_patrol",
+              "biomes": [
+                "dark"
+              ],
+              "count": 4,
+              "scope": "same_level",
+              "mandatory": true
+            },
+            {
+              "source": "sealed arena containing one powerful ice guardian",
+              "meaning": "Boss duel in an arena",
+              "capability": "boss_duel",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "boss_duel",
+              "mandatory": true
+            },
+            {
+              "source": "shield-breaking effects and clear visual feedback",
+              "meaning": "Boss health bar display",
+              "capability": "boss_health_bar",
+              "status": "planned",
+              "depends_on": [
+                "boss_duel"
+              ],
+              "verification": "boss_arena",
+              "mandatory": true
+            },
+            {
+              "source": "It should use projectile attacks and a charging attack",
+              "meaning": "Boss attack patterns",
+              "capability": "boss_patterns",
+              "status": "planned",
+              "depends_on": [
+                "boss_duel"
+              ],
+              "verification": "boss_volley",
+              "mandatory": true
+            },
+            {
+              "source": "I win only after defeating the guardian",
+              "meaning": "Boss defeat victory condition",
+              "capability": "boss_defeat",
+              "status": "planned",
+              "depends_on": [
+                "boss_duel"
+              ],
+              "verification": "boss_duel",
+              "mandatory": true
+            },
+            {
+              "source": "TWO magical switches. I must activate both switches to disable the guardian's shield",
+              "meaning": "Two switches linked to the gate/shield",
+              "capability": "switch_gate",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "shared_gate_dependency",
+              "count": 2,
+              "scope": "same_level",
+              "mandatory": true
+            },
+            {
+              "source": "Do not add collectibles",
+              "meaning": "No collectible items in the game",
+              "capability": "no_collectibles",
+              "status": "planned",
+              "verification": null,
+              "mandatory": true
+            },
+            {
+              "source": "Do not add ordinary enemies",
+              "meaning": "No ordinary enemies outside the boss",
+              "capability": "no_ordinary_enemies",
+              "status": "planned",
+              "verification": null,
+              "mandatory": true
+            },
+            {
+              "source": "Use appropriate ice and forest artwork",
+              "meaning": "Visual theme applied",
+              "capability": "visual_theme",
+              "status": "planned",
+              "verification": null,
+              "biomes": [
+                "frozen_lake",
+                "forest",
+                "icy_ruins"
+              ],
+              "mandatory": true
+            },
+            {
+              "source": "I am a warrior exploring a frozen temple",
+              "meaning": "Player attack capability",
+              "capability": "projectile_attack",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "player_attack_damage",
+              "mandatory": true
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.5.source",
+        "before": "shield-breaking effects and clear visual feedback",
+        "after": "Use appropriate ice and forest artwork, animated attacks, a visible boss health bar, shield-breaking effects, and clear visual feedback.",
+        "reason": "Expanded ordered quote tokens to their original source sentence"
+      },
+      {
+        "field": "requirements.10.source",
+        "before": "Do not add ordinary enemies",
+        "after": "Do not add collectibles or ordinary enemies.",
+        "reason": "Expanded ordered quote tokens to their original source sentence"
+      }
+    ]
+  }
+}

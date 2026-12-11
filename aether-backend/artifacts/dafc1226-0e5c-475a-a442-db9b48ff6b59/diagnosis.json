@@ -1,0 +1,29 @@
+{
+  "failures": [
+    {
+      "id": "composition_attack_sequence",
+      "passed": false,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "completed_sequences": [],
+        "expected": [],
+        "method": "Real-time scheduler; player teleports to evade. No attack clocks/counters changed."
+      }
+    },
+    {
+      "id": "composition_feedback",
+      "passed": false,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "events": {
+          "windup": 12,
+          "impact": 5
+        },
+        "asset_attack_animation_observed": false
+      }
+    }
+  ],
+  "repairs_applied": 0
+}

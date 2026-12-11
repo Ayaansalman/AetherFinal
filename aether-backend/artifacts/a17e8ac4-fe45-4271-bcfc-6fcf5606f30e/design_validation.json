@@ -1,0 +1,396 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "too_short",
+          "loc": [
+            "levels",
+            0,
+            "sections"
+          ],
+          "msg": "List should have at least 5 items after validation, not 3"
+        }
+      ],
+      "candidate": {
+        "title": "Abyssal Ascent",
+        "premise": "A pure precision platforming challenge requiring mastery over momentum, moving platforms, and perfectly timed hazard avoidance across three grueling elevation stages.",
+        "genre": "platformer",
+        "theme": "twilight",
+        "difficulty": "challenging",
+        "objective": "reach_exit",
+        "collectibles_enabled": false,
+        "collectible": "crystals",
+        "level_count": 1,
+        "topology": "ascent",
+        "checkpoints": true,
+        "moving_platforms": true,
+        "timed_hazards": true,
+        "falling_icicles": true,
+        "icicle_trigger": "timer",
+        "hazard_period_ms": 1500,
+        "exit_indicator": "glow",
+        "exit_style": "beacon",
+        "abilities": [
+          "double_jump",
+          "dash"
+        ],
+        "player_attack": "stomp",
+        "levels": [
+          {
+            "title": "The First Tier",
+            "theme": "twilight",
+            "topology": "ascent",
+            "difficulty": "balanced",
+            "objective": "reach_exit",
+            "checkpoints": true,
+            "moving_platforms": true,
+            "timed_hazards": true,
+            "falling_icicles": true,
+            "icicle_trigger": "timer",
+            "hazard_period_ms": 2000,
+            "exit_style": "beacon",
+            "exit_indicator": "glow",
+            "collectible": "crystals",
+            "briefing": "Master basic vertical leaps and timed hazard rhythms.",
+            "sections": [
+              {
+                "kind": "meadow",
+                "length": 5,
+                "elevation": 0,
+                "gap": 1,
+                "enemies": false,
+                "hazards": false,
+                "challenge": "traversal"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": false,
+                "hazards": true,
+                "challenge": "hazards"
+              },
+              {
+                "kind": "terraces",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": false,
+                "hazards": true,
+                "challenge": "moving"
+              }
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "kind": "meadow",
+            "length": 5,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "challenge": "hazards"
+          },
+          {
+            "kind": "terraces",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "challenge": "moving"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 7,
+            "elevation": 2,
+            "gap": 3,
+            "enemies": false,
+            "hazards": true,
+            "challenge": "precision"
+          },
+          {
+            "kind": "ascent",
+            "length": 7,
+            "elevation": 2,
+            "gap": 3,
+            "enemies": false,
+            "hazards": true,
+            "challenge": "moving"
+          },
+          {
+            "kind": "bridge",
+            "length": 5,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "challenge": "traversal"
+          }
+        ],
+        "requested_features": [
+          {
+            "source": "navigate a series of narrow platforms, moving platforms, and timed hazards",
+            "capability": "moving_platforms",
+            "description": "Platforms translate along a path requiring precise timing."
+          },
+          {
+            "source": "Three distinct sections",
+            "capability": "multiple_levels",
+            "description": "Distinct structural sections forming the traversal progression."
+          },
+          {
+            "source": "Checkpoints between sections",
+            "capability": "checkpoints",
+            "description": "Progress saving checkpoints placed between key difficulty spikes."
+          },
+          {
+            "source": "timed hazards",
+            "capability": "timed_hazards",
+            "description": "Environmental hazard cycles matching trap frequencies."
+          },
+          {
+            "source": "Do not add combat",
+            "capability": "unsupported",
+            "description": "Combat systems excluded entirely per design constraints."
+          },
+          {
+            "source": "quests",
+            "capability": "unsupported",
+            "description": "Quests and objectives beyond reaching the finish line excluded."
+          },
+          {
+            "source": "collectibles",
+            "capability": "unsupported",
+            "description": "Collectible items disabled entirely."
+          }
+        ],
+        "unsupported": [
+          "combat",
+          "quests",
+          "collectibles"
+        ],
+        "design_notes": [
+          "Sword melee is approximated via projectile settings internally since combat is omitted.",
+          "Focuses strictly on pure movement, gap sizing, moving platforms, and hazard timing.",
+          "No enemies or combat objectives are instantiated in accordance with user prompt."
+        ]
+      }
+    },
+    {
+      "attempt": 2,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "title": "Abyssal Ascent",
+        "premise": "A pure precision platforming challenge requiring mastery over momentum, moving platforms, and perfectly timed hazard avoidance across three grueling elevation stages.",
+        "genre": "platformer",
+        "theme": "twilight",
+        "difficulty": "challenging",
+        "objective": "reach_exit",
+        "collectibles_enabled": false,
+        "collectible": "crystals",
+        "level_count": 1,
+        "topology": "ascent",
+        "checkpoints": true,
+        "moving_platforms": true,
+        "timed_hazards": true,
+        "falling_icicles": true,
+        "icicle_trigger": "timer",
+        "hazard_period_ms": 1500,
+        "exit_indicator": "glow",
+        "exit_style": "beacon",
+        "abilities": [
+          "double_jump",
+          "dash"
+        ],
+        "player_attack": "stomp",
+        "levels": [
+          {
+            "title": "The First Tier",
+            "theme": "twilight",
+            "topology": "ascent",
+            "difficulty": "balanced",
+            "objective": "reach_exit",
+            "checkpoints": true,
+            "moving_platforms": true,
+            "timed_hazards": true,
+            "falling_icicles": true,
+            "icicle_trigger": "timer",
+            "hazard_period_ms": 2000,
+            "exit_style": "beacon",
+            "exit_indicator": "glow",
+            "collectible": "crystals",
+            "briefing": "Master basic vertical leaps and timed hazard rhythms.",
+            "sections": [
+              {
+                "kind": "meadow",
+                "length": 5,
+                "elevation": 0,
+                "gap": 1,
+                "enemies": false,
+                "hazards": false,
+                "challenge": "traversal"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": false,
+                "hazards": true,
+                "challenge": "hazards"
+              },
+              {
+                "kind": "terraces",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": false,
+                "hazards": true,
+                "challenge": "moving"
+              },
+              {
+                "kind": "gauntlet",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": false,
+                "hazards": true,
+                "challenge": "precision"
+              },
+              {
+                "kind": "bridge",
+                "length": 5,
+                "elevation": 0,
+                "gap": 1,
+                "enemies": false,
+                "hazards": false,
+                "challenge": "traversal"
+              }
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "kind": "meadow",
+            "length": 5,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "challenge": "hazards"
+          },
+          {
+            "kind": "terraces",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "challenge": "moving"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 7,
+            "elevation": 2,
+            "gap": 3,
+            "enemies": false,
+            "hazards": true,
+            "challenge": "precision"
+          },
+          {
+            "kind": "ascent",
+            "length": 7,
+            "elevation": 2,
+            "gap": 3,
+            "enemies": false,
+            "hazards": true,
+            "challenge": "moving"
+          },
+          {
+            "kind": "bridge",
+            "length": 5,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "challenge": "traversal"
+          }
+        ],
+        "requested_features": [
+          {
+            "source": "navigate a series of narrow platforms, moving platforms, and timed hazards",
+            "capability": "moving_platforms",
+            "description": "Platforms translate along a path requiring precise timing."
+          },
+          {
+            "source": "Three distinct sections",
+            "capability": "multiple_levels",
+            "description": "Distinct structural sections forming the traversal progression."
+          },
+          {
+            "source": "Checkpoints between sections",
+            "capability": "checkpoints",
+            "description": "Progress saving checkpoints placed between key difficulty spikes."
+          },
+          {
+            "source": "timed hazards",
+            "capability": "timed_hazards",
+            "description": "Environmental hazard cycles matching trap frequencies."
+          },
+          {
+            "source": "Do not add combat",
+            "capability": "unsupported",
+            "description": "Combat systems excluded entirely per design constraints."
+          },
+          {
+            "source": "quests",
+            "capability": "unsupported",
+            "description": "Quests and objectives beyond reaching the finish line excluded."
+          },
+          {
+            "source": "collectibles",
+            "capability": "unsupported",
+            "description": "Collectible items disabled entirely."
+          }
+        ],
+        "unsupported": [
+          "combat",
+          "quests",
+          "collectibles"
+        ],
+        "design_notes": [
+          "Sword melee is approximated via projectile settings internally since combat is omitted.",
+          "Focuses strictly on pure movement, gap sizing, moving platforms, and hazard timing.",
+          "No enemies or combat objectives are instantiated in accordance with user prompt."
+        ]
+      }
+    }
+  ],
+  "maximum_corrections": 1
+}

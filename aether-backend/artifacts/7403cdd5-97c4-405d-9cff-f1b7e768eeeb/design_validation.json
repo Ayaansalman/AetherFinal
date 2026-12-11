@@ -1,0 +1,283 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "title": "Ruins of the Ashen Vanguard",
+        "premise": "A brave warrior explores forgotten, hostile ruins overrun by restless creatures, fighting through calculated combat encounters to reach the exit.",
+        "genre": "platformer",
+        "theme": "industrial",
+        "difficulty": "balanced",
+        "objective": "collect_and_exit",
+        "collectible": "crystals",
+        "collectibles_enabled": true,
+        "abilities": [
+          "double_jump",
+          "dash"
+        ],
+        "checkpoints": true,
+        "moving_platforms": true,
+        "platform_motion": {
+          "axis": "horizontal",
+          "pattern": "sine",
+          "distance": 48,
+          "period_ms": 3000
+        },
+        "player_attack": "projectile",
+        "slippery": false,
+        "falling_icicles": false,
+        "timed_hazards": false,
+        "exit_indicator": "glow",
+        "exit_style": "gate",
+        "level_count": 1,
+        "topology": "journey",
+        "boss": null,
+        "objectives": [
+          {
+            "kind": "defeat",
+            "count": 6,
+            "enemy_behavior": "patrol"
+          },
+          {
+            "kind": "collect",
+            "count": 5
+          }
+        ],
+        "sections": [
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 200
+            },
+            "challenge": "traversal"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "chase",
+            "ai": {
+              "health": 2,
+              "cooldown_ms": 1200,
+              "telegraph_ms": 400,
+              "radius": 300
+            },
+            "challenge": "combat"
+          },
+          {
+            "kind": "bridge",
+            "length": 8,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "shooter",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 2000,
+              "telegraph_ms": 600,
+              "radius": 400
+            },
+            "challenge": "precision"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": -1,
+            "gap": 1,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "chase",
+            "ai": {
+              "health": 3,
+              "cooldown_ms": 1000,
+              "telegraph_ms": 300,
+              "radius": 350
+            },
+            "challenge": "moving"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 2,
+            "gap": 2,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "shooter",
+            "ai": {
+              "health": 2,
+              "cooldown_ms": 1800,
+              "telegraph_ms": 500,
+              "radius": 350
+            },
+            "challenge": "exploration"
+          }
+        ],
+        "levels": [
+          {
+            "title": "Depths of the Ruins",
+            "theme": "industrial",
+            "topology": "journey",
+            "difficulty": "balanced",
+            "objective": "collect_and_exit",
+            "collectible": "crystals",
+            "briefing": "Navigate the winding ruins, defeating hostiles and dodging ranged pressure.",
+            "checkpoints": true,
+            "moving_platforms": true,
+            "player_attack": "projectile",
+            "objectives": [
+              {
+                "kind": "defeat",
+                "count": 6,
+                "enemy_behavior": "patrol"
+              },
+              {
+                "kind": "collect",
+                "count": 5
+              }
+            ],
+            "sections": [
+              {
+                "kind": "ruins",
+                "length": 6,
+                "elevation": 0,
+                "gap": 1,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 200
+                },
+                "challenge": "traversal"
+              },
+              {
+                "kind": "gauntlet",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "chase",
+                "ai": {
+                  "health": 2,
+                  "cooldown_ms": 1200,
+                  "telegraph_ms": 400,
+                  "radius": 300
+                },
+                "challenge": "combat"
+              },
+              {
+                "kind": "bridge",
+                "length": 8,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "shooter",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 2000,
+                  "telegraph_ms": 600,
+                  "radius": 400
+                },
+                "challenge": "precision"
+              },
+              {
+                "kind": "ruins",
+                "length": 6,
+                "elevation": -1,
+                "gap": 1,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "chase",
+                "ai": {
+                  "health": 3,
+                  "cooldown_ms": 1000,
+                  "telegraph_ms": 300,
+                  "radius": 350
+                },
+                "challenge": "moving"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 2,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "shooter",
+                "ai": {
+                  "health": 2,
+                  "cooldown_ms": 1800,
+                  "telegraph_ms": 500,
+                  "radius": 350
+                },
+                "challenge": "exploration"
+              }
+            ]
+          }
+        ],
+        "requested_features": [
+          {
+            "source": "Include patrolling enemies, chasing enemies, and ranged enemies.",
+            "capability": "patrol",
+            "description": "Enemies patrolling platforms in standard encounter sections."
+          },
+          {
+            "source": "Include patrolling enemies, chasing enemies, and ranged enemies.",
+            "capability": "chase",
+            "description": "Aggressive chasing enemies that pursue the player."
+          },
+          {
+            "source": "Include patrolling enemies, chasing enemies, and ranged enemies.",
+            "capability": "ranged",
+            "description": "Ranged shooter enemies creating pressure from a distance."
+          },
+          {
+            "source": "Give enemies different health values.",
+            "capability": "combat_objective",
+            "description": "Configured enemies with varied health pools ranging from 1 to 3."
+          },
+          {
+            "source": "Allow the player to attack using the available combat ability.",
+            "capability": "player_projectiles",
+            "description": "Player attacks using projectiles mapped to F/X controls."
+          },
+          {
+            "source": "Include checkpoints.",
+            "capability": "checkpoints",
+            "description": "Checkpoints enabled to respawn the player upon defeat."
+          },
+          {
+            "source": "Require the player to defeat enemies before reaching the final exit.",
+            "capability": "combat_objective",
+            "description": "Level objective requiring a set number of enemy defeats before exit."
+          }
+        ],
+        "unsupported": [],
+        "design_notes": [
+          "Projectile combat is used as an approximation for the warrior's ranged combat capability.",
+          "The player's health of three hearts is simulated through standard game health mechanics."
+        ]
+      }
+    }
+  ],
+  "maximum_corrections": 1
+}

@@ -1,0 +1,4 @@
+{
+  "changes": [],
+  "original_prompt": "Create a 2D side-scrolling platformer called Forest Explorer.\nThe player is an adventurer exploring an ancient forest. Build three connected levels with increasing difficulty.\nGameplay:\n* Run, jump, and double-jump across platforms.\n* Collect 8 magical crystals.\n* Include patrolling enemies.\n* Add elevated platforms, gaps, and environmental obstacles.\n* Place a checkpoint in each level.\n* The final level should lead to an ancient forest gate.\nLevel design:\n* Level 1: Open forest with simple jumps and collectibles.\n* Level 2: Dense forest with elevated platforms and enemies.\n* Level 3: Ancient ruins with more difficult platforming.\nMake the layouts meaningfully different rather than reusing the same platform arrangement. The player wins by reaching the final gate with the required crystals.\nDo not add NPC quests or unnecessary combat systems."
+}

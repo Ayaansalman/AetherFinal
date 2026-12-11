@@ -1,0 +1,155 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "genre": "adventure",
+        "title": "Forgotten Crypt",
+        "premise": "The player enters an ancient underground crypt to navigate connected dungeon chambers, find a key, unlock a sealed door, fight off crypt monsters, and recover the lost artifact in the final chamber.",
+        "theme": "dark",
+        "art_style": "ninja_adventure",
+        "combat": true,
+        "areas": [
+          {
+            "name": "Forgotten Crypt",
+            "environment": "dungeon",
+            "layout": "chambers",
+            "regions": [
+              {
+                "id": "crypt_start",
+                "name": "Outer Crypt",
+                "biome": "dark",
+                "x": 1,
+                "y": 1,
+                "width": 22,
+                "height": 28,
+                "slippery": false
+              },
+              {
+                "id": "crypt_vault",
+                "name": "Inner Vault",
+                "biome": "dark",
+                "x": 24,
+                "y": 1,
+                "width": 23,
+                "height": 30,
+                "slippery": false
+              }
+            ]
+          }
+        ],
+        "actors": [
+          {
+            "id": "brass_key",
+            "kind": "item",
+            "name": "Brass Key",
+            "area": 0,
+            "region": "crypt_start",
+            "item": "brass_key",
+            "quantity": 1
+          },
+          {
+            "id": "crypt_door",
+            "kind": "door",
+            "name": "Sealed Crypt Door",
+            "area": 0,
+            "region": "crypt_start",
+            "requires": [
+              "brass_key"
+            ]
+          },
+          {
+            "id": "lost_artifact",
+            "kind": "treasure",
+            "name": "Lost Artifact",
+            "area": 0,
+            "region": "crypt_vault",
+            "item": "lost_artifact",
+            "quantity": 1
+          }
+        ],
+        "quests": [
+          {
+            "kind": "collect",
+            "target": "brass_key",
+            "count": 1,
+            "item": "brass_key",
+            "text": "Find the brass key hidden in the outer crypt chambers."
+          },
+          {
+            "kind": "unlock",
+            "target": "crypt_door",
+            "text": "Use the brass key to open the sealed door leading to the inner vault."
+          },
+          {
+            "kind": "collect",
+            "target": "lost_artifact",
+            "count": 1,
+            "item": "lost_artifact",
+            "text": "Recover the lost artifact from the final chamber of the crypt."
+          }
+        ],
+        "gameplay": {
+          "feedback": "clear",
+          "health": 5,
+          "invulnerability_ms": 1000,
+          "player_attack": true,
+          "outcome": "quests",
+          "scoring": "none",
+          "archetypes": [
+            {
+              "id": "crypt_patroller",
+              "name": "Crypt Patroller",
+              "behavior": "patrol",
+              "speed": 60,
+              "health": 2,
+              "attack": null
+            },
+            {
+              "id": "crypt_chaser",
+              "name": "Crypt Chaser",
+              "behavior": "chase",
+              "speed": 75,
+              "health": 2,
+              "attack": null
+            },
+            {
+              "id": "crypt_shooter",
+              "name": "Crypt Shooter",
+              "behavior": "shooter",
+              "speed": 40,
+              "health": 3,
+              "attack": {
+                "interval_ms": 1800,
+                "shots": 3,
+                "windup_ms": 300,
+                "projectile_speed": 160,
+                "after": "repeat"
+              }
+            }
+          ],
+          "spawns": [
+            {
+              "id": "dungeon_spawner",
+              "archetypes": [
+                "crypt_patroller",
+                "crypt_chaser",
+                "crypt_shooter"
+              ],
+              "interval_ms": 3000,
+              "max_alive": 6,
+              "safe_radius": 220
+            }
+          ]
+        },
+        "unsupported": [
+          "environmental hazards"
+        ]
+      }
+    }
+  ],
+  "maximum": 1,
+  "scope": "One bounded design correction; typed semantic gameplay binding. No runtime substitution."
+}

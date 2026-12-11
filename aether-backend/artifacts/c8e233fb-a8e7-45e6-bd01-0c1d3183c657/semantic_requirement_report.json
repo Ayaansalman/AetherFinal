@@ -1,0 +1,229 @@
+{
+  "behavior_preserved": true,
+  "control_preserved": true,
+  "arcade_constraints": {
+    "difficulty": {
+      "requested": "hard",
+      "actual": "hard",
+      "preserved": true
+    },
+    "progression": {
+      "requested": "gradual",
+      "actual": "gradual",
+      "preserved": true
+    },
+    "theme": {
+      "requested": "ice",
+      "actual": "ice",
+      "preserved": true
+    },
+    "player": {
+      "requested": "bird",
+      "actual": "bird",
+      "preserved": true
+    },
+    "endless": {
+      "requested": true,
+      "actual": true,
+      "preserved": true
+    },
+    "exclusions": {
+      "requested": [
+        "laser",
+        "barrier"
+      ],
+      "actual": [
+        "laser",
+        "barrier"
+      ],
+      "preserved": true
+    }
+  },
+  "unsupported_core": [],
+  "overall": "WARN",
+  "requirements": [
+    {
+      "source": "The player continuously moves forward.",
+      "id": "req_601e7b43984c",
+      "meaning": "Automatic horizontal movement",
+      "capability": "auto_run",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "runner_input",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "auto_run",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "mode",
+      "runtime_check": "runner_input",
+      "runtime_verified": true
+    },
+    {
+      "source": "Space applies an upward impulse.",
+      "id": "req_59e55ab783fe",
+      "meaning": "Repeatable flap jump mechanics",
+      "capability": "flap",
+      "status": "verified",
+      "depends_on": [
+        "auto_run"
+      ],
+      "verification": "repeatable_flap",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "flap",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "mode",
+      "runtime_check": "repeatable_flap",
+      "runtime_verified": true
+    },
+    {
+      "source": "Gravity pulls the character downward.",
+      "id": "req_4e2f95e0b37e",
+      "meaning": "Continuous downward acceleration",
+      "capability": "endless_obstacles",
+      "status": "verified",
+      "depends_on": [
+        "flap"
+      ],
+      "verification": "endless_bounded_state",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "endless_obstacles",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "endless",
+      "runtime_check": "endless_bounded_state",
+      "runtime_verified": true
+    },
+    {
+      "source": "The player must fly through gaps between cave obstacles.",
+      "id": "req_aeb14a21932d",
+      "meaning": "Endless obstacles with passable gaps",
+      "capability": "endless_obstacles",
+      "status": "verified",
+      "depends_on": [
+        "auto_run"
+      ],
+      "verification": "endless_bounded_state",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "endless_obstacles",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "endless",
+      "runtime_check": "endless_bounded_state",
+      "runtime_verified": true
+    },
+    {
+      "source": "Score increases for every successful passage.",
+      "id": "req_bea1dda6b761",
+      "meaning": "Award score upon passing gap obstacles",
+      "capability": "gap_score",
+      "status": "verified",
+      "depends_on": [
+        "endless_obstacles"
+      ],
+      "verification": "score_once",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "gap_score",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "scoring",
+      "runtime_check": "score_once",
+      "runtime_verified": true
+    },
+    {
+      "source": "Collision ends the run.",
+      "id": "req_a855428a96c0",
+      "meaning": "Instant run termination upon obstacle contact with rapid restart",
+      "capability": "restart",
+      "status": "verified",
+      "depends_on": [
+        "endless_obstacles"
+      ],
+      "verification": "rapid_restart",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "restart",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "genre",
+      "runtime_check": "rapid_restart",
+      "runtime_verified": true
+    },
+    {
+      "source": "Dark cave environment.",
+      "id": "req_59e200ae37e3",
+      "meaning": "Dark subterranean visual biome",
+      "capability": "visual_theme",
+      "status": "approximated",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [
+        "dark"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation",
+      "requested_capability": "visual_theme",
+      "bound_biomes": [
+        "dark"
+      ],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "theme",
+      "runtime_check": null,
+      "runtime_verified": false
+    },
+    {
+      "source": "Stone formations and underground scenery.",
+      "id": "req_405a9d3dff87",
+      "meaning": "Cave wall and stone scenery styling",
+      "capability": "visual_theme",
+      "status": "approximated",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation",
+      "requested_capability": "visual_theme",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "theme",
+      "runtime_check": null,
+      "runtime_verified": false
+    }
+  ],
+  "scope": "Structured construction witnesses plus specific runtime checks; visual style needs human review."
+}

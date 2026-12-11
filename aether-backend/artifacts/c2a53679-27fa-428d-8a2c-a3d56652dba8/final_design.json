@@ -1,0 +1,239 @@
+{
+  "genre": "adventure",
+  "title": "Village Courier",
+  "premise": "Deliver essential supplies to the villagers scattered across the peaceful settlement.",
+  "theme": "woodland",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "layout": "open",
+      "regions": [
+        {
+          "id": "village_square",
+          "name": "Village Square",
+          "biome": "garden",
+          "x": 2,
+          "y": 2,
+          "width": 20,
+          "height": 14,
+          "slippery": false
+        },
+        {
+          "id": "north_cottages",
+          "name": "North Cottages",
+          "biome": "forest",
+          "x": 24,
+          "y": 2,
+          "width": 21,
+          "height": 14,
+          "slippery": false
+        },
+        {
+          "id": "south_orchard",
+          "name": "South Orchard",
+          "biome": "garden",
+          "x": 2,
+          "y": 18,
+          "width": 43,
+          "height": 11,
+          "slippery": false
+        }
+      ],
+      "name": "Sunny Village",
+      "environment": "village"
+    }
+  ],
+  "actors": [
+    {
+      "region": "village_square",
+      "id": "baker_elena",
+      "kind": "npc",
+      "name": "Elena the Baker",
+      "area": 0,
+      "role": "Village Baker",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Good day, courier! Have you brought my fresh flour?"
+        ],
+        "active": [
+          "Please find the sack of flour around the square so I can bake."
+        ],
+        "completed": [
+          "Wonderful! Now the village will have warm bread today. Thank you!"
+        ]
+      }
+    },
+    {
+      "region": "north_cottages",
+      "id": "miller_thomas",
+      "kind": "npc",
+      "name": "Thomas the Miller",
+      "area": 0,
+      "role": "Watermill Keeper",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Ah, a delivery for me? I misplaced my heavy wrench."
+        ],
+        "active": [
+          "Could you check near the north cottages for my iron wrench?"
+        ],
+        "completed": [
+          "Fantastic, I can finally fix the mill wheel!"
+        ]
+      }
+    },
+    {
+      "region": "south_orchard",
+      "id": "herbalist_clara",
+      "kind": "npc",
+      "name": "Clara the Herbalist",
+      "area": 0,
+      "role": "Botanist",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler! I am gathering sweet berries for soothing tea."
+        ],
+        "active": [
+          "Please collect sweet berries from the orchard trees for my brew."
+        ],
+        "completed": [
+          "These berries are pristine. This tea will cure anyone's troubles!"
+        ]
+      }
+    },
+    {
+      "region": "village_square",
+      "id": "flour_sack",
+      "kind": "item",
+      "name": "Flour Sack",
+      "area": 0,
+      "role": "",
+      "item": "flour",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "region": "north_cottages",
+      "id": "iron_wrench",
+      "kind": "item",
+      "name": "Iron Wrench",
+      "area": 0,
+      "role": "",
+      "item": "wrench",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "region": "south_orchard",
+      "id": "sweet_berries",
+      "kind": "item",
+      "name": "Sweet Berries",
+      "area": 0,
+      "role": "",
+      "item": "berries",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "collect",
+      "target": "flour_sack",
+      "count": 1,
+      "text": "Collect the sack of flour from the village square.",
+      "item": "flour",
+      "delivery_items": {}
+    },
+    {
+      "kind": "deliver",
+      "target": "baker_elena",
+      "count": 1,
+      "text": "Deliver the flour sack to Elena the Baker.",
+      "item": "flour",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "iron_wrench",
+      "count": 1,
+      "text": "Find Iron Wrench",
+      "item": "wrench",
+      "delivery_items": {}
+    },
+    {
+      "kind": "deliver",
+      "target": "miller_thomas",
+      "count": 1,
+      "text": "Deliver the iron wrench to Thomas the Miller.",
+      "item": "wrench",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "sweet_berries",
+      "count": 1,
+      "text": "Gather sweet berries from the south orchard.",
+      "item": "berries",
+      "delivery_items": {}
+    },
+    {
+      "kind": "deliver",
+      "target": "herbalist_clara",
+      "count": 1,
+      "text": "Deliver the sweet berries to Clara the Herbalist.",
+      "item": "berries",
+      "delivery_items": {}
+    }
+  ],
+  "gameplay": null,
+  "combat": false,
+  "unsupported": []
+}

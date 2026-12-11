@@ -1,0 +1,209 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            4,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        },
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            5,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        },
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            6,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        }
+      ],
+      "candidate": {
+        "genre": "platformer",
+        "loop": "Explore the factory, activate two separate switches to open the security gate, and escape while avoiding hazards and patrolling robot guards.",
+        "control": "platform",
+        "perspective": "side_scrolling",
+        "structure": "connected_levels",
+        "loops": [
+          "exploration",
+          "survival",
+          "quest",
+          "avoidance"
+        ],
+        "requirements": [
+          {
+            "source": "manual run/jump or boss arenas",
+            "meaning": "Manual movement, running and jumping in a platformer layout.",
+            "capability": "platform_movement",
+            "status": "planned",
+            "depends_on": [],
+            "verification": "mandatory_route_edges"
+          },
+          {
+            "source": "activate TWO separate switches located in different parts of the level",
+            "meaning": "Multiple switches must be activated to open the final switch gate.",
+            "capability": "switch_gate",
+            "status": "planned",
+            "depends_on": [],
+            "verification": "shared_gate_dependency",
+            "count": 2,
+            "scope": "same_level"
+          },
+          {
+            "source": "The first switch activates moving platforms that let me cross a dangerous machinery pit",
+            "meaning": "Moving platforms dynamically bridge gaps upon switch activation.",
+            "capability": "moving_platforms",
+            "status": "planned",
+            "depends_on": [],
+            "verification": "moving_platform_motion",
+            "count": 1,
+            "scope": "same_level"
+          },
+          {
+            "source": "patrolling robot guards",
+            "meaning": "Enemies that patrol platforms and areas.",
+            "capability": "patrol_enemies",
+            "status": "planned",
+            "depends_on": [],
+            "verification": "enemy_patrol",
+            "count": 4,
+            "scope": "game"
+          },
+          {
+            "source": "combat optional. I should be able to avoid enemies instead of fighting them",
+            "meaning": "No required player attack capabilities; avoidance is sufficient.",
+            "capability": "no_combat",
+            "status": "planned",
+            "depends_on": [],
+            "verification": null
+          },
+          {
+            "source": "No collectible requirements",
+            "meaning": "No items to collect to progress.",
+            "capability": "no_collectibles",
+            "status": "planned",
+            "depends_on": [],
+            "verification": null
+          },
+          {
+            "source": "industrial machinery, animated warning lights, moving parts, distinct environmental areas",
+            "meaning": "Industrial theme applied to the environment.",
+            "capability": "visual_theme",
+            "status": "planned",
+            "depends_on": [],
+            "verification": null
+          }
+        ],
+        "arcade": null,
+        "gameplay": null
+      }
+    },
+    {
+      "attempt": 2,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "loc": [],
+          "msg": "requirements.0.source must quote an exact contiguous substring of the original prompt; invalid source: 'manual run/jump or boss arenas'"
+        }
+      ],
+      "candidate": {
+        "genre": "platformer",
+        "loop": "Explore the factory, activate two separate switches to open the security gate, and escape while avoiding hazards and patrolling robot guards.",
+        "control": "platform",
+        "perspective": "side_scrolling",
+        "structure": "connected_levels",
+        "loops": [
+          "exploration",
+          "survival",
+          "quest",
+          "avoidance"
+        ],
+        "requirements": [
+          {
+            "source": "manual run/jump or boss arenas",
+            "meaning": "Manual movement, running and jumping in a platformer layout.",
+            "capability": "platform_movement",
+            "status": "planned",
+            "depends_on": [],
+            "verification": "mandatory_route_edges"
+          },
+          {
+            "source": "activate TWO separate switches located in different parts of the level",
+            "meaning": "Multiple switches must be activated to open the final switch gate.",
+            "capability": "switch_gate",
+            "status": "planned",
+            "depends_on": [],
+            "verification": "shared_gate_dependency",
+            "count": 2,
+            "scope": "same_level"
+          },
+          {
+            "source": "The first switch activates moving platforms that let me cross a dangerous machinery pit",
+            "meaning": "Moving platforms dynamically bridge gaps upon switch activation.",
+            "capability": "moving_platforms",
+            "status": "planned",
+            "depends_on": [],
+            "verification": "moving_platform_motion",
+            "count": 1,
+            "scope": "same_level"
+          },
+          {
+            "source": "patrolling robot guards",
+            "meaning": "Enemies that patrol platforms and areas.",
+            "capability": "patrol_enemies",
+            "status": "planned",
+            "depends_on": [],
+            "verification": "enemy_patrol",
+            "count": 4,
+            "scope": "game"
+          },
+          {
+            "source": "combat optional. I should be able to avoid enemies instead of fighting them",
+            "meaning": "No required player attack capabilities; avoidance is sufficient.",
+            "capability": "no_combat",
+            "status": "planned",
+            "depends_on": [],
+            "verification": "no_combat"
+          },
+          {
+            "source": "No collectible requirements",
+            "meaning": "No items to collect to progress.",
+            "capability": "no_collectibles",
+            "status": "planned",
+            "depends_on": [],
+            "verification": "no_collectibles"
+          },
+          {
+            "source": "industrial machinery, animated warning lights, moving parts, distinct environmental areas",
+            "meaning": "Industrial theme applied to the environment.",
+            "capability": "visual_theme",
+            "status": "planned",
+            "depends_on": [],
+            "verification": "visual_theme"
+          }
+        ],
+        "arcade": null,
+        "gameplay": null
+      }
+    }
+  ],
+  "maximum_corrections": 1,
+  "original_prompt": "Create a 2D industrial puzzle-platformer called Factory Lockdown.\n\nI am trapped inside a dangerous automated factory.\n\nThe final security gate is locked. To escape, I must activate TWO separate switches located in different parts of the level.\n\nThe first switch activates moving platforms that let me cross a dangerous machinery pit.\n\nThe second switch disables a laser barrier.\n\nThe final gate should open ONLY after both switches have been activated.\n\nAdd patrolling robot guards and environmental hazards, but keep combat optional. I should be able to avoid enemies instead of fighting them.\n\nInclude industrial machinery, animated warning lights, moving parts, distinct environmental areas, and clear visual feedback whenever a switch changes something.\n\nNo collectible requirements. My objective is to solve the factory mechanisms and escape."
+}

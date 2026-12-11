@@ -1,0 +1,751 @@
+{
+  "genre": "platformer",
+  "loop": "Traverse the frozen temple platforming section, activate switches to drop the boss shield, and defeat the ice guardian.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "The level begins with a platforming section featuring slippery ice",
+      "id": "req_cb23f4a45bf9",
+      "meaning": "Platform surfaces have reduced friction, causing sliding momentum.",
+      "capability": "slippery_platforms",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "slippery_momentum",
+      "biomes": [
+        "snow"
+      ],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "moving platforms",
+      "id": "req_95a49c38e30f",
+      "meaning": "Platforms that travel along a path carrying the player.",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "moving_platform_motion",
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "dangerous falling icicles",
+      "id": "req_a908ebd87ceb",
+      "meaning": "Hazards that drop from above when the player passes underneath.",
+      "capability": "falling_icicles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "falling_icicle_cycle",
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Eventually I enter a sealed arena containing one powerful ice guardian",
+      "id": "req_d35e47d352ec",
+      "meaning": "A dedicated boss duel encounter in a closed arena.",
+      "capability": "boss_duel",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_duel",
+      "biomes": [],
+      "count": 1,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "visible boss health bar",
+      "id": "req_7249b55a7a7e",
+      "meaning": "UI element displaying remaining boss health.",
+      "capability": "boss_health_bar",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_arena",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The guardian initially has a magical shield that prevents me from damaging it",
+      "id": "req_7ba6fd43be34",
+      "meaning": "Boss is invulnerable until the protective shield is disabled.",
+      "capability": "boss_shield",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Inside the arena there are TWO magical switches. I must activate both switches to disable the guardian's shield.",
+      "id": "req_c76de05f3aaa",
+      "meaning": "Two switches are linked to disable the boss shield when both are activated.",
+      "capability": "switch_gate",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "shared_gate_dependency",
+      "biomes": [],
+      "count": 2,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "It should use projectile attacks and a charging attack.",
+      "id": "req_1638e5263178",
+      "meaning": "Boss executes ranged projectile volleys and rapid charge rushes.",
+      "capability": "boss_patterns",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_volley",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "I win only after defeating the guardian.",
+      "id": "req_b388c4b1ac4c",
+      "meaning": "Victory condition triggered upon reducing boss health to zero.",
+      "capability": "boss_defeat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_duel",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Do not add collectibles",
+      "id": "req_1ac366679dac",
+      "meaning": "Exclusion of all collectible items.",
+      "capability": "no_collectibles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "or ordinary enemies.",
+      "id": "req_58f1129302ed",
+      "meaning": "Exclusion of standard wandering enemies outside the boss.",
+      "capability": "no_ordinary_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Use appropriate ice and forest artwork, animated attacks, a visible boss health bar, shield-breaking effects, and clear visual feedback.",
+      "id": "req_5d55e6d3226d",
+      "meaning": "Thematic presentation including ice and forest environments and visual feedback.",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [
+        "snow",
+        "forest"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "avoidance",
+    "boss",
+    "combat"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Traverse the frozen temple platforming section, activate switches to drop the boss shield, and defeat the ice guardian.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "avoidance",
+            "boss",
+            "combat"
+          ],
+          "gameplay": null,
+          "requirements": [
+            {
+              "source": "The level begins with a platforming section featuring slippery ice",
+              "meaning": "Platform surfaces have reduced friction, causing sliding momentum.",
+              "capability": "slippery_platforms",
+              "status": "planned",
+              "verification": "slippery_momentum",
+              "biomes": [
+                "snow",
+                "frozen_lake"
+              ],
+              "count": null,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "moving platforms",
+              "meaning": "Platforms that travel along a path carrying the player.",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "verification": "moving_platform_motion",
+              "biomes": [
+                "snow"
+              ],
+              "count": null,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "dangerous falling icicles",
+              "meaning": "Hazards that drop from above when the player passes underneath.",
+              "capability": "falling_icicles",
+              "status": "planned",
+              "verification": "falling_icicle_cycle",
+              "biomes": [
+                "snow"
+              ],
+              "count": null,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Eventually I enter a sealed arena containing one powerful ice guardian",
+              "meaning": "A dedicated boss duel encounter in a closed arena.",
+              "capability": "boss_duel",
+              "status": "planned",
+              "verification": "boss_duel",
+              "biomes": [
+                "icy_ruins"
+              ],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "visible boss health bar",
+              "meaning": "UI element displaying remaining boss health.",
+              "capability": "boss_health_bar",
+              "status": "planned",
+              "verification": "boss_arena",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "The guardian initially has a magical shield that prevents me from damaging it",
+              "meaning": "Boss is invulnerable until the protective shield is disabled.",
+              "capability": "boss_shield",
+              "status": "planned",
+              "verification": null,
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Inside the arena there are TWO magical switches. I must activate both switches to disable the guardian's shield.",
+              "meaning": "Two switches are linked to disable the boss shield when both are activated.",
+              "capability": "switch_gate",
+              "status": "planned",
+              "verification": "shared_gate_dependency",
+              "biomes": [],
+              "count": 2,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "It should use projectile attacks and a charging attack.",
+              "meaning": "Boss executes ranged projectile volleys and rapid charge rushes.",
+              "capability": "boss_patterns",
+              "status": "planned",
+              "verification": "boss_volley",
+              "biomes": [],
+              "count": 2,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "I win only after defeating the guardian.",
+              "meaning": "Victory condition triggered upon reducing boss health to zero.",
+              "capability": "boss_defeat",
+              "status": "planned",
+              "verification": "boss_duel",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Do not add collectibles",
+              "meaning": "Exclusion of all collectible items.",
+              "capability": "no_collectibles",
+              "status": "planned",
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "or ordinary enemies.",
+              "meaning": "Exclusion of standard wandering enemies outside the boss.",
+              "capability": "no_ordinary_enemies",
+              "status": "planned",
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "Use appropriate ice and forest artwork, animated attacks, shield-breaking effects, and clear visual feedback.",
+              "meaning": "Thematic presentation including ice and forest environments and visual feedback.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "verification": null,
+              "biomes": [
+                "snow",
+                "forest",
+                "frozen_lake",
+                "icy_ruins"
+              ],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            }
+          ]
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "The level begins with a platforming section featuring slippery ice",
+          "meaning": "Platform surfaces have reduced friction, causing sliding momentum.",
+          "capability": "slippery_platforms",
+          "status": "planned",
+          "verification": "slippery_momentum",
+          "biomes": [
+            "snow",
+            "frozen_lake"
+          ],
+          "count": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The level begins with a platforming section featuring slippery ice",
+          "meaning": "Platform surfaces have reduced friction, causing sliding momentum.",
+          "capability": "slippery_platforms",
+          "status": "planned",
+          "verification": "slippery_momentum",
+          "biomes": [
+            "snow"
+          ],
+          "count": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_cb23f4a45bf9"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "moving platforms",
+          "meaning": "Platforms that travel along a path carrying the player.",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "verification": "moving_platform_motion",
+          "biomes": [
+            "snow"
+          ],
+          "count": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "moving platforms",
+          "meaning": "Platforms that travel along a path carrying the player.",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_95a49c38e30f"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "dangerous falling icicles",
+          "meaning": "Hazards that drop from above when the player passes underneath.",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "verification": "falling_icicle_cycle",
+          "biomes": [
+            "snow"
+          ],
+          "count": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "dangerous falling icicles",
+          "meaning": "Hazards that drop from above when the player passes underneath.",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_a908ebd87ceb"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Eventually I enter a sealed arena containing one powerful ice guardian",
+          "meaning": "A dedicated boss duel encounter in a closed arena.",
+          "capability": "boss_duel",
+          "status": "planned",
+          "verification": "boss_duel",
+          "biomes": [
+            "icy_ruins"
+          ],
+          "count": 1,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Eventually I enter a sealed arena containing one powerful ice guardian",
+          "meaning": "A dedicated boss duel encounter in a closed arena.",
+          "capability": "boss_duel",
+          "status": "planned",
+          "verification": "boss_duel",
+          "biomes": [],
+          "count": 1,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_d35e47d352ec"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "visible boss health bar",
+          "meaning": "UI element displaying remaining boss health.",
+          "capability": "boss_health_bar",
+          "status": "planned",
+          "verification": "boss_arena",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "visible boss health bar",
+          "meaning": "UI element displaying remaining boss health.",
+          "capability": "boss_health_bar",
+          "status": "planned",
+          "verification": "boss_arena",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_7249b55a7a7e"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "The guardian initially has a magical shield that prevents me from damaging it",
+          "meaning": "Boss is invulnerable until the protective shield is disabled.",
+          "capability": "boss_shield",
+          "status": "planned",
+          "verification": null,
+          "biomes": [],
+          "count": 1,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The guardian initially has a magical shield that prevents me from damaging it",
+          "meaning": "Boss is invulnerable until the protective shield is disabled.",
+          "capability": "boss_shield",
+          "status": "planned",
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_7ba6fd43be34"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "Inside the arena there are TWO magical switches. I must activate both switches to disable the guardian's shield.",
+          "meaning": "Two switches are linked to disable the boss shield when both are activated.",
+          "capability": "switch_gate",
+          "status": "planned",
+          "verification": "shared_gate_dependency",
+          "biomes": [],
+          "count": 2,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Inside the arena there are TWO magical switches. I must activate both switches to disable the guardian's shield.",
+          "meaning": "Two switches are linked to disable the boss shield when both are activated.",
+          "capability": "switch_gate",
+          "status": "planned",
+          "verification": "shared_gate_dependency",
+          "biomes": [],
+          "count": 2,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_c76de05f3aaa"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "It should use projectile attacks and a charging attack.",
+          "meaning": "Boss executes ranged projectile volleys and rapid charge rushes.",
+          "capability": "boss_patterns",
+          "status": "planned",
+          "verification": "boss_volley",
+          "biomes": [],
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "It should use projectile attacks and a charging attack.",
+          "meaning": "Boss executes ranged projectile volleys and rapid charge rushes.",
+          "capability": "boss_patterns",
+          "status": "planned",
+          "verification": "boss_volley",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_1638e5263178"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "I win only after defeating the guardian.",
+          "meaning": "Victory condition triggered upon reducing boss health to zero.",
+          "capability": "boss_defeat",
+          "status": "planned",
+          "verification": "boss_duel",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "I win only after defeating the guardian.",
+          "meaning": "Victory condition triggered upon reducing boss health to zero.",
+          "capability": "boss_defeat",
+          "status": "planned",
+          "verification": "boss_duel",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_b388c4b1ac4c"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.9",
+        "before": {
+          "source": "Do not add collectibles",
+          "meaning": "Exclusion of all collectible items.",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Do not add collectibles",
+          "meaning": "Exclusion of all collectible items.",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_1ac366679dac"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.10",
+        "before": {
+          "source": "or ordinary enemies.",
+          "meaning": "Exclusion of standard wandering enemies outside the boss.",
+          "capability": "no_ordinary_enemies",
+          "status": "planned",
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "or ordinary enemies.",
+          "meaning": "Exclusion of standard wandering enemies outside the boss.",
+          "capability": "no_ordinary_enemies",
+          "status": "planned",
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_58f1129302ed"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.11",
+        "before": {
+          "source": "Use appropriate ice and forest artwork, animated attacks, shield-breaking effects, and clear visual feedback.",
+          "meaning": "Thematic presentation including ice and forest environments and visual feedback.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "verification": null,
+          "biomes": [
+            "snow",
+            "forest",
+            "frozen_lake",
+            "icy_ruins"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Use appropriate ice and forest artwork, animated attacks, shield-breaking effects, and clear visual feedback.",
+          "meaning": "Thematic presentation including ice and forest environments and visual feedback.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "verification": null,
+          "biomes": [
+            "snow",
+            "forest"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_5d55e6d3226d"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.11.source",
+        "before": "Use appropriate ice and forest artwork, animated attacks, shield-breaking effects, and clear visual feedback.",
+        "after": "Use appropriate ice and forest artwork, animated attacks, a visible boss health bar, shield-breaking effects, and clear visual feedback.",
+        "reason": "Expanded ordered quote tokens to their original source sentence"
+      }
+    ]
+  }
+}

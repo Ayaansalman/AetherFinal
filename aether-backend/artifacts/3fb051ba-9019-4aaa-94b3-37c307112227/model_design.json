@@ -1,0 +1,124 @@
+{
+  "boss": null,
+  "collectibles_enabled": false,
+  "title": "Tower of Ascension",
+  "premise": "Climb the heights of a forgotten tower, leaping across precarious moving platforms while dodging deadly timed hazards.",
+  "genre": "platformer",
+  "theme": "twilight",
+  "difficulty": "balanced",
+  "objective": "reach_exit",
+  "abilities": [
+    "double_jump"
+  ],
+  "checkpoints": true,
+  "moving_platforms": true,
+  "platform_motion": {
+    "axis": "vertical",
+    "pattern": "ping_pong",
+    "distance": 60,
+    "period_ms": 3000
+  },
+  "player_attack": "stomp",
+  "interactions": [],
+  "objectives": [],
+  "campaign_objectives": [],
+  "slippery": false,
+  "falling_icicles": false,
+  "icicle_trigger": "mixed",
+  "hazard_period_ms": 2000,
+  "timed_hazards": true,
+  "exit_indicator": "glow",
+  "exit_style": "beacon",
+  "collectible": "crystals",
+  "level_count": 1,
+  "levels": [],
+  "topology": "ascent",
+  "sections": [
+    {
+      "kind": "ascent",
+      "length": 5,
+      "elevation": 1,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "traversal"
+    },
+    {
+      "kind": "ascent",
+      "length": 5,
+      "elevation": 2,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "traversal"
+    },
+    {
+      "kind": "ascent",
+      "length": 6,
+      "elevation": 2,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "precision"
+    },
+    {
+      "kind": "ascent",
+      "length": 6,
+      "elevation": 2,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "shooter",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "hazards"
+    },
+    {
+      "kind": "ascent",
+      "length": 8,
+      "elevation": 2,
+      "gap": 2,
+      "enemies": true,
+      "hazards": true,
+      "encounter": "shooter",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "moving"
+    }
+  ],
+  "unsupported": [],
+  "design_notes": [
+    "Uses sword melee approximation via stomp combat.",
+    "Vertical tower design avoids flat horizontal layouts by emphasizing ascending sections."
+  ],
+  "requested_features": []
+}

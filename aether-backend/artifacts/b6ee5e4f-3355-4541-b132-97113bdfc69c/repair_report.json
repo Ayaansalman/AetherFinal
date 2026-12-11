@@ -1,0 +1,91 @@
+{
+  "attempts": [],
+  "maximum": 2,
+  "design_dependency_repairs": [
+    {
+      "field": "game.interactions.0",
+      "before": {
+        "trigger": "interact",
+        "section": 2,
+        "door_section": 5,
+        "gate": "factory_gate",
+        "enable_platforms": true,
+        "disable_hazards": false
+      },
+      "after": {
+        "trigger": "interact",
+        "section": 2,
+        "door_section": 8,
+        "gate": "factory_gate",
+        "enable_platforms": true,
+        "disable_hazards": false
+      },
+      "invariant": "0 <= switch.section < shared door.section < section count",
+      "reason": "Relocated prerequisite before its gate on the forward traversal route"
+    },
+    {
+      "field": "game.interactions.1",
+      "before": {
+        "trigger": "interact",
+        "section": 7,
+        "door_section": 9,
+        "gate": "factory_gate",
+        "enable_platforms": false,
+        "disable_hazards": true
+      },
+      "after": {
+        "trigger": "interact",
+        "section": 6,
+        "door_section": 8,
+        "gate": "factory_gate",
+        "enable_platforms": false,
+        "disable_hazards": true
+      },
+      "invariant": "0 <= switch.section < shared door.section < section count",
+      "reason": "Corrected one-based section indices"
+    },
+    {
+      "field": "levels.0.interactions.0",
+      "before": {
+        "trigger": "interact",
+        "section": 2,
+        "door_section": 5,
+        "gate": "factory_gate",
+        "enable_platforms": true,
+        "disable_hazards": false
+      },
+      "after": {
+        "trigger": "interact",
+        "section": 2,
+        "door_section": 8,
+        "gate": "factory_gate",
+        "enable_platforms": true,
+        "disable_hazards": false
+      },
+      "invariant": "0 <= switch.section < shared door.section < section count",
+      "reason": "Relocated prerequisite before its gate on the forward traversal route"
+    },
+    {
+      "field": "levels.0.interactions.1",
+      "before": {
+        "trigger": "interact",
+        "section": 7,
+        "door_section": 9,
+        "gate": "factory_gate",
+        "enable_platforms": false,
+        "disable_hazards": true
+      },
+      "after": {
+        "trigger": "interact",
+        "section": 6,
+        "door_section": 8,
+        "gate": "factory_gate",
+        "enable_platforms": false,
+        "disable_hazards": true
+      },
+      "invariant": "0 <= switch.section < shared door.section < section count",
+      "reason": "Corrected one-based section indices"
+    }
+  ],
+  "maximum_design_passes": 1
+}

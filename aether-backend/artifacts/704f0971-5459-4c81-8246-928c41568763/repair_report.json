@@ -1,0 +1,28 @@
+{
+  "attempts": [],
+  "maximum": 2,
+  "design_dependency_repairs": [
+    {
+      "field": "game.interactions.1",
+      "before": {
+        "enable_platforms": false,
+        "disable_hazards": false,
+        "trigger": "pressure",
+        "section": 3,
+        "door_section": 5,
+        "gate": "beta_door"
+      },
+      "after": {
+        "enable_platforms": false,
+        "disable_hazards": false,
+        "trigger": "pressure",
+        "section": 2,
+        "door_section": 4,
+        "gate": "beta_door"
+      },
+      "invariant": "0 <= switch.section < shared door.section < section count",
+      "reason": "Corrected one-based section indices"
+    }
+  ],
+  "maximum_design_passes": 1
+}

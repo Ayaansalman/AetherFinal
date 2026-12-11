@@ -1,0 +1,5 @@
+{
+  "original_prompt": "Create a top-down adventure inside an abandoned laboratory.\nGameplay:\n* Include patrol guards, chasing enemies, and ranged enemies.\n* The player has three health points.\n* Include two laboratory sections connected by corridors.\n* A switch must be activated to unlock the final security door.\n* Include a collectible access card stored in the player's inventory.\n* Add environmental hazards.\n* The player must reach the exit.\nMake the switch, access card, and door part of one coherent objective.",
+  "genre": "adventure",
+  "routing": "Semantic control selection; modern top-down adapter"
+}

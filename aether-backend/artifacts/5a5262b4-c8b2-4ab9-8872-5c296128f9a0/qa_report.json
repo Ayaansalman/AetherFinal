@@ -1,0 +1,121 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "runner_input",
+      "passed": true,
+      "critical": true,
+      "details": [
+        {
+          "mode": "ground",
+          "state": "playing",
+          "score": 1,
+          "distance": 15.002187499999998,
+          "y": 430,
+          "vy": 0,
+          "active": 1,
+          "serial": 1,
+          "generation": 2
+        },
+        {
+          "mode": "ground",
+          "state": "playing",
+          "score": 6,
+          "distance": 65.03656249999997,
+          "y": 359,
+          "vy": -360,
+          "active": 2,
+          "serial": 6,
+          "generation": 2
+        }
+      ]
+    },
+    {
+      "id": "bounds_death",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "mode": "ground",
+        "state": "lost",
+        "score": 0,
+        "distance": 2.5001041666666666,
+        "y": 10.11111111111111,
+        "vy": 13.333333333333334,
+        "active": 0,
+        "serial": 1,
+        "generation": 3
+      }
+    },
+    {
+      "id": "rapid_restart",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "mode": "ground",
+        "state": "playing",
+        "score": 0,
+        "distance": 2.5001041666666666,
+        "y": 430,
+        "vy": 0,
+        "active": 1,
+        "serial": 1,
+        "generation": 4
+      }
+    },
+    {
+      "id": "toolbar_restart_focus",
+      "passed": true,
+      "critical": true,
+      "details": "Actual toolbar remount restores canvas focus and real Space input"
+    },
+    {
+      "id": "typing_isolation",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "method": "Real R in a focused native textarea; temporary field only when the creator prompt is disabled during generation",
+        "temporary_field": true
+      }
+    },
+    {
+      "id": "body_focus_restart",
+      "passed": true,
+      "critical": true,
+      "details": "After engagement, R recovers from canvas focus loss to the page body"
+    },
+    {
+      "id": "score_once",
+      "passed": true,
+      "critical": true,
+      "details": [
+        30,
+        30
+      ]
+    },
+    {
+      "id": "obstacle_collision",
+      "passed": true,
+      "critical": true,
+      "details": "lost"
+    },
+    {
+      "id": "endless_bounded_state",
+      "passed": true,
+      "critical": true,
+      "details": {
+        "active": 2,
+        "serial": 1498,
+        "endless": true,
+        "stopped": true,
+        "pending": 0
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "details": []
+    }
+  ],
+  "scope": "Real keyboard/pointer input plus disclosed controlled state for collision/scoring and accelerated generation; not autonomous survival."
+}

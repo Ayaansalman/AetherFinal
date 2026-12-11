@@ -1,0 +1,79 @@
+{
+  "design_hash": "48285a120ca6cae3",
+  "source": "model",
+  "cards": [
+    {
+      "id": "setting_and_layout",
+      "title": "Setting & Layout",
+      "icon": "setting",
+      "summary": "Ascend a treacherous icy mountain pass filled with slippery ledges and perilous drops.",
+      "tags": [
+        "ice",
+        "cavern",
+        "platformer"
+      ],
+      "controls": [
+        "theme",
+        "topology",
+        "level_count",
+        "difficulty"
+      ]
+    },
+    {
+      "id": "movement_and_traversal",
+      "title": "Traversal",
+      "icon": "traversal",
+      "summary": "Master slippery terrain, moving platforms, and agile double jumps to navigate the pass.",
+      "tags": [
+        "slippery",
+        "platforms",
+        "jump"
+      ],
+      "controls": [
+        "double_jump",
+        "dash",
+        "gap_size",
+        "moving_platforms",
+        "slippery"
+      ]
+    },
+    {
+      "id": "dangers_and_combat",
+      "title": "Hazards & Foes",
+      "icon": "hazards",
+      "summary": "Evade falling icicles, sharp spikes, and relentless patrols in the frozen depths.",
+      "tags": [
+        "icicles",
+        "spikes",
+        "combat"
+      ],
+      "controls": [
+        "enemy_density",
+        "enemy_types",
+        "player_attack",
+        "spikes",
+        "falling_icicles",
+        "timed_hazards"
+      ]
+    },
+    {
+      "id": "goals_and_rewards",
+      "title": "Treasures & Goals",
+      "icon": "rewards",
+      "summary": "Hunt for scattered relics across checkpoints before reaching the glowing beacon exit.",
+      "tags": [
+        "relics",
+        "collectibles",
+        "exit"
+      ],
+      "controls": [
+        "collectibles_enabled",
+        "collectible",
+        "objective",
+        "checkpoints",
+        "exit_style",
+        "exit_indicator"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "genre": "adventure",
+  "title": "Abandoned Laboratory Escape",
+  "premise": "Explore the abandoned laboratory, avoid environmental hazards, activate switches, collect the access card, unlock the security door, and reach the exit.",
+  "theme": "dark",
+  "art_style": "ninja_adventure",
+  "combat": true,
+  "areas": [
+    {
+      "name": "Laboratory Sector Alpha",
+      "environment": "dungeon",
+      "layout": "chambers",
+      "regions": [
+        {
+          "id": "lab_alpha",
+          "name": "Alpha Sector",
+          "biome": "dark",
+          "x": 2,
+          "y": 2,
+          "width": 21,
+          "height": 26
+        }
+      ]
+    },
+    {
+      "name": "Laboratory Sector Beta",
+      "environment": "dungeon",
+      "layout": "chambers",
+      "regions": [
+        {
+          "id": "lab_beta",
+          "name": "Beta Sector",
+          "biome": "dark",
+          "x": 2,
+          "y": 2,
+          "width": 21,
+          "height": 26
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "id": "power_switch",
+      "kind": "switch",
+      "name": "Main Power Switch",
+      "area": 0,
+      "region": "lab_alpha",
+      "role": "activates security system"
+    },
+    {
+      "id": "access_card",
+      "kind": "item",
+      "name": "Security Access Card",
+      "area": 0,
+      "region": "lab_alpha",
+      "item": "access_card",
+      "quantity": 1,
+      "role": "keycard for door"
+    },
+    {
+      "id": "security_door",
+      "kind": "door",
+      "name": "Airlock Security Door",
+      "area": 1,
+      "region": "lab_beta",
+      "requires": [
+        "power_switch",
+        "access_card"
+      ],
+      "role": "blocks passage to exit"
+    },
+    {
+      "id": "exit_portal",
+      "kind": "treasure",
+      "name": "Sector Exit",
+      "area": 1,
+      "region": "lab_beta",
+      "requires": [
+        "security_door"
+      ],
+      "role": "escape portal"
+    }
+  ],
+  "quests": [
+    {
+      "kind": "activate",
+      "target": "power_switch",
+      "text": "Activate the main power switch in Sector Alpha."
+    },
+    {
+      "kind": "collect",
+      "target": "access_card",
+      "item": "access_card",
+      "count": 1,
+      "text": "Retrieve the security access card from the laboratory floor."
+    },
+    {
+      "kind": "unlock",
+      "target": "security_door",
+      "text": "Use the power and access card to unlock the security door."
+    },
+    {
+      "kind": "explore",
+      "target": "exit_portal",
+      "text": "Reach the sector exit to escape the abandoned laboratory."
+    }
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 3,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "quests",
+    "scoring": "none",
+    "archetypes": [
+      {
+        "id": "patrol_guard",
+        "name": "Patrol Guard",
+        "behavior": "patrol",
+        "speed": 60,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "chase_bot",
+        "name": "Chasing Droid",
+        "behavior": "chase",
+        "speed": 75,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "ranged_turret",
+        "name": "Security Turret",
+        "behavior": "shooter",
+        "speed": 0,
+        "health": 3,
+        "attack": {
+          "interval_ms": 2000,
+          "shots": 5,
+          "windup_ms": 400,
+          "projectile_speed": 160,
+          "after": "repeat"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "lab_spawn",
+        "archetypes": [
+          "patrol_guard",
+          "chase_bot",
+          "ranged_turret"
+        ],
+        "interval_ms": 4000,
+        "max_alive": 6,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "unsupported": [
+    "environmental hazards"
+  ]
+}

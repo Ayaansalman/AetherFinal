@@ -1,0 +1,353 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "loc": [],
+          "msg": "'NoneType' object is not iterable"
+        }
+      ],
+      "candidate": {
+        "title": "The Last Knight",
+        "premise": "A tense, high-stakes duel against a fallen medieval knight sentinel within the collapsing ruins of a gothic castle arena.",
+        "genre": "platformer",
+        "theme": "industrial",
+        "difficulty": "challenging",
+        "objective": "reach_exit",
+        "abilities": [],
+        "checkpoints": false,
+        "moving_platforms": false,
+        "platform_motion": null,
+        "player_attack": "projectile",
+        "interactions": [],
+        "objectives": [],
+        "campaign_objectives": [],
+        "slippery": false,
+        "falling_icicles": false,
+        "icicle_trigger": "mixed",
+        "hazard_period_ms": 2200,
+        "timed_hazards": false,
+        "exit_indicator": "none",
+        "exit_style": "gate",
+        "collectible": "crystals",
+        "collectibles_enabled": false,
+        "level_count": 1,
+        "levels": null,
+        "topology": "journey",
+        "sections": [
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          }
+        ],
+        "boss": {
+          "name": "Knight Sentinel",
+          "health": 24,
+          "telegraph_ms": 700,
+          "cooldown_ms": 1200,
+          "patterns": [
+            "charge",
+            "volley",
+            "slam"
+          ],
+          "victory": "boss_defeat",
+          "ordinary_enemies": 0
+        },
+        "unsupported": [],
+        "design_notes": [
+          "Player projectile attack configuration is used as an approximation for the requested sword combat ability.",
+          "Arena format isolates the single boss duel with no ordinary minions, collectibles, or exit gates.",
+          "Phase transition and large boss health bar are integrated natively into the boss encounter engine."
+        ],
+        "requested_features": [
+          {
+            "source": "The Last Knight",
+            "capability": "boss_duel",
+            "description": "Single-level 2D platformer arena structured around a boss duel."
+          },
+          {
+            "source": "a ruined medieval castle arena",
+            "capability": "factory_environment",
+            "description": "Ruined castle theme styled using the available industrial biome."
+          },
+          {
+            "source": "There is exactly ONE enemy: a powerful knight boss. No smaller enemies.",
+            "capability": "boss_duel",
+            "description": "Exact single-boss encounter with ordinary enemies strictly set to zero."
+          },
+          {
+            "source": "The boss should have three recognizable attacks: a charging attack, a ranged attack, and a powerful attack with a clear warning before it happens.",
+            "capability": "boss_duel",
+            "description": "Configured boss patterns including charge, volley, and slam with telegraphing."
+          },
+          {
+            "source": "When the boss falls below half health, increase the attack intensity.",
+            "capability": "boss_duel",
+            "description": "Dynamic intensity adjustment triggered at 50% HP threshold."
+          },
+          {
+            "source": "Give the boss a large visible health bar.",
+            "capability": "boss_duel",
+            "description": "HUD health display tracking the boss encounter."
+          },
+          {
+            "source": "Give my character a usable combat ability, responsive movement, and clear attack and damage animations.",
+            "capability": "player_projectiles",
+            "description": "Projectile combat capability for the player character."
+          },
+          {
+            "source": "I win only by defeating the boss.",
+            "capability": "boss_duel",
+            "description": "Boss defeat condition as the sole victory path."
+          },
+          {
+            "source": "No collectibles",
+            "capability": "collectibles",
+            "description": "Collectibles disabled entirely across the arena."
+          },
+          {
+            "source": "no quests",
+            "capability": "unsupported",
+            "description": "Quest system excluded as requested."
+          },
+          {
+            "source": "no exit gate to reach",
+            "capability": "unsupported",
+            "description": "Exit gate requirement removed for pure arena combat."
+          },
+          {
+            "source": "no additional levels",
+            "capability": "multiple_levels",
+            "description": "Restricted to exactly one level design."
+          }
+        ]
+      }
+    },
+    {
+      "attempt": 2,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "model_type",
+          "loc": [
+            "platform_motion"
+          ],
+          "msg": "Input should be a valid dictionary or instance of Motion"
+        }
+      ],
+      "candidate": {
+        "title": "The Last Knight",
+        "premise": "A tense, high-stakes duel against a fallen medieval knight sentinel within the collapsing ruins of a gothic castle arena.",
+        "genre": "platformer",
+        "theme": "industrial",
+        "difficulty": "challenging",
+        "objective": "reach_exit",
+        "abilities": [],
+        "checkpoints": false,
+        "moving_platforms": false,
+        "platform_motion": null,
+        "player_attack": "projectile",
+        "interactions": [],
+        "objectives": [],
+        "campaign_objectives": [],
+        "slippery": false,
+        "falling_icicles": false,
+        "icicle_trigger": "mixed",
+        "hazard_period_ms": 2200,
+        "timed_hazards": false,
+        "exit_indicator": "none",
+        "exit_style": "gate",
+        "collectible": "crystals",
+        "collectibles_enabled": false,
+        "level_count": 1,
+        "levels": [],
+        "topology": "journey",
+        "sections": [
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          }
+        ],
+        "boss": {
+          "name": "Knight Sentinel",
+          "health": 24,
+          "telegraph_ms": 700,
+          "cooldown_ms": 1200,
+          "patterns": [
+            "charge",
+            "volley",
+            "slam"
+          ],
+          "victory": "boss_defeat",
+          "ordinary_enemies": 0
+        },
+        "unsupported": [],
+        "design_notes": [
+          "Player projectile attack configuration is used as an approximation for the requested sword combat ability.",
+          "Arena format isolates the single boss duel with no ordinary minions, collectibles, or exit gates.",
+          "Phase transition and large boss health bar are integrated natively into the boss encounter engine."
+        ],
+        "requested_features": [
+          {
+            "source": "The Last Knight",
+            "capability": "boss_duel",
+            "description": "Single-level 2D platformer arena structured around a boss duel."
+          },
+          {
+            "source": "a ruined medieval castle arena",
+            "capability": "factory_environment",
+            "description": "Ruined castle theme styled using the available industrial biome."
+          },
+          {
+            "source": "There is exactly ONE enemy: a powerful knight boss. No smaller enemies.",
+            "capability": "boss_duel",
+            "description": "Exact single-boss encounter with ordinary enemies strictly set to zero."
+          },
+          {
+            "source": "The boss should have three recognizable attacks: a charging attack, a ranged attack, and a powerful attack with a clear warning before it happens.",
+            "capability": "boss_duel",
+            "description": "Configured boss patterns including charge, volley, and slam with telegraphing."
+          },
+          {
+            "source": "When the boss falls below half health, increase the attack intensity.",
+            "capability": "boss_duel",
+            "description": "Dynamic intensity adjustment triggered at 50% HP threshold."
+          },
+          {
+            "source": "Give the boss a large visible health bar.",
+            "capability": "boss_duel",
+            "description": "HUD health display tracking the boss encounter."
+          },
+          {
+            "source": "Give my character a usable combat ability, responsive movement, and clear attack and damage animations.",
+            "capability": "player_projectiles",
+            "description": "Projectile combat capability for the player character."
+          },
+          {
+            "source": "I win only by defeating the boss.",
+            "capability": "boss_duel",
+            "description": "Boss defeat condition as the sole victory path."
+          },
+          {
+            "source": "No collectibles",
+            "capability": "collectibles",
+            "description": "Collectibles disabled entirely across the arena."
+          },
+          {
+            "source": "no quests",
+            "capability": "unsupported",
+            "description": "Quest system excluded as requested."
+          },
+          {
+            "source": "no exit gate to reach",
+            "capability": "unsupported",
+            "description": "Exit gate requirement removed for pure arena combat."
+          },
+          {
+            "source": "no additional levels",
+            "capability": "multiple_levels",
+            "description": "Restricted to exactly one level design."
+          }
+        ]
+      }
+    }
+  ],
+  "maximum_corrections": 1,
+  "original_prompt": "Create a single-level 2D platformer called The Last Knight.\n\nThe entire game takes place in a ruined medieval castle arena.\n\nThere is exactly ONE enemy: a powerful knight boss. No smaller enemies.\n\nThe boss should have three recognizable attacks: a charging attack, a ranged attack, and a powerful attack with a clear warning before it happens.\n\nWhen the boss falls below half health, increase the attack intensity.\n\nGive the boss a large visible health bar. Give my character a usable combat ability, responsive movement, and clear attack and damage animations.\n\nI win only by defeating the boss.\n\nNo collectibles, no quests, no exit gate to reach, and no additional levels.\n\nMake the fight dramatic, challenging, and visually cohesive."
+}

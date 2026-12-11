@@ -1,0 +1,334 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "title": "Frozen Summit Ascent",
+        "premise": "Cross a treacherous frozen mountain filled with slippery ice platforms, moving lifts, and timed hazard icicles.",
+        "genre": "platformer",
+        "theme": "ice",
+        "difficulty": "challenging",
+        "objective": "collect_and_exit",
+        "collectibles_enabled": true,
+        "collectible": "crystals",
+        "abilities": [
+          "double_jump"
+        ],
+        "checkpoints": true,
+        "moving_platforms": true,
+        "platform_motion": {
+          "axis": "horizontal",
+          "pattern": "ping_pong",
+          "distance": 64,
+          "period_ms": 3000
+        },
+        "player_attack": "stomp",
+        "slippery": true,
+        "falling_icicles": true,
+        "icicle_trigger": "timer",
+        "timed_hazards": true,
+        "hazard_period_ms": 2000,
+        "exit_indicator": "glow",
+        "exit_style": "beacon",
+        "level_count": 3,
+        "topology": "ascent",
+        "levels": [
+          {
+            "title": "The Frozen Foothills",
+            "theme": "ice",
+            "topology": "journey",
+            "difficulty": "relaxed",
+            "objective": "collect_and_exit",
+            "slippery": true,
+            "falling_icicles": false,
+            "timed_hazards": false,
+            "moving_platforms": false,
+            "player_attack": "stomp",
+            "checkpoints": true,
+            "exit_style": "beacon",
+            "exit_indicator": "glow",
+            "collectible": "crystals",
+            "briefing": "Familiarize yourself with the slippery ice physics across open snowfields.",
+            "sections": [
+              {
+                "kind": "meadow",
+                "length": 6,
+                "elevation": 0,
+                "gap": 1,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "challenge": "traversal"
+              },
+              {
+                "kind": "terraces",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "challenge": "traversal"
+              },
+              {
+                "kind": "bridge",
+                "length": 6,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": false,
+                "hazards": false,
+                "encounter": "patrol",
+                "challenge": "exploration"
+              },
+              {
+                "kind": "terraces",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "challenge": "combat"
+              },
+              {
+                "kind": "meadow",
+                "length": 6,
+                "elevation": 0,
+                "gap": 1,
+                "enemies": false,
+                "hazards": false,
+                "encounter": "patrol",
+                "challenge": "traversal"
+              }
+            ]
+          },
+          {
+            "title": "Glacial Crevasse",
+            "theme": "ice",
+            "topology": "cavern",
+            "difficulty": "balanced",
+            "objective": "collect_and_exit",
+            "slippery": true,
+            "falling_icicles": true,
+            "timed_hazards": true,
+            "moving_platforms": true,
+            "player_attack": "stomp",
+            "checkpoints": true,
+            "exit_style": "gate",
+            "exit_indicator": "pulse",
+            "collectible": "crystals",
+            "briefing": "Navigate narrow icy passages while dodging falling icicles and riding moving platforms.",
+            "sections": [
+              {
+                "kind": "cavern",
+                "length": 5,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "chase",
+                "challenge": "hazards"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "shooter",
+                "challenge": "moving"
+              },
+              {
+                "kind": "bridge",
+                "length": 6,
+                "elevation": 1,
+                "gap": 3,
+                "enemies": false,
+                "hazards": true,
+                "encounter": "patrol",
+                "challenge": "precision"
+              },
+              {
+                "kind": "cavern",
+                "length": 6,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "chase",
+                "challenge": "hazards"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 2,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "challenge": "moving"
+              }
+            ]
+          },
+          {
+            "title": "The Frozen Peak",
+            "theme": "ice",
+            "topology": "ascent",
+            "difficulty": "challenging",
+            "objective": "collect_and_exit",
+            "slippery": true,
+            "falling_icicles": true,
+            "timed_hazards": true,
+            "moving_platforms": true,
+            "player_attack": "stomp",
+            "checkpoints": true,
+            "exit_style": "beacon",
+            "exit_indicator": "flash",
+            "collectible": "crystals",
+            "briefing": "Conquer the ultimate elevated platforming challenge atop the frozen mountain.",
+            "sections": [
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "shooter",
+                "challenge": "precision"
+              },
+              {
+                "kind": "gauntlet",
+                "length": 6,
+                "elevation": 2,
+                "gap": 3,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "ambusher",
+                "challenge": "combat"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": false,
+                "hazards": true,
+                "encounter": "patrol",
+                "challenge": "moving"
+              },
+              {
+                "kind": "gauntlet",
+                "length": 7,
+                "elevation": 2,
+                "gap": 3,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "chase",
+                "challenge": "precision"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "shooter",
+                "challenge": "traversal"
+              }
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "kind": "meadow",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          },
+          {
+            "kind": "terraces",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          },
+          {
+            "kind": "cavern",
+            "length": 5,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "chase",
+            "challenge": "hazards"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "shooter",
+            "challenge": "moving"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 6,
+            "elevation": 2,
+            "gap": 3,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "ambusher",
+            "challenge": "precision"
+          }
+        ],
+        "requested_features": [
+          {
+            "source": "Ice surfaces should have noticeably slippery movement.",
+            "capability": "slippery",
+            "description": "Slippery ice platform physics with reduced traction and momentum."
+          },
+          {
+            "source": "Include moving platforms.",
+            "capability": "moving_platforms",
+            "description": "Moving platforms that transport the player across gaps."
+          },
+          {
+            "source": "Add timed environmental hazards.",
+            "capability": "falling_icicles",
+            "description": "Falling icicle hazards with a regular drop and reset cycle."
+          },
+          {
+            "source": "Add checkpoints so the player does not restart the entire game after every mistake.",
+            "capability": "checkpoints",
+            "description": "Checkpoints placed across levels to save progress."
+          },
+          {
+            "source": "Challenging 2D ice-themed platformer",
+            "capability": "ice_environment",
+            "description": "Ice and snow themed platforming environments."
+          }
+        ],
+        "design_notes": [
+          "Player sword melee is approximated using stomp combat mechanics.",
+          "Difficulty scales upward across 3 distinct connected levels, transitioning from open snowy foothills to treacherous elevated peaks."
+        ],
+        "unsupported": []
+      }
+    }
+  ],
+  "maximum_corrections": 1
+}

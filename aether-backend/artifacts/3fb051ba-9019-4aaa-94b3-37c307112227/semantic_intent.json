@@ -1,0 +1,857 @@
+{
+  "genre": "platformer",
+  "loop": "Vertical platformer climbing an ancient tower through precise jumps, moving platforms, and timed hazards across three sections.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "Create a vertical 2D platformer.",
+      "id": "req_1c2a8575a6bd",
+      "meaning": "Manual run and jump platformer controls traversing platforms at varied heights",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "mandatory_route_edges",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Moving platforms.",
+      "id": "req_14e7b283f2c8",
+      "meaning": "Platforms that translate position dynamically for vertical ascension",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "moving_platform_motion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Gaps requiring accurate jumps.",
+      "id": "req_68e0615b48ec",
+      "meaning": "Unbridled pits requiring precise jump execution",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "mandatory_route_edges",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Timed hazards.",
+      "id": "req_1635de926ed3",
+      "meaning": "Environmental obstacles on cyclic activation schedules",
+      "capability": "falling_icicles",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "falling_icicle_cycle",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Checkpoints.",
+      "id": "req_cf70f85fadc4",
+      "meaning": "Save states along the vertical ascension path",
+      "capability": "restart",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "rapid_restart",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Increasing difficulty across three sections.",
+      "id": "req_82b6177d1e67",
+      "meaning": "Escalating challenge parameters partitioned into three progression tiers",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 3,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "Avoid a long flat horizontal level. The main challenge should be vertical traversal",
+      "id": "req_bcf2c22c1358",
+      "meaning": "Restricts layout to vertical orientation instead of horizontal scrolling",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "avoidance",
+    "survival"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "requirements.0.source must quote an exact contiguous substring of the original prompt; invalid source: 'vertical 2D platformer. The player must climb an ancient tower using platforms at different heights'"
+          }
+        ],
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Vertical platformer climbing an ancient tower through precise jumps, moving platforms, and timed hazards across three sections.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "avoidance",
+            "survival"
+          ],
+          "gameplay": null,
+          "arcade": null,
+          "requirements": [
+            {
+              "source": "vertical 2D platformer. The player must climb an ancient tower using platforms at different heights",
+              "meaning": "Manual run and jump platformer controls traversing platforms at varied heights",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Moving platforms",
+              "meaning": "Platforms that translate position dynamically for vertical ascension",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "moving_platform_motion",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Gaps requiring accurate jumps",
+              "meaning": "Unbridled pits requiring precise jump execution",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "mandatory_route_edges",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Timed hazards",
+              "meaning": "Environmental obstacles on cyclic activation schedules",
+              "capability": "falling_icicles",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "falling_icicle_cycle",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Checkpoints",
+              "meaning": "Save states along the vertical ascension path",
+              "capability": "restart",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "rapid_restart",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Increasing difficulty across three sections",
+              "meaning": "Escalating challenge parameters partitioned into three progression tiers",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": 3,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "Avoid a long flat horizontal level. The main challenge should be vertical traversal",
+              "meaning": "Restricts layout to vertical orientation instead of horizontal scrolling",
+              "capability": "single_level",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Vertical platformer climbing an ancient tower through precise jumps, moving platforms, and timed hazards across three sections.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "avoidance",
+            "survival"
+          ],
+          "gameplay": null,
+          "arcade": null,
+          "requirements": [
+            {
+              "source": "Create a vertical 2D platformer.",
+              "meaning": "Manual run and jump platformer controls traversing platforms at varied heights",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Moving platforms.",
+              "meaning": "Platforms that translate position dynamically for vertical ascension",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "moving_platform_motion",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Gaps requiring accurate jumps.",
+              "meaning": "Unbridled pits requiring precise jump execution",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "mandatory_route_edges",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Timed hazards.",
+              "meaning": "Environmental obstacles on cyclic activation schedules",
+              "capability": "falling_icicles",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "falling_icicle_cycle",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Checkpoints.",
+              "meaning": "Save states along the vertical ascension path",
+              "capability": "restart",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "rapid_restart",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Increasing difficulty across three sections.",
+              "meaning": "Escalating challenge parameters partitioned into three progression tiers",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": 3,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "Avoid a long flat horizontal level. The main challenge should be vertical traversal",
+              "meaning": "Restricts layout to vertical orientation instead of horizontal scrolling",
+              "capability": "single_level",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            }
+          ]
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "vertical 2D platformer. The player must climb an ancient tower using platforms at different heights",
+          "meaning": "Manual run and jump platformer controls traversing platforms at varied heights",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "vertical 2D platformer. The player must climb an ancient tower using platforms at different heights",
+          "meaning": "Manual run and jump platformer controls traversing platforms at varied heights",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_486a473f034f"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Moving platforms",
+          "meaning": "Platforms that translate position dynamically for vertical ascension",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Moving platforms",
+          "meaning": "Platforms that translate position dynamically for vertical ascension",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_9dcfed814a33"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Gaps requiring accurate jumps",
+          "meaning": "Unbridled pits requiring precise jump execution",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Gaps requiring accurate jumps",
+          "meaning": "Unbridled pits requiring precise jump execution",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_a9045b3a0654"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Timed hazards",
+          "meaning": "Environmental obstacles on cyclic activation schedules",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Timed hazards",
+          "meaning": "Environmental obstacles on cyclic activation schedules",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_abe68086e753"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Checkpoints",
+          "meaning": "Save states along the vertical ascension path",
+          "capability": "restart",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "rapid_restart",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Checkpoints",
+          "meaning": "Save states along the vertical ascension path",
+          "capability": "restart",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "rapid_restart",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_bbdd0e5b7786"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Increasing difficulty across three sections",
+          "meaning": "Escalating challenge parameters partitioned into three progression tiers",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Increasing difficulty across three sections",
+          "meaning": "Escalating challenge parameters partitioned into three progression tiers",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_45557eed8315"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "Avoid a long flat horizontal level. The main challenge should be vertical traversal",
+          "meaning": "Restricts layout to vertical orientation instead of horizontal scrolling",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Avoid a long flat horizontal level. The main challenge should be vertical traversal",
+          "meaning": "Restricts layout to vertical orientation instead of horizontal scrolling",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_bcf2c22c1358"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "Create a vertical 2D platformer.",
+          "meaning": "Manual run and jump platformer controls traversing platforms at varied heights",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Create a vertical 2D platformer.",
+          "meaning": "Manual run and jump platformer controls traversing platforms at varied heights",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_1c2a8575a6bd"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Moving platforms.",
+          "meaning": "Platforms that translate position dynamically for vertical ascension",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Moving platforms.",
+          "meaning": "Platforms that translate position dynamically for vertical ascension",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_14e7b283f2c8"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Gaps requiring accurate jumps.",
+          "meaning": "Unbridled pits requiring precise jump execution",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Gaps requiring accurate jumps.",
+          "meaning": "Unbridled pits requiring precise jump execution",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_68e0615b48ec"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Timed hazards.",
+          "meaning": "Environmental obstacles on cyclic activation schedules",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Timed hazards.",
+          "meaning": "Environmental obstacles on cyclic activation schedules",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_1635de926ed3"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Checkpoints.",
+          "meaning": "Save states along the vertical ascension path",
+          "capability": "restart",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "rapid_restart",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Checkpoints.",
+          "meaning": "Save states along the vertical ascension path",
+          "capability": "restart",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "rapid_restart",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_cf70f85fadc4"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Increasing difficulty across three sections.",
+          "meaning": "Escalating challenge parameters partitioned into three progression tiers",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Increasing difficulty across three sections.",
+          "meaning": "Escalating challenge parameters partitioned into three progression tiers",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_82b6177d1e67"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "Avoid a long flat horizontal level. The main challenge should be vertical traversal",
+          "meaning": "Restricts layout to vertical orientation instead of horizontal scrolling",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Avoid a long flat horizontal level. The main challenge should be vertical traversal",
+          "meaning": "Restricts layout to vertical orientation instead of horizontal scrolling",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_bcf2c22c1358"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

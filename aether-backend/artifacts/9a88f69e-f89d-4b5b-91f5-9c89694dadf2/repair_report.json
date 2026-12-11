@@ -1,0 +1,80 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "genre": "adventure",
+        "title": "Last Stand",
+        "premise": "Survive as long as possible by dodging continuously spawning chasers and shooters in a futuristic arena, accumulating a survival time score until health reaches zero.",
+        "theme": "dark",
+        "art_style": "ninja_adventure",
+        "areas": [
+          {
+            "name": "Futuristic Arena",
+            "environment": "dungeon",
+            "layout": "open"
+          }
+        ],
+        "actors": [],
+        "quests": [],
+        "combat": true,
+        "gameplay": {
+          "feedback": "clear",
+          "health": 3,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "endless",
+          "duration_seconds": null,
+          "scoring": "survival_time",
+          "archetypes": [
+            {
+              "id": "chaser",
+              "name": "Chaser",
+              "behavior": "chase",
+              "speed": 85,
+              "health": 1,
+              "attack": null
+            },
+            {
+              "id": "shooter",
+              "name": "Shooter",
+              "behavior": "shooter",
+              "speed": 40,
+              "health": 1,
+              "attack": {
+                "interval_ms": 1000,
+                "shots": 5,
+                "windup_ms": 300,
+                "projectile_speed": 200,
+                "after": "despawn"
+              }
+            }
+          ],
+          "spawns": [
+            {
+              "id": "arena_spawn",
+              "archetypes": [
+                "chaser",
+                "shooter"
+              ],
+              "interval_ms": 2000,
+              "max_alive": 25,
+              "safe_radius": 200
+            }
+          ]
+        },
+        "unsupported": [
+          "inventory",
+          "quests",
+          "collectibles",
+          "npc conversations",
+          "exit gates"
+        ]
+      }
+    }
+  ],
+  "maximum": 1,
+  "scope": "One bounded design correction; typed semantic gameplay binding. No runtime substitution."
+}

@@ -1,0 +1,57 @@
+{
+  "provider": "OpenAICompatProvider",
+  "model": "gemini-3.5-flash-lite",
+  "live": true,
+  "intent_bindings": [],
+  "validation_attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "genre": "runner",
+        "title": "Subterranean Drift",
+        "mode": "flap",
+        "theme": "ice",
+        "player": "creature",
+        "visual_style": "pixel",
+        "difficulty": "hard",
+        "progression": "gradual",
+        "challenge": {
+          "patterns": [
+            "alternating",
+            "ascending",
+            "descending",
+            "corridor",
+            "recovery"
+          ],
+          "recovery": 0.8,
+          "spacing": 1.6,
+          "precision": 0.5,
+          "transition": 85.0,
+          "sequence_length": 5,
+          "rest_every": 4
+        },
+        "exclusions": [
+          "spike",
+          "laser",
+          "barrier"
+        ],
+        "endless": true,
+        "finish_distance": 3000,
+        "speed": 240,
+        "max_speed": 320,
+        "acceleration": 1.5,
+        "gravity": 1350,
+        "jump_impulse": 590,
+        "flap_impulse": 330,
+        "gap_height": 160,
+        "obstacles": [
+          "gap"
+        ],
+        "scoring": "gaps",
+        "unsupported": []
+      }
+    }
+  ]
+}

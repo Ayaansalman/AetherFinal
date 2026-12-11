@@ -1,0 +1,892 @@
+{
+  "genre": "platformer",
+  "loop": "Explore connected levels, defeat patrolling and ranged enemies using platforming and ranged attacks, utilize moving platforms and avoid timed hazards while reaching checkpoints, culminating in a boss duel to achieve final victory.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "Three connected levels.",
+      "id": "req_18cb49a4f1f2",
+      "meaning": "The game consists of three connected levels forming the world structure.",
+      "capability": "single_level",
+      "status": "approximated",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 3,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Patrolling and ranged enemies.",
+      "id": "req_6adf806ed4d3",
+      "meaning": "Enemies patrol platforms and fire ranged projectiles at the player.",
+      "capability": "patrol_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "enemy_patrol",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Collectible items.",
+      "id": "req_22246c01c98f",
+      "meaning": "Items placed throughout the levels for collection.",
+      "capability": "no_collectibles",
+      "status": "unsupported",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Moving platforms.",
+      "id": "req_5f353728131d",
+      "meaning": "Platforms that move continuously to aid traversal.",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "moving_platform_motion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Timed hazards.",
+      "id": "req_023296c43f5c",
+      "meaning": "Environmental hazards that activate and deactivate on a timer.",
+      "capability": "falling_icicles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "falling_icicle_cycle",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Checkpoints.",
+      "id": "req_18cae9c0dace",
+      "meaning": "Respawn points saved as the player progresses through levels.",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "mandatory_route_edges",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "A final boss encounter in the last area.",
+      "id": "req_bd9cb1f480e1",
+      "meaning": "Defeating the boss in the final area triggers the ultimate victory condition.",
+      "capability": "boss_defeat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_duel",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "ancient kingdom",
+      "id": "req_81bf70762494",
+      "meaning": "Visual theme reflecting ruins and ancient architecture.",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": false,
+      "category": "presentation"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "combat",
+    "boss",
+    "survival"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "requirements.6.source must quote an exact contiguous substring of the original prompt; invalid source: 'A final boss encounter in the last area. The boss must be the final victory condition.'"
+          }
+        ],
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Explore connected levels, defeat patrolling and ranged enemies using platforming and ranged attacks, utilize moving platforms and avoid timed hazards while reaching checkpoints, culminating in a boss duel to achieve final victory.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "combat",
+            "boss",
+            "survival"
+          ],
+          "requirements": [
+            {
+              "source": "Three connected levels.",
+              "meaning": "The game consists of three connected levels forming the world structure.",
+              "capability": "single_level",
+              "status": "approximated",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": 3,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Patrolling and ranged enemies.",
+              "meaning": "Enemies patrol platforms and fire ranged projectiles at the player.",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "enemy_patrol",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Collectible items.",
+              "meaning": "Items placed throughout the levels for collection.",
+              "capability": "no_collectibles",
+              "status": "unsupported",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": false,
+              "category": "mechanic"
+            },
+            {
+              "source": "Moving platforms.",
+              "meaning": "Platforms that move continuously to aid traversal.",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "moving_platform_motion",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Timed hazards.",
+              "meaning": "Environmental hazards that activate and deactivate on a timer.",
+              "capability": "falling_icicles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "falling_icicle_cycle",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Checkpoints.",
+              "meaning": "Respawn points saved as the player progresses through levels.",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "A final boss encounter in the last area. The boss must be the final victory condition.",
+              "meaning": "Defeating the boss in the final area triggers the ultimate victory condition.",
+              "capability": "boss_defeat",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "boss_duel",
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "ancient kingdom",
+              "meaning": "Visual theme reflecting ruins and ancient architecture.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": false,
+              "category": "presentation"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Explore connected levels, defeat patrolling and ranged enemies using platforming and ranged attacks, utilize moving platforms and avoid timed hazards while reaching checkpoints, culminating in a boss duel to achieve final victory.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "combat",
+            "boss",
+            "survival"
+          ],
+          "requirements": [
+            {
+              "source": "Three connected levels.",
+              "meaning": "The game consists of three connected levels forming the world structure.",
+              "capability": "single_level",
+              "status": "approximated",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": 3,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Patrolling and ranged enemies.",
+              "meaning": "Enemies patrol platforms and fire ranged projectiles at the player.",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "enemy_patrol",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Collectible items.",
+              "meaning": "Items placed throughout the levels for collection.",
+              "capability": "no_collectibles",
+              "status": "unsupported",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": false,
+              "category": "mechanic"
+            },
+            {
+              "source": "Moving platforms.",
+              "meaning": "Platforms that move continuously to aid traversal.",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "moving_platform_motion",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Timed hazards.",
+              "meaning": "Environmental hazards that activate and deactivate on a timer.",
+              "capability": "falling_icicles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "falling_icicle_cycle",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Checkpoints.",
+              "meaning": "Respawn points saved as the player progresses through levels.",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "A final boss encounter in the last area.",
+              "meaning": "Defeating the boss in the final area triggers the ultimate victory condition.",
+              "capability": "boss_defeat",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "boss_duel",
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "ancient kingdom",
+              "meaning": "Visual theme reflecting ruins and ancient architecture.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": false,
+              "category": "presentation"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "Three connected levels.",
+          "meaning": "The game consists of three connected levels forming the world structure.",
+          "capability": "single_level",
+          "status": "approximated",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Three connected levels.",
+          "meaning": "The game consists of three connected levels forming the world structure.",
+          "capability": "single_level",
+          "status": "approximated",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_18cb49a4f1f2"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Patrolling and ranged enemies.",
+          "meaning": "Enemies patrol platforms and fire ranged projectiles at the player.",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "enemy_patrol",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Patrolling and ranged enemies.",
+          "meaning": "Enemies patrol platforms and fire ranged projectiles at the player.",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "enemy_patrol",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_6adf806ed4d3"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Collectible items.",
+          "meaning": "Items placed throughout the levels for collection.",
+          "capability": "no_collectibles",
+          "status": "unsupported",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": false,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Collectible items.",
+          "meaning": "Items placed throughout the levels for collection.",
+          "capability": "no_collectibles",
+          "status": "unsupported",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_22246c01c98f"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Moving platforms.",
+          "meaning": "Platforms that move continuously to aid traversal.",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Moving platforms.",
+          "meaning": "Platforms that move continuously to aid traversal.",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_5f353728131d"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Timed hazards.",
+          "meaning": "Environmental hazards that activate and deactivate on a timer.",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Timed hazards.",
+          "meaning": "Environmental hazards that activate and deactivate on a timer.",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_023296c43f5c"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Checkpoints.",
+          "meaning": "Respawn points saved as the player progresses through levels.",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Checkpoints.",
+          "meaning": "Respawn points saved as the player progresses through levels.",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_18cae9c0dace"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "A final boss encounter in the last area. The boss must be the final victory condition.",
+          "meaning": "Defeating the boss in the final area triggers the ultimate victory condition.",
+          "capability": "boss_defeat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "boss_duel",
+          "biomes": [],
+          "count": 1,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "A final boss encounter in the last area. The boss must be the final victory condition.",
+          "meaning": "Defeating the boss in the final area triggers the ultimate victory condition.",
+          "capability": "boss_defeat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "boss_duel",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_7a1c58c7eab6"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "ancient kingdom",
+          "meaning": "Visual theme reflecting ruins and ancient architecture.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": false,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "ancient kingdom",
+          "meaning": "Visual theme reflecting ruins and ancient architecture.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": false,
+          "category": "presentation",
+          "id": "req_81bf70762494"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "Three connected levels.",
+          "meaning": "The game consists of three connected levels forming the world structure.",
+          "capability": "single_level",
+          "status": "approximated",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Three connected levels.",
+          "meaning": "The game consists of three connected levels forming the world structure.",
+          "capability": "single_level",
+          "status": "approximated",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_18cb49a4f1f2"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Patrolling and ranged enemies.",
+          "meaning": "Enemies patrol platforms and fire ranged projectiles at the player.",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "enemy_patrol",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Patrolling and ranged enemies.",
+          "meaning": "Enemies patrol platforms and fire ranged projectiles at the player.",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "enemy_patrol",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_6adf806ed4d3"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Collectible items.",
+          "meaning": "Items placed throughout the levels for collection.",
+          "capability": "no_collectibles",
+          "status": "unsupported",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": false,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Collectible items.",
+          "meaning": "Items placed throughout the levels for collection.",
+          "capability": "no_collectibles",
+          "status": "unsupported",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_22246c01c98f"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Moving platforms.",
+          "meaning": "Platforms that move continuously to aid traversal.",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Moving platforms.",
+          "meaning": "Platforms that move continuously to aid traversal.",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_5f353728131d"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Timed hazards.",
+          "meaning": "Environmental hazards that activate and deactivate on a timer.",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Timed hazards.",
+          "meaning": "Environmental hazards that activate and deactivate on a timer.",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_023296c43f5c"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Checkpoints.",
+          "meaning": "Respawn points saved as the player progresses through levels.",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Checkpoints.",
+          "meaning": "Respawn points saved as the player progresses through levels.",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_18cae9c0dace"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "A final boss encounter in the last area.",
+          "meaning": "Defeating the boss in the final area triggers the ultimate victory condition.",
+          "capability": "boss_defeat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "boss_duel",
+          "biomes": [],
+          "count": 1,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "A final boss encounter in the last area.",
+          "meaning": "Defeating the boss in the final area triggers the ultimate victory condition.",
+          "capability": "boss_defeat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "boss_duel",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_bd9cb1f480e1"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "ancient kingdom",
+          "meaning": "Visual theme reflecting ruins and ancient architecture.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": false,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "ancient kingdom",
+          "meaning": "Visual theme reflecting ruins and ancient architecture.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": false,
+          "category": "presentation",
+          "id": "req_81bf70762494"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "provider": "OpenAICompatProvider",
+  "model": "gemini-3.5-flash-lite",
+  "live": true,
+  "initial_latency_ms": 2429,
+  "normalizations": [
+    {
+      "field": "gameplay",
+      "before": {
+        "feedback": "clear",
+        "health": 3,
+        "invulnerability_ms": 1000,
+        "player_attack": false,
+        "outcome": "endless",
+        "scoring": "survival_time",
+        "archetypes": [
+          {
+            "id": "chaser",
+            "name": "Chaser",
+            "behavior": "chase",
+            "speed": 80,
+            "health": 2,
+            "attack": null
+          },
+          {
+            "id": "shooter",
+            "name": "Shooter",
+            "behavior": "shooter",
+            "speed": 40,
+            "health": 2,
+            "attack": {
+              "interval_ms": 1000,
+              "shots": 5,
+              "windup_ms": 350,
+              "projectile_speed": 180,
+              "after": "despawn"
+            }
+          }
+        ],
+        "spawns": [
+          {
+            "id": "arena_spawn",
+            "archetypes": [
+              "chaser",
+              "shooter"
+            ],
+            "interval_ms": 1800,
+            "max_alive": 16,
+            "safe_radius": 220
+          }
+        ]
+      },
+      "after": {
+        "feedback": "clear",
+        "health": 3,
+        "invulnerability_ms": 1000,
+        "player_attack": false,
+        "outcome": "endless",
+        "duration_seconds": null,
+        "scoring": "survival_time",
+        "archetypes": [
+          {
+            "id": "chaser",
+            "name": "Chaser",
+            "behavior": "chase",
+            "speed": 80,
+            "health": 2,
+            "attack": null
+          },
+          {
+            "id": "shooter",
+            "name": "Shooter",
+            "behavior": "shooter",
+            "speed": 40,
+            "health": 2,
+            "attack": {
+              "interval_ms": 1000,
+              "shots": 5,
+              "windup_ms": 350,
+              "projectile_speed": 180,
+              "after": "despawn"
+            }
+          }
+        ],
+        "spawns": [
+          {
+            "id": "arena_spawn",
+            "archetypes": [
+              "chaser",
+              "shooter"
+            ],
+            "interval_ms": 1800,
+            "max_alive": 16,
+            "safe_radius": 220
+          }
+        ]
+      },
+      "reason": "Typed semantic behavior contract binds construction"
+    }
+  ],
+  "validation_attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite"
+    }
+  ]
+}

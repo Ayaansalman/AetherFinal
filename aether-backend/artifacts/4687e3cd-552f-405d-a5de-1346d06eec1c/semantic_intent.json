@@ -1,0 +1,509 @@
+{
+  "genre": "platformer",
+  "loop": "Combat-focused platformer with patrolling, chasing, and ranged enemies across multiple sections.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "2D combat-focused platformer",
+      "id": "req_7d168b4b379b",
+      "meaning": "Manual run and jump platform movement",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "mandatory_route_edges",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Allow the player to attack using the available combat ability",
+      "id": "req_3a101b249aeb",
+      "meaning": "Player can attack using available combat ability",
+      "capability": "projectile_attack",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "player_attack_damage",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "patrolling enemies",
+      "id": "req_3c18e55e6862",
+      "meaning": "Include patrolling enemies",
+      "capability": "patrol_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "enemy_patrol",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Create multiple sections with different platform arrangements",
+      "id": "req_b0d616acab74",
+      "meaning": "Connected multiple sections or levels",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Do not turn this into a boss fight.",
+      "id": "req_d53a4145cc36",
+      "meaning": "No boss enemies present",
+      "capability": "no_ordinary_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "combat",
+    "survival",
+    "exploration"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "requirements.3.source must quote an exact contiguous substring of the original prompt; invalid source: 'Include multiple sections with different platform arrangements'"
+          }
+        ],
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Combat-focused platformer with patrolling, chasing, and ranged enemies across multiple sections.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "combat",
+            "survival",
+            "exploration"
+          ],
+          "requirements": [
+            {
+              "source": "2D combat-focused platformer",
+              "meaning": "Manual run and jump platform movement",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Allow the player to attack using the available combat ability",
+              "meaning": "Player can attack using available combat ability",
+              "capability": "projectile_attack",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "player_attack_damage",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "patrolling enemies",
+              "meaning": "Include patrolling enemies",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "enemy_patrol",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include multiple sections with different platform arrangements",
+              "meaning": "Connected multiple sections or levels",
+              "capability": "single_level",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Do not turn this into a boss fight.",
+              "meaning": "No boss enemies present",
+              "capability": "no_ordinary_enemies",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "mandatory": true,
+              "category": "exclusion"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Combat-focused platformer with patrolling, chasing, and ranged enemies across multiple sections.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "combat",
+            "survival",
+            "exploration"
+          ],
+          "requirements": [
+            {
+              "source": "2D combat-focused platformer",
+              "meaning": "Manual run and jump platform movement",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Allow the player to attack using the available combat ability",
+              "meaning": "Player can attack using available combat ability",
+              "capability": "projectile_attack",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "player_attack_damage",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "patrolling enemies",
+              "meaning": "Include patrolling enemies",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "enemy_patrol",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Create multiple sections with different platform arrangements",
+              "meaning": "Connected multiple sections or levels",
+              "capability": "single_level",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Do not turn this into a boss fight.",
+              "meaning": "No boss enemies present",
+              "capability": "no_ordinary_enemies",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "mandatory": true,
+              "category": "exclusion"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "2D combat-focused platformer",
+          "meaning": "Manual run and jump platform movement",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "2D combat-focused platformer",
+          "meaning": "Manual run and jump platform movement",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_7d168b4b379b",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Allow the player to attack using the available combat ability",
+          "meaning": "Player can attack using available combat ability",
+          "capability": "projectile_attack",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "player_attack_damage",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Allow the player to attack using the available combat ability",
+          "meaning": "Player can attack using available combat ability",
+          "capability": "projectile_attack",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "player_attack_damage",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_3a101b249aeb",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "patrolling enemies",
+          "meaning": "Include patrolling enemies",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "enemy_patrol",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "patrolling enemies",
+          "meaning": "Include patrolling enemies",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "enemy_patrol",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_3c18e55e6862",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Include multiple sections with different platform arrangements",
+          "meaning": "Connected multiple sections or levels",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include multiple sections with different platform arrangements",
+          "meaning": "Connected multiple sections or levels",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_b46d8525522a",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Do not turn this into a boss fight.",
+          "meaning": "No boss enemies present",
+          "capability": "no_ordinary_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Do not turn this into a boss fight.",
+          "meaning": "No boss enemies present",
+          "capability": "no_ordinary_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_d53a4145cc36",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "2D combat-focused platformer",
+          "meaning": "Manual run and jump platform movement",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "2D combat-focused platformer",
+          "meaning": "Manual run and jump platform movement",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_7d168b4b379b",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Allow the player to attack using the available combat ability",
+          "meaning": "Player can attack using available combat ability",
+          "capability": "projectile_attack",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "player_attack_damage",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Allow the player to attack using the available combat ability",
+          "meaning": "Player can attack using available combat ability",
+          "capability": "projectile_attack",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "player_attack_damage",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_3a101b249aeb",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "patrolling enemies",
+          "meaning": "Include patrolling enemies",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "enemy_patrol",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "patrolling enemies",
+          "meaning": "Include patrolling enemies",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "enemy_patrol",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_3c18e55e6862",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Create multiple sections with different platform arrangements",
+          "meaning": "Connected multiple sections or levels",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Create multiple sections with different platform arrangements",
+          "meaning": "Connected multiple sections or levels",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_b0d616acab74",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Do not turn this into a boss fight.",
+          "meaning": "No boss enemies present",
+          "capability": "no_ordinary_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Do not turn this into a boss fight.",
+          "meaning": "No boss enemies present",
+          "capability": "no_ordinary_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_d53a4145cc36",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

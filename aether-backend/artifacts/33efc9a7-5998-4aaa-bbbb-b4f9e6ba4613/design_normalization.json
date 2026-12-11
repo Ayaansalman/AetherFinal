@@ -1,0 +1,55 @@
+{
+  "changes": [
+    {
+      "field": "topology",
+      "before": "ascent",
+      "after": "terraces",
+      "reason": "Explicit requested capability"
+    },
+    {
+      "field": "gameplay",
+      "before": {
+        "objectives": [],
+        "interactions": [],
+        "player_attack": "stomp"
+      },
+      "after": {
+        "objectives": [
+          {
+            "kind": "activate",
+            "count": 0,
+            "seconds": 30,
+            "enemy_behavior": null
+          },
+          {
+            "kind": "unlock",
+            "count": 0,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "pressure",
+            "section": 0,
+            "door_section": 2,
+            "gate": null
+          },
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "interact",
+            "section": 1,
+            "door_section": 3,
+            "gate": null
+          }
+        ],
+        "player_attack": "stomp"
+      },
+      "reason": "Explicit gameplay requirements composed into registered components"
+    }
+  ],
+  "original_prompt": "Create a 2D industrial puzzle-platformer.\nGameplay:\n* The player must activate multiple switches.\n* Switches control different doors.\n* Include pressure plates and moving platforms.\n* Add timed machinery hazards.\n* Include a checkpoint before the final section.\n* Make the final area a more difficult combination of the earlier mechanics.\nEvery switch must have a clearly identifiable purpose and must be reachable before its corresponding door."
+}

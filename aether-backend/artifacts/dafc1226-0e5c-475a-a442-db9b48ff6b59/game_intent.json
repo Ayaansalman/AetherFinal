@@ -1,0 +1,96 @@
+{
+  "original_prompt": "Create a top-down survival arena game called Last Stand.\n\nThe player must survive for 60 seconds inside a dangerous arena.\n\nGameplay:\n\nThe player starts with three health points.\n\nEnemies enter the arena over time.\n\nInclude chasing enemies and ranged enemies.\n\nRanged enemies should fire short bursts of projectiles.\n\nEnemies should create increasing pressure as the timer progresses.\n\nDisplay remaining health, survival time, and score.\n\nThe player loses when health reaches zero.\n\nThe player wins by surviving the full duration.",
+  "genre": "adventure",
+  "setting": "dark",
+  "gameplay": {
+    "combat": true,
+    "quests": []
+  },
+  "areas": [
+    {
+      "layout": "open",
+      "regions": [],
+      "name": "Survival Arena",
+      "environment": "ruins"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "initial_latency_ms": 3037,
+    "normalizations": [],
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "title": "Last Stand",
+          "premise": "Survive for 60 seconds inside a dangerous arena against relentless chasing and ranged enemies.",
+          "theme": "dark",
+          "art_style": "ninja_adventure",
+          "combat": true,
+          "areas": [
+            {
+              "name": "Survival Arena",
+              "environment": "ruins",
+              "layout": "open",
+              "regions": []
+            }
+          ],
+          "actors": [],
+          "quests": [],
+          "gameplay": {
+            "feedback": "clear",
+            "health": 3,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "survive",
+            "duration_seconds": 60,
+            "scoring": "survival_time",
+            "archetypes": [
+              {
+                "id": "chasing_enemy",
+                "name": "Chaser",
+                "behavior": "chase",
+                "speed": 75,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "ranged_enemy",
+                "name": "Ranged Shooter",
+                "behavior": "shooter",
+                "speed": 50,
+                "health": 2,
+                "attack": {
+                  "interval_ms": 2000,
+                  "shots": 3,
+                  "windup_ms": 350,
+                  "projectile_speed": 180,
+                  "after": "repeat"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "arena_spawns",
+                "archetypes": [
+                  "chasing_enemy",
+                  "ranged_enemy"
+                ],
+                "interval_ms": 2000,
+                "max_alive": 16,
+                "safe_radius": 220
+              }
+            ]
+          },
+          "unsupported": []
+        }
+      }
+    ]
+  }
+}

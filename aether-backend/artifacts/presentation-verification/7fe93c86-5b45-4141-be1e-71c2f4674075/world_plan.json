@@ -1,0 +1,40 @@
+{
+  "seed": 7,
+  "areas": [
+    {
+      "name": "Whispering Forest",
+      "layout": "auto",
+      "method": "settlement and woodland zones",
+      "zones": [
+        {
+          "name": "Trailhead",
+          "x": 13,
+          "y": 17
+        },
+        {
+          "name": "Herbalist clearing",
+          "x": 36,
+          "y": 9
+        },
+        {
+          "name": "Deepwood grove",
+          "x": 38,
+          "y": 24
+        }
+      ],
+      "buildings": 0,
+      "trees": 84,
+      "relationships": [
+        {
+          "actor": "vista",
+          "role": "landmark",
+          "location": {
+            "x": 36,
+            "y": 8
+          },
+          "requires": []
+        }
+      ]
+    }
+  ]
+}

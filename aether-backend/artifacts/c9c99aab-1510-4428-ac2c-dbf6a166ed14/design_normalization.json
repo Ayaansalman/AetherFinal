@@ -1,0 +1,11 @@
+{
+  "changes": [
+    {
+      "field": "topology",
+      "before": "ascent",
+      "after": "cavern",
+      "reason": "Explicit requested capability"
+    }
+  ],
+  "original_prompt": "Create a challenging 2D ice-themed platformer.\nThe player must cross a frozen mountain filled with slippery platforms and dangerous machinery.\nGameplay:\n* Ice surfaces should have noticeably slippery movement.\n* Include moving platforms.\n* Add timed environmental hazards.\n* Include narrow jumps and difficult platforming sequences.\n* Add checkpoints so the player does not restart the entire game after every mistake.\nLevel design:\n* Begin with a relatively safe frozen landscape.\n* Progress into narrow icy passages.\n* Finish with a difficult elevated platforming challenge.\nThe difficulty should increase throughout the game. Avoid making the level a flat corridor with a few obstacles."
+}

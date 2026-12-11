@@ -1,0 +1,1745 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "genre_assets_gravity",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "snapshot": {
+          "behavior": {
+            "elapsed": 91.66666666666666,
+            "totalShots": 0,
+            "completedSequences": 0,
+            "events": [],
+            "active": 0
+          },
+          "feedback": {},
+          "projectiles": [],
+          "hostileProjectiles": 0,
+          "questMode": true,
+          "score": 0,
+          "localBiome": "forest_region",
+          "regions": [
+            {
+              "id": "forest_region",
+              "name": "Verdant Woods",
+              "biome": "forest",
+              "x": 1,
+              "y": 1,
+              "width": 22,
+              "height": 28,
+              "slippery": false
+            },
+            {
+              "id": "snow_region",
+              "name": "Frost Valley",
+              "biome": "snow",
+              "x": 23,
+              "y": 1,
+              "width": 23,
+              "height": 28,
+              "slippery": true
+            }
+          ],
+          "ready": true,
+          "generation": 1,
+          "genre": "adventure",
+          "area": 0,
+          "x": 400,
+          "y": 560,
+          "vx": 0,
+          "vy": 0,
+          "gravity": 0,
+          "inventory": {},
+          "quests": [
+            "ACTIVE",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED"
+          ],
+          "objective": "Speak with Herbalist Elanor in the forest.",
+          "health": 5,
+          "won": false,
+          "lost": false,
+          "dialogue": [],
+          "unlocked": [],
+          "activated": [],
+          "actors": [
+            {
+              "id": "herbalist_elanor",
+              "kind": "npc",
+              "x": 432,
+              "y": 496,
+              "health": 2,
+              "role": "Botanist",
+              "behavior": "chase",
+              "animation": "ninja_boy:down:idle",
+              "body": {
+                "x": 422,
+                "y": 487,
+                "width": 18,
+                "height": 18,
+                "enabled": true
+              }
+            },
+            {
+              "id": "sunbloom",
+              "kind": "item",
+              "x": 336,
+              "y": 496,
+              "health": 2,
+              "role": "",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 320,
+                "y": 480,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            },
+            {
+              "id": "frost_pass",
+              "kind": "landmark",
+              "x": 1200,
+              "y": 784,
+              "health": 2,
+              "role": "",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 1184,
+                "y": 768,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            },
+            {
+              "id": "frostlily",
+              "kind": "item",
+              "x": 1072,
+              "y": 496,
+              "health": 2,
+              "role": "",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 1056,
+                "y": 480,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            }
+          ],
+          "assetPack": "ninja_adventure",
+          "playerTexture": "ninja_ninjagreen",
+          "playerFrame": 0,
+          "animation": "ninja_ninjagreen:down:idle",
+          "selectedAssets": [
+            "ninja_boy",
+            "ninja_gem",
+            "ninja_herb",
+            "ninja_key",
+            "ninja_ninjagreen",
+            "ninja_terrain",
+            "ninja_tree"
+          ],
+          "missingAssets": []
+        },
+        "asset_http_failures": []
+      }
+    },
+    {
+      "id": "biome_regions",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "regions": [
+          {
+            "id": "forest_region",
+            "name": "Verdant Woods",
+            "biome": "forest",
+            "x": 1,
+            "y": 1,
+            "width": 22,
+            "height": 28,
+            "slippery": false
+          },
+          {
+            "id": "snow_region",
+            "name": "Frost Valley",
+            "biome": "snow",
+            "x": 23,
+            "y": 1,
+            "width": 23,
+            "height": 28,
+            "slippery": true
+          }
+        ],
+        "same_scene": true
+      }
+    },
+    {
+      "id": "connected_biome_crossing",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "snapshot": {
+          "behavior": {
+            "elapsed": 491.66666666666623,
+            "totalShots": 0,
+            "completedSequences": 0,
+            "events": [],
+            "active": 0
+          },
+          "feedback": {},
+          "projectiles": [],
+          "hostileProjectiles": 0,
+          "questMode": true,
+          "score": 0,
+          "localBiome": "snow_region",
+          "regions": [
+            {
+              "id": "forest_region",
+              "name": "Verdant Woods",
+              "biome": "forest",
+              "x": 1,
+              "y": 1,
+              "width": 22,
+              "height": 28,
+              "slippery": false
+            },
+            {
+              "id": "snow_region",
+              "name": "Frost Valley",
+              "biome": "snow",
+              "x": 23,
+              "y": 1,
+              "width": 23,
+              "height": 28,
+              "slippery": true
+            }
+          ],
+          "ready": true,
+          "generation": 1,
+          "genre": "adventure",
+          "area": 0,
+          "x": 768.5865493326506,
+          "y": 496,
+          "vx": 135.66271703491054,
+          "vy": 0,
+          "gravity": 0,
+          "inventory": {},
+          "quests": [
+            "ACTIVE",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED"
+          ],
+          "objective": "Speak with Herbalist Elanor in the forest.",
+          "health": 5,
+          "won": false,
+          "lost": false,
+          "dialogue": [],
+          "unlocked": [],
+          "activated": [],
+          "actors": [
+            {
+              "id": "herbalist_elanor",
+              "kind": "npc",
+              "x": 432,
+              "y": 496,
+              "health": 2,
+              "role": "Botanist",
+              "behavior": "chase",
+              "animation": "ninja_boy:down:idle",
+              "body": {
+                "x": 422,
+                "y": 487,
+                "width": 18,
+                "height": 18,
+                "enabled": true
+              }
+            },
+            {
+              "id": "sunbloom",
+              "kind": "item",
+              "x": 336,
+              "y": 496,
+              "health": 2,
+              "role": "",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 320,
+                "y": 480,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            },
+            {
+              "id": "frost_pass",
+              "kind": "landmark",
+              "x": 1200,
+              "y": 784,
+              "health": 2,
+              "role": "",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 1184,
+                "y": 768,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            },
+            {
+              "id": "frostlily",
+              "kind": "item",
+              "x": 1072,
+              "y": 496,
+              "health": 2,
+              "role": "",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 1056,
+                "y": 480,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            }
+          ],
+          "assetPack": "ninja_adventure",
+          "playerTexture": "ninja_ninjagreen",
+          "playerFrame": 3,
+          "animation": "ninja_ninjagreen:right:idle",
+          "selectedAssets": [
+            "ninja_boy",
+            "ninja_gem",
+            "ninja_herb",
+            "ninja_key",
+            "ninja_ninjagreen",
+            "ninja_terrain",
+            "ninja_tree"
+          ],
+          "missingAssets": []
+        },
+        "method": "Controlled launch just outside lake; real rightward keyboard movement across boundary"
+      }
+    },
+    {
+      "id": "localized_slippery",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "released": {
+          "behavior": {
+            "elapsed": 725.0000000000005,
+            "totalShots": 0,
+            "completedSequences": 0,
+            "events": [],
+            "active": 0
+          },
+          "feedback": {},
+          "projectiles": [],
+          "hostileProjectiles": 0,
+          "questMode": true,
+          "score": 0,
+          "localBiome": "snow_region",
+          "regions": [
+            {
+              "id": "forest_region",
+              "name": "Verdant Woods",
+              "biome": "forest",
+              "x": 1,
+              "y": 1,
+              "width": 22,
+              "height": 28,
+              "slippery": false
+            },
+            {
+              "id": "snow_region",
+              "name": "Frost Valley",
+              "biome": "snow",
+              "x": 23,
+              "y": 1,
+              "width": 23,
+              "height": 28,
+              "slippery": true
+            }
+          ],
+          "ready": true,
+          "generation": 1,
+          "genre": "adventure",
+          "area": 0,
+          "x": 1108.7684254601518,
+          "y": 496,
+          "vx": 36.33876095881808,
+          "vy": 0,
+          "gravity": 0,
+          "inventory": {},
+          "quests": [
+            "ACTIVE",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED"
+          ],
+          "objective": "Speak with Herbalist Elanor in the forest.",
+          "health": 5,
+          "won": false,
+          "lost": false,
+          "dialogue": [],
+          "unlocked": [],
+          "activated": [],
+          "actors": [
+            {
+              "id": "herbalist_elanor",
+              "kind": "npc",
+              "x": 432,
+              "y": 496,
+              "health": 2,
+              "role": "Botanist",
+              "behavior": "chase",
+              "animation": "ninja_boy:down:idle",
+              "body": {
+                "x": 422,
+                "y": 487,
+                "width": 18,
+                "height": 18,
+                "enabled": true
+              }
+            },
+            {
+              "id": "sunbloom",
+              "kind": "item",
+              "x": 336,
+              "y": 496,
+              "health": 2,
+              "role": "",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 320,
+                "y": 480,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            },
+            {
+              "id": "frost_pass",
+              "kind": "landmark",
+              "x": 1200,
+              "y": 784,
+              "health": 2,
+              "role": "",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 1184,
+                "y": 768,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            },
+            {
+              "id": "frostlily",
+              "kind": "item",
+              "x": 1072,
+              "y": 496,
+              "health": 2,
+              "role": "",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 1056,
+                "y": 480,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            }
+          ],
+          "assetPack": "ninja_adventure",
+          "playerTexture": "ninja_ninjagreen",
+          "playerFrame": 3,
+          "animation": "ninja_ninjagreen:right:idle",
+          "selectedAssets": [
+            "ninja_boy",
+            "ninja_gem",
+            "ninja_herb",
+            "ninja_key",
+            "ninja_ninjagreen",
+            "ninja_terrain",
+            "ninja_tree"
+          ],
+          "missingAssets": []
+        },
+        "coasting": {
+          "behavior": {
+            "elapsed": 808.3333333333342,
+            "totalShots": 0,
+            "completedSequences": 0,
+            "events": [],
+            "active": 0
+          },
+          "feedback": {},
+          "projectiles": [],
+          "hostileProjectiles": 0,
+          "questMode": true,
+          "score": 0,
+          "localBiome": "snow_region",
+          "regions": [
+            {
+              "id": "forest_region",
+              "name": "Verdant Woods",
+              "biome": "forest",
+              "x": 1,
+              "y": 1,
+              "width": 22,
+              "height": 28,
+              "slippery": false
+            },
+            {
+              "id": "snow_region",
+              "name": "Frost Valley",
+              "biome": "snow",
+              "x": 23,
+              "y": 1,
+              "width": 23,
+              "height": 28,
+              "slippery": true
+            }
+          ],
+          "ready": true,
+          "generation": 1,
+          "genre": "adventure",
+          "area": 0,
+          "x": 1111.6046507675433,
+          "y": 496,
+          "vx": 30.76419867651751,
+          "vy": 0,
+          "gravity": 0,
+          "inventory": {},
+          "quests": [
+            "ACTIVE",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED"
+          ],
+          "objective": "Speak with Herbalist Elanor in the forest.",
+          "health": 5,
+          "won": false,
+          "lost": false,
+          "dialogue": [],
+          "unlocked": [],
+          "activated": [],
+          "actors": [
+            {
+              "id": "herbalist_elanor",
+              "kind": "npc",
+              "x": 432,
+              "y": 496,
+              "health": 2,
+              "role": "Botanist",
+              "behavior": "chase",
+              "animation": "ninja_boy:down:idle",
+              "body": {
+                "x": 422,
+                "y": 487,
+                "width": 18,
+                "height": 18,
+                "enabled": true
+              }
+            },
+            {
+              "id": "sunbloom",
+              "kind": "item",
+              "x": 336,
+              "y": 496,
+              "health": 2,
+              "role": "",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 320,
+                "y": 480,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            },
+            {
+              "id": "frost_pass",
+              "kind": "landmark",
+              "x": 1200,
+              "y": 784,
+              "health": 2,
+              "role": "",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 1184,
+                "y": 768,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            },
+            {
+              "id": "frostlily",
+              "kind": "item",
+              "x": 1072,
+              "y": 496,
+              "health": 2,
+              "role": "",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 1056,
+                "y": 480,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            }
+          ],
+          "assetPack": "ninja_adventure",
+          "playerTexture": "ninja_ninjagreen",
+          "playerFrame": 3,
+          "animation": "ninja_ninjagreen:right:idle",
+          "selectedAssets": [
+            "ninja_boy",
+            "ninja_gem",
+            "ninja_herb",
+            "ninja_key",
+            "ninja_ninjagreen",
+            "ninja_terrain",
+            "ninja_tree"
+          ],
+          "missingAssets": []
+        }
+      }
+    },
+    {
+      "id": "top_down_horizontal_movement",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "before": 400,
+        "after": 428.41666666666646
+      }
+    },
+    {
+      "id": "top_down_vertical_movement",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "before_y": 80,
+        "after_y": 54.16666666666664
+      }
+    },
+    {
+      "id": "registered_animation_frames",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "observed_frames": [
+          11,
+          15,
+          7,
+          11,
+          15,
+          7,
+          11
+        ],
+        "asset": "ninja_ninjagreen"
+      }
+    },
+    {
+      "id": "directional_art_and_pack",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "directions": [
+          "ninja_ninjagreen:left:idle",
+          "ninja_ninjagreen:up:idle",
+          "ninja_ninjagreen:down:idle"
+        ],
+        "selected_assets": [
+          "ninja_boy",
+          "ninja_gem",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjagreen",
+          "ninja_terrain",
+          "ninja_tree"
+        ]
+      }
+    },
+    {
+      "id": "environment_collision",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "adjacent_wall": [
+          1,
+          1,
+          -1,
+          0,
+          "ArrowLeft"
+        ],
+        "after": [
+          42,
+          48
+        ]
+      }
+    },
+    {
+      "id": "dialogue_0",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": [
+        "Herbalist Elanor\nGreetings, traveler! I am preparing a restorative elixir.",
+        "I need two rare flowers: a Sunbloom from this forest and a Frostlily from the icy valley."
+      ]
+    },
+    {
+      "id": "quest_0_talk",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 583.3333333333331,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {},
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "forest_region",
+        "regions": [
+          {
+            "id": "forest_region",
+            "name": "Verdant Woods",
+            "biome": "forest",
+            "x": 1,
+            "y": 1,
+            "width": 22,
+            "height": 28,
+            "slippery": false
+          },
+          {
+            "id": "snow_region",
+            "name": "Frost Valley",
+            "biome": "snow",
+            "x": 23,
+            "y": 1,
+            "width": 23,
+            "height": 28,
+            "slippery": true
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 399,
+        "y": 496,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Gather the golden Sunbloom flower in the forest. (0/1)",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "herbalist_elanor",
+            "kind": "npc",
+            "x": 432,
+            "y": 496,
+            "health": 2,
+            "role": "Botanist",
+            "behavior": "chase",
+            "animation": "ninja_boy:down:idle",
+            "body": {
+              "x": 422,
+              "y": 487,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "sunbloom",
+            "kind": "item",
+            "x": 336,
+            "y": 496,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 320,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "frost_pass",
+            "kind": "landmark",
+            "x": 1200,
+            "y": 784,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 768,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "frostlily",
+            "kind": "item",
+            "x": 1072,
+            "y": 496,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1056,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjagreen",
+        "playerFrame": 0,
+        "animation": "ninja_ninjagreen:down:idle",
+        "selectedAssets": [
+          "ninja_boy",
+          "ninja_gem",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjagreen",
+          "ninja_terrain",
+          "ninja_tree"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "inventory_1",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "sunbloom": 1
+      }
+    },
+    {
+      "id": "quest_1_collect",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 1808.333333333328,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {
+          "collect": 1
+        },
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "forest_region",
+        "regions": [
+          {
+            "id": "forest_region",
+            "name": "Verdant Woods",
+            "biome": "forest",
+            "x": 1,
+            "y": 1,
+            "width": 22,
+            "height": 28,
+            "slippery": false
+          },
+          {
+            "id": "snow_region",
+            "name": "Frost Valley",
+            "biome": "snow",
+            "x": 23,
+            "y": 1,
+            "width": 23,
+            "height": 28,
+            "slippery": true
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 336,
+        "y": 496,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "sunbloom": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Follow the trail into the frozen valley.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "herbalist_elanor",
+            "kind": "npc",
+            "x": 432,
+            "y": 496,
+            "health": 2,
+            "role": "Botanist",
+            "behavior": "chase",
+            "animation": "ninja_boy:down:idle",
+            "body": {
+              "x": 422,
+              "y": 487,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "frost_pass",
+            "kind": "landmark",
+            "x": 1200,
+            "y": 784,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 768,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "frostlily",
+            "kind": "item",
+            "x": 1072,
+            "y": 496,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1056,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjagreen",
+        "playerFrame": 0,
+        "animation": "ninja_ninjagreen:down:idle",
+        "selectedAssets": [
+          "ninja_boy",
+          "ninja_gem",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjagreen",
+          "ninja_terrain",
+          "ninja_tree"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_2_explore",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 2224.999999999996,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {
+          "collect": 1
+        },
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "snow_region",
+        "regions": [
+          {
+            "id": "forest_region",
+            "name": "Verdant Woods",
+            "biome": "forest",
+            "x": 1,
+            "y": 1,
+            "width": 22,
+            "height": 28,
+            "slippery": false
+          },
+          {
+            "id": "snow_region",
+            "name": "Frost Valley",
+            "biome": "snow",
+            "x": 23,
+            "y": 1,
+            "width": 23,
+            "height": 28,
+            "slippery": true
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 1167,
+        "y": 784,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "sunbloom": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED"
+        ],
+        "objective": "Gather the icy Frostlily flower on the slippery ice. (0/1)",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "herbalist_elanor",
+            "kind": "npc",
+            "x": 432,
+            "y": 496,
+            "health": 2,
+            "role": "Botanist",
+            "behavior": "chase",
+            "animation": "ninja_boy:down:idle",
+            "body": {
+              "x": 422,
+              "y": 487,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "frost_pass",
+            "kind": "landmark",
+            "x": 1200,
+            "y": 784,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 768,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "frostlily",
+            "kind": "item",
+            "x": 1072,
+            "y": 496,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1056,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjagreen",
+        "playerFrame": 0,
+        "animation": "ninja_ninjagreen:down:idle",
+        "selectedAssets": [
+          "ninja_boy",
+          "ninja_gem",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjagreen",
+          "ninja_terrain",
+          "ninja_tree"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "inventory_3",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "sunbloom": 1,
+        "frostlily": 1
+      }
+    },
+    {
+      "id": "quest_3_collect",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 3466.666666666685,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {
+          "collect": 2
+        },
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "snow_region",
+        "regions": [
+          {
+            "id": "forest_region",
+            "name": "Verdant Woods",
+            "biome": "forest",
+            "x": 1,
+            "y": 1,
+            "width": 22,
+            "height": 28,
+            "slippery": false
+          },
+          {
+            "id": "snow_region",
+            "name": "Frost Valley",
+            "biome": "snow",
+            "x": 23,
+            "y": 1,
+            "width": 23,
+            "height": 28,
+            "slippery": true
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 1072,
+        "y": 496,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "sunbloom": 1,
+          "frostlily": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE"
+        ],
+        "objective": "Deliver both magical flowers to Herbalist Elanor.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "herbalist_elanor",
+            "kind": "npc",
+            "x": 432,
+            "y": 496,
+            "health": 2,
+            "role": "Botanist",
+            "behavior": "chase",
+            "animation": "ninja_boy:down:idle",
+            "body": {
+              "x": 422,
+              "y": 487,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "frost_pass",
+            "kind": "landmark",
+            "x": 1200,
+            "y": 784,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 768,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjagreen",
+        "playerFrame": 0,
+        "animation": "ninja_ninjagreen:down:idle",
+        "selectedAssets": [
+          "ninja_boy",
+          "ninja_gem",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjagreen",
+          "ninja_terrain",
+          "ninja_tree"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "dialogue_4",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": [
+        "Herbalist Elanor\nSplendid! These specimens are immaculate. Thank you for braving the cold!"
+      ]
+    },
+    {
+      "id": "inventory_delivery_consumed",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "sunbloom": 0,
+        "frostlily": 0
+      }
+    },
+    {
+      "id": "quest_4_deliver",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 3958.3333333333608,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {
+          "collect": 2
+        },
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "forest_region",
+        "regions": [
+          {
+            "id": "forest_region",
+            "name": "Verdant Woods",
+            "biome": "forest",
+            "x": 1,
+            "y": 1,
+            "width": 22,
+            "height": 28,
+            "slippery": false
+          },
+          {
+            "id": "snow_region",
+            "name": "Frost Valley",
+            "biome": "snow",
+            "x": 23,
+            "y": 1,
+            "width": 23,
+            "height": 28,
+            "slippery": true
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 399,
+        "y": 496,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "sunbloom": 0,
+          "frostlily": 0
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED"
+        ],
+        "objective": "All quests complete \u2014 use the glowing exit.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "herbalist_elanor",
+            "kind": "npc",
+            "x": 432,
+            "y": 496,
+            "health": 2,
+            "role": "Botanist",
+            "behavior": "chase",
+            "animation": "ninja_boy:down:idle",
+            "body": {
+              "x": 422,
+              "y": 487,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "frost_pass",
+            "kind": "landmark",
+            "x": 1200,
+            "y": 784,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 768,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjagreen",
+        "playerFrame": 0,
+        "animation": "ninja_ninjagreen:down:idle",
+        "selectedAssets": [
+          "ninja_boy",
+          "ninja_gem",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjagreen",
+          "ninja_terrain",
+          "ninja_tree"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_collect",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "checks": [
+          "quest_1_collect",
+          "quest_3_collect"
+        ]
+      }
+    },
+    {
+      "id": "quest_explore",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "checks": [
+          "quest_2_explore"
+        ]
+      }
+    },
+    {
+      "id": "adventure_completion",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 4116.666666666696,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {
+          "collect": 2
+        },
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "snow_region",
+        "regions": [
+          {
+            "id": "forest_region",
+            "name": "Verdant Woods",
+            "biome": "forest",
+            "x": 1,
+            "y": 1,
+            "width": 22,
+            "height": 28,
+            "slippery": false
+          },
+          {
+            "id": "snow_region",
+            "name": "Frost Valley",
+            "biome": "snow",
+            "x": 23,
+            "y": 1,
+            "width": 23,
+            "height": 28,
+            "slippery": true
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 1392,
+        "y": 528,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "sunbloom": 0,
+          "frostlily": 0
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED"
+        ],
+        "objective": "All quests complete \u2014 use the glowing exit.",
+        "health": 5,
+        "won": true,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "herbalist_elanor",
+            "kind": "npc",
+            "x": 432,
+            "y": 496,
+            "health": 2,
+            "role": "Botanist",
+            "behavior": "chase",
+            "animation": "ninja_boy:down:idle",
+            "body": {
+              "x": 422,
+              "y": 487,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "frost_pass",
+            "kind": "landmark",
+            "x": 1200,
+            "y": 784,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 768,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjagreen",
+        "playerFrame": 0,
+        "animation": "ninja_ninjagreen:down:idle",
+        "selectedAssets": [
+          "ninja_boy",
+          "ninja_gem",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjagreen",
+          "ninja_terrain",
+          "ninja_tree"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "whole_game_restart",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 358.3333333333332,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {},
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "forest_region",
+        "regions": [
+          {
+            "id": "forest_region",
+            "name": "Verdant Woods",
+            "biome": "forest",
+            "x": 1,
+            "y": 1,
+            "width": 22,
+            "height": 28,
+            "slippery": false
+          },
+          {
+            "id": "snow_region",
+            "name": "Frost Valley",
+            "biome": "snow",
+            "x": 23,
+            "y": 1,
+            "width": 23,
+            "height": 28,
+            "slippery": true
+          }
+        ],
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 400,
+        "y": 560,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Speak with Herbalist Elanor in the forest.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "herbalist_elanor",
+            "kind": "npc",
+            "x": 432,
+            "y": 496,
+            "health": 2,
+            "role": "Botanist",
+            "behavior": "chase",
+            "animation": "ninja_boy:down:idle",
+            "body": {
+              "x": 422,
+              "y": 487,
+              "width": 18,
+              "height": 18,
+              "enabled": true
+            }
+          },
+          {
+            "id": "sunbloom",
+            "kind": "item",
+            "x": 336,
+            "y": 496,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 320,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "frost_pass",
+            "kind": "landmark",
+            "x": 1200,
+            "y": 784,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 768,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "frostlily",
+            "kind": "item",
+            "x": 1072,
+            "y": 496,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1056,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjagreen",
+        "playerFrame": 0,
+        "animation": "ninja_ninjagreen:down:idle",
+        "selectedAssets": [
+          "ninja_boy",
+          "ninja_gem",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjagreen",
+          "ninja_terrain",
+          "ninja_tree"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": []
+    }
+  ],
+  "page_errors": [],
+  "scope": "Controlled placement, real keyboard movement/collision/interactions/projectiles. Not autonomous navigation or arbitrary prompt fidelity certification."
+}

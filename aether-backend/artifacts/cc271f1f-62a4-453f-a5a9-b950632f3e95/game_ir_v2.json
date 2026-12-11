@@ -1,0 +1,610 @@
+{
+  "boss": null,
+  "title": "Factory Lockdown",
+  "width": 2736,
+  "height": 972,
+  "spawn": {
+    "x": 90.0,
+    "y": 764.0
+  },
+  "objective": {
+    "type": "reach_exit",
+    "required": 0,
+    "total": 0
+  },
+  "platforms": [
+    {
+      "activation_sources": [],
+      "x": 0,
+      "y": 22,
+      "width": 8,
+      "kind": "terraces",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 9,
+      "y": 22,
+      "width": 6,
+      "kind": "factory",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 10,
+      "y": 20,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 48,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 17,
+      "y": 21,
+      "width": 6,
+      "kind": "ascent",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 24,
+      "y": 21,
+      "width": 5,
+      "kind": "factory",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 25,
+      "y": 19,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 48,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 31,
+      "y": 20,
+      "width": 4,
+      "kind": "bridge",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 32,
+      "y": 18,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 48,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 37,
+      "y": 20,
+      "width": 5,
+      "kind": "factory",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 38,
+      "y": 18,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 48,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 44,
+      "y": 19,
+      "width": 4,
+      "kind": "gauntlet",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 49,
+      "y": 19,
+      "width": 5,
+      "kind": "factory",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 50,
+      "y": 17,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 48,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 56,
+      "y": 17,
+      "width": 7,
+      "kind": "ascent",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 57,
+      "y": 15,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 48,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 65,
+      "y": 16,
+      "width": 9,
+      "kind": "gauntlet",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 66,
+      "y": 14,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 48,
+        "period_ms": 3000
+      }
+    }
+  ],
+  "entities": [
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_checkpoint_0",
+      "x": 504.0,
+      "y": 762.0,
+      "kind": "checkpoint",
+      "platform": 1,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_timed_hazard_1",
+      "x": 981.0,
+      "y": 740.0,
+      "kind": "timed_hazard",
+      "platform": 4,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2000,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_checkpoint_2",
+      "x": 1008.0,
+      "y": 726.0,
+      "kind": "checkpoint",
+      "platform": 4,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_timed_hazard_3",
+      "x": 1677.6000000000001,
+      "y": 668.0,
+      "kind": "timed_hazard",
+      "platform": 10,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2000,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_timed_hazard_4",
+      "x": 2550.6,
+      "y": 560.0,
+      "kind": "timed_hazard",
+      "platform": 15,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2000,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_exit_5",
+      "x": 2628.0,
+      "y": 540.0,
+      "kind": "exit",
+      "platform": 15,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_trigger_0",
+      "x": 903.6,
+      "y": 732.0,
+      "kind": "switch",
+      "platform": 4,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_door_0",
+      "x": 1458.0,
+      "y": 630.0,
+      "kind": "door",
+      "platform": 8,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_trigger_1",
+      "x": 1803.6000000000001,
+      "y": 678.0,
+      "kind": "pressure_plate",
+      "platform": 11,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "pressure",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_door_1",
+      "x": 2610.0,
+      "y": 486.0,
+      "kind": "door",
+      "platform": 15,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    }
+  ],
+  "camera_mode": "follow",
+  "theme": "industrial",
+  "slippery": false,
+  "exit_style": "gate",
+  "exit_indicator": "pulse",
+  "collectible": "crystals",
+  "difficulty": "balanced",
+  "briefing": "",
+  "topology": "terraces",
+  "goals": [
+    {
+      "kind": "activate",
+      "count": 2,
+      "seconds": 30,
+      "enemy_behavior": null,
+      "id": "L1_goal_0",
+      "targets": [
+        "L1_trigger_0",
+        "L1_trigger_1"
+      ]
+    },
+    {
+      "kind": "unlock",
+      "count": 0,
+      "seconds": 30,
+      "enemy_behavior": null,
+      "id": "L1_goal_1",
+      "targets": [
+        "L1_door_0",
+        "L1_door_1"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "sources": [
+        "L1_trigger_0"
+      ],
+      "target": "L1_door_0",
+      "condition": "all",
+      "action": "open_door"
+    },
+    {
+      "sources": [
+        "L1_trigger_1"
+      ],
+      "target": "L1_door_1",
+      "condition": "all",
+      "action": "open_door"
+    }
+  ],
+  "player_attack": "stomp",
+  "schema_version": "2.0",
+  "genre": "platformer",
+  "seed": 2536981199,
+  "tile_size": 36,
+  "player": {
+    "speed": 250,
+    "jump": 490,
+    "gravity": 1100,
+    "health": 3,
+    "abilities": []
+  },
+  "levels": [],
+  "campaign_goals": [],
+  "requirements": [
+    {
+      "id": "factory_environment",
+      "source": "industrial",
+      "span": [
+        12,
+        22
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "environment_composition",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "factory_environment",
+        "qa": null
+      }
+    },
+    {
+      "id": "moving_platforms",
+      "source": "moving platforms",
+      "span": [
+        271,
+        287
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "moving_platform_motion",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "moving_platforms",
+        "qa": null
+      }
+    },
+    {
+      "id": "switches",
+      "source": "switches",
+      "span": [
+        202,
+        210
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "switch_door",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "switches",
+        "qa": null
+      }
+    },
+    {
+      "id": "pressure_plates",
+      "source": "pressure plates",
+      "span": [
+        327,
+        342
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "pressure_plate",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "pressure_plates",
+        "qa": null
+      }
+    }
+  ],
+  "asset_pack": "kenney_pixel_platformer"
+}

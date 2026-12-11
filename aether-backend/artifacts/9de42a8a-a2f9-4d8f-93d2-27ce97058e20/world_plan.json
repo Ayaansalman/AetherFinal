@@ -1,0 +1,39 @@
+{
+  "seed": 1942968182,
+  "areas": [
+    {
+      "name": "Futuristic Arena",
+      "method": "connected room graph",
+      "zones": [
+        {
+          "name": "Entrance hall",
+          "x": 8,
+          "y": 23
+        },
+        {
+          "name": "Guard chamber",
+          "x": 9,
+          "y": 8
+        },
+        {
+          "name": "Forgotten archive",
+          "x": 23,
+          "y": 8
+        },
+        {
+          "name": "Reliquary approach",
+          "x": 23,
+          "y": 23
+        },
+        {
+          "name": "Sealed sanctum",
+          "x": 39,
+          "y": 23
+        }
+      ],
+      "buildings": 0,
+      "trees": 0,
+      "relationships": []
+    }
+  ]
+}

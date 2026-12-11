@@ -1,0 +1,272 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "value_error",
+          "loc": [],
+          "msg": "Value error, Collection quantity unavailable"
+        }
+      ],
+      "candidate": {
+        "genre": "adventure",
+        "title": "Frost & Machinery",
+        "premise": "Journey from the whispering pines across the treacherous frozen wastes, infiltrate the abandoned industrial facility, activate the core switch, and reach the facility exit.",
+        "theme": "fantasy",
+        "art_style": "ninja_adventure",
+        "areas": [
+          {
+            "name": "The Borderlands",
+            "environment": "forest",
+            "regions": [
+              {
+                "id": "starting_forest",
+                "name": "Whispering Forest",
+                "biome": "forest",
+                "x": 2,
+                "y": 2,
+                "width": 20,
+                "height": 26,
+                "slippery": false
+              },
+              {
+                "id": "icy_wasteland",
+                "name": "Glacial Tundra",
+                "biome": "snow",
+                "x": 24,
+                "y": 2,
+                "width": 22,
+                "height": 26,
+                "slippery": true
+              }
+            ]
+          },
+          {
+            "name": "Industrial Complex",
+            "environment": "dungeon",
+            "regions": []
+          }
+        ],
+        "actors": [
+          {
+            "id": "power_switch",
+            "kind": "switch",
+            "name": "Control Switch",
+            "area": 1,
+            "region": null,
+            "role": "Power Generator"
+          },
+          {
+            "id": "facility_door",
+            "kind": "door",
+            "name": "Security Bulkhead",
+            "area": 1,
+            "region": null,
+            "role": "Locked Passage",
+            "requires": [
+              "power_switch"
+            ]
+          },
+          {
+            "id": "metal_scrap_1",
+            "kind": "item",
+            "name": "Control Valve",
+            "area": 1,
+            "region": null,
+            "role": "Collection Component",
+            "item": "scrap_metal",
+            "quantity": 1
+          },
+          {
+            "id": "metal_scrap_2",
+            "kind": "item",
+            "name": "Copper Wire",
+            "area": 1,
+            "region": null,
+            "role": "Collection Component",
+            "item": "scrap_metal",
+            "quantity": 1
+          },
+          {
+            "id": "exit_portal",
+            "kind": "treasure",
+            "name": "Facility Exit",
+            "area": 1,
+            "region": null,
+            "role": "Escape Hatch"
+          }
+        ],
+        "quests": [
+          {
+            "kind": "activate",
+            "target": "power_switch",
+            "count": 1,
+            "text": "Activate the control switch inside the industrial facility to power the security door."
+          },
+          {
+            "kind": "unlock",
+            "target": "facility_door",
+            "count": 1,
+            "text": "Open the security bulkhead using the activated switch."
+          },
+          {
+            "kind": "collect",
+            "target": "metal_scrap_1",
+            "count": 2,
+            "item": "scrap_metal",
+            "text": "Gather the required industrial scrap metal components (2)."
+          },
+          {
+            "kind": "explore",
+            "target": "exit_portal",
+            "count": 1,
+            "text": "Reach the facility exit to complete your journey."
+          }
+        ],
+        "combat": false,
+        "gameplay": null,
+        "unsupported": [
+          "Animated transitions between environments"
+        ]
+      }
+    },
+    {
+      "attempt": 2,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "value_error",
+          "loc": [],
+          "msg": "Value error, Quest target does not support this event"
+        }
+      ],
+      "candidate": {
+        "genre": "adventure",
+        "title": "Frost & Machinery",
+        "premise": "Journey from the whispering pines across the treacherous frozen wastes, infiltrate the abandoned industrial facility, activate the core switch, and reach the facility exit.",
+        "theme": "fantasy",
+        "art_style": "ninja_adventure",
+        "areas": [
+          {
+            "name": "The Borderlands",
+            "environment": "forest",
+            "regions": [
+              {
+                "id": "starting_forest",
+                "name": "Whispering Forest",
+                "biome": "forest",
+                "x": 2,
+                "y": 2,
+                "width": 20,
+                "height": 26,
+                "slippery": false
+              },
+              {
+                "id": "icy_wasteland",
+                "name": "Glacial Tundra",
+                "biome": "snow",
+                "x": 24,
+                "y": 2,
+                "width": 22,
+                "height": 26,
+                "slippery": true
+              }
+            ]
+          },
+          {
+            "name": "Industrial Complex",
+            "environment": "dungeon",
+            "regions": []
+          }
+        ],
+        "actors": [
+          {
+            "id": "power_switch",
+            "kind": "switch",
+            "name": "Control Switch",
+            "area": 1,
+            "region": null,
+            "role": "Power Generator"
+          },
+          {
+            "id": "facility_door",
+            "kind": "door",
+            "name": "Security Bulkhead",
+            "area": 1,
+            "region": null,
+            "role": "Locked Passage",
+            "requires": [
+              "power_switch"
+            ]
+          },
+          {
+            "id": "metal_scrap_1",
+            "kind": "item",
+            "name": "Control Valve",
+            "area": 1,
+            "region": null,
+            "role": "Collection Component",
+            "item": "scrap_metal",
+            "quantity": 1
+          },
+          {
+            "id": "metal_scrap_2",
+            "kind": "item",
+            "name": "Copper Wire",
+            "area": 1,
+            "region": null,
+            "role": "Collection Component",
+            "item": "scrap_metal",
+            "quantity": 1
+          },
+          {
+            "id": "exit_portal",
+            "kind": "treasure",
+            "name": "Facility Exit",
+            "area": 1,
+            "region": null,
+            "role": "Escape Hatch"
+          }
+        ],
+        "quests": [
+          {
+            "kind": "activate",
+            "target": "power_switch",
+            "count": 1,
+            "text": "Activate the control switch inside the industrial facility to power the security door."
+          },
+          {
+            "kind": "unlock",
+            "target": "facility_door",
+            "count": 1,
+            "text": "Open the security bulkhead using the activated switch."
+          },
+          {
+            "kind": "collect",
+            "target": "metal_scrap_1",
+            "count": 1,
+            "item": "scrap_metal",
+            "text": "Gather the required industrial scrap metal components."
+          },
+          {
+            "kind": "explore",
+            "target": "exit_portal",
+            "count": 1,
+            "text": "Reach the facility exit to complete your journey."
+          }
+        ],
+        "combat": false,
+        "gameplay": null,
+        "unsupported": [
+          "Animated transitions between environments"
+        ]
+      }
+    }
+  ],
+  "maximum_corrections": 1,
+  "original_prompt": "Create a top-down adventure that combines a frozen landscape with an abandoned industrial facility.\nGameplay:\n* The player starts in a forest.\n* The player travels through an icy region.\n* The icy region affects movement.\n* The player enters an industrial facility.\n* Inside, the player must activate a switch to open a locked door.\n* Include a simple collection objective.\n* End the game when the player reaches the facility exit.\nMake the environments visually different and ensure the player can understand how to navigate between them.\nDo not require animated transitions between environments."
+}

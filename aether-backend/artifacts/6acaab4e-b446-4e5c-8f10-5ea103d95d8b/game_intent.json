@@ -1,0 +1,5 @@
+{
+  "original_prompt": "Create a top-down industrial adventure.\nThe player is trapped inside an abandoned research facility.\nGameplay:\n* Security guards patrol different areas.\n* The player must avoid or navigate around them.\n* Find a switch that unlocks a sealed security door.\n* Include a second section with a different layout.\n* Add environmental hazards.\n* The player wins by reaching the facility exit.\nFocus on exploration, navigation, and switch-and-door interactions. Do not add a complex stealth detection system or boss fight.",
+  "genre": "adventure",
+  "routing": "Semantic control selection; modern top-down adapter"
+}

@@ -1,0 +1,1064 @@
+{
+  "genre": "adventure",
+  "loop": "Explore facility sections, avoid patrolling security guards, activate security switch, unlock door, and reach exit.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "top-down industrial adventure",
+      "id": "req_490fa6bcd333",
+      "meaning": "Top-down view navigation in an industrial setting",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "top_down_horizontal_movement",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "abandoned research facility",
+      "id": "req_ca42337f4a22",
+      "meaning": "Industrial research facility environment visual theme",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": false,
+      "category": "presentation"
+    },
+    {
+      "source": "Security guards patrol different areas.",
+      "id": "req_be64d769d866",
+      "meaning": "Patrolling enemy guards active across different rooms",
+      "capability": "adventure_combat",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement"
+      ],
+      "verification": "adventure_combat",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Find a switch",
+      "id": "req_4f978052343f",
+      "meaning": "Interact with an activation switch",
+      "capability": "quest_activate",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement"
+      ],
+      "verification": "quest_activate",
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "unlocks a sealed security door",
+      "id": "req_445fb169de52",
+      "meaning": "Door unlocks upon switch interaction",
+      "capability": "quest_unlock",
+      "status": "planned",
+      "depends_on": [
+        "quest_activate"
+      ],
+      "verification": "quest_unlock",
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include a second section with a different layout.",
+      "id": "req_42dd82cb2610",
+      "meaning": "Two connected facility sections with distinct layouts",
+      "capability": "quest_explore",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement"
+      ],
+      "verification": "quest_explore",
+      "biomes": [],
+      "count": null,
+      "scope": "separate_levels",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "environmental hazards",
+      "id": "req_3e41481e05d1",
+      "meaning": "Top-down environmental hazards within the facility",
+      "capability": "unsupported",
+      "status": "unsupported",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player wins by reaching the facility exit.",
+      "id": "req_3b49c96b8940",
+      "meaning": "Reaching the exit location finishes the adventure",
+      "capability": "treasure_finish",
+      "status": "planned",
+      "depends_on": [
+        "quest_unlock"
+      ],
+      "verification": "adventure_completion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Do not add a complex stealth detection system or boss fight.",
+      "id": "req_773207cd7e96",
+      "meaning": "Exclude complex stealth vision mechanics and boss encounters",
+      "capability": "unsupported",
+      "status": "unsupported",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "interaction",
+    "avoidance",
+    "quest"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "Capability/control mismatch: [{\"capability\": \"adventure_combat\", \"reason\": \"Conflicts with no_combat\"}]"
+          }
+        ],
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore facility sections, avoid patrolling security guards, activate security switch, unlock door, and reach exit.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "interaction",
+            "avoidance",
+            "quest"
+          ],
+          "arcade": null,
+          "gameplay": null,
+          "requirements": [
+            {
+              "source": "top-down industrial adventure",
+              "meaning": "Top-down view navigation in an industrial setting",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "top_down_horizontal_movement",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "abandoned research facility",
+              "meaning": "Industrial research facility environment visual theme",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": false,
+              "category": "presentation"
+            },
+            {
+              "source": "Security guards patrol different areas.",
+              "meaning": "Patrolling enemy guards active across different rooms",
+              "capability": "adventure_combat",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement"
+              ],
+              "verification": "adventure_combat",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Find a switch",
+              "meaning": "Interact with an activation switch",
+              "capability": "quest_activate",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement"
+              ],
+              "verification": "quest_activate",
+              "biomes": [],
+              "count": 1,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "unlocks a sealed security door",
+              "meaning": "Door unlocks upon switch interaction",
+              "capability": "quest_unlock",
+              "status": "planned",
+              "depends_on": [
+                "quest_activate"
+              ],
+              "verification": "quest_unlock",
+              "biomes": [],
+              "count": 1,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include a second section with a different layout.",
+              "meaning": "Two connected facility sections with distinct layouts",
+              "capability": "quest_explore",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement"
+              ],
+              "verification": "quest_explore",
+              "biomes": [],
+              "count": 2,
+              "scope": "separate_levels",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "environmental hazards",
+              "meaning": "Top-down environmental hazards within the facility",
+              "capability": "unsupported",
+              "status": "unsupported",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The player wins by reaching the facility exit.",
+              "meaning": "Reaching the exit location finishes the adventure",
+              "capability": "treasure_finish",
+              "status": "planned",
+              "depends_on": [
+                "quest_unlock"
+              ],
+              "verification": "adventure_completion",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Do not add a complex stealth detection system or boss fight.",
+              "meaning": "Exclude boss encounters and complex stealth vision cones",
+              "capability": "no_combat",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore facility sections, avoid patrolling security guards, activate security switch, unlock door, and reach exit.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "interaction",
+            "avoidance",
+            "quest"
+          ],
+          "arcade": null,
+          "gameplay": null,
+          "requirements": [
+            {
+              "source": "top-down industrial adventure",
+              "meaning": "Top-down view navigation in an industrial setting",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "top_down_horizontal_movement",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "abandoned research facility",
+              "meaning": "Industrial research facility environment visual theme",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": false,
+              "category": "presentation"
+            },
+            {
+              "source": "Security guards patrol different areas.",
+              "meaning": "Patrolling enemy guards active across different rooms",
+              "capability": "adventure_combat",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement"
+              ],
+              "verification": "adventure_combat",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Find a switch",
+              "meaning": "Interact with an activation switch",
+              "capability": "quest_activate",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement"
+              ],
+              "verification": "quest_activate",
+              "biomes": [],
+              "count": 1,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "unlocks a sealed security door",
+              "meaning": "Door unlocks upon switch interaction",
+              "capability": "quest_unlock",
+              "status": "planned",
+              "depends_on": [
+                "quest_activate"
+              ],
+              "verification": "quest_unlock",
+              "biomes": [],
+              "count": 1,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include a second section with a different layout.",
+              "meaning": "Two connected facility sections with distinct layouts",
+              "capability": "quest_explore",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement"
+              ],
+              "verification": "quest_explore",
+              "biomes": [],
+              "count": 2,
+              "scope": "separate_levels",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "environmental hazards",
+              "meaning": "Top-down environmental hazards within the facility",
+              "capability": "unsupported",
+              "status": "unsupported",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The player wins by reaching the facility exit.",
+              "meaning": "Reaching the exit location finishes the adventure",
+              "capability": "treasure_finish",
+              "status": "planned",
+              "depends_on": [
+                "quest_unlock"
+              ],
+              "verification": "adventure_completion",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Do not add a complex stealth detection system or boss fight.",
+              "meaning": "Exclude complex stealth vision mechanics and boss encounters",
+              "capability": "unsupported",
+              "status": "unsupported",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            }
+          ]
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "top-down industrial adventure",
+          "meaning": "Top-down view navigation in an industrial setting",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "top-down industrial adventure",
+          "meaning": "Top-down view navigation in an industrial setting",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_490fa6bcd333"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "abandoned research facility",
+          "meaning": "Industrial research facility environment visual theme",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": false,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "abandoned research facility",
+          "meaning": "Industrial research facility environment visual theme",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": false,
+          "category": "presentation",
+          "id": "req_ca42337f4a22"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Security guards patrol different areas.",
+          "meaning": "Patrolling enemy guards active across different rooms",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "adventure_combat",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Security guards patrol different areas.",
+          "meaning": "Patrolling enemy guards active across different rooms",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "adventure_combat",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_be64d769d866"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Find a switch",
+          "meaning": "Interact with an activation switch",
+          "capability": "quest_activate",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "quest_activate",
+          "biomes": [],
+          "count": 1,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Find a switch",
+          "meaning": "Interact with an activation switch",
+          "capability": "quest_activate",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "quest_activate",
+          "biomes": [],
+          "count": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_4f978052343f"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "unlocks a sealed security door",
+          "meaning": "Door unlocks upon switch interaction",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "depends_on": [
+            "quest_activate"
+          ],
+          "verification": "quest_unlock",
+          "biomes": [],
+          "count": 1,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "unlocks a sealed security door",
+          "meaning": "Door unlocks upon switch interaction",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "depends_on": [
+            "quest_activate"
+          ],
+          "verification": "quest_unlock",
+          "biomes": [],
+          "count": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_445fb169de52"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Include a second section with a different layout.",
+          "meaning": "Two connected facility sections with distinct layouts",
+          "capability": "quest_explore",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "quest_explore",
+          "biomes": [],
+          "count": 2,
+          "scope": "separate_levels",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include a second section with a different layout.",
+          "meaning": "Two connected facility sections with distinct layouts",
+          "capability": "quest_explore",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "quest_explore",
+          "biomes": [],
+          "count": null,
+          "scope": "separate_levels",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_42dd82cb2610"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "environmental hazards",
+          "meaning": "Top-down environmental hazards within the facility",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "environmental hazards",
+          "meaning": "Top-down environmental hazards within the facility",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_3e41481e05d1"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "The player wins by reaching the facility exit.",
+          "meaning": "Reaching the exit location finishes the adventure",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "depends_on": [
+            "quest_unlock"
+          ],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The player wins by reaching the facility exit.",
+          "meaning": "Reaching the exit location finishes the adventure",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "depends_on": [
+            "quest_unlock"
+          ],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_3b49c96b8940"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "Do not add a complex stealth detection system or boss fight.",
+          "meaning": "Exclude boss encounters and complex stealth vision cones",
+          "capability": "no_combat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Do not add a complex stealth detection system or boss fight.",
+          "meaning": "Exclude boss encounters and complex stealth vision cones",
+          "capability": "no_combat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_c252902c381d"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "top-down industrial adventure",
+          "meaning": "Top-down view navigation in an industrial setting",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "top-down industrial adventure",
+          "meaning": "Top-down view navigation in an industrial setting",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_490fa6bcd333"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "abandoned research facility",
+          "meaning": "Industrial research facility environment visual theme",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": false,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "abandoned research facility",
+          "meaning": "Industrial research facility environment visual theme",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": false,
+          "category": "presentation",
+          "id": "req_ca42337f4a22"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Security guards patrol different areas.",
+          "meaning": "Patrolling enemy guards active across different rooms",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "adventure_combat",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Security guards patrol different areas.",
+          "meaning": "Patrolling enemy guards active across different rooms",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "adventure_combat",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_be64d769d866"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Find a switch",
+          "meaning": "Interact with an activation switch",
+          "capability": "quest_activate",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "quest_activate",
+          "biomes": [],
+          "count": 1,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Find a switch",
+          "meaning": "Interact with an activation switch",
+          "capability": "quest_activate",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "quest_activate",
+          "biomes": [],
+          "count": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_4f978052343f"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "unlocks a sealed security door",
+          "meaning": "Door unlocks upon switch interaction",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "depends_on": [
+            "quest_activate"
+          ],
+          "verification": "quest_unlock",
+          "biomes": [],
+          "count": 1,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "unlocks a sealed security door",
+          "meaning": "Door unlocks upon switch interaction",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "depends_on": [
+            "quest_activate"
+          ],
+          "verification": "quest_unlock",
+          "biomes": [],
+          "count": null,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_445fb169de52"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Include a second section with a different layout.",
+          "meaning": "Two connected facility sections with distinct layouts",
+          "capability": "quest_explore",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "quest_explore",
+          "biomes": [],
+          "count": 2,
+          "scope": "separate_levels",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include a second section with a different layout.",
+          "meaning": "Two connected facility sections with distinct layouts",
+          "capability": "quest_explore",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "quest_explore",
+          "biomes": [],
+          "count": null,
+          "scope": "separate_levels",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_42dd82cb2610"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "environmental hazards",
+          "meaning": "Top-down environmental hazards within the facility",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "environmental hazards",
+          "meaning": "Top-down environmental hazards within the facility",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_3e41481e05d1"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "The player wins by reaching the facility exit.",
+          "meaning": "Reaching the exit location finishes the adventure",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "depends_on": [
+            "quest_unlock"
+          ],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The player wins by reaching the facility exit.",
+          "meaning": "Reaching the exit location finishes the adventure",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "depends_on": [
+            "quest_unlock"
+          ],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_3b49c96b8940"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "Do not add a complex stealth detection system or boss fight.",
+          "meaning": "Exclude complex stealth vision mechanics and boss encounters",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Do not add a complex stealth detection system or boss fight.",
+          "meaning": "Exclude complex stealth vision mechanics and boss encounters",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_773207cd7e96"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

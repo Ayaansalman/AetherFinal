@@ -1,0 +1,208 @@
+{
+  "original_prompt": "Create a single-level 2D platformer called The Last Knight.\n\nThe entire game takes place in a ruined medieval castle arena.\n\nThere is exactly ONE enemy: a powerful knight boss. No smaller enemies.\n\nThe boss should have three recognizable attacks: a charging attack, a ranged attack, and a powerful attack with a clear warning before it happens.\n\nWhen the boss falls below half health, increase the attack intensity.\n\nGive the boss a large visible health bar. Give my character a usable combat ability, responsive movement, and clear attack and damage animations.\n\nI win only by defeating the boss.\n\nNo collectibles, no quests, no exit gate to reach, and no additional levels.\n\nMake the fight dramatic, challenging, and visually cohesive.",
+  "genre": "platformer",
+  "setting": "twilight",
+  "gameplay": {
+    "objectives": [],
+    "campaign_objectives": [],
+    "interactions": [],
+    "player_attack": "projectile"
+  },
+  "level_count": 1,
+  "progression": [],
+  "requested_mechanics": [
+    {
+      "id": "boss_duel",
+      "source": "boss",
+      "span": [
+        171,
+        175
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "boss_duel"
+    },
+    {
+      "id": "ranged",
+      "source": "ranged",
+      "span": [
+        268,
+        274
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_shooter"
+    }
+  ],
+  "model_requests": [],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "Provider",
+    "model": "captured-gemini-replay",
+    "live": true,
+    "initial_latency_ms": 0,
+    "fallbacks": [],
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "captured-gemini-replay",
+        "candidate": {
+          "boss": {
+            "name": "Knight Sentinel",
+            "health": 20,
+            "telegraph_ms": 700,
+            "cooldown_ms": 1500,
+            "patterns": [
+              "charge",
+              "volley"
+            ],
+            "victory": "boss_defeat",
+            "ordinary_enemies": 0
+          },
+          "collectibles_enabled": false,
+          "title": "The Last Knight",
+          "premise": "Engage in a desperate duel against a fallen knight boss within a ruined medieval castle arena.",
+          "genre": "platformer",
+          "theme": "twilight",
+          "difficulty": "challenging",
+          "objective": "reach_exit",
+          "abilities": [
+            "double_jump",
+            "dash"
+          ],
+          "checkpoints": false,
+          "moving_platforms": false,
+          "platform_motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          },
+          "player_attack": "projectile",
+          "interactions": [],
+          "objectives": [],
+          "campaign_objectives": [],
+          "slippery": false,
+          "falling_icicles": false,
+          "icicle_trigger": "mixed",
+          "hazard_period_ms": 2200,
+          "timed_hazards": false,
+          "exit_indicator": "none",
+          "exit_style": "gate",
+          "collectible": "crystals",
+          "level_count": 1,
+          "levels": [],
+          "topology": "journey",
+          "sections": [
+            {
+              "kind": "ruins",
+              "length": 8,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "shooter",
+              "ai": {
+                "health": 1,
+                "cooldown_ms": 1400,
+                "telegraph_ms": 450,
+                "radius": 300
+              },
+              "challenge": "combat"
+            },
+            {
+              "kind": "ruins",
+              "length": 8,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": true,
+              "hazards": false,
+              "encounter": "shooter",
+              "ai": {
+                "health": 1,
+                "cooldown_ms": 1400,
+                "telegraph_ms": 450,
+                "radius": 300
+              },
+              "challenge": "combat"
+            },
+            {
+              "kind": "ruins",
+              "length": 8,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "shooter",
+              "ai": {
+                "health": 1,
+                "cooldown_ms": 1400,
+                "telegraph_ms": 450,
+                "radius": 300
+              },
+              "challenge": "combat"
+            },
+            {
+              "kind": "ruins",
+              "length": 8,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": true,
+              "hazards": false,
+              "encounter": "shooter",
+              "ai": {
+                "health": 1,
+                "cooldown_ms": 1400,
+                "telegraph_ms": 450,
+                "radius": 300
+              },
+              "challenge": "combat"
+            },
+            {
+              "kind": "ruins",
+              "length": 8,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "shooter",
+              "ai": {
+                "health": 1,
+                "cooldown_ms": 1400,
+                "telegraph_ms": 450,
+                "radius": 300
+              },
+              "challenge": "combat"
+            }
+          ],
+          "unsupported": [
+            "no quests"
+          ],
+          "design_notes": [
+            "Sword melee attacks are approximated using the projectile combat capability.",
+            "Arena format isolates the player and boss into a single enclosed battle space without standard platforming traversal or exit gates."
+          ],
+          "requested_features": []
+        }
+      }
+    ],
+    "requirement_authority": "semantic_intent.json",
+    "advisory_designer_requirements": [],
+    "normalizations": [
+      {
+        "field": "boss.patterns",
+        "before": [
+          "charge",
+          "volley"
+        ],
+        "after": [
+          "charge",
+          "volley",
+          "slam"
+        ],
+        "reason": "Preserved requested three distinct attacks using registered charge, volley and slam"
+      }
+    ]
+  }
+}

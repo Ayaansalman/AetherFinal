@@ -1,0 +1,112 @@
+{
+  "genre": "adventure",
+  "title": "Frozen Facility Expedition",
+  "premise": "Explore the peaceful forest, traverse the treacherous slippery ice fields, and infiltrate the abandoned industrial facility. Activate the core switch, collect the necessary access components, and reach the facility exit.",
+  "theme": "fantasy",
+  "art_style": "ninja_adventure",
+  "combat": false,
+  "areas": [
+    {
+      "name": "Expedition Route",
+      "environment": "forest",
+      "layout": "open",
+      "regions": [
+        {
+          "id": "starting_forest",
+          "name": "Outer Woodland",
+          "biome": "forest",
+          "x": 1,
+          "y": 1,
+          "width": 15,
+          "height": 28,
+          "slippery": false
+        },
+        {
+          "id": "icy_tundra",
+          "name": "Frozen Lake",
+          "biome": "snow",
+          "x": 16,
+          "y": 1,
+          "width": 15,
+          "height": 28,
+          "slippery": true
+        },
+        {
+          "id": "industrial_facility",
+          "name": "Abandoned Facility",
+          "biome": "dark",
+          "x": 31,
+          "y": 1,
+          "width": 16,
+          "height": 28,
+          "slippery": false
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "id": "facility_switch",
+      "kind": "switch",
+      "name": "Control Switch",
+      "area": 0,
+      "region": "industrial_facility",
+      "role": "Power activator"
+    },
+    {
+      "id": "security_door",
+      "kind": "door",
+      "name": "Security Gate",
+      "area": 0,
+      "region": "industrial_facility",
+      "requires": [
+        "facility_switch"
+      ],
+      "role": "Blocked passage"
+    },
+    {
+      "id": "facility_exit",
+      "kind": "treasure",
+      "name": "Facility Exit",
+      "area": 0,
+      "region": "industrial_facility",
+      "role": "Mission objective"
+    },
+    {
+      "id": "sample_core",
+      "kind": "item",
+      "name": "Energy Core",
+      "item": "energy_core",
+      "quantity": 1,
+      "area": 0,
+      "region": "icy_tundra",
+      "role": "Collection item"
+    }
+  ],
+  "quests": [
+    {
+      "kind": "collect",
+      "target": "sample_core",
+      "count": 1,
+      "item": "energy_core",
+      "text": "Collect the Energy Core hidden within the frozen icy region."
+    },
+    {
+      "kind": "activate",
+      "target": "facility_switch",
+      "text": "Activate the Control Switch inside the industrial facility."
+    },
+    {
+      "kind": "unlock",
+      "target": "security_door",
+      "text": "Open the locked Security Gate using the activated switch."
+    },
+    {
+      "kind": "explore",
+      "target": "facility_exit",
+      "text": "Reach the Facility Exit to complete your expedition."
+    }
+  ],
+  "gameplay": null,
+  "unsupported": []
+}

@@ -1,0 +1,81 @@
+{
+  "behavior_preserved": true,
+  "control_preserved": true,
+  "arcade_constraints": {},
+  "unsupported_core": [],
+  "overall": "PASS",
+  "requirements": [
+    {
+      "source": "A frozen mountain pass",
+      "id": "req_3aede69e70dc",
+      "meaning": "Platformer horizontal and vertical traversal across mountain pass sections",
+      "capability": "platform_movement",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "mandatory_route_edges",
+      "biomes": [
+        "snow"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "platform_movement",
+      "bound_biomes": [
+        "snow"
+      ],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "player",
+      "runtime_check": "mandatory_route_edges",
+      "runtime_verified": true
+    },
+    {
+      "source": "slippery ledges",
+      "id": "req_2310b791aa37",
+      "meaning": "Platforms have reduced friction causing sliding momentum",
+      "capability": "slippery_platforms",
+      "status": "verified",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "slippery_momentum",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "slippery_platforms",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "slippery",
+      "runtime_check": "slippery_momentum",
+      "runtime_verified": true
+    },
+    {
+      "source": "falling icicles",
+      "id": "req_bd5da6a60185",
+      "meaning": "Hazardous icicles fall from above on a cycle or trigger",
+      "capability": "falling_icicles",
+      "status": "verified",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "falling_icicle_cycle",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "falling_icicles",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "entities",
+      "runtime_check": "falling_icicle_cycle",
+      "runtime_verified": true
+    }
+  ],
+  "scope": "Structured construction witnesses plus specific runtime checks; visual style needs human review."
+}

@@ -1,0 +1,1382 @@
+[
+  {
+    "id": "genre_assets_gravity",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "snapshot": {
+        "behavior": {
+          "elapsed": 91.66666666666666,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {},
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "crypt_start",
+        "regions": [
+          {
+            "id": "crypt_start",
+            "name": "Outer Crypt",
+            "biome": "dark",
+            "x": 1,
+            "y": 1,
+            "width": 22,
+            "height": 28,
+            "slippery": false
+          },
+          {
+            "id": "crypt_vault",
+            "name": "Inner Vault",
+            "biome": "dark",
+            "x": 24,
+            "y": 1,
+            "width": 23,
+            "height": 30,
+            "slippery": false
+          }
+        ],
+        "ready": true,
+        "generation": 1,
+        "genre": "adventure",
+        "area": 0,
+        "x": 272,
+        "y": 752,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Find the brass key hidden in the outer crypt chambers. (0/1)",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "brass_key",
+            "kind": "item",
+            "x": 368,
+            "y": 400,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 356,
+              "y": 392,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "crypt_door",
+            "kind": "door",
+            "x": 1200,
+            "y": 496,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "lost_artifact",
+            "kind": "treasure",
+            "x": 1264,
+            "y": 528,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1248,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      },
+      "asset_http_failures": []
+    }
+  },
+  {
+    "id": "biome_regions",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "regions": [
+        {
+          "id": "crypt_start",
+          "name": "Outer Crypt",
+          "biome": "dark",
+          "x": 1,
+          "y": 1,
+          "width": 22,
+          "height": 28,
+          "slippery": false
+        },
+        {
+          "id": "crypt_vault",
+          "name": "Inner Vault",
+          "biome": "dark",
+          "x": 24,
+          "y": 1,
+          "width": 23,
+          "height": 30,
+          "slippery": false
+        }
+      ],
+      "same_scene": true
+    }
+  },
+  {
+    "id": "top_down_horizontal_movement",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "before": 272,
+      "after": 310.7499999999997
+    }
+  },
+  {
+    "id": "top_down_vertical_movement",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "before_y": 144,
+      "after_y": 110.41666666666673
+    }
+  },
+  {
+    "id": "registered_animation_frames",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "observed_frames": [
+        7,
+        15,
+        7,
+        11,
+        15,
+        7,
+        11
+      ],
+      "asset": "ninja_ninjablue"
+    }
+  },
+  {
+    "id": "directional_art_and_pack",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "directions": [
+        "ninja_ninjablue:left:idle",
+        "ninja_ninjablue:up:idle",
+        "ninja_ninjablue:down:idle"
+      ],
+      "selected_assets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_skull",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ]
+    }
+  },
+  {
+    "id": "environment_collision",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "adjacent_wall": [
+        20,
+        3,
+        -1,
+        0,
+        "ArrowLeft"
+      ],
+      "after": [
+        650,
+        112
+      ]
+    }
+  },
+  {
+    "id": "locked_door_requires_resources",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "behavior": {
+        "elapsed": 283.33333333333337,
+        "totalShots": 0,
+        "completedSequences": 0,
+        "events": [],
+        "active": 0
+      },
+      "feedback": {},
+      "projectiles": [],
+      "hostileProjectiles": 0,
+      "questMode": true,
+      "score": 0,
+      "localBiome": "crypt_vault",
+      "regions": [
+        {
+          "id": "crypt_start",
+          "name": "Outer Crypt",
+          "biome": "dark",
+          "x": 1,
+          "y": 1,
+          "width": 22,
+          "height": 28,
+          "slippery": false
+        },
+        {
+          "id": "crypt_vault",
+          "name": "Inner Vault",
+          "biome": "dark",
+          "x": 24,
+          "y": 1,
+          "width": 23,
+          "height": 30,
+          "slippery": false
+        }
+      ],
+      "ready": true,
+      "generation": 2,
+      "genre": "adventure",
+      "area": 0,
+      "x": 1166,
+      "y": 496,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Find the brass key hidden in the outer crypt chambers. (0/1)",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [
+        "Sealed Crypt Door\nSealed Crypt Door is sealed. Requires: brass_key."
+      ],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "brass_key",
+          "kind": "item",
+          "x": 368,
+          "y": 400,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 356,
+            "y": 392,
+            "width": 24,
+            "height": 16,
+            "enabled": true
+          }
+        },
+        {
+          "id": "crypt_door",
+          "kind": "door",
+          "x": 1200,
+          "y": 496,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1184,
+            "y": 480,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "lost_artifact",
+          "kind": "treasure",
+          "x": 1264,
+          "y": 528,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1248,
+            "y": 512,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 0,
+      "animation": "ninja_ninjablue:down:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_skull",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "inventory_0",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "brass_key": 1
+    }
+  },
+  {
+    "id": "quest_0_collect",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "behavior": {
+        "elapsed": 1616.666666666663,
+        "totalShots": 0,
+        "completedSequences": 0,
+        "events": [],
+        "active": 0
+      },
+      "feedback": {
+        "collect": 1
+      },
+      "projectiles": [],
+      "hostileProjectiles": 0,
+      "questMode": true,
+      "score": 0,
+      "localBiome": "crypt_start",
+      "regions": [
+        {
+          "id": "crypt_start",
+          "name": "Outer Crypt",
+          "biome": "dark",
+          "x": 1,
+          "y": 1,
+          "width": 22,
+          "height": 28,
+          "slippery": false
+        },
+        {
+          "id": "crypt_vault",
+          "name": "Inner Vault",
+          "biome": "dark",
+          "x": 24,
+          "y": 1,
+          "width": 23,
+          "height": 30,
+          "slippery": false
+        }
+      ],
+      "ready": true,
+      "generation": 2,
+      "genre": "adventure",
+      "area": 0,
+      "x": 368,
+      "y": 400,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "brass_key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED"
+      ],
+      "objective": "Use the brass key to open the sealed door leading to the inner vault.",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "crypt_door",
+          "kind": "door",
+          "x": 1200,
+          "y": 496,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1184,
+            "y": 480,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "lost_artifact",
+          "kind": "treasure",
+          "x": 1264,
+          "y": 528,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1248,
+            "y": 512,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 0,
+      "animation": "ninja_ninjablue:down:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_skull",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "sealed_passage_collision",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "behavior": {
+        "elapsed": 2308.3333333333308,
+        "totalShots": 0,
+        "completedSequences": 0,
+        "events": [],
+        "active": 0
+      },
+      "feedback": {
+        "collect": 1
+      },
+      "projectiles": [],
+      "hostileProjectiles": 0,
+      "questMode": true,
+      "score": 0,
+      "localBiome": "crypt_vault",
+      "regions": [
+        {
+          "id": "crypt_start",
+          "name": "Outer Crypt",
+          "biome": "dark",
+          "x": 1,
+          "y": 1,
+          "width": 22,
+          "height": 28,
+          "slippery": false
+        },
+        {
+          "id": "crypt_vault",
+          "name": "Inner Vault",
+          "biome": "dark",
+          "x": 24,
+          "y": 1,
+          "width": 23,
+          "height": 30,
+          "slippery": false
+        }
+      ],
+      "ready": true,
+      "generation": 2,
+      "genre": "adventure",
+      "area": 0,
+      "x": 1176,
+      "y": 496,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "brass_key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "ACTIVE",
+        "NOT_STARTED"
+      ],
+      "objective": "Use the brass key to open the sealed door leading to the inner vault.",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "crypt_door",
+          "kind": "door",
+          "x": 1200,
+          "y": 496,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1184,
+            "y": 480,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "lost_artifact",
+          "kind": "treasure",
+          "x": 1264,
+          "y": 528,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1248,
+            "y": 512,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_skull",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "unlocked_passage_traversal",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "behavior": {
+        "elapsed": 3308.333333333349,
+        "totalShots": 0,
+        "completedSequences": 0,
+        "events": [
+          {
+            "type": "spawn",
+            "id": "spawn_1",
+            "at": 3000.00000000001,
+            "distance": 401.3543824075884
+          }
+        ],
+        "active": 1
+      },
+      "feedback": {
+        "collect": 1,
+        "activate": 1
+      },
+      "projectiles": [],
+      "hostileProjectiles": 0,
+      "questMode": true,
+      "score": 0,
+      "localBiome": "crypt_vault",
+      "regions": [
+        {
+          "id": "crypt_start",
+          "name": "Outer Crypt",
+          "biome": "dark",
+          "x": 1,
+          "y": 1,
+          "width": 22,
+          "height": 28,
+          "slippery": false
+        },
+        {
+          "id": "crypt_vault",
+          "name": "Inner Vault",
+          "biome": "dark",
+          "x": 24,
+          "y": 1,
+          "width": 23,
+          "height": 30,
+          "slippery": false
+        }
+      ],
+      "ready": true,
+      "generation": 2,
+      "genre": "adventure",
+      "area": 0,
+      "x": 1252.2499999999975,
+      "y": 496,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "brass_key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE"
+      ],
+      "objective": "Recover the lost artifact from the final chamber of the crypt. (0/1)",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "crypt_door"
+      ],
+      "activated": [],
+      "actors": [
+        {
+          "id": "crypt_door",
+          "kind": "door",
+          "x": 1200,
+          "y": 496,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1184,
+            "y": 480,
+            "width": 32,
+            "height": 32,
+            "enabled": false
+          }
+        },
+        {
+          "id": "lost_artifact",
+          "kind": "treasure",
+          "x": 1264,
+          "y": 528,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1248,
+            "y": 512,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "spawn_1",
+          "kind": "enemy",
+          "x": 867.6541114125399,
+          "y": 344.0760868507964,
+          "health": 2,
+          "role": "crypt_chaser",
+          "behavior": "chase",
+          "animation": "ninja_skull:right:walk",
+          "body": {
+            "x": 857.6541114125399,
+            "y": 334.0760868507964,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_skull",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_1_unlock",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "behavior": {
+        "elapsed": 3358.33333333335,
+        "totalShots": 0,
+        "completedSequences": 0,
+        "events": [
+          {
+            "type": "spawn",
+            "id": "spawn_1",
+            "at": 3000.00000000001,
+            "distance": 401.3543824075884
+          }
+        ],
+        "active": 1
+      },
+      "feedback": {
+        "collect": 1,
+        "activate": 1
+      },
+      "projectiles": [],
+      "hostileProjectiles": 0,
+      "questMode": true,
+      "score": 0,
+      "localBiome": "crypt_vault",
+      "regions": [
+        {
+          "id": "crypt_start",
+          "name": "Outer Crypt",
+          "biome": "dark",
+          "x": 1,
+          "y": 1,
+          "width": 22,
+          "height": 28,
+          "slippery": false
+        },
+        {
+          "id": "crypt_vault",
+          "name": "Inner Vault",
+          "biome": "dark",
+          "x": 24,
+          "y": 1,
+          "width": 23,
+          "height": 30,
+          "slippery": false
+        }
+      ],
+      "ready": true,
+      "generation": 2,
+      "genre": "adventure",
+      "area": 0,
+      "x": 1252.2499999999975,
+      "y": 496,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "brass_key": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "ACTIVE"
+      ],
+      "objective": "Recover the lost artifact from the final chamber of the crypt. (0/1)",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "crypt_door"
+      ],
+      "activated": [],
+      "actors": [
+        {
+          "id": "crypt_door",
+          "kind": "door",
+          "x": 1200,
+          "y": 496,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1184,
+            "y": 480,
+            "width": 32,
+            "height": 32,
+            "enabled": false
+          }
+        },
+        {
+          "id": "lost_artifact",
+          "kind": "treasure",
+          "x": 1264,
+          "y": 528,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1248,
+            "y": 512,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "spawn_1",
+          "kind": "enemy",
+          "x": 871.1418534876898,
+          "y": 345.45382239045176,
+          "health": 2,
+          "role": "crypt_chaser",
+          "behavior": "chase",
+          "animation": "ninja_skull:right:walk",
+          "body": {
+            "x": 861.1418534876898,
+            "y": 335.45382239045176,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_skull",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_2_collect",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "behavior": {
+        "elapsed": 3716.6666666666897,
+        "totalShots": 0,
+        "completedSequences": 0,
+        "events": [
+          {
+            "type": "spawn",
+            "id": "spawn_1",
+            "at": 3000.00000000001,
+            "distance": 401.3543824075884
+          }
+        ],
+        "active": 1
+      },
+      "feedback": {
+        "collect": 1,
+        "activate": 1
+      },
+      "projectiles": [],
+      "hostileProjectiles": 0,
+      "questMode": true,
+      "score": 0,
+      "localBiome": "crypt_vault",
+      "regions": [
+        {
+          "id": "crypt_start",
+          "name": "Outer Crypt",
+          "biome": "dark",
+          "x": 1,
+          "y": 1,
+          "width": 22,
+          "height": 28,
+          "slippery": false
+        },
+        {
+          "id": "crypt_vault",
+          "name": "Inner Vault",
+          "biome": "dark",
+          "x": 24,
+          "y": 1,
+          "width": 23,
+          "height": 30,
+          "slippery": false
+        }
+      ],
+      "ready": true,
+      "generation": 2,
+      "genre": "adventure",
+      "area": 0,
+      "x": 1231,
+      "y": 528,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "brass_key": 1,
+        "lost_artifact": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED"
+      ],
+      "objective": "All quests complete \u2014 use the glowing exit.",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "crypt_door"
+      ],
+      "activated": [],
+      "actors": [
+        {
+          "id": "crypt_door",
+          "kind": "door",
+          "x": 1200,
+          "y": 496,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1184,
+            "y": 480,
+            "width": 32,
+            "height": 32,
+            "enabled": false
+          }
+        },
+        {
+          "id": "spawn_1",
+          "kind": "enemy",
+          "x": 895.9842909054739,
+          "y": 357.184783898687,
+          "health": 2,
+          "role": "crypt_chaser",
+          "behavior": "chase",
+          "animation": "ninja_skull:right:walk",
+          "body": {
+            "x": 885.9842909054739,
+            "y": 347.184783898687,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_skull",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_collect",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "checks": [
+        "quest_0_collect",
+        "quest_2_collect"
+      ]
+    }
+  },
+  {
+    "id": "quest_unlock",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "checks": [
+        "quest_1_unlock"
+      ]
+    }
+  },
+  {
+    "id": "adventure_completion",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "behavior": {
+        "elapsed": 3858.333333333359,
+        "totalShots": 0,
+        "completedSequences": 0,
+        "events": [
+          {
+            "type": "spawn",
+            "id": "spawn_1",
+            "at": 3000.00000000001,
+            "distance": 401.3543824075884
+          }
+        ],
+        "active": 1
+      },
+      "feedback": {
+        "collect": 1,
+        "activate": 1
+      },
+      "projectiles": [],
+      "hostileProjectiles": 0,
+      "questMode": true,
+      "score": 0,
+      "localBiome": "crypt_vault",
+      "regions": [
+        {
+          "id": "crypt_start",
+          "name": "Outer Crypt",
+          "biome": "dark",
+          "x": 1,
+          "y": 1,
+          "width": 22,
+          "height": 28,
+          "slippery": false
+        },
+        {
+          "id": "crypt_vault",
+          "name": "Inner Vault",
+          "biome": "dark",
+          "x": 24,
+          "y": 1,
+          "width": 23,
+          "height": 30,
+          "slippery": false
+        }
+      ],
+      "ready": true,
+      "generation": 2,
+      "genre": "adventure",
+      "area": 0,
+      "x": 1424,
+      "y": 496,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {
+        "brass_key": 1,
+        "lost_artifact": 1
+      },
+      "quests": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED"
+      ],
+      "objective": "All quests complete \u2014 use the glowing exit.",
+      "health": 5,
+      "won": true,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [
+        "crypt_door"
+      ],
+      "activated": [],
+      "actors": [
+        {
+          "id": "crypt_door",
+          "kind": "door",
+          "x": 1200,
+          "y": 496,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1184,
+            "y": 480,
+            "width": 32,
+            "height": 32,
+            "enabled": false
+          }
+        },
+        {
+          "id": "spawn_1",
+          "kind": "enemy",
+          "x": 907.4092306038011,
+          "y": 362.1014641290198,
+          "health": 2,
+          "role": "crypt_chaser",
+          "behavior": "chase",
+          "animation": "ninja_skull:right:walk",
+          "body": {
+            "x": 897.4092306038011,
+            "y": 352.1014641290198,
+            "width": 20,
+            "height": 20,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 3,
+      "animation": "ninja_ninjablue:right:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_skull",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "whole_game_restart",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "behavior": {
+        "elapsed": 300,
+        "totalShots": 0,
+        "completedSequences": 0,
+        "events": [],
+        "active": 0
+      },
+      "feedback": {},
+      "projectiles": [],
+      "hostileProjectiles": 0,
+      "questMode": true,
+      "score": 0,
+      "localBiome": "crypt_start",
+      "regions": [
+        {
+          "id": "crypt_start",
+          "name": "Outer Crypt",
+          "biome": "dark",
+          "x": 1,
+          "y": 1,
+          "width": 22,
+          "height": 28,
+          "slippery": false
+        },
+        {
+          "id": "crypt_vault",
+          "name": "Inner Vault",
+          "biome": "dark",
+          "x": 24,
+          "y": 1,
+          "width": 23,
+          "height": 30,
+          "slippery": false
+        }
+      ],
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 272,
+      "y": 752,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "ACTIVE",
+        "NOT_STARTED",
+        "NOT_STARTED"
+      ],
+      "objective": "Find the brass key hidden in the outer crypt chambers. (0/1)",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "brass_key",
+          "kind": "item",
+          "x": 368,
+          "y": 400,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 356,
+            "y": 392,
+            "width": 24,
+            "height": 16,
+            "enabled": true
+          }
+        },
+        {
+          "id": "crypt_door",
+          "kind": "door",
+          "x": 1200,
+          "y": 496,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1184,
+            "y": 480,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        },
+        {
+          "id": "lost_artifact",
+          "kind": "treasure",
+          "x": 1264,
+          "y": 528,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1248,
+            "y": 512,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjablue",
+      "playerFrame": 0,
+      "animation": "ninja_ninjablue:down:idle",
+      "selectedAssets": [
+        "ninja_chest",
+        "ninja_gem",
+        "ninja_hearts",
+        "ninja_herb",
+        "ninja_key",
+        "ninja_ninjablue",
+        "ninja_projectile",
+        "ninja_skull",
+        "ninja_smoke",
+        "ninja_spirit",
+        "ninja_terrain"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "no_runtime_exceptions",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": []
+  }
+]

@@ -1,0 +1,775 @@
+{
+  "original_prompt": "Create a 2D industrial puzzle-platformer called Factory Lockdown.\n\nI am trapped inside a dangerous automated factory.\n\nThe final security gate is locked. To escape, I must activate TWO separate switches located in different parts of the level.\n\nThe first switch activates moving platforms that let me cross a dangerous machinery pit.\n\nThe second switch disables a laser barrier.\n\nThe final gate should open ONLY after both switches have been activated.\n\nAdd patrolling robot guards and environmental hazards, but keep combat optional. I should be able to avoid enemies instead of fighting them.\n\nInclude industrial machinery, animated warning lights, moving parts, distinct environmental areas, and clear visual feedback whenever a switch changes something.\n\nNo collectible requirements. My objective is to solve the factory mechanisms and escape.",
+  "genre": "platformer",
+  "setting": "industrial",
+  "gameplay": {
+    "objectives": [
+      {
+        "kind": "activate",
+        "count": 0,
+        "seconds": 30,
+        "enemy_behavior": null
+      },
+      {
+        "kind": "unlock",
+        "count": 0,
+        "seconds": 30,
+        "enemy_behavior": null
+      }
+    ],
+    "campaign_objectives": [],
+    "interactions": [
+      {
+        "enable_platforms": true,
+        "disable_hazards": false,
+        "trigger": "interact",
+        "section": 0,
+        "door_section": 2,
+        "gate": null
+      }
+    ],
+    "player_attack": "stomp"
+  },
+  "level_count": 2,
+  "progression": [
+    {
+      "title": "Assembly Sector Alpha",
+      "theme": "industrial",
+      "topology": "journey",
+      "difficulty": "balanced",
+      "objective": "reach_exit",
+      "timed_hazards": true,
+      "moving_platforms": true,
+      "platform_motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 60,
+        "period_ms": 3000
+      },
+      "player_attack": "stomp",
+      "interactions": [
+        {
+          "enable_platforms": true,
+          "disable_hazards": false,
+          "trigger": "interact",
+          "section": 2,
+          "door_section": 5,
+          "gate": "switch_alpha"
+        }
+      ],
+      "objectives": [
+        {
+          "kind": "activate",
+          "count": 1,
+          "seconds": 30
+        }
+      ],
+      "checkpoints": true,
+      "hazard_period_ms": 2000,
+      "exit_style": "gate",
+      "exit_indicator": "pulse",
+      "briefing": "Navigate the automated assembly lines, dodge patrolling robot guards, and find the first switch across the machinery pit.",
+      "sections": [
+        {
+          "kind": "factory",
+          "length": 6,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        },
+        {
+          "kind": "factory",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": true,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 2000,
+            "telegraph_ms": 450,
+            "radius": 200
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "bridge",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": false,
+          "hazards": true,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "moving"
+        },
+        {
+          "kind": "factory",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 2000,
+            "telegraph_ms": 450,
+            "radius": 200
+          },
+          "challenge": "traversal"
+        },
+        {
+          "kind": "factory",
+          "length": 6,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": false,
+          "hazards": true,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "hazards"
+        },
+        {
+          "kind": "factory",
+          "length": 6,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        }
+      ]
+    },
+    {
+      "title": "Processing Core Beta",
+      "theme": "industrial",
+      "topology": "journey",
+      "difficulty": "balanced",
+      "objective": "reach_exit",
+      "timed_hazards": true,
+      "moving_platforms": false,
+      "player_attack": "stomp",
+      "interactions": [
+        {
+          "enable_platforms": true,
+          "disable_hazards": true,
+          "trigger": "interact",
+          "section": 2,
+          "door_section": 5,
+          "gate": "final_gate"
+        },
+        {
+          "enable_platforms": false,
+          "disable_hazards": true,
+          "trigger": "interact",
+          "section": 3,
+          "door_section": 5,
+          "gate": "final_gate"
+        }
+      ],
+      "objectives": [
+        {
+          "kind": "activate",
+          "count": 2,
+          "seconds": 30
+        }
+      ],
+      "checkpoints": true,
+      "hazard_period_ms": 1800,
+      "exit_style": "gate",
+      "exit_indicator": "pulse",
+      "briefing": "Reach the second switch to disable the laser barrier, then unlock the final security escape gate.",
+      "sections": [
+        {
+          "kind": "factory",
+          "length": 6,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": false,
+          "hazards": true,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "hazards"
+        },
+        {
+          "kind": "factory",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": true,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 2000,
+            "telegraph_ms": 450,
+            "radius": 200
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "factory",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "exploration"
+        },
+        {
+          "kind": "factory",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 2000,
+            "telegraph_ms": 450,
+            "radius": 200
+          },
+          "challenge": "precision"
+        },
+        {
+          "kind": "factory",
+          "length": 6,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": false,
+          "hazards": true,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "hazards"
+        },
+        {
+          "kind": "factory",
+          "length": 6,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        }
+      ]
+    }
+  ],
+  "requested_mechanics": [
+    {
+      "id": "factory_environment",
+      "source": "industrial",
+      "span": [
+        12,
+        22
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "environment_composition"
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        458,
+        468
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_patrol"
+    },
+    {
+      "id": "moving_platforms",
+      "source": "moving platforms",
+      "span": [
+        272,
+        288
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "moving_platform_motion"
+    },
+    {
+      "id": "timed_hazards",
+      "source": "dangerous machinery",
+      "span": [
+        309,
+        328
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "timed_hazard_cycle"
+    },
+    {
+      "id": "switches",
+      "source": "switches",
+      "span": [
+        194,
+        202
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "switch_door"
+    }
+  ],
+  "model_requests": [],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "initial_latency_ms": 7559,
+    "fallbacks": [],
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "title": "Factory Lockdown",
+          "premise": "I am trapped inside a dangerous automated factory. The final security gate is locked. To escape, I must solve factory mechanisms, activate two separate switches, and navigate past patrolling robot guards without mandatory combat.",
+          "genre": "platformer",
+          "theme": "industrial",
+          "difficulty": "balanced",
+          "objective": "reach_exit",
+          "abilities": [
+            "double_jump"
+          ],
+          "checkpoints": true,
+          "collectibles_enabled": false,
+          "moving_platforms": true,
+          "platform_motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 64,
+            "period_ms": 3000
+          },
+          "player_attack": "stomp",
+          "slippery": false,
+          "falling_icicles": false,
+          "timed_hazards": true,
+          "hazard_period_ms": 2000,
+          "exit_indicator": "pulse",
+          "exit_style": "gate",
+          "level_count": 2,
+          "topology": "journey",
+          "levels": [
+            {
+              "title": "Assembly Sector Alpha",
+              "theme": "industrial",
+              "topology": "journey",
+              "difficulty": "balanced",
+              "objective": "reach_exit",
+              "checkpoints": true,
+              "moving_platforms": true,
+              "platform_motion": {
+                "axis": "horizontal",
+                "pattern": "sine",
+                "distance": 60,
+                "period_ms": 3000
+              },
+              "player_attack": "stomp",
+              "timed_hazards": true,
+              "hazard_period_ms": 2000,
+              "exit_style": "gate",
+              "exit_indicator": "pulse",
+              "collectible": null,
+              "briefing": "Navigate the automated assembly lines, dodge patrolling robot guards, and find the first switch across the machinery pit.",
+              "interactions": [
+                {
+                  "trigger": "interact",
+                  "section": 2,
+                  "door_section": 5,
+                  "gate": "switch_alpha",
+                  "enable_platforms": true,
+                  "disable_hazards": false
+                }
+              ],
+              "objectives": [
+                {
+                  "kind": "activate",
+                  "count": 1
+                }
+              ],
+              "sections": [
+                {
+                  "kind": "factory",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": false,
+                  "challenge": "traversal"
+                },
+                {
+                  "kind": "factory",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": true,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 1,
+                    "cooldown_ms": 2000,
+                    "telegraph_ms": 450,
+                    "radius": 200
+                  },
+                  "challenge": "combat"
+                },
+                {
+                  "kind": "bridge",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 2,
+                  "enemies": false,
+                  "hazards": true,
+                  "challenge": "moving"
+                },
+                {
+                  "kind": "factory",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 1,
+                    "cooldown_ms": 2000,
+                    "telegraph_ms": 450,
+                    "radius": 200
+                  },
+                  "challenge": "traversal"
+                },
+                {
+                  "kind": "factory",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": true,
+                  "challenge": "hazards"
+                },
+                {
+                  "kind": "factory",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": false,
+                  "challenge": "traversal"
+                }
+              ]
+            },
+            {
+              "title": "Processing Core Beta",
+              "theme": "industrial",
+              "topology": "journey",
+              "difficulty": "balanced",
+              "objective": "reach_exit",
+              "checkpoints": true,
+              "moving_platforms": false,
+              "player_attack": "stomp",
+              "timed_hazards": true,
+              "hazard_period_ms": 1800,
+              "exit_style": "gate",
+              "exit_indicator": "pulse",
+              "collectible": null,
+              "briefing": "Reach the second switch to disable the laser barrier, then unlock the final security escape gate.",
+              "interactions": [
+                {
+                  "trigger": "interact",
+                  "section": 2,
+                  "door_section": 5,
+                  "gate": "final_gate",
+                  "enable_platforms": false,
+                  "disable_hazards": true
+                },
+                {
+                  "trigger": "interact",
+                  "section": 3,
+                  "door_section": 5,
+                  "gate": "final_gate",
+                  "enable_platforms": false,
+                  "disable_hazards": true
+                }
+              ],
+              "objectives": [
+                {
+                  "kind": "activate",
+                  "count": 2
+                }
+              ],
+              "sections": [
+                {
+                  "kind": "factory",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": true,
+                  "challenge": "hazards"
+                },
+                {
+                  "kind": "factory",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": true,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 1,
+                    "cooldown_ms": 2000,
+                    "telegraph_ms": 450,
+                    "radius": 200
+                  },
+                  "challenge": "combat"
+                },
+                {
+                  "kind": "factory",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 2,
+                  "enemies": false,
+                  "hazards": false,
+                  "challenge": "exploration"
+                },
+                {
+                  "kind": "factory",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 1,
+                    "cooldown_ms": 2000,
+                    "telegraph_ms": 450,
+                    "radius": 200
+                  },
+                  "challenge": "precision"
+                },
+                {
+                  "kind": "factory",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": true,
+                  "challenge": "hazards"
+                },
+                {
+                  "kind": "factory",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": false,
+                  "challenge": "traversal"
+                }
+              ]
+            }
+          ],
+          "sections": [
+            {
+              "kind": "factory",
+              "length": 6,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": false,
+              "hazards": false,
+              "challenge": "traversal"
+            },
+            {
+              "kind": "factory",
+              "length": 6,
+              "elevation": 1,
+              "gap": 2,
+              "enemies": true,
+              "hazards": true,
+              "encounter": "patrol",
+              "ai": {
+                "health": 1,
+                "cooldown_ms": 2000,
+                "telegraph_ms": 450,
+                "radius": 200
+              },
+              "challenge": "combat"
+            },
+            {
+              "kind": "bridge",
+              "length": 6,
+              "elevation": 0,
+              "gap": 2,
+              "enemies": false,
+              "hazards": true,
+              "challenge": "moving"
+            },
+            {
+              "kind": "factory",
+              "length": 6,
+              "elevation": 1,
+              "gap": 2,
+              "enemies": true,
+              "hazards": false,
+              "encounter": "patrol",
+              "ai": {
+                "health": 1,
+                "cooldown_ms": 2000,
+                "telegraph_ms": 450,
+                "radius": 200
+              },
+              "challenge": "traversal"
+            },
+            {
+              "kind": "factory",
+              "length": 6,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": false,
+              "hazards": true,
+              "challenge": "hazards"
+            },
+            {
+              "kind": "factory",
+              "length": 6,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": false,
+              "hazards": false,
+              "challenge": "traversal"
+            }
+          ],
+          "unsupported": [],
+          "design_notes": [
+            "Combat is entirely optional; patrolling robot guards can be jumped over or avoided without engaging.",
+            "Two separate switches interact with gated security barriers to fulfill the puzzle requirement.",
+            "Collectibles are disabled as requested with no item collection requirements.",
+            "Visual feedback via pulse exit indicators and animated warning lights represents factory machinery states."
+          ],
+          "requested_features": [
+            {
+              "source": "automated factory",
+              "capability": "factory_environment",
+              "description": "Industrial factory setting with machinery and animated warning lights."
+            },
+            {
+              "source": "activate TWO separate switches",
+              "capability": "switches",
+              "description": "Two distinct switches required to unlock the final security gate."
+            },
+            {
+              "source": "moving platforms that let me cross a dangerous machinery pit",
+              "capability": "moving_platforms",
+              "description": "Moving platforms bridging a hazardous industrial gap."
+            },
+            {
+              "source": "patrolling robot guards",
+              "capability": "patrol",
+              "description": "Patrolling robot enemies placed throughout levels."
+            },
+            {
+              "source": "avoid enemies instead of fighting them",
+              "capability": "unsupported",
+              "description": "Enemies are present but combat is optional, allowing pure avoidance."
+            },
+            {
+              "source": "No collectible requirements",
+              "capability": "collectibles",
+              "description": "Collectibles disabled completely for a pure puzzle-escape focus."
+            }
+          ]
+        }
+      }
+    ],
+    "requirement_authority": "semantic_intent.json",
+    "advisory_designer_requirements": [
+      {
+        "source": "automated factory",
+        "capability": "factory_environment",
+        "description": "Industrial factory setting with machinery and animated warning lights."
+      },
+      {
+        "source": "activate TWO separate switches",
+        "capability": "switches",
+        "description": "Two distinct switches required to unlock the final security gate."
+      },
+      {
+        "source": "moving platforms that let me cross a dangerous machinery pit",
+        "capability": "moving_platforms",
+        "description": "Moving platforms bridging a hazardous industrial gap."
+      },
+      {
+        "source": "patrolling robot guards",
+        "capability": "patrol",
+        "description": "Patrolling robot enemies placed throughout levels."
+      },
+      {
+        "source": "avoid enemies instead of fighting them",
+        "capability": "unsupported",
+        "description": "Enemies are present but combat is optional, allowing pure avoidance."
+      },
+      {
+        "source": "No collectible requirements",
+        "capability": "collectibles",
+        "description": "Collectibles disabled completely for a pure puzzle-escape focus."
+      }
+    ],
+    "normalizations": []
+  }
+}

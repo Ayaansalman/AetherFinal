@@ -1,0 +1,79 @@
+{
+  "design_hash": "7cf3b5954cc226da",
+  "source": "model",
+  "cards": [
+    {
+      "id": "environment",
+      "title": "Environment",
+      "icon": "setting",
+      "summary": "Explore a treacherous icy cavern across balanced mountain stages.",
+      "tags": [
+        "Ice",
+        "Cavern",
+        "Platformer"
+      ],
+      "controls": [
+        "theme",
+        "difficulty",
+        "topology",
+        "level_count"
+      ]
+    },
+    {
+      "id": "movement",
+      "title": "Movement",
+      "icon": "traversal",
+      "summary": "Leap across slippery ledges using double jumps and moving platforms.",
+      "tags": [
+        "Acrobatics",
+        "Slippery",
+        "Platforms"
+      ],
+      "controls": [
+        "double_jump",
+        "dash",
+        "gap_size",
+        "moving_platforms",
+        "slippery"
+      ]
+    },
+    {
+      "id": "dangers",
+      "title": "Dangers",
+      "icon": "hazards",
+      "summary": "Evade falling icicles and spikes while battling patrollers and shooters.",
+      "tags": [
+        "Icicles",
+        "Combat",
+        "Hazards"
+      ],
+      "controls": [
+        "enemy_density",
+        "enemy_types",
+        "player_attack",
+        "spikes",
+        "falling_icicles",
+        "timed_hazards"
+      ]
+    },
+    {
+      "id": "objectives",
+      "title": "Objectives",
+      "icon": "rewards",
+      "summary": "Collect scattered relics and reach the glowing exit beacon safely.",
+      "tags": [
+        "Relics",
+        "Beacon",
+        "Checkpoints"
+      ],
+      "controls": [
+        "collectibles_enabled",
+        "collectible",
+        "objective",
+        "checkpoints",
+        "exit_style",
+        "exit_indicator"
+      ]
+    }
+  ]
+}

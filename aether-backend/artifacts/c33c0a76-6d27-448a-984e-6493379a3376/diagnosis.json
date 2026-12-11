@@ -1,0 +1,176 @@
+{
+  "failures": [
+    {
+      "id": "composition_attack_sequence",
+      "passed": false,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "completed_sequences": [],
+        "expected": [],
+        "method": "Real-time scheduler; player teleports to evade. No attack clocks/counters changed."
+      }
+    },
+    {
+      "id": "composition_feedback",
+      "passed": false,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "events": {
+          "windup": 12,
+          "impact": 5
+        },
+        "asset_attack_animation_observed": false
+      }
+    },
+    {
+      "id": "composition_projectile_damage",
+      "passed": false,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "method": "Fresh real run; controlled player overlap with an emitted projectile at least 80px from enemies, excluding contact damage",
+        "snapshot": {
+          "behavior": {
+            "elapsed": 8124.999999999884,
+            "totalShots": 1,
+            "completedSequences": 0,
+            "events": [
+              {
+                "type": "spawn",
+                "id": "spawn_1",
+                "at": 2500.000000000001,
+                "distance": 869.316973261192
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_2",
+                "at": 5008.33333333333,
+                "distance": 1082.8111562040724
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_3",
+                "at": 7516.666666666572,
+                "distance": 499.85597925802597
+              },
+              {
+                "type": "windup",
+                "id": "spawn_3",
+                "at": 7516.666666666572
+              },
+              {
+                "type": "shot",
+                "id": "spawn_3",
+                "at": 7916.666666666572,
+                "shot": 1
+              }
+            ],
+            "active": 3
+          },
+          "feedback": {
+            "windup": 1
+          },
+          "projectiles": [
+            {
+              "x": 599.4169190528846,
+              "y": 731.5140992107363
+            }
+          ],
+          "hostileProjectiles": 1,
+          "questMode": false,
+          "score": 8.124999999999883,
+          "localBiome": null,
+          "regions": [],
+          "ready": true,
+          "generation": 2,
+          "genre": "adventure",
+          "area": 0,
+          "x": 240,
+          "y": 432,
+          "vx": 0,
+          "vy": 0,
+          "gravity": 0,
+          "inventory": {},
+          "quests": [],
+          "objective": "Dodge and survive",
+          "health": 3,
+          "won": false,
+          "lost": false,
+          "dialogue": [],
+          "unlocked": [],
+          "activated": [],
+          "actors": [
+            {
+              "id": "spawn_1",
+              "kind": "enemy",
+              "x": 686.5688314370789,
+              "y": 382.3812409514385,
+              "health": 2,
+              "role": "chaser",
+              "behavior": "chase",
+              "animation": "ninja_skull:left:walk",
+              "body": {
+                "x": 676.5688314370789,
+                "y": 372.3812409514385,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            },
+            {
+              "id": "spawn_2",
+              "kind": "enemy",
+              "x": 1044.1278656616278,
+              "y": 155.5810461788181,
+              "health": 2,
+              "role": "chaser",
+              "behavior": "chase",
+              "animation": "ninja_skull:left:walk",
+              "body": {
+                "x": 1034.1278656616278,
+                "y": 145.5810461788181,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            },
+            {
+              "id": "spawn_3",
+              "kind": "enemy",
+              "x": 624,
+              "y": 752,
+              "health": 2,
+              "role": "ranged",
+              "behavior": "shooter",
+              "animation": "ninja_spirit:down:idle",
+              "body": {
+                "x": 614,
+                "y": 742,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            }
+          ],
+          "assetPack": "ninja_adventure",
+          "playerTexture": "ninja_ninjablue",
+          "playerFrame": 0,
+          "animation": "ninja_ninjablue:down:idle",
+          "selectedAssets": [
+            "ninja_hearts",
+            "ninja_ninjablue",
+            "ninja_projectile",
+            "ninja_skull",
+            "ninja_smoke",
+            "ninja_spirit",
+            "ninja_terrain"
+          ],
+          "missingAssets": []
+        }
+      }
+    }
+  ],
+  "repairs_applied": 0
+}

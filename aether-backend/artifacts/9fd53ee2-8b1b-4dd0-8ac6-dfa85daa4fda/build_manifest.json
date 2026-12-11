@@ -1,0 +1,9 @@
+{
+  "runtime": "Phaser 3 Arcade",
+  "genre": "platformer",
+  "seed": 486891299,
+  "game_url": "http://localhost:5173/studio/play/9fd53ee2-8b1b-4dd0-8ac6-dfa85daa4fda",
+  "level_count": 1,
+  "topology": "cavern",
+  "source": "remix"
+}

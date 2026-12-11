@@ -1,0 +1,13 @@
+[SEED] Seeding database with Ayaan's data...
+[SEED] Created user: Ayaan (ayaan@test.com / test123)
+[SEED] Created 9 games with comments
+[SEED] Ready to go!
+INFO:     127.0.0.1:60577 - "GET /api/v2/games/89d9b78e-15eb-4000-bfe4-fe69eb64a1e1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59507 - "GET /api/v2/games/ui-demo HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59508 - "GET /api/v2/games/ui-demo HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51965 - "GET /api/v2/games/ui-demo HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51966 - "GET /api/v2/games/ui-demo HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65276 - "GET /api/v2/games/ui-demo HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65277 - "GET /api/v2/games/ui-demo HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65402 - "GET /api/v2/games/ui-demo HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65403 - "GET /api/v2/games/ui-demo HTTP/1.1" 404 Not Found

@@ -1,0 +1,100 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "factory_environment",
+      "source": "industrial",
+      "span": [
+        10,
+        20
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "environment_composition",
+      "model_sources": [
+        "industrial platformer"
+      ],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "factory_environment",
+        "qa": null
+      }
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        106,
+        116
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "enemy_patrol",
+      "model_sources": [
+        "avoiding patrolling guards"
+      ],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "patrol",
+        "qa": null
+      }
+    },
+    {
+      "id": "moving_platforms",
+      "source": "moving machinery",
+      "span": [
+        128,
+        144
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "moving_platform_motion",
+      "model_sources": [],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "moving_platforms",
+        "qa": null
+      }
+    },
+    {
+      "id": "switches",
+      "source": "switches",
+      "span": [
+        58,
+        66
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "switch_door",
+      "model_sources": [
+        "activate two switches to open a security gate"
+      ],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "switches",
+        "qa": null
+      }
+    },
+    {
+      "id": "combat_objective",
+      "source": "exit should only become available after both switches are activated",
+      "description": "Exit door is locked until all required switches are flipped.",
+      "supported": true,
+      "runtime_check": "combat_objective",
+      "constructed": false,
+      "verified": false,
+      "status": "construction_failed",
+      "evidence": {
+        "spec": "combat_objective",
+        "qa": null
+      }
+    }
+  ],
+  "changes": [],
+  "unsupported": [],
+  "overall": "FAIL"
+}

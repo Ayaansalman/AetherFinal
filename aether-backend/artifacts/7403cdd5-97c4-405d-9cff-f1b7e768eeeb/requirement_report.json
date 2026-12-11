@@ -1,0 +1,115 @@
+{
+  "scope": "Explicit phrase extraction plus model-enumerated requests; subjective style requires human review.",
+  "requirements": [
+    {
+      "id": "boss_duel",
+      "source": "boss",
+      "span": [
+        688,
+        692
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "boss_duel"
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        141,
+        151
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_patrol"
+    },
+    {
+      "id": "chase",
+      "source": "chasing",
+      "span": [
+        161,
+        168
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_chase"
+    },
+    {
+      "id": "ranged",
+      "source": "ranged",
+      "span": [
+        182,
+        188
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_shooter"
+    },
+    {
+      "id": "checkpoints",
+      "source": "checkpoints",
+      "span": [
+        344,
+        355
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "checkpoint_respawn"
+    },
+    {
+      "id": "combat_objective",
+      "source": "defeat enemies",
+      "span": [
+        381,
+        395
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "combat_objective"
+    }
+  ],
+  "changes": [
+    {
+      "field": "gameplay",
+      "before": {
+        "objectives": [
+          {
+            "kind": "defeat",
+            "count": 6,
+            "seconds": 30,
+            "enemy_behavior": "patrol"
+          },
+          {
+            "kind": "collect",
+            "count": 5,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [],
+        "player_attack": "projectile"
+      },
+      "after": {
+        "objectives": [
+          {
+            "kind": "defeat",
+            "count": 6,
+            "seconds": 30,
+            "enemy_behavior": "patrol"
+          },
+          {
+            "kind": "collect",
+            "count": 5,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [],
+        "player_attack": "projectile"
+      },
+      "reason": "Explicit gameplay requirements composed into registered components"
+    }
+  ],
+  "unsupported": [],
+  "overall": "PASS"
+}

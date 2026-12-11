@@ -1,0 +1,364 @@
+{
+  "genre": "adventure",
+  "loop": "Survive for 60 seconds against waves of alien enemies in an overhead laboratory arena.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "viewed from above",
+      "meaning": "Top-down perspective with 2D orthogonal movement",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "top_down_horizontal_movement",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "I have 4 HP",
+      "meaning": "Player starts with 4 health points and loses upon depletion",
+      "capability": "health_damage",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_health_loss",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "hold out for 60 seconds to escape",
+      "meaning": "Survival game mode lasting exactly 60 seconds",
+      "capability": "survival_time",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_survival_score",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "two alien types. Some hunt me down, while others stay back and launch 3 energy shots at me",
+      "meaning": "Enemies consist of chasers and shooters with projectile sequences",
+      "capability": "enemy_roles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_enemy_roles",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "launch 3 energy shots at me, half a second apart, before self-destructing",
+      "meaning": "Shooter enemy archetype fires 3 shots spaced 500ms apart before despawning",
+      "capability": "attack_sequence",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_attack_sequence",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "Enemies should appear at unpredictable but fair positions",
+      "meaning": "Enemies spawn dynamically using safe radius spawn rules",
+      "capability": "enemy_spawning",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_safe_spawning",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "I don't want any fetch quests",
+      "meaning": "Exclusion of inventory and quest items",
+      "capability": "no_inventory",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "no_inventory",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "I don't want any fetch quests, keys, dialogue, or collectible objectives.",
+      "meaning": "Exclusion of quest mechanics and NPC dialogue",
+      "capability": "no_quests",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "no_quests",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "I don't want any fetch quests, keys, dialogue, or collectible objectives.",
+      "meaning": "Exclusion of NPCs entirely",
+      "capability": "no_npcs",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "no_npcs",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "hold out for 60 seconds to escape",
+      "meaning": "No exit door objective required; outcome is purely timed survival",
+      "capability": "no_exit",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "no_exit",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "arena",
+  "loops": [
+    "survival",
+    "combat",
+    "avoidance"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 4,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "survive",
+    "duration_seconds": 60,
+    "scoring": "survival_time",
+    "archetypes": [
+      {
+        "id": "hunter",
+        "name": "Alien Hunter",
+        "behavior": "chase",
+        "speed": 85,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "blaster",
+        "name": "Alien Blaster",
+        "behavior": "shooter",
+        "speed": 40,
+        "health": 2,
+        "attack": {
+          "interval_ms": 500,
+          "shots": 3,
+          "windup_ms": 300,
+          "projectile_speed": 200,
+          "after": "despawn"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "lab_spawner_early",
+        "archetypes": [
+          "hunter",
+          "blaster"
+        ],
+        "interval_ms": 2000,
+        "max_alive": 12,
+        "safe_radius": 240
+      },
+      {
+        "id": "lab_spawner_intense",
+        "archetypes": [
+          "hunter",
+          "blaster"
+        ],
+        "interval_ms": 1000,
+        "max_alive": 25,
+        "safe_radius": 200
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "requirements.8.source must quote an exact contiguous substring of the original prompt; invalid source: 'no dialogue, or collectible objectives'"
+          }
+        ],
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Survive for 60 seconds against waves of alien enemies in an overhead laboratory arena.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "arena",
+          "loops": [
+            "survival",
+            "combat",
+            "avoidance"
+          ],
+          "requirements": [
+            {
+              "source": "viewed from above",
+              "meaning": "Top-down perspective with 2D orthogonal movement",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "verification": "top_down_horizontal_movement",
+              "mandatory": true
+            },
+            {
+              "source": "I have 4 HP",
+              "meaning": "Player starts with 4 health points and loses upon depletion",
+              "capability": "health_damage",
+              "status": "planned",
+              "verification": "composition_health_loss",
+              "mandatory": true
+            },
+            {
+              "source": "hold out for 60 seconds to escape",
+              "meaning": "Survival game mode lasting exactly 60 seconds",
+              "capability": "survival_time",
+              "status": "planned",
+              "verification": "composition_survival_score",
+              "mandatory": true
+            },
+            {
+              "source": "two alien types. Some hunt me down, while others stay back and launch 3 energy shots at me",
+              "meaning": "Enemies consist of chasers and shooters with projectile sequences",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "verification": "composition_enemy_roles",
+              "mandatory": true
+            },
+            {
+              "source": "launch 3 energy shots at me, half a second apart, before self-destructing",
+              "meaning": "Shooter enemy archetype fires 3 shots spaced 500ms apart before despawning",
+              "capability": "attack_sequence",
+              "status": "planned",
+              "verification": "composition_attack_sequence",
+              "mandatory": true
+            },
+            {
+              "source": "Enemies should appear at unpredictable but fair positions",
+              "meaning": "Enemies spawn dynamically using safe radius spawn rules",
+              "capability": "enemy_spawning",
+              "status": "planned",
+              "verification": "composition_safe_spawning",
+              "mandatory": true
+            },
+            {
+              "source": "I don't want any fetch quests",
+              "meaning": "Exclusion of inventory and quest items",
+              "capability": "no_inventory",
+              "status": "planned",
+              "verification": "no_inventory",
+              "mandatory": true
+            },
+            {
+              "source": "I don't want any fetch quests, keys, dialogue",
+              "meaning": "Exclusion of quest mechanics and NPC dialogue",
+              "capability": "no_quests",
+              "status": "planned",
+              "verification": "no_quests",
+              "mandatory": true
+            },
+            {
+              "source": "no dialogue, or collectible objectives",
+              "meaning": "Exclusion of NPCs entirely",
+              "capability": "no_npcs",
+              "status": "planned",
+              "verification": "no_npcs",
+              "mandatory": true
+            },
+            {
+              "source": "hold out for 60 seconds to escape",
+              "meaning": "No exit door objective required; outcome is purely timed survival",
+              "capability": "no_exit",
+              "status": "planned",
+              "verification": "no_exit",
+              "mandatory": true
+            }
+          ],
+          "arcade": null,
+          "gameplay": {
+            "feedback": "clear",
+            "health": 4,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "survive",
+            "duration_seconds": 60,
+            "scoring": "survival_time",
+            "archetypes": [
+              {
+                "id": "hunter",
+                "name": "Alien Hunter",
+                "behavior": "chase",
+                "speed": 85,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "blaster",
+                "name": "Alien Blaster",
+                "behavior": "shooter",
+                "speed": 40,
+                "health": 2,
+                "attack": {
+                  "interval_ms": 500,
+                  "shots": 3,
+                  "windup_ms": 300,
+                  "projectile_speed": 200,
+                  "after": "despawn"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "lab_spawner_early",
+                "archetypes": [
+                  "hunter",
+                  "blaster"
+                ],
+                "interval_ms": 2000,
+                "max_alive": 12,
+                "safe_radius": 240
+              },
+              {
+                "id": "lab_spawner_intense",
+                "archetypes": [
+                  "hunter",
+                  "blaster"
+                ],
+                "interval_ms": 1000,
+                "max_alive": 25,
+                "safe_radius": 200
+              }
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "source_grounding": []
+  }
+}

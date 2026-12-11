@@ -1,0 +1,3880 @@
+
+--- PDF PAGE 1 ---
+i 
+ 
+ 
+ 
+COMSATS University Islamabad (CUI) 
+ 
+AETHER 
+(Autonomous Engine for Text-to-Heuristic 
+Environmental Rendering) 
+ 
+By 
+Muhammad Ayaan Salman CIIT/FA22-BCS-111/ISB  
+ Zain Ul Hassan  CIIT/FA22-BCS-101/ISB 
+ 
+ 
+Supervisor 
+Mr. Umar Nauman 
+ 
+Supervisor 
+Mr. Qasim Malik 
+ 
+Bachelor of Science in Computer Science (2022-2026) 
+ 
+The candidate confirms that the work submitted is their own and appropriate 
+credit has been given where reference has been made to the work of others. 
+ 
+  
+
+
+--- PDF PAGE 2 ---
+ii 
+ 
+  COMSATS University, Islamabad Pakistan 
+ 
+ 
+AETHER 
+(Autonomous Engine for Text-to-Heuristic 
+Environmental Rendering) 
+ 
+ 
+A project presented to 
+COMSATS University, Islamabad 
+ 
+ 
+In partial fulfillment 
+of the requirement for the degree of 
+ 
+ 
+ 
+ 
+Bachelors of Science in Computer Science / 
+Software Engineering (2022-2026) 
+By 
+ 
+ 
+Muhammad Ayaan Salman CIIT/FA22-BCS-
+111/ISB Zain Ul Hassan  CIIT/FA22-BCS-
+101/ISB 
+  
+
+
+--- PDF PAGE 3 ---
+iii 
+ 
+ABSTRACT 
+Creating even a small video game requires programming, engine configuration and debugging 
+skills that most people with game ideas do not have. Existing AI tools such as general-purpose 
+chat assistants and code editors generate isolated code snippets, leaving users to integrate files, 
+fix errors and set up an engine themselves, while procedural content generation relies on 
+randomness rather than user intent. Unrestricted LLM -generated game code is often 
+structurally inconsistent or unplayable, and few systems check that a generated game actually 
+runs before it reaches the user. No existing platform, among those we reviewed, combines a 
+prompt-to-game workflow with automated verification in a real browser. AETHER addresses 
+this gap with a browser -based pipeline  in which a Large Language Model produces a 
+structured, schema-validated game specification (GameIR) rather than free-form code. A team-
+built Phaser 3 runtime renders the specification, an automated Playwright harness runs 17 
+checks against the live game, and a bounded repair loop adjusts allowed numeric parameters 
+and retests when a critical check fails. The objectives of the 60% milestone were to design and 
+enforce the GameIR contract, to implement a trusted runtime with five enemy behaviours, four 
+arena layouts and three objective types, and to build an observable job pipeline with persisted 
+traces, QA reports and artifacts. On a 12 -prompt benchmark, the upgraded engine reached a 
+playable game for all 12 prompts within at most two repairs (Playable@3 12/1 2, Playable@1 
+9/12), with a median end -to-end time of 47.0 seconds, and the suite of 137 automated tests 
+passes. AETHER shows that constrained intermediate representations combined with 
+automated browser verification can turn a single natural -language prompt into a playable and 
+honestly reported 2D game for non-programmers.. 
+ 
+  
+
+--- PDF PAGE 4 ---
+iv 
+ 
+Abbreviations 
+ 
+ 
+Abbreviation Definition 
+AETHER Autonomous Engine for Text-to-Heuristic Environmental Rendering 
+AI Artificial Intelligence 
+API Application Programming Interface 
+BS (CS) Bachelors of Science in Computer Science / Software Engineering 
+C# C Sharp 
+CIIT COMSATS Institute of Information Technology 
+CS Computer Science 
+CUI COMSATS University Islamabad 
+DSL Domain Specific Language 
+FSM Finite State Machine 
+GameIR Game Intermediate Representation (the Game Blueprint) 
+HUD Heads-Up Display 
+I/O Input/Output 
+IK Inverse Kinematics 
+JSON JavaScript Object Notation 
+LLM Large Language Models 
+ML Machine Learning 
+NLP Natural Language Processing 
+OOP Object Oriented Programming 
+PC Personal Computer 
+PCG Procedural Content Generation 
+SRS Software Requirements Specification 
+VFX Visual Eﬀects 
+WBS Work Breakdown Structure 
+ 
+ 
+  
+
+--- PDF PAGE 5 ---
+v 
+ 
+Table of Contents 
+Chapter 1: Introduction and Project Overview  1 
+1.1 Overview of the Project 1 
+1.2 Vision Statement 1 
+1.3 Problem Statement  1 
+1.4 Problem Solution 1 
+1.5 Objectives of the proposed solution 2 
+1.6 Scope 2 
+1.7 Modules 3 
+1.8 Related system Analysis / Literature Review 5 
+1.9 Tools & Technologies 8 
+1.10 Project Contribution 9 
+1.11 Relevance to Course Modules 10 
+Chapter 2: Requirement Analysis 11 
+2.1 User Classes and Characteristics 11 
+2.2 Operating Environment 12 
+2.3 Design and Implementation Constraints 12 
+2.4 Use Case Diagram 14 
+2.5 Requirement Identifying Technique 15 
+2.6 Functional Requirements 16 
+2.7 Non-Functional Requirements 23 
+2.8 External Interface Requirements 24 
+Chapter 3: Design and Architecture 27 
+3.1 System Architecture Overview 27 
+3.2 Conceptual Architecture Diagram 28 
+3.3 Architectural Style / Pattern 29 
+3.4 Design Models 31 
+3.5 Data Design 61 
+Chapter 4: Implementation 66 
+4.1 Project Methodology & Algorithms 66 
+4.2 Training Results & Model Evaluation 69 
+4.3 Security Techniques 69 
+4.4 External APIs / SDKs 70 
+4.5 User Interface 71 
+4.6 Deployment 81 
+Chapter 5: Testing & Evaluation 83 
+5.1 Unit Testing 84 
+5.2 Functional Testing 86  
+
+--- PDF PAGE 6 ---
+vi 
+ 
+5.3 Business Rules testing  89 
+5.4 Integration Testing  91 
+Chapter 6: Conclusion & Future Work  95 
+6.1 Conclusion 95 
+6.2 Future Work  95 
+Chapter 7: References 96 
+Chapter 8: Plagiarism Report 98 
+ 
+  
+
+--- PDF PAGE 7 ---
+vii 
+ 
+Project Category:  
+ 
+ 
+ 
+  
+ 
+A- Artificial Intelligence 
+B- Simulation and Modeling 
+C- WEB Application/Information System 
+D- PC Game 
+
+--- PDF PAGE 8 ---
+ 
+1 
+ 
+Chapter 1: Introduction and Project Overview 
+1.1 Overview of the Project 
+AETHER (Autonomous Engine for Text -to-Heuristic Environmental Rendering) is a browser -
+based platform that turns a plain -language game description into a playable 2D game. The user 
+types an idea into a prompt field and watches the system plan the game, validate its design, build 
+it, test it in a real browser, repair it if a check fails, and present it for play together with an honest 
+QA report. The system is aimed at people with game ideas but no programming background, and 
+at rapid prototyping scenarios. Instead of asking a language model to write game code, AETHER 
+asks it to fill in a strict, versioned game specification called GameIR (the Game Blueprint). A 
+team-built Phaser 3 runtime reads the validated specification and composes tested mechanics 
+(movement, enemy behaviors, arena layouts, objectives, HUD, restart). 
+1.2 Vision Statement 
+For creative individuals, students and rapid prototypers who lack programming skills but want to 
+turn a game idea into something playable, the AETHER platform is a browser-based prompt-to-
+game system that converts a natural-language description into a structured game design, builds it 
+with a trusted game runtime, tests the result in a real browser, and attempts bounded automatic 
+repair when a quality check fails. Unlike AI coding assistants that hand the user code to integrate 
+and debug, and unlike procedural generators that ignore user intent, our product validates every 
+design before it is built, verifies the running game against explicit checks, and reports trut hfully 
+what was tested. 
+1.3 Problem Statement 
+Making a game requires coding, engine setup and debugging, which prevents most people from 
+turning ideas into playable prototypes. AI assistants help with isolated snippets but leave 
+integration and error fixing to the user. When language models are given unrestricted freedom to 
+write game code, the output is frequently structurally inconsistent, referring to objects that do not 
+exist or producing broken physics, and there is rarely any automatic check that the resu lt is 
+playable before the user sees it. Procedural content generation produces large amounts of content 
+but cannot honor specific mechanics requested by a user. As a result, there is no accessible end -
+to-end workflow that goes from one natural -language pro mpt to a verified, playable browser 
+game. 
+1.4 Problem Solution 
+AETHER replaces open -ended code generation with a Blueprint -Driven architecture. The 
+language model only produces GameIR, which is validated locally (schema plus semantic rules) 
+before anything is rendered. A trusted runtime built by the team turns GameIR into a playable 
+game, so a model error can never execute arbitrary code. An automated Playwright harness then 
+drives the real game in headless Chromium and runs 17 checks (movement, attack response, HUD 
+
+--- PDF PAGE 9 ---
+ 
+2 
+ 
+consistency, win and lose reachability, restart behavior, survival margins). If a critical, repairable 
+check fails, a bounded repair step proposes changes to allow -listed numeric fields only, and the 
+same checks are re -run (maximum two repairs). Every stage is persisted as an event, and a QA 
+report is stored, so the result is traceable and the system never reports “ready” unless all critical 
+checks pass. 
+ 
+1.5 Objectives of the Proposed System  
+ 
+BO-1: Enable a non -programmer to obtain a playable 2D browser game from one natural -
+language prompt, with no coding, installation or manual configuration. 
+BO-2: Achieve a first-response GameIR validation rate of at least 90% on the benchmark prompt 
+set. 
+BO-3: Verify every generated game automatically in a real browser with at least 15 checks before 
+it is reported as ready. 
+BO-4: Reach a playable game for at least 90% of benchmark prompts within at most two 
+automatic repairs. 
+BO-5: Guarantee that 100% of generation requests end in a terminal state (ready, ready with 
+warnings or failed) with a stored trace and no silent failures. 
+BO-6: Complete 95% of generation requests within 180 seconds of prompt submission. 
+BO-7: Provide user accounts, a personal game library and game sharing so that generated games 
+can be saved and shared. 
+BO-8: Reduce manual debugging by prototyping a QA self -healing agent that detects runtime 
+errors in generated games and fixes them according to the game-generation schema. 
+ 
+1.6 Scope 
+AETHER will produce a browser -based web application where users submit natural language 
+prompts and receive immediately playable 2D game prototypes rendered using the Phaser.js 
+engine. The scope of the system covers six functional areas: a complete web platform for user 
+account management, game generation, and community game browsing; a Semantic Intent Parser 
+that converts prompts into structured Game Blueprint JSON via LLM API; a Blueprint Validation 
+Engine enforcing a defined JSON schema; an Autonomous Self -Correction Loop that repairs 
+invalid blueprints through iterative LLM re-querying; a Scene Assembler that wires pre-authored 
+Phaser.js game system modules into a complete game scene based on the blueprint; and an in -
+browser game runtime supporting play, pause, restart, save, and share. The initial release supports 
+two game genres: Space Shooter (top-down, enemy avoidance and shooting) and Endless Runner 
+/ Coin Collector (side -scrolling, lane-based collection). Game sharing — making a gene rated 
+game publicly accessible to other platform users — is included in scope. Game downloading as 
+a standalone HTML file is a stretch goal and will be implemented if time permits after core 
+features are complete. Intentionally excluded from scope: custom 2D sprite or asset generation 
+(pre-made assets and geometric shapes will be used), multiplayer networking, complex narrative 
+or dialogue systems, and mobile device support. 
+
+--- PDF PAGE 10 ---
+ 
+3 
+ 
+ 
+1.6.1 Limitation / Constraints  
+ 
+LI-1: One archetype family (top-down arena survival). Prompts for other genres are mapped to 
+the nearest supported mechanics, with a visible “What we adapted” notice. 
+LI-2: A game uses a single player attack mode and at most two enemy types; combined requests 
+such as “both bow and sword” are reduced to one mode. 
+LI-3: Repair changes numeric parameters only; it cannot alter game logic or code. 
+LI-4: QA checks are instrumented smoke tests. They do not prove that a game is fun, balanced 
+or beatable by a human. 
+LI-5: Visuals use primitive shapes and theme palettes; no custom sprite generation. 
+LI-6: Free-tier model quotas limit throughput; generation time depends on the external model 
+API. 
+LI-7: The evaluation set is small (12 prompts) and partly used for development, so results are 
+preliminary. 
+LI-8: The planner’s limitations field is not always used consistently when a request is only partly 
+supported. 
+LI-9: The system targets desktop browsers; it is demonstrated on a local deployment at this 
+milestone. 
+ 
+1.7 Modules 
+1.7.1 Module 1: Web Platform & User Management 
+ 
+• FE-1: Provide a landing page with a community game gallery where any visitor can 
+browse and play games generated by other users without requiring an account. 
+• FE-2: Allow new users to register with an email and password, and allow returning 
+users to log in, manage their profile, and log out securely. 
+• FE-3: Provide an authenticated prompt dashboard where registered users can enter a 
+natural language game description, optionally select a game genre, and initiate game 
+generation. 
+• FE-4: Display a personal game library  where authenticated users can view, rename, 
+load, and delete their previously saved games. 
+• FE-5: Allow authenticated users to share a generated game by generating a public link, 
+making the game accessible to other users via the community gallery. 
+1.7.2 Module 2: Semantic Intent Parser & Blueprint Generator 
+• FE-1: Receive a natural language prompt and perform semantic analysis to identify 
+the intended game genre (e.g., Space Shooter, Endless Runner).  
+• FE-2: Extract core game entities from the prompt — including pl ayer, enemies, 
+collectibles, and obstacles — along with their attributes such as speed, health, count, 
+
+--- PDF PAGE 11 ---
+ 
+4 
+ 
+and size.  
+• FE-3: Identify spatial relationships and layout intent from the prompt (e.g., "enemies 
+come from above," "coins are scattered across platforms").  
+• FE-4: Identify win and loss conditions expressed or implied in the prompt (e.g., 
+"reach a score of 500," "survive for 60 seconds," "avoid all red enemies").  
+• FE-5: Construct a structured LLM query that incorporates the extracted intent,a strict 
+Game Blueprint JSON schema definition, and genre-specific constraints, then submit 
+it to the external AI API (OpenAI / DeepSeek).  
+• FE-6: Return the AI -generated Game Blueprint JSON to the Blueprint Validation 
+Engine (Module 3) for schema verification before any further processing. 
+1.7.3 Module 3: GameIR Schema & Validation Engine 
+• FE-1: Versioned GameIR v1.0 schema with enums, numeric ranges and list limits. 
+• FE-2: Semantic validation (for example defeat_enemies is rejected with avoid_only, 
+labels restricted, no code or URLs). 
+• FE-3: Clamping and rejection rules so invalid output never reaches the runtime. 
+1.7.4 Module 4: Automated Browser QA and Bounded Repair 
+• FE-1: Run Playwright checks on the live game using an instrumented test hook. 
+• FE-2: Classify checks as critical or non-critical and as patchable or non-patchable. 
+• FE-3: Propose an allow -listed GameIRPatch, validate, apply, re -render and re -run the 
+same checks; at most two repairs. 
+• FE-4: Store QA reports per attempt, with before/after specifications. 
+1.7.5 Module 5: Trusted Phaser Runtime 
+• FE-1: Render GameIR in a Phaser 3 scene with player, enemies, collectibles, HUD, 
+win/lose and restart. 
+• FE-2: Implement five enemy behaviours, four layouts and three objectives, including 
+enemy projectiles. 
+• FE-3: Apply theme palettes, shapes, labels and accent colour from visual_overrides. 
+• FE-4: Expose the read -only window.__AETHER_GAME__ hook only in test mode 
+(?test=1). 
+1.7.6 Module 6: In-Browser Game Runtime & Player Interaction 
+• FE-1: Instantiate and run the assembled Phaser.js game scene in the browser's HTML5 
+canvas, managing the real -time game loop including physics simulation, collision 
+detection, and entity updates.  
+• FE-2: Handle keyboard input for player control (movement, shooting, jumping) as 
+defined by the active game genre template.  
+• FE-3: Render a live HUD overlay displaying current score, remaining lives or health, 
+and a countdown timer where applicable.  
+• FE-4: Manage game state transitions — from active play to paused state (triggered by a 
+UI button or Escape key) and from paused back to active — freezing all game mechanics 
+during pause.  
+• FE-5: Evaluate win and loss conditions in real time and trigger the appropriate outcome 
+
+--- PDF PAGE 12 ---
+ 
+5 
+ 
+screen when a condition is met.  
+• FE-6: Display a post -game outcome screen offering the options: Play Again (re -
+instantiate current blueprint), Edit Game (return to dashboard with current prompt pre-
+loaded), Save Game (persist blueprint to library), and Generate New Game.  
+• FE-7: Handle the game sharing flow by generating a shareable URL that encodes the 
+blueprint r eference, allowing any user to load and play the game directly from the 
+community gallery. 
+1.7.7 Module 7: Job Orchestration, Persistence and Observability 
+• FE-1: Explicit job state machine with nine statuses, persisted before processing starts. 
+• FE-2: REST API (/api/v1) for job creation, status, spec, QA report, events, artifacts and 
+health. 
+• FE-3: SQLite job and event stores; per-job artifact folder with specs, QA reports, trace 
+and screenshots. 
+1.7.8 Module 8: Evaluation and Demo Resilience 
+• FE-1: Benchmark runner for a fixed 12-prompt set with metrics and reports. 
+• FE-2: Known-fault fixtures, repair demo, end-to-end smoke test and launcher scripts. 
+• FE-3: Offline saved demos and fallback artifacts for network or quota failure. 
+1.7.9 Module 9: GameIR Schema & Validation Engine 
+• FE-1: A separate agent that, after a game is generated, checks for runtime errors and 
+attempts to fix them according to the game-generation schema. 
+ 
+1.8 Related System Analysis/Literature Review 
+  
+1.8.1 Literature Review 
+Large language models can generate program code, but functional correctness is not guaranteed: 
+the evaluation of Codex on programming problems showed that sampling many candidates and 
+testing them was needed to obtain working solutions ([16] Chen et al., 2021). Work on iterative 
+improvement shows t hat models can use feedback to repair their own outputs, for example by 
+self-refinement (Madaan et al., 2023) and by debugging with execution feedback (Chen et al., 
+2023), and that verbal feedback from an environment can guide later attempts (Shinn et al., 2023). 
+AETHER follows the same principle of feedback -driven repair, but the feedback comes from 
+measured behaviour of the running game (survival time, speed consistency, restart state), and the 
+repair is restricted to an allow-listed set of numeric fields. 
+Constraining model output to a schema is an established way of reducing invalid output. Willard 
+and Louf (2023) describe guided generation against a formal grammar or schema, and current 
+provider APIs offer structured outputs. AETHER uses this idea at th e interface, but always 
+validates locally with Pydantic and semantic rules, because schema -conformant output can still 
+request something the runtime does not support. 
+
+--- PDF PAGE 13 ---
+ 
+6 
+ 
+In games research, procedural content generation has been surveyed extensively (Togelius et al., 
+2011; Summerville et al., 2018), and recent work applies language models to generate game 
+levels (Todd et al., 2023). Generative interactive environment models such as Genie (Bruce et 
+al., 2024) learn to produce playable frames from video, but the resulting game logic is not an 
+inspectable, testable artifact. In the works we reviewed, the combination we target, a structured 
+specification, a trusted runtime, automated verification in a real browser and bounded repair for 
+non-programmers, is not offer ed as a complete workflow. AETHER addresses this gap and is 
+evaluated on a small, fixed prompt set as a first step toward a larger benchmark. 
+
+--- PDF PAGE 14 ---
+ 
+7 
+ 
+ 
+1.8.2 Related System Analysis 
+Table 1.1: Related System Analysis with proposed project solution 
+ 
+Application / 
+Method 
+Weakness Proposed Project Solution 
+Claude/ChatGPT Generates isolated code snippets. 
+Requires the user to copy/paste, fix 
+errors manually, and attach scripts to 
+objects in the editor. 
+AETHER automates the 
+integration. The system writes the 
+code, compiles it, and auto-binds 
+it to the correct 3D objects, 
+removing the need for the user to 
+open an IDE. 
+NoMan'sSky 
+(Traditional PCG) 
+Uses mathematical noise (algorithms). 
+Content is infinite but "random." It 
+cannot understand specific user 
+requests like "make a mystery game." 
+AETHER uses Semantic 
+Generation. Content is derived 
+from language prompts, allowing 
+for specific, intentional game 
+mechanics (e.g., "capture the 
+flag") rather than just random 
+terrain. 
+Roblox/Core 
+Games 
+Democratized creation, but still 
+requires learning Lua scripting and 
+manual level design tools. 
+AETHER aims for Zero-Coding. 
+The user's only input is natural 
+language. The system handles the 
+logic and level design 
+autonomously. 
+Text-to-Image 
+(Midjourney) 
+Generates static 2D pixels. No 
+interactivity, physics, or game logic. 
+AETHER generates 
+Interactive  Executables. We 
+focus on generating 
+behavior, physics 
+interactions, and win-
+conditions, not just static 
+visuals. 
+Genie 3 The compute cost alone exceeded 
+$200 million. It functions as a 
+bonafide walking simulator that 
+generates pixels in real-time, lacking 
+logic or physics. 
+ 
+AETHER generates 
+Interactive 3D Executables. 
+We focus on generating 
+behavior, physics 
+interactions, and win-
+conditions, not just static 
+visuals. 
+
+--- PDF PAGE 15 ---
+ 
+8 
+ 
+ 
+Cursor Cursor is designed for "vibe coding," 
+but performs poorly with physics and 
+game engines like Phaser. It requires 
+constant tweaking and alterations to 
+function, even when using its 
+planning mode. 
+ 
+AETHER uses a structured 
+Game Blueprint and an 
+Autonomous Self-Correction 
+Loop to generate valid game 
+logic directly for the 
+Phaser.js engine, removing 
+the need for manual code 
+editing or continuous 
+developer intervention. 
+ 
+ 
+ 
+1.9 Tools and Technologies 
+Table 1.2: Tools and Technologies for Proposed Project 
+ 
+Tool/Technology Purpose/Rationale 
+React.js 
+Main framework for the web platform, managing the prompt 
+dashboard, game library, community gallery, and the in-browser game 
+canvas interface. 
+Python (FastAPI) or 
+Node.js 
+API server handling all backend processes: routing prompts, 
+communicating with the LLM API, validating blueprints, managing 
+authentication, and performing database operations. 
+Phaser.js (v3.x) 2D game engine running in the HTML5 canvas. Selected for its robust 
+handling of physics, sprite management, and core game loops. 
+LLM API (OpenAI 
+or DeepSeek) 
+The AI engine that generates the Game Blueprint JSON  from user 
+prompts via secure HTTPS REST API. 
+JSON Schema (AJV 
+or equivalent) 
+Enforces the strict  Game Blueprint JSON schema, critical for the 
+Validation Engine and Self-Correction Loop. 
+Firebase or 
+Supabase Auth 
+Manages user authentication: registration, login, session tokens, and 
+security. 
+
+--- PDF PAGE 16 ---
+ 
+9 
+ 
+Tool/Technology Purpose/Rationale 
+PostgreSQL or 
+Firestore or 
+MongoDB 
+Cloud database for storing user records, Game Blueprint JSON files, 
+and game metadata. 
+Git / GitHub Used for version control, project management, and collaborative 
+change tracking. 
+pytest, ESLint, 
+TypeScript compiler 
+Testing and static checks Fast feedback, mock model for deterministic 
+tests 
+Tailwind CSS  For rapid UI development of the dashboard, prompt input, and 
+community marketplace. 
+Pydantic v2 GameIR schema and validation, Constrains and validates LLM output 
+locally 
+Docker & 
+Vercel/AWS  
+Containerization and hosting to ensure the backend and frontend scale 
+as more users generate games simultaneously. 
+Playwright + 
+headless Chromium 
+Automated browser QA, Exercises the real running game 
+ 
+1.10 Project Contribution 
+ 
+• A constrained intermediate representation (GameIR)  that separates language 
+understanding from execution, so model errors cannot become arbitrary code. 
+• Closed-loop verification driven by the running game. Seventeen browser checks measure 
+actual behaviour, for example wall -sliding speed within a 15% toleran ce, minimum idle 
+survival (≥ 3 s) and flee -bot survival (≥ 12 s), instead of relying on the model’s own 
+judgement. 
+• Bounded, inspectable repair. The repair step may change only allow -listed numeric fields 
+within fixed ranges, with before/after specifications stored and the same tests re-run, so repair 
+cannot silently turn the game into something else. 
+• A composable runtime. Five enemy behaviours, four layouts, three objectives, three attack 
+modes, five themes and visual overrides can be combined, which gives mechanically different 
+games from different prompts. 
+• Honest reporting. The system shows what was adapted, never marks a game ready unless 
+all critical checks pass, and keeps a stored trace of every stage. 
+• Reliability engineering for a free -tier model API.  Automatic model fallback on quota 
+exhaustion, timeouts with graceful failure states, offline demos and a reproducible evaluation 
+harness. 
+ 
+
+--- PDF PAGE 17 ---
+ 
+10 
+ 
+1.11 Relevance to Course Modules 
+● Game Development / Computer Graphics: Browser-based 2D game rendering using 
+Phaser.js, re al-time physics simulation, sprite management, scene lifecycle management 
+(preload/create/update), collision detection, and HUD rendering derived from blueprint 
+parameters. 
+● Artificial Intelligence: This is where we focus on building the brain of AETHER. The work 
+centers on tuning and training our generative models, treating them as autonomous agents. 
+We utilize deep ML and NLP concepts, including sophisticated prompt engineering for 
+generating structured JSON output, and designing the innovative, autonomous self-correction 
+pipeline for debugging the AI's own code without human intervention. 
+● Natural Language Processing: Parsing user prompts to extract game genre, entities, 
+attributes, spatial relationships, and win/loss conditions as inputs to the Game Bluepr int 
+JSON schema. 
+● Machine Learning: Study and application of prompt engineering strategies to constrain 
+LLM output to structured schemas; analysis of LLM hallucination patterns in structured 
+generation tasks and mitigation through schema-enforced constraints. 
+● Data Structures / File I/O: JSON schema design and validation, blueprint storage and 
+retrieval from a cloud database, and dynamic game state management during the Phaser.js 
+game loop. 
+● Physics And Simulation: Automated application of Phaser.js Arcade Physics to generated 
+game entities including velocity, gravity, projectile motion, and overlap/collision handling 
+driven by blueprint-specified parameters. 
+● HCI: Prompt dashboard design, real -time loading stage feedback, game controls overlay 
+design, and post-game outcome screen interaction flows. 
+● Object Oriented Programming: Modular game system design (PlayerSystem, 
+EnemySystem, CollectibleSystem, etc.) using JavaScript module patterns to ensure 
+independent testability, reusability across genre templates, and clean integration through the 
+Scene Assembler. 
+● Applied Physics: Automated application of physics rules to generated entities and 
+environments. 
+● Linear Algebra: Used for procedural mesh generation, dynamic camera controls, and 
+physics calculation. 
+ 
+ 
+  
+
+--- PDF PAGE 18 ---
+ 
+11 
+ 
+Chapter 2: Requirement Analysis 
+ 
+This chapter presents a complete requirements analysis for AETHER — the Autonomous Engine for 
+Text-to-Heuristic Environmental Rendering. The system allows users to type a natural language 
+prompt and receive a browser -playable 2D game prototype, which can be saved to their account, 
+shared with other users, and replayed at any time. The sections that follow define the user classes, 
+operating environment, design constraints, use case scope, functional requirements derived from UI 
+mock-ups, non-functional requirements, and external interface requirements that govern the system's 
+development. 
+ 
+2.1 User Classes and Characteristics 
+AETHER is a web-based platform accessible to a broad audience ranging from casual users with no 
+technical background to internal administrators. Three primary user classes have been identified, each 
+with distinct characteristics, expectations, and interaction patterns. The table below provides a 
+detailed description of each class. 
+ 
+Table 2.1: User Classes and Characteristics 
+User Class Description Technical 
+Proficiency 
+Frequency of 
+Use 
+Guest / Casual User A visitor who accesses 
+AETHER without creating 
+an account. Can explore the 
+platform and view a demo 
+but cannot generate or save 
+games. 
+Low — no 
+technical 
+background 
+required; expects 
+simple, guided 
+interactions. 
+Occasional; 
+browses to 
+evaluate the 
+platform before 
+registering. 
+Registered User A user who has created an 
+account on the AETHER 
+web platform. Can submit 
+text prompts, generate 
+browser-playable games, 
+save games to their 
+library, and replay saved 
+games. 
+Low to Medium 
+— comfortable 
+using web 
+applications but 
+requires no game 
+development or 
+programming 
+knowledge. 
+Regular; 
+expected to use 
+the platform 
+multiple times 
+per week to 
+generate and 
+test games. 
+System Administrator An internal technical user 
+responsible for monitoring 
+API usage, managing user 
+accounts, reviewing error 
+logs, and maintaining 
+system health. 
+High — familiar 
+with backend 
+systems, API 
+dashboards, and 
+database 
+management. 
+As needed; 
+accesses the 
+system for 
+maintenance, 
+trouble shooting, 
+or policy 
+enforcement. 
+
+--- PDF PAGE 19 ---
+ 
+12 
+ 
+ 
+2.2 Operating Environment 
+AETHER is a fully browser-based web application. All game generation, rendering, and account 
+management functionality is  accessible through a standard web browser with no software 
+installation required on the user's machine. The following table lists the operating environment 
+requirements. 
+ 
+Table 2.2: Operating Environment Requirements 
+ID Operating Environment Requirement 
+OE-1 The AETHER web application shall operate correctly on all modern browsers: 
+Google Chrome (v100+), Mozilla Firefox (v100+), Microsoft Edge (v100+), and 
+Apple Safari (v15+). Internet Explorer is not supported. 
+OE-2 The system shall function on standard desktop and laptop devices running 
+Windows 10/11, macOS 12+, or Ubuntu 20.04+, with a minimum of 4 GB RAM and 
+a stable internet connection of at least 5 Mbps. 
+OE-3 The Phaser.js game engine shall render games within the browser's HTML5 
+canvas element. No external plugins or game clients shall be required for game 
+playback. 
+OE-4 The backend API (Python FastAPI or Node.js) shall be deployed on a cloud platform 
+(e.g., Render, Railway, or AWS EC2). The database (PostgreSQL or Firebase or 
+MongoDB) shall be hosted remotely and accessed through secure API connections. 
+OE-5 The AI inference endpoint (OpenAI or DeepSeek API) shall be accessed over 
+HTTPS. The system shall not require a locally installed AI model on the user's 
+device. 
+OE-6 The application shall provide a responsive layout suitable for widescreen 
+monitors (1280px minimum width). Mobile device support is out of scope for the 
+current version. 
+2.3 Design and Implementation Constraints 
+The following constraints define the fixed conditions and decisions that restrict available design 
+and implementation choices. These constraints are primarily a consequence of the project's scope, 
+timeline, and team resource limitations. While non -negotiable for the current prototype, any 
+subsequent changes will be subject to approval and oversight by GRAYHAT DEVELOPERS and 
+the project supervisors. 
+ 
+Table 2.3: Design and Implementation Constraints 
+ID Constraint Description 
+
+--- PDF PAGE 20 ---
+ 
+13 
+ 
+CON-1 The system shall use Phaser.js (v3.x) as the primary browser-based 2D game 
+rendering engine. Three.js and Unity WebGL are excluded to keep scope 
+manageable within the project timeline. 
+ 
+CON-2 Game logic generation shall be prompt-driven and configuration-based. The AI 
+model shall produce a structured Game Blueprint (JSON) that parameterizes 
+pre-built Phaser.js game templates. Full arbitrary code generation is out of scope. 
+CON-3 The system shall support only two/three game genres in the initial release: Space 
+Shooter (top-down, enemy avoidance and shooting) and Endless Runner / Coin 
+Collector (side-scrolling lane-based collection). Additional genres constitute 
+future work. 
+CON-4 The AI model used shall be accessed through an external API (OpenAI GPT or 
+Gemini). 
+CON-5 All user authentication shall be handled through a third-party service (e.g., Firebase 
+Auth or Supabase Auth) to avoid implementing custom authentication 
+from scratch, reducing security risk. 
+CON-6 Generated games shall be stored as Game Blueprint JSON files in the database, 
+not as compiled or deployed executables. Game reconstruction from JSON shall 
+happen at runtime in the browser. 
+CON-7 The front-end framework shall be React.js. The choice of backend language 
+(Python FastAPI vs. Node.js) is subject to change during development depending 
+on integration requirements. 
+ 
+  
+
+--- PDF PAGE 21 ---
+ 
+14 
+ 
+ 
+2.4 Use Case Diagram 
+Actors: Guest User, Registered User, System Administrator. 
+Core Use Cases: Browse Community Gallery, Play Demo Game, Register Account, Login, 
+Submit Generation Prompt, Generate Game, Play Generated Game, Save Game to Library, View 
+Personal Game Library, Load Saved Game, Rename Saved Game, Delete Saved Game, Share 
+Game (generate public link), Edit Game (re -prompt with existing blueprint), Monitor Blueprint 
+Validation Logs (Admin), Manage User Accounts (Admin). 
+ 
+ 
+ 
+                                Figure 2-1: Use case diagram 
+ 
+  
+ 
+13 
+
+--- PDF PAGE 22 ---
+ 
+15 
+ 
+2.5 Requirement Identifying Technique 
+This project employs Mock -up Based Requirement Analysis as the primary technique for 
+identifying and documenting functional requirements. UI mock-ups for each major screen of the 
+AETHER platform were designed using Figma to visually represent user interactions. Functional 
+requirements are derived from each screen's interactive elements, ensuring that every listed 
+requirement corresponds to a concrete, demonstrable user action. 
+In addition, an Event-Response approach is used to supplement the mock -up based requirements 
+for backend processes that do not have a direct UI element — such as the AI API callback handling, 
+game blueprint validation, and session timeout management. 
+The following mock-up screens were produced and used as the basis for requirement elicitation: 
+• M1 — Registration and Login Page 
+• M2 — Main Dashboard (Prompt Input and Genre Selection) 
+• M3 — Game Generation Loading Screen 
+• M4 — In-Browser Game Play Screen 
+• M5 — Game Library (Saved Games) 
+ 
+Table 2.4: Event Table 
+ 
+ 
+Event Name 
+ 
+Trigger 
+ 
+Source 
+System 
+State 
+(Before) 
+ 
+Response 
+System 
+State 
+(After) 
+Exception 
+Handling 
+User 
+Registration 
+User submits 
+signup form 
+ 
+User User not 
+registered 
+Validate 
+input, store 
+user in 
+database 
+User 
+account 
+created 
+Invalid input → 
+show error 
+message 
+ 
+User Login 
+ 
+User submits 
+credentials 
+ 
+User 
+ 
+User not 
+logged in 
+Authenticate 
+user, create 
+session 
+User logged 
+in, 
+dashboard 
+loaded 
+Wrong 
+credentials → 
+authenticatio
+n error 
+Prompt 
+Submission 
+User enters 
+prompt 
+ 
+User 
+User logged 
+in, no active 
+generation 
+Send prompt to 
+AI for 
+processing 
+Prompt 
+queued for 
+processing 
+Empty/invalid 
+prompt → 
+reject input 
+Blueprint 
+Generation 
+Prompt 
+received 
+ 
+AI System 
+Prompt 
+received, no 
+blueprint 
+Convert prompt 
+into JSON 
+blueprint 
+Blueprint 
+generated 
+AI failure → 
+retry 
+generation 
+Blueprint 
+Validatio
+n 
+JSON 
+generated 
+ 
+System 
+Raw 
+blueprint 
+available 
+Validate 
+structure, 
+values, schema 
+Valid 
+blueprint 
+Invalid JSON 
+→ send back 
+for correction 
+ 
+
+--- PDF PAGE 23 ---
+ 
+16 
+ 
+Blueprint 
+Correction 
+Invalid 
+blueprint 
+detected 
+ 
+System/AI 
+Invalid 
+blueprint 
+exists 
+Request AI to 
+regenerate 
+valid JSON 
+Corrected 
+blueprint 
+generated 
+Multiple 
+failures → 
+notify user 
+ 
+Game 
+Generation 
+Valid 
+blueprint 
+available 
+ 
+System 
+No active 
+game 
+instance 
+Generate 
+player, 
+enemies, 
+objects 
+Game 
+instance 
+created 
+Missing fields 
+→ fallback 
+defaults 
+Game 
+Rendering 
+Game 
+initialized 
+ 
+System 
+Game 
+instance 
+created 
+Render game in 
+browser using 
+engine 
+Playable 
+game 
+displayed 
+Rendering error 
+→ reload scene 
+ 
+Save Game User clicks 
+save 
+ 
+User/System 
+Game exists 
+but not 
+saved 
+Store blueprint 
+and metadata in 
+database 
+Game saved 
+in user 
+account 
+DB error → 
+retry or notify 
+user 
+ 
+Load Game User selects 
+saved game 
+ 
+User 
+Game 
+stored in 
+database 
+Fetch blueprint 
+and regenerate 
+game 
+Game 
+loaded and 
+playable 
+Game not found 
+→ error 
+message 
+Modify 
+Game 
+User submits 
+modification 
+prompt 
+ 
+User 
+Existing 
+game 
+loaded 
+Send blueprint 
++ new prompt 
+to AI 
+Updated 
+blueprint 
+generated 
+Invalid 
+modification 
+→ reject 
+prompt 
+ 
+Regenerate 
+Game 
+Updated 
+blueprint 
+received 
+ 
+System 
+Old game 
+instance 
+active 
+Re-run 
+generator with 
+updated 
+blueprint 
+Updated 
+game 
+instance 
+Generation 
+failure → revert 
+to previous 
+version 
+Version 
+Save 
+(Optional) 
+Game 
+modified 
+ 
+System 
+Existing 
+version 
+stored 
+Save new 
+version with 
+timestamp 
+Multiple 
+versions 
+stored 
+Storage failure 
+→ retry 
+ 
+Logout User clicks 
+logout 
+ 
+User User logged 
+in 
+Destroy session 
+and clear 
+authentication 
+User logged 
+out 
+Session error → 
+force logout 
+2.6 Functional Requirements 
+This section documents all functional requirements derived from the AETHER UI mock -ups. 
+Requirements are organized by feature group, each corresponding to a primary mock -up screen. 
+Each requirement is assigned a unique FR identifier, a testable statement, and a business rule where 
+applicable. 
+  
+
+--- PDF PAGE 24 ---
+ 
+17 
+ 
+2.6.1 Module 1: Web Platform & User Management — Authentication (Mock-up M1) 
+ F 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+               Figure 2-2: Mockup 
+ 
+   
+Table 2.5: Functional Requirements — User Authentication 
+Feature (derived 
+from UI) 
+Functional Requirement (FR-ID: 
+Statement) 
+Business Rule 
+User Registration FR1.1: The system shall allow a new 
+user to register using a valid email 
+address and password. 
+Email must follow standard 
+format. Password must be at 
+least 8 characters and contain at 
+least one letter 
+and one number. 
+User 
+Authentication 
+FR1.2: The system shall authenticate a 
+registered user by validating their 
+email and password against stored 
+records. 
+Accounts shall be 
+temporarily locked after 5 
+consecutive failed login 
+attempts. 
+Password 
+Recovery 
+FR1.3: The system shall allow a 
+registered user to initiate a password 
+reset by providing their registered 
+email address. 
+A password reset link shall 
+expire after 30 minutes. 
+Session 
+Management 
+FR1.4: The system shall maintain the 
+user's authenticated session across 
+page reloads until the user explicitly 
+logs out. 
+Session tokens shall be stored 
+securely and expire after 7 days 
+of inactivity. 
+
+--- PDF PAGE 25 ---
+ 
+18 
+ 
+Logout FR1.5: The system shall allow the user 
+to log out, which shall immediately 
+invalidate their active session. 
+All session data shall be 
+cleared from the browser upon 
+logout. 
+2.6.2 Module 2 Semantic Intent Parser & Blueprint Generator (Mock-up M2, M3) 
+                             Figure 2-3:Mockup 
+ 
+ 
+Table 2.6: Functional Requirements — Game Generation 
+Feature (derived 
+from UI) 
+Functional Requirement (FR-ID: 
+Statement) 
+Business Rule 
+Prompt Input 
+Field 
+FR2.1: The system shall provide a text 
+input field where the authenticated user 
+can type a natural language game 
+description. 
+Prompt shall be limited to 500 
+characters. Empty prompts 
+shall not be 
+submitted. 
+Genre Selection 
+(Optional) 
+FR2.2: The system shall allow the user 
+to optionally select a preferred game 
+genre (Space Shooter or Endless 
+Runner) before generating. 
+If no genre is selected, the AI 
+shall infer the genre from the 
+prompt text. 
+Generate Button FR2.3: The system shall send the user's 
+prompt to the backend AI pipeline 
+upon activation of the Generate button, 
+and display a loading indicator 
+showing the current stage (Parsing, 
+Building, Launching). 
+The Generate button shall be 
+disabled while a generation is 
+already in progress to prevent 
+duplicate requests. 
+
+
+--- PDF PAGE 26 ---
+ 
+19 
+ 
+Generation 
+Failure 
+FR2.4: The system shall display a 
+descriptive error message if game 
+generation fails, and shall oﬀer the user 
+the option to retry with the same or a 
+modified prompt. 
+If the AI returns an invalid or 
+incomplete blueprint, the 
+system shall attempt one 
+automatic retry before 
+surfacing the error. 
+Prompt History FR2.5: The system shall display the 
+last 5 prompts used by the 
+Prompt history shall be 
+stored in the browser session 
+ 
+ authenticated user in the current 
+session as selectable suggestions. 
+and shall not persist after 
+logout. 
+2.6.3 Modules 3 & 4: Blueprint Validation & Autonomous Self-Correction 
+Table 2.7: Functional Requirements — Blueprint Validation & Self-Correction 
+Feature (derived from 
+pipeline) 
+Functional Requirement (FR-ID: 
+Statement) 
+Business Rule 
+JSON Schema 
+Validation 
+FR4A.1: The system shall validate 
+every AI-generated Game Blueprint 
+JSON against the defined schema 
+immediately upon receipt, checking 
+all required fields, data types, value 
+ranges, and inter-field logical 
+constraints. 
+A blueprint shall not be 
+forwarded to the Scene 
+Assembler until it has 
+passed full schema 
+validation. Any blueprint 
+that fails is routed to the 
+Self-Correction Loop. 
+Semantic Consistency 
+Check 
+FR4A.2: The system shall enforce 
+inter-field logical rules beyond 
+structural schema checks — 
+including genre-entity consistency 
+(e.g., a Space Shooter blueprint must 
+contain an enemies block) and win-
+condition completeness (e.g., a 
+score-based win condition must 
+include a positive targetScore value). 
+Logical constraint violations 
+shall be treated as validation 
+failures and included in the 
+correction report passed to 
+the LLM. 
+Correction Prompt 
+Construction 
+FR4A.3: Upon validation failure, the 
+system shall automatically construct 
+a correction prompt containing the 
+original user prompt, the invalid 
+blueprint JSON, and the specific 
+field-level errors in plain language, 
+and re-submit it to the LLM API. 
+The correction prompt shall 
+clearly identify each 
+violated constraint so the 
+LLM can produce a targeted 
+fix rather than a full 
+regeneration. 
+Iteration Limit & 
+Termination 
+FR4A.4: The self-correction loop 
+shall attempt a maximum of 3 re-
+The iteration count and each 
+intermediate blueprint shall 
+
+--- PDF PAGE 27 ---
+ 
+20 
+ 
+queries. If a valid blueprint is not 
+produced within 3 iterations, the 
+system shall surface a structured 
+failure message to the user with a 
+suggestion to rephrase the prompt. 
+be logged. The system shall 
+never pass a blueprint that 
+has failed validation to the 
+rendering layer under any 
+circumstances. 
+Correction Logging FR4A.5: The system shall log all 
+validation attempts, correction 
+prompts, intermediate blueprints, and 
+final outcomes (success or failure 
+with iteration count) to the backend 
+application log. 
+Logs shall be accessible to 
+the System Administrator 
+for performance monitoring 
+and model evaluation 
+purposes. 
+2.6.4 Module 6: In-Browser Game Runtime & Player Interaction (Mock-up M4) 
+                             Figure 2-4:Mockup 
+ 
+Table 2.8: Functional Requirements — Game Playback 
+Feature (derived 
+from UI) 
+Functional Requirement (FR-ID: 
+Statement) 
+Business Rule 
+In-Browser Game 
+Canvas 
+FR3.1: The system shall render the 
+generated game inside an HTML5 
+canvas element embedded in the web 
+page, using Phaser.js, without requiring 
+any external downloads or plugins. 
+The game canvas shall be 
+displayed at a fixed resolution 
+of 800x600 pixels with 
+responsive scaling. 
+
+
+--- PDF PAGE 28 ---
+ 
+21 
+ 
+Game Controls 
+Display 
+FR3.2: The system shall display a 
+controls guide (keyboard shortcuts) 
+below or beside the game canvas 
+before the user begins playing. 
+Controls shall be derived 
+from the active game genre 
+template. 
+Play / Pause FR3.3: The system shall allow the user 
+to pause and resume the running game 
+using a dedicated UI button or the 
+Escape key. 
+Pausing shall freeze all game 
+state. Timer-based mechanics 
+shall halt during 
+pause. 
+Restart Game FR3.4: The system shall allow the user 
+to restart the current game from the 
+Restarting shall reset all 
+game state (score, lives, 
+position) to initial values. 
+ beginning without re-generating the 
+blueprint. 
+ 
+Win / Loss 
+Feedback 
+FR3.5: The system shall display a 
+game-over or victory screen with the 
+player's final score when a win or 
+loss 
+condition is met. 
+The screen shall oﬀer the user 
+the options: Play Again, Save 
+Game, and Generate 
+New Game. 
+ 
+2.6.5 Module 4: Game Library and Saved Games (Mock-up M5) 
+ 
+                             Figure 2-5:Mockup 
+ 
+Table 2.9: Functional Requirements — Game Library 
+Feature (derived Functional Requirement (FR-ID: Business Rule 
+
+
+--- PDF PAGE 29 ---
+ 
+22 
+ 
+from UI) Statement) 
+Save Game 
+Button 
+FR4.1: The system shall allow the 
+authenticated user to save a generated 
+game to their personal library by 
+providing a game name. 
+A user shall be limited to 
+saving a maximum of 20 
+games per account in the 
+prototype phase. 
+Game Library 
+View 
+FR4.2: The system shall display a list 
+of all games saved by the authenticated 
+user, showing the game name, genre, 
+and date of creation. 
+Games shall be listed in 
+reverse chronological order 
+(most recently saved first). 
+Load and Play 
+Saved Game 
+FR4.3: The system shall allow the user 
+to select any game from their library 
+and launch it directly in the browser 
+game canvas. 
+Loading a saved game shall 
+reconstruct it from its stored 
+JSON blueprint at runtime. 
+ 
+Delete Saved 
+Game 
+FR4.4: The system shall allow the user 
+to permanently delete a saved game 
+from their library after a confirmation 
+prompt. 
+Deleted games cannot be 
+recovered. The user shall 
+confirm deletion before it is 
+executed. 
+Rename Saved 
+Game 
+FR4.5: The system shall allow the user 
+to rename a saved game from their 
+library. 
+Game names shall be unique 
+per user account and limited 
+to 50 characters. 
+2.6.6 Backend Event-Response Requirements 
+The following requirements govern backend processes that are triggered by system events rather 
+than direct user interactions. 
+ 
+• FR5.1: The system shall validate the structure and logical consistency of every Game Blueprint 
+JSON returned by the AI API before passing it to the Phaser.js rendering layer. If the blueprint 
+fails validation, the system shall invoke the Autonomous Self -Correction Loop (Module 4), 
+which will construct a targeted correction prompt and re -query the LLM API for up to 3 
+iterations. If a valid blueprint is not produced within 3 iterations, the system shall return a 
+structured failure message to the frontend. Under no circumstances shall an invalid blueprint be 
+forwarded to the Scene Assembler. 
+• FR5.2: The system shall log all game generation requests, including the submitted prompt, the 
+AI API response time, the blueprint validation result, and any errors, to the backend application 
+log for administrator review. 
+• FR5.3: The system shall automatically expire authenticated user sessions after 7 days of 
+inactivity, requiring re-authentication on the next visit. 
+• FR5.4: If the external AI API becomes unreachable during a  generation request, the backend 
+shall return a structured error response to the front-end within 15 seconds and shall not leave the 
+request hanging indefinitely. 
+ 
+
+--- PDF PAGE 30 ---
+ 
+23 
+ 
+2.7 Non-Functional Requirements 
+This section defines the quality attributes that the AETHER system must satisfy. All requirements 
+are expressed in specific, measurable, and verifiable terms. These requirements apply to the system 
+as a whole unless otherwise specified. 
+2.7.1 Reliability 
+Table 2.10: Reliability Requirements 
+ID Requirement Statement 
+REL-1 The AETHER web application shall maintain a minimum uptime of 95% during 
+active development and testing phases. System downtime for maintenance shall 
+be communicated to users in advance. 
+REL-2 The game generation pipeline shall return a valid, playable game or a descriptive 
+failure message in 100% of submitted requests. Silent failures with no user 
+feedback shall not occur. 
+REL-3 In the event of a loss of connection to the AI inference API during generation, 
+the system shall detect the failure within 15 seconds, gracefully abort the request, 
+and notify the user without crashing. 
+2.7.2 Usability 
+Table 2.11: Usability Requirements 
+ID Requirement Statement 
+USE-1 A first-time user with no prior knowledge of the system shall be able to successfully 
+generate and play their first game within 5 minutes of landing on 
+the platform, without consulting any documentation. 
+USE-2 All interactive controls (prompt field, generate button, game controls) shall be clearly 
+labelled. Control descriptions shall be visible without scrolling on a 
+1280x720 / 1980x1080 display. 
+USE-3 Error messages shall be written in plain, non-technical English and shall include 
+a suggested corrective action (e.g., 'Your prompt was unclear — try describing the 
+game type, such as space shooter or coin collector'). 
+USE-4 The loading screen during game generation shall display the current processing 
+stage (Parsing Prompt, Building Blueprint, Launching Game) so the user understands 
+progress and does not perceive the system as frozen. 
+2.7.3 Performance 
+Table 2.12: Performance Requirements 
+ID Requirement Statement 
+
+--- PDF PAGE 31 ---
+ 
+24 
+ 
+PER-1 95% of game generation requests shall complete within 180 seconds of prompt 
+submission, measured from the time the user presses Generate to the time the game 
+appears on screen. This accounts for AI API latency. 
+PER-2 The game rendering frame rate shall maintain a minimum of 30 frames per 
+second (FPS) on standard hardware (Intel Core i5 / equivalent, 8 GB RAM, integrated 
+graphics) when running Phaser.js games in a browser. 
+PER-3 The AETHER web application's initial page load time shall not exceed 5 
+seconds on a standard 20 Mbps internet connection. 
+PER-4 Loading a previously saved game from the user's library shall complete within 30 
+seconds, as the blueprint is retrieved from the database and reconstructed by 
+the Phaser.js engine. 
+ 
+2.7.4 Security 
+Table 2.13: Security Requirements 
+ID Requirement Statement 
+SEC-1 All communication between the client browser and the backend server shall be 
+transmitted over HTTPS using TLS 1.2 or higher to ensure data confidentiality and 
+integrity. 
+SEC-2 User passwords shall never be stored in plaintext. The authentication service 
+shall store password hashes using a secure, industry-standard algorithm (e.g., bcrypt). 
+SEC-3 The system shall sanitize all user-provided text inputs before transmitting them 
+to the AI inference API, preventing prompt injection attacks that could manipulate 
+AI behaviour. 
+ 
+SEC-4 The backend AI inference API key shall not be exposed to the client-side 
+browser. All calls to the external AI service shall be routed through the AETHER 
+backend API. 
+SEC-5 Each authenticated user shall only be permitted to access, modify, or delete 
+games belonging to their own account. Cross-user data access shall not be permitted. 
+ 
+ 
+2.8 External Interface Requirements 
+This section defines the requirements governing how AETHER interacts with users, external 
+software services, hardware, and communication channels. 
+2.8.1 User Interface Requirements 
+
+--- PDF PAGE 32 ---
+ 
+25 
+ 
+• The AETHER user interface shall adhere to the following standards and conventions to ensure 
+a consistent and accessible experience: 
+• UI-1: The application shall use a consistent design langua ge throughout, with a dark -themed 
+color palette suitable for a creative, game-adjacent product. Font sizes shall not fall below 14px 
+for body text. 
+• UI-2: All primary actions (Generate, Save, Play, Load) shall be presented as clearly labeled 
+buttons with vi sible hover states. Icon -only buttons shall not be used without accompanying 
+tooltips. 
+• UI-3: The prompt input area shall display a character counter in real-time, indicating remaining 
+characters out of the 1200-character limit. 
+• UI-4: The game canvas area s hall be centered on the screen and visually separated from 
+surrounding UI elements using a distinct border or container. 
+• UI-5: Navigation between the main sections of the platform (Generate, Library, Account) shall 
+be accessible from a persistent top navigation bar visible on all pages. 
+• UI-6: All system -generated messages — including success notifications, error alerts, and 
+loading states — shall follow a uniform visual style (color coding: green for success, red for 
+error, yellow for warning). 
+2.8.2 Software Interface Requirements 
+AETHER interacts with multiple external software services. The table below summarizes each 
+interface, the interacting component, the nature of the interaction, and the communication protocol 
+used. 
+ 
+Table 2.14: Software Interface Requirements 
+Interface Component Interaction Description Protocol / 
+Format 
+SI-1: AI Inference 
+API 
+OpenAI GPT API 
+or DeepSeek API 
+The AETHER backend shall 
+transmit the structured game 
+generation prompt and 
+HTTPS / REST, 
+JSON request and 
+response bodies. 
+ 
+  receive the Game Blueprint 
+JSON response. 
+ 
+SI-2: 
+Authentication 
+Service 
+Firebase Auth or 
+Supabase Auth 
+The system shall use this 
+service to register users, 
+validate credentials, issue 
+session tokens, and handle 
+password reset flows. 
+HTTPS / 
+SDK-based calls, 
+JWT tokens. 
+SI-3: Database PostgreSQL (via 
+Supabase) or 
+Firebase Firestore 
+Or MongoDB 
+Atlas 
+The backend shall store and 
+retrieve user records, Game 
+Blueprint JSON files, and 
+game metadata (name, 
+genre, date). 
+MongoDB Wire 
+Protocol / Mongoose 
+ODM Database SDK 
+or REST API, JSON 
+data format. 
+
+--- PDF PAGE 33 ---
+ 
+26 
+ 
+SI-4: Phaser.js 
+Engine 
+Phaser.js v3.x 
+(loaded in 
+browser) 
+The front-end shall pass the 
+received Game Blueprint 
+JSON to the Phaser.js game 
+loader, which instantiates the 
+appropriate game template 
+and configures it with the 
+blueprint parameters. 
+In-browser 
+JavaScript module 
+interface. 
+SI-5: React 
+Front-End 
+React.js 
+Applicatio
+n 
+The front-end React 
+application shall 
+communicate with the 
+AETHER backend API via 
+REST to submit prompts, 
+retrieve blueprints, and 
+manage saved game data. 
+HTTPS / REST, 
+JSON payloads. 
+2.8.3 Hardware Interface Requirements 
+AETHER is a fully software -based web application and does not interface with any dedicated 
+hardware components. The following minimal hardware expectations apply to the client -side 
+device: 
+HI-1: The client device shall have a keyboard and pointing device (mouse or trackpad) available, 
+as keyboard controls are used during game play and mouse input is used for all interface 
+interactions. HI-2: The client device shall have a display with a minimum resolution of 1280 x 720 
+pixels to render the game canvas and surrounding UI without horizontal scrolling. 
+HI-3: No specialized hardware (GPU, game controllers, sensors) is required. Standard integrated 
+graphics are suﬃcient to render Phaser.js 2D canvas games at the target frame rate. 
+2.8.4 Communication Interface Requirements 
+The following requirements define the communication standards used by the AETHER system: 
+CI-1: All client-server communication shall occur over HTTPS (port 443) using TLS 1.2 or higher. 
+Unencrypted HTTP connections shall be automatically redirected to HTTPS.  
+CI-2: The AETHER backend API shall communicate with all external services (AI API, 
+authentication service, database) using standard RESTful HTTP methods (GET, POST, PUT , 
+DELETE) with JSON request and response bodies. 
+CI-3: The system shall send an email notification to the user upon successful account registration, 
+containing a verification link. This email shall be dispatched through a third -party transactional 
+email service (e.g., SendGrid or Resend) with a delivery expectation of under 60 seconds. 
+CI-4: Password reset communications shall be delivered via email through the same transactional 
+email service. Reset links shall be unique, single-use, and shall expire after 30 minutes. 
+ 
+  
+
+--- PDF PAGE 34 ---
+ 
+27 
+ 
+ Chapter 3: Design and Architecture 
+This chapter presents the complete design and architectural framework of AETHER — the 
+Autonomous Engine for Text -to-Heuristic Environmental Rendering. It covers the conceptual 
+system architecture, the architectural style and pattern applied, all design models including Data 
+Flow Diagrams, Activity Diagrams, Sequence Diagrams, a Class Diagram, and a State Transition 
+Diagram, followed by the data design and Entity Relationship Diagram. These design artifacts  
+collectively bridge the gap between the requirements defined in Chapter 2 and the 
+implementation described in Chapter 4, providing a comprehensive structural blueprint of how 
+AETHER operates at every layer of the system. 
+ 
+3.1 System Architecture Overview 
+AETHER has five main components: the React frontend, the FastAPI backend with its 
+orchestrator, the external LLM provider, the trusted Phaser runtime and the Playwright QA 
+runner, backed by SQLite and an artifact store. The frontend submits prompts and polls for status; 
+it holds no game -generation logic and no API key. The backend persists a job, then the 
+orchestrator runs planning, validation, building, testing and, if needed, repair. The model is called 
+only through a provider adapter and returns data, ne ver code. The Phaser runtime loads the 
+validated GameIR and composes tested mechanics in the browser. The QA runner opens the real 
+game page, drives it with keyboard input and a read -only test hook, and writes a report back to 
+the orchestrator. 
+3.1.1 Purpose 
+The purpose of this section is to provide a conceptual view of the AETHER system that illustrates 
+the big-picture design — showing where each module resides, what technologies are used, and 
+how data and control flow between system components. This view is int ended to help all 
+stakeholders, including non -technical readers, understand how the system operates at a macro 
+level without requiring knowledge of internal implementation details. 
+ 
+  
+
+--- PDF PAGE 35 ---
+ 
+28 
+ 
+3.2 Conceptual Architecture Diagram 
+ 
+This section outlines the required elem ents for presenting the conceptual architecture of the 
+AETHER system. The diagram and accompanying explanation clearly depict the major system 
+components and the way they interact within the overall platform. The architecture illustrate: 
+ 
+● Frontend modules (Web and/or Mobile) 
+● Backend services and API layer 
+● Database and storage components 
+● Authentication and authorization mechanisms 
+● Admin panel and management modules 
+● Third-party services and external integrations 
+ 
+ 
+ 
+
+
+--- PDF PAGE 36 ---
+ 
+29 
+ 
+Figure 3.1: Conceptual Diagram  for AETHER  
+
+--- PDF PAGE 37 ---
+ 
+30 
+ 
+3.2.1 Technologies and Services 
+Table 3.1: Technologies, Components, and Security Mechanisms Used in AETHER System Architecture 
+ 
+Component Description Technology 
+Used 
+Security 
+Mechanism 
+Frontend 
+Application 
+User-facing interface for prompt 
+entry, game play, library 
+management, and gallery 
+browsing. 
+React.js  
+ 
+SSL/TLS, Input 
+Validation, CSRF 
+Protection 
+Backend API Core pipeline: semantic parsing, 
+blueprint generation, validation, 
+self-correction, scene assembly. 
+Python FastAPI JWT Authentication, 
+Rate Limiting, 
+Prompt Sanitization 
+Database  Stores user records, game 
+metadata, and Game Blueprint 
+JSON objects. 
+MongoDB Atlas  
+PostgreSQL 
+(Supabase) or 
+Firebase 
+Firestore 
+Role-Based  Access 
+Control (RBAC), 
+Encrypted 
+Connections 
+ 
+Orchestrator Job state machine, retries, repair Python services Bounded loops and 
+timeouts 
+Authentication 
+service 
+User registration, login, session 
+token issuance, session expiry, 
+password reset. 
+Firebase Auth 
+or Supabase 
+Auth 
+JWT Tokens, 7-day 
+Inactivity Expiry, 5-
+attempt Account 
+Lockout 
+Validator  Schema and semantic validation Pydantic v2 Rejects unsupported 
+specs; no code or 
+URLs 
+Phaser.j
+s Game 
+Engine 
+Browser-based 2D game 
+rendering, real -time physics, 
+collision detection, and game 
+loop management 
+Phaser.js v3.x Sandboxed browser 
+execution; no server-
+side access 
+Blueprint 
+Validation/ QA 
+runner 
+Enforces Game Blueprint JSON 
+schema correctness and inter-field 
+logical constraints 
+Python / AJV -
+equivalent JSON 
+Schema 
+Validator/Playwr
+ight + Chromium 
+Server-side only; no 
+invalid blueprint ever 
+reaches the rendering 
+layer 
+Subprocess isolation, 
+180 s timeout 
+ 
+ 
+3.3 Architecture Style / Pattern 
+AETHER follows a Layered Architecture Pattern  combined with a Pipeline-and-Filter 
+
+--- PDF PAGE 38 ---
+ 
+31 
+ 
+design principle applied specifically to the backend game generation workflow. This hybrid 
+approach was selected because the game generation process is inherently sequential — each stage 
+consumes the well-defined output of the previous stage and produces a transformed result for the 
+next — and because each stage can fail independently with a controlled, isolated fallback 
+mechanism. A monolithic or flat architecture would make it impossible to intercept validation 
+failures between the AI response and the ren dering layer, or to insert the Self -Correction Loop 
+without disrupting surrounding components. 
+At the macro level, AETHER is organized into three tiers: 
+ 
+1. Presentation Layer (React.js Frontend): 
+Manages all user interactions and UI state. Renders the prompt dashboard, generation 
+status display, game canvas, and library interface. Communicates with the backend 
+exclusively via HTTPS REST calls. Contains no blueprint logic, no game generation 
+logic, and no direct access to any external service other than the Auth SDK. 
+ 
+2. Application Layer (Backend / API Server): 
+Implements the complete game generation pipeline as five discrete, independently 
+testable stages: Semantic Intent Parser → AI API Caller → Blueprint Validation Engine 
+→ Autonomous Self -Correction Loop → Scene Assembler. Each stage has a single 
+responsibility, accepts a defined input type, and produces a defined output type. This 
+design ensures that any stage can be modified, tested, or replaced w ithout affecting 
+adjacent stages. 
+ 
+3. Data Layer (PostgreSQL / Firebase Firestore): 
+Handles all persistent storage — user account records, saved game metadata, Game 
+Blueprint JSON objects, and application logs. Game reconstruction from stored JSON 
+occurs at runtime in the browser, keeping the database schema simple and storage costs 
+low. 
+This architecture enforces strict separation of concerns: the frontend is fully decoupled from 
+game logic; the validation engine is fully decoupled from the AI API; and the Sc ene Assembler 
+is constitutionally incapable of receiving an unvalidated blueprint, since the validation engine 
+gates access to it. 
+ 
+  
+
+--- PDF PAGE 39 ---
+ 
+32 
+ 
+ 
+Figure 3.2: Architecture Pattern for AETHER -Layered Architecture with Backend Generation Pipeline 
+ 
+ 
+3.4 Design Models 
+This section presents all design models developed for the AETHER system. Because AETHER 
+employs an Object-Oriented development approach on both the React.js frontend (component -
+based architecture) and the FastAPI backend (class-based service modules), and because its core 
+value is the progressive transformation of data through a defined pipeline, both OOP design 
+models and Data Flow Diagrams are applicable and included. OOP models describe the structural 
+and behavioral design of the system's classes and components. Data Flow Diagrams describe the 
+movement and transformation of data through the pipeline — which is particularly well suited 
+to AETHER since the system's primary function is transforming a raw text prompt into a playable 
+game through a sequence of data-processing stages. 
+All models focus exclusively on core, non -trivial workflows. Trivial operations such as login, 
+logout, and view profile are excluded in accordance with the template guidelines. 
+ 
+3.4.1 Design Models for Procedural Approach 
+The following models are included for this project: 
+ 
+
+
+--- PDF PAGE 40 ---
+ 
+33 
+ 
+ Data Flow Diagrams 
+Data Flow Diagrams illustrate how data originates, flows, is transformed at each 
+processing stage, and is stored or consumed within the AETHER system. Three levels of 
+DFDs are provided: Level 0 (Context Diagram), Level 1 (major functional processes), 
+and Level 2 (detailed sub-diagrams for each major process). 
+ Level 0: 
+The Level 0 Context Diagram represents the entire AETHER system as a single 
+process. It defines the system boundary and shows all  external entities that interact 
+with the system, along with the data that flows between them and the system. The 
+four external entities are: Registered User, Guest User, System Administrator, and 
+AI Inference API. 
+The Registered User is the primary actor,  submitting natural language prompts and 
+receiving playable games, error messages, and library management responses. The 
+Guest User can browse the community gallery and play public games without an 
+account. The System Administrator accesses logs and manage s user accounts from 
+the administrative interface. The AI Inference API is an external software entity that 
+receives structured LLM queries from the system and returns raw Game Blueprint 
+JSON responses. 
+ 
+Figure 3.3: DFD Level 0 — Context Diagram for AETHER 
+
+
+--- PDF PAGE 41 ---
+ 
+34 
+ 
+ Level 1: 
+The Level 1 DFD expands the single AETHER system process into its five major 
+functional subsystems, showing how data flows between subsystems, which data 
+stores each subsystem reads from or writes to, and how external entities interact with 
+specific subsystems. 
+The five major processes are: P1 (User and Session Management), P2 (Semantic 
+Intent Parsing and Query Construction), P3 (Blueprint Generation, Validation, and 
+Self-Correction), P4 (Scene Assembly and Game Configurat ion), and P5 (Game 
+Library Management). Four data stores support these processes: D1 (Users 
+Database), D2 (Saved Games Database), D3 (Blueprint JSON Store), and D4 
+(Application Log). 
+P1 handles all authentication interactions with the Users Database and th e external 
+Auth Service. P2 receives the raw prompt from the authenticated user and produces 
+a structured LLM query that flows into P3. P3 communicates bidirectionally with the 
+external AI Inference API, writes validation and correction logs to D4, and pas ses 
+validated blueprints to P4. P4 returns the assembled game configuration to the 
+frontend for Phaser.js rendering. P5 handles all library operations — save, load, 
+rename, delete — by reading and writing to D2 and D3. The System Administrator 
+receives log output from D4 via P1. 
+ 
+
+--- PDF PAGE 42 ---
+ 
+35 
+ 
+ 
+Figure 3.4: DFD Level 1 — Major Functional Processes of AETHER 
+
+
+--- PDF PAGE 43 ---
+ 
+36 
+ 
+ Level 2: 
+Level 2 DFDs decompose each of the five major processes from Level 1 into their 
+internal steps. A separate sub-diagram is provided for each process. 
+ 
+ 
+Figure 3.5: DFD Level 2 — Sub-Diagram 1: User and Session Management 
+ 
+Figure 3.6: DFD Level 2 — Sub-Diagram 2: Semantic Intent Parsing and Query Construction 
+
+
+--- PDF PAGE 44 ---
+ 
+37 
+ 
+ 
+ 
+Figure 3.7: DFD Level 2 — Sub-Diagram 3: Blueprint Generation, Validation, and Self-Correction 
+  
+
+
+--- PDF PAGE 45 ---
+ 
+38 
+ 
+ 
+Figure 3.8: DFD Level 2 — Sub-Diagram 4: Scene Assembly and Game Configuration 
+
+
+--- PDF PAGE 46 ---
+ 
+39 
+ 
+ 
+Figure 3.9: DFD Level 2 — Sub-Diagram 5: Game Library Management 
+
+
+--- PDF PAGE 47 ---
+ 
+40 
+ 
+ 
+● Activity Diagrams 
+Activity diagrams are provided for eight core workflows. Each diagram models the 
+steps, decision points, branches, and parallel actions involved in a specific use case or 
+process. Swim lanes are used where multiple actors or system components are involved, 
+assigning each action to the responsible party. 
+o Full Game Generation Pipeline (End-to-End) 
+This diagram models the complete end-to-end workflow from a user typing a prompt 
+to playing a generated game. It spans four swim lanes — User, React Frontend, 
+FastAPI Backend, and AI Inference API — and covers all major decision branches: 
+frontend input validation (prompt not empty, length within 500 characters), the 
+backend pipeline stages, the validation and self-correction decision loop (up to three 
+iterations wit h a failure exit path), the SceneAssembler wiring stage, the 
+PhaserGameRuntime instantiation, and the optional post-play save flow. This is the 
+most comprehensive activity diagram in the chapter and represents the system's full 
+operational sequence in a single model. 
+ 
+
+--- PDF PAGE 48 ---
+ 
+41 
+ 
+ 
+ 
+Figure 3.10: Activity Diagram — Full Game Generation Pipeline (End-to-End)
+
+
+--- PDF PAGE 49 ---
+ 
+42 
+ 
+o Blueprint Validation and Self-Correction (Detailed) 
+ 
+Stage A focuses on validating the planner output. The system receives the GameIR  
+draft and performs schema validation followed by semantic validation. If either 
+validation fails, it checks whether the retry has already been used. If not, it builds a 
+correction prompt containing the errors and allowed values, re -queries the LLM, and 
+returns to schema validation. If the retry has already been used, the job ends with a 
+FAILED status and the error code SPEC_UNSUPPORTED. 
+ 
+Stage B  focuses on self -repair after QA. The system builds the game, runs the 17 
+checks, and determines whether all critical checks pass. If they do, the job ends with a 
+READY or READY_WITH_WARNINGS status. If not, it checks whether only 
+patchable checks have failed. If non-patchable checks have failed, the job ends with a 
+FAILED status and QA_FAILED, indicating that develo per intervention is needed. 
+Otherwise, the system checks whether fewer than two repairs have been used. If the 
+repair limit has been reached, the job ends with REPAIR_LIMIT_REACHED. If repairs 
+remain, the LLM generates a GameIRPatch, which is checked again st the defined 
+bounds. A rejected patch ends the job as FAILED, while a valid patch is applied and 
+saved as game_ir_v2.json. The updated GameIR is then re -validated through Stage 
+A, and the process returns to the QA step. 
+. 
+ 
+
+--- PDF PAGE 50 ---
+ 
+43 
+ 
+ 
+ 
+Figure 3.11: Activity Diagram — Blueprint Validation and Self-Correction 
+
+
+--- PDF PAGE 51 ---
+ 
+44 
+ 
+o Scene Assembler Module Wiring  
+This diagram models the internal process of the Scene Assembler. It shows the 
+blueprint genre recognition step, the mandatory module selection (PlayerSystem, 
+CollisionSystem, ScoringSystem, WinConditionSystem always included), and the 
+two conditional module selections (EnemySystem if an enemies block is present; 
+CollectibleSystem if a collectibles block is present). It then shows three parallel fork-
+join bars representing the concurrent registration of preload(), create(), and update() 
+methods for all selected modules into the Phaser scene lifecycle. Finally, it shows the 
+spatial orchestration loop that recalculates entity spawn positions until all placement 
+conflicts are resolved. 
+
+--- PDF PAGE 52 ---
+ 
+45 
+ 
+ 
+ 
+Figure 3.12: Activity Diagram — Scene Assembler Module Wiring
+
+
+--- PDF PAGE 53 ---
+ 
+46 
+ 
+o Save, Load, Delete, and Rename Game 
+This diagram presents the four game library operations as separate labeled flows 
+within a single diagram, separated by clear dividers. The Save flow covers game name 
+input, frontend validation (not empty, within 50 characters), the 20-game-per-account 
+limit check, and database insertion. The Load flow covers game selection, JWT and 
+ownership verification, blueprint retrieval, and PhaserGameRuntime instantiation. 
+The Delete flow covers the confirmation modal and the cascading deletion of both 
+the metadata re cord and the blueprint JSON. The Rename flow covers inline name 
+input, validation, and database update. 
+
+--- PDF PAGE 54 ---
+ 
+47 
+ 
+ 
+Figure 3.13A: Activity Diagram —Rename  
+
+
+--- PDF PAGE 55 ---
+ 
+48 
+ 
+ 
+Figure 3.13B: Activity Diagram —Save  
+
+
+--- PDF PAGE 56 ---
+ 
+49 
+ 
+ 
+Figure 3.13C: Activity Diagram —Load 
+
+
+--- PDF PAGE 57 ---
+ 
+50 
+ 
+ 
+ 
+Figure 3.13D: Activity Diagram —Delete 
+
+
+--- PDF PAGE 58 ---
+ 
+51 
+ 
+o Browse Community Gallery 
+This diagram models the community gallery browsing workflow for both guest and 
+registered users. A top -level authentication decision splits the flo w: guest users see 
+public games only with no generation button, while registered users see the full 
+dashboard alongside the gallery. Both paths converge at the game card selection step. 
+The diagram then shows the backend public game verification, the 404 error path for 
+unavailable games, the blueprint retrieval and PhaserGameRuntime instantiation on 
+the success path, and a final decision node where registered users can optionally save 
+the game to their personal library. 
+ 
+ 
+ 
+Figure 3.14: Activity Diagram — Browse Community Gallery
+
+
+--- PDF PAGE 59 ---
+ 
+52 
+ 
+o Share Game 
+This diagram models the workflow for sharing a generated game publicly. The user 
+clicks the Share button on a game card or post -game screen. The frontend sends a 
+PATCH request to the backend. The backe nd verifies the JWT token and confirms 
+the user owns the game. The database updates the is_public flag to true and generates 
+a public URL encoding the blueprint reference. The frontend displays the shareable 
+link to the user. A decision branch handles the case where the game is already public 
+— the system simply returns the existing link without duplicating the record. 
+
+--- PDF PAGE 60 ---
+ 
+53 
+ 
+ 
+Figure 3.15: Activity Diagram — Share Game
+
+
+--- PDF PAGE 61 ---
+ 
+54 
+ 
+ 
+o Like a Game 
+This diagram models the like and unlike toggle workflow. A regist ered user clicks 
+the like button on a game card in the community gallery. The frontend sends a POST 
+request to the backend. The backend verifies the JWT token and checks whether the 
+user has already liked this game. If a like record already exists, it is d eleted (unlike). 
+If no like record exists, a new one is inserted (like). In both cases the updated like 
+count is returned to the frontend and the UI is updated accordingly. Guest users cannot 
+like games — a decision branch at the start redirects unauthenti cated users to the 
+registration page.  
+
+--- PDF PAGE 62 ---
+ 
+55 
+ 
+ 
+Figure 3.16: Activity Diagram — Like Game
+
+
+--- PDF PAGE 63 ---
+ 
+56 
+ 
+ 
+o Comment on a Game 
+This diagram models the comment submission workflow on a public game. A 
+registered user types a comment in the comment input field on the game's public page 
+and clicks Submit. The frontend validates the comment (not empty, within 300 
+characters). The backend verifies the JWT token, inserts the comment record into the 
+game_comments table with the userId, gameId, comment text, and timestamp, and 
+returns the new comment to the frontend. The comment is then rendered in the 
+comments section without a page reload . Guest users see comments but cannot post 
+— a decision branch redirects unauthenticated users to registration.  
+
+--- PDF PAGE 64 ---
+ 
+57 
+ 
+ 
+Figure 3.17: Activity Diagram — Comment On Game
+
+
+--- PDF PAGE 65 ---
+ 
+58 
+ 
+ 
+o Edit and Re-prompt Existing Game  
+This diagram models the workflow for modifying a saved game through a new natural 
+language prompt. It shows the user loading a saved game and clicking the Edit / Re -
+prompt button, the frontend displaying the re -prompt input field with the existing 
+game name visible, prompt submission and validation, the backend merging the new 
+intent with the existing blueprint (preserving stable fields and modifying only those 
+addressed by the new prompt), the modified LLM query construction, AI API call, 
+blueprint validation and Self-Correction Loop (same three-iteration mechanism as the 
+initial generation), SceneAssembler re -assembly, and the post -edit option to 
+overwrite the existing saved game or save as a new game. 
+ 
+
+--- PDF PAGE 66 ---
+ 
+59 
+ 
+ 
+Figure 3.18: Activity Diagram — Edit and Re-prompt Existing Game
+
+
+--- PDF PAGE 67 ---
+ 
+60 
+ 
+● State Transition Diagrams -(Game Generation Pipeline) 
+Because the AETHER backend pipeline is event-driven and the state of a game generation 
+request progresses through a clearly defined, non-overlapping sequence of states, a State 
+Transition Diagram is used to model the complete lifecycle of a single generation request 
+from submission to terminal outcome. 
+The pipeline defines eight distinct states: IDLE (no active generation request; system 
+waiting), PARSING (SemanticIntentParser processing the prompt and building the LLM 
+query), GENERATING (awaiting response from the AI Inference API), VALIDATING 
+(BlueprintValidationEngine running structural and logical checks), CORRECTING 
+(SelfCorrectionLoop active; tracks current iteration count 1 –3), ASSEMBLING 
+(SceneAssembler selecting modules, wiring lifecycle methods, and applying spatial 
+rules), RENDERING (PhaserGameRuntime active; game running in the browser canvas), 
+and FAILED (all three correction attempts exhausted; no valid blueprint produced; failure 
+response returned to user). 
+The transitions between states are triggered by specific events: prompt submission 
+triggers IDLE → PARSING; successful query construction triggers PARSING → 
+GENERATING; AI API response receipt triggers GENERATING → 
+VALIDATING; validatio n success triggers VALIDATING → ASSEMBLING; 
+validation failure triggers VALIDATING → CORRECTING; receipt of a revised 
+blueprint within the iteration limit triggers CORRECTING → VALIDATING 
+(loopback); exhaustion of three iterations without a valid blueprint  triggers 
+CORRECTING → FAILED; successful assembly triggers ASSEMBLING → 
+RENDERING; user navigation or new generation request triggers RENDERING → 
+IDLE; and user dismissal of the error or prompt rephrasing triggers FAILED → IDLE. 
+ 
+
+--- PDF PAGE 68 ---
+ 
+61 
+ 
+ 
+Figure 3.19: State Transition Diagram — AETHER Game Generation Pipeline
+
+
+--- PDF PAGE 69 ---
+ 
+62 
+ 
+3.5 Data Design 
+ 
+This section describes how the information domain of the AETHER system is organized into 
+persistent data structures. AETHER uses a relational or document -based storage schema — 
+MongoDB Atlas or PostgreSQL via Supabase or Firebase Firestore — with three primary data 
+entities: users, saved_games, and the embedded game_blueprint JSON object. A fourth entity, 
+application_log, captures pipeline execution metadata for administrator rev iew. The 
+game_blueprint is stored as an atomic JSON field within saved_games rather than in a 
+normalized relational structure, because it is always read and written as a complete unit and is 
+never partially queried by individual sub-fields during normal system operation. 
+ 
+3.5.1 Entity: Users 
+ 
+The users entity stores all registered user account information. Password hashing and 
+authentication state are managed externally by Firebase Auth or Supabase Auth and are not 
+duplicated in this table. 
+Table 3.2: Design Entity Table for Users 
+Field Data Type Constraints Description 
+User_id UUID PRIMARY KEY, NOT 
+NULL 
+Unique system-
+generated identifier 
+for each user account 
+email VARCHAR(255) UNIQUE, NOT NULL Registered email 
+address; used as the 
+login identifier 
+Display_name VARCHAR(1
+00) 
+NULLABLE Optional user-set 
+display name 
+Created_at TIMESTAMP NOT NULL, DEFAULT 
+now() 
+Timestamp of account 
+creation. 
+Last_login TIMESTAMP NULLABLE Timestamp of most 
+recent authenticated 
+session 
+is_verified BOOLEAN NOT NULL, DEFAULT 
+false 
+Whether the user has 
+confirmed their email 
+address 
+
+--- PDF PAGE 70 ---
+ 
+63 
+ 
+3.5.2 Entity: Saved Games 
+ 
+ The saved_games entity stores metadata and the complete Game Blueprint JSON for every game 
+saved by a registered user. Each user is limited to 20 saved games per account in the current 
+prototype. 
+Table 3.3: Design Entity Table for Saved Games 
+Field Data Type Constraints Description 
+game_id UUID PRIMARY KEY, NOT 
+NULL 
+Unique identifier for 
+the saved game 
+user_id UUID FOREIGN KEY → 
+users.user_id, NOT NULL 
+The owning user's 
+identifier 
+game_name VARCHAR(50) NOT NULL 
+User-defined name; 
+unique per user 
+account 
+genre VARCHAR(50) NOT NULL 
+Game genre: 
+"space_shooter" or 
+"endless_runner" 
+blueprint_json JSON / TEXT NOT NULL 
+The complete 
+validated Game 
+Blueprint JSON object 
+is_public BOOLEAN NOT NULL, DEFAULT 
+false 
+Whether the game is 
+visible in the 
+community gallery 
+created_at TIMESTAMP NOT NULL, DEFAULT 
+now() 
+Timestamp of first 
+save 
+updated_at TIMESTAMP NULLABLE 
+Timestamp of most 
+recent rename or re-
+prompt modification 
+ 
+3.5.3 Entity: Application_log 
+ 
+The application_log  entity captures metadata for every game generation request, supporting 
+administrator monitoring and pipeline performance analysis. 
+ 
+Table 3.4: Design Entity Table for Application Logs 
+Field Data Type Constraints Description 
+log_id UUID PRIMARY KEY, NOT 
+NULL 
+Unique identifier for 
+the log entry 
+user_id UUID 
+FOREIGN KEY → 
+users.user_id, NOT 
+NULL 
+The user who initiated 
+the generation request 
+prompt_text TEXT NOT NULL The raw prompt 
+
+--- PDF PAGE 71 ---
+ 
+64 
+ 
+submitted by the user 
+validation_result VARCHAR(20) NOT NULL 
+"valid_first_attempt", 
+"valid_after_correction"
+, or "failed" 
+iterations_used INTEGER NOT NULL, DEFAULT 1 
+Number of LLM 
+queries required (1 = no 
+correction needed) 
+final_status VARCHAR(20) NOT NULL "success" or "failure" 
+created_at TIMESTAMP NOT NULL, DEFAULT 
+now() 
+Timestamp of the 
+generation request 
+ 
+3.5.4 Game Blueprint JSON Schema — Logical Field Reference 
+ 
+The blueprint_json field within saved_games stores a structured JSON object conforming to the 
+Game Blueprint Schema defined and enforced by Module 3 (Blueprint Validation Engine). Its 
+logical fields are documented below. 
+ 
+Table 3.5: Design Entity Table for Game BlueprintJSON Schema 
+JSON Field Type Valid Values / 
+Constraints Description 
+genre String "space_shooter", 
+"endless_runner" 
+Determines the game 
+template and module 
+selection 
+playerConfig.speed Number 50–500 Player movement speed 
+in pixels per second 
+playerConfig.health Integer 1–10 Starting player lives 
+enemyConfig.count Integer 1–20 Number of enemies to 
+spawn 
+enemyConfig.speed Number 30–400 Enemy movement 
+speed 
+enemyConfig.type String "patrol", "chase", 
+"shooter" 
+Enemy AI behaviour 
+pattern 
+collectibleConfig.count Integer 0–50 Number of collectible 
+items to spawn 
+collectibleConfig.value Integer 1–100 Score value per 
+collected item 
+spatialLayout.enemySpawn
+Zone String "top", "sides", 
+"random" 
+Region from which 
+enemies spawn 
+spatialLayout.collectibleZon
+e String "platforms", 
+"ground", "random" 
+Placement zone for 
+collectible items 
+scoringParams.pointsPerKill Integer ≥ 0 Points awarded per 
+enemy eliminated 
+
+--- PDF PAGE 72 ---
+ 
+65 
+ 
+scoringParams.pointsPerCol
+lect Integer ≥ 0 Points awarded per item 
+collected 
+winCondition.type String "score", "survival", 
+"collection" Win condition category 
+winCondition.targetScore Integer > 0; required if type 
+== "score" 
+Score threshold 
+required to win 
+winCondition.survivalTime Integer 
+> 0 seconds; 
+required if type == 
+"survival" 
+Duration the player 
+must survive to win 
+lossCondition.type String "health_depleted", 
+"time_expired" 
+Condition that 
+terminates the game in 
+failure 
+ 
+3.5.5 Entity Relationship Diagram 
+ 
+The Entity Relationship Diagram presents the three primary storage entities — USERS, 
+SAVED_GAMES, and APPLICATION_LOG — and their relationships. A one -to-many 
+relationship exists between USERS and SAVED_GAMES: one user may save zero or many 
+games, but each saved game belongs to exactly one user. A one-to-many relationship also exists 
+between USERS and APPLICATION_LOG: one user may generate zero or many log entries, 
+but each log entry is associated with exactly one user. The GAME_BLUEPRINT is shown as a 
+logical embedded entity within SAVED_GAMES, representing the atomic JSON field that is 
+stored and retrieved as a single unit. 
+
+--- PDF PAGE 73 ---
+ 
+66 
+ 
+ 
+Figure 3.20: Entity Relationship Diagram for AETHER
+
+
+--- PDF PAGE 74 ---
+ 
+67 
+ 
+Chapter 4: Implementation 
+This chapter documents how the 60% implementation was built: the methodology and core 
+algorithms, the evaluation of the model-driven pipeline, security measures, external APIs, user 
+interface and deployment. Source code is not reproduced; core logic is given in pseudocode. 
+4.1    Project Methodology & Algorithms 
+ 
+4.1.1   Project Methodology (Step-by-Step Approach) 
+The implementation of AETHER followed the stages below: 
+ 
+1. Platform Foundation (30% milestone)  
+ What: React frontend and FastAPI  backend with registration, login, a 
+community gallery (Nexus), a personal library (Vault), likes, comments and 
+sharing, plus a mock generator. 
+ How: Separate aether -frontend and aether -backend projects; JWT 
+authentication with password hashing; Pydantic mo dels for request validation; 
+an in-memory store for prototype data. 
+ Why: It validated the complete user journey before the AI pipeline existed. The 
+60% work was built on top of it. 
+2. Benchmark Prompt Collection  
+ What: A fixed set of 12 prompts (10 standard, 2 stress) covering themes, 
+difficulty extremes, ambiguous and contradictory requests and an unsupported-
+feature request. 
+ How: Authored by the team and kept unchanged across runs. Results were 
+recorded in docs/eval/. 
+ Why: Results had to be measured on the same inputs to be comparable. 
+3. GameIR Design and Validation  
+ What: A versioned Game Intermediate Representation (the Game Blueprint) 
+with enums, numeric ranges and list limits. 
+ How: Pydantic v2 models plus semantic rules (for example, an unsupported 
+enemy type is rejected, and defeat_enemies is not allowed with avoid_only). 
+Invalid specifications never reach the runtime. 
+ Why: Model output is untrusted until validated locally. 
+4. Planner and Prompt Engineering (no model training)  
+ What: A planner that asks a hosted LLM to return GameIR only. No model was 
+trained or fine-tuned. 
+
+--- PDF PAGE 75 ---
+ 
+68 
+ How: Provider adapter for the Gemini API through an OpenAI -compatible 
+endpoint, a planner prompt listing the supported mechanics, one controlled retry 
+that sends back validation errors and allowed values, a mock provider for tests, 
+and a fallback chain across models when quota is exhausted. 
+ Why: Constraining the model to a schema makes output reliable and testable, 
+and the fallback chain keeps the system usable on free-tier quotas. 
+5. Trusted Phaser Runtime  
+ What: A Phaser 3 scene written by the team that renders a validated GameIR. 
+ How: Player controller, five enemy behaviours (chaser, bouncer, patroller, 
+dasher, shooter), four layouts (open, pillars, lanes, maze), three objectives 
+(survive, collect, defeat enemies), HUD, themes, visual overrides and restart. A 
+read-only test hook (window.__AETHER_GAME__) is available only with 
+?test=1. 
+ Why: The model cannot introduce arbitrary code. Mechanics are tested once 
+and reused. 
+6. Job Pipeline and API  
+ What: A nine-state job lifecycle, REST endpoints under /api/v1, and persistent 
+job and event stores. 
+ How: SQLite for jobs and events, a per -job artifact folder (specs, QA reports, 
+trace, screenshots), and server -generated UUIDs. The job is saved before 
+processing starts. 
+ Why: Every request must end in a terminal state with an inspectable trace. 
+7. Automated Browser QA  
+ What: 17 Playwright checks run against the live game in headless Chromium. 
+ How: Real keyboard input plus the test hook. Checks include movement speed 
+within a 15% tolerance, attack response, HUD consistency, win and lose 
+reachability, restart behaviour, idle survival (≥ 3 s) and flee -bot survival (≥ 12 
+s). 
+ Why: “Playable” must be measured on the running game, not assumed. 
+8. Bounded Repair Loop  
+ What: A repair step that adjusts only allow -listed numeric fields when a 
+patchable critical check fails. 
+ How: The model proposes a GameIRPatch. The server validates it, applies it 
+within fixed ranges, stores before and after specifications and re -runs the same 
+checks, for at most two repairs. 
+ Why: Repair stays inspectable and cannot change the game into something else. 
+9. Mechanic Variety Expansion  
+ What: Four new enemy behaviours, three new layouts, a third objective and 
+visual overrides added as backward-compatible GameIR extensions. 
+
+--- PDF PAGE 76 ---
+ 
+69 
+ How: Schema, validator, planner prompt, runtime and mock routing were 
+extended, and five demo routes were verified at 17/17. 
+ Why: The first engine produced the same kind of game for every prompt. 
+10. QA Self-Healing Agent (parallel track, Ayaan)  
+ What: A separate agent that examines a generated game for runtime errors and 
+fixes them according to the game-generation schema.  
+ Why: It targets error types beyond parameter-level repair. 
+11. Evaluation and Deployment  
+ What: Benchmark runs A, A2 and  D, a 137 -test automated suite, and a local 
+deployment. 
+ How: scripts/run_real_eval.ps1, pytest, ESLint, the TypeScript compiler, and 
+launcher scripts start_all.ps1 and stop_all.ps1. 
+ Why: Results must be measured and reproducible by any team member. 
+ 
+4.1.2   Algorithm  
+ 
+Table 4.1: Core Algorithms 
+Algorithm Name Details 
+RunGenerationJob 
+(orchestration with 
+bounded repair) 
+ 
+Input: prompt Output: terminal status, artifacts 
+1: procedure RunJob(prompt) 
+2: job ← CreateJob(prompt); persist; status ← QUEUED 
+3: spec ← Plan(prompt) with fallback on quota; on error → 
+FAILED(code) 
+4: result ← Validate(spec); if invalid then retry planner once 
+with errors; if still invalid → FAILED 
+5: repairs ← 0 
+6: loop 
+7: Build(spec); report ← RunBrowserQA(spec) 
+8: if all critical checks pass then return READY (or 
+READY_WITH_WARNINGS) 
+9: if any failed critical check is non-patchable then return 
+FAILED(QA_FAILED) 
+10: if repairs = 2 then return 
+FAILED(REPAIR_LIMIT_REACHED) 
+11: patch ← ProposeRepair(spec, report) 
+12: spec ← ApplyPatch(spec, patch); repairs ← repairs + 1 
+13: end loop 
+14: end procedure (every transition writes an event) 
+ 
+ApplyPatch (business 
+rule: bounded repair) 
+Input: spec, patch Output: new spec or rejection 
+1: procedure ApplyPatch(spec, patch) 
+
+--- PDF PAGE 77 ---
+ 
+70 
+2: for each field in patch do 
+3: if field not in allowlist then reject patch 
+4: value ← clamp(patch[field], allowedRange[field]) 
+5: apply value to copy of spec 
+6: end for 
+7: if copy equals spec then reject (no-op) 
+8: if Validate(copy) fails then reject 
+9: store before/after diff; return copy 
+10: end procedure 
+ModelFallback 
+(reliability) 
+Input: request, model chain Output: model response or failure 
+1: procedure CallModel(request, chain) 
+2: for each model in chain starting at the active model do 
+3: attempt call with timeout and limited retries for 503/timeouts 
+4: if success then remember active model; return response 
+5: if quota (429) or retries exhausted then record fallback event; 
+continue 
+6: end for 
+7: return FAILED(MODEL_HTTP_ERROR or 
+MODEL_TIMEOUT) 
+8: end procedure 
+ 
+4.2    Training Results & Model Evaluation 
+  
+No model was trained or fine-tuned in this project; a hosted LLM is used through an API. This 
+section therefore reports the evaluation of the model -driven pipeline on a fixed benchmark of 
+12 prompts (10 standard prompts p01–p10 and two stress prompts s01, s02), covering themes, 
+difficulty extremes, ambiguous and contradictory requests, and an unsupported-feature request 
+Metrics: first-response validation rate, Playable@1 (all critical checks pass on the first build), 
+Playable@3 (pass within the initial build and at most two repairs), repair success, total model 
+requests and latency (submit to terminal state). 
+ 
+4.3     Security Techniques   
+ 
+4.3.1  Authentication — Supabase JWT: 
+ 
+Supabase Auth issues signed JWT tokens on successful login. Tokens are kept in React 
+component state (not localStorage) to reduce XSS exposure. Tokens expire after one hour and 
+are refreshed automatically by the Supabase client SDK. 
+4.3.2  Authorization — MongoDB Document-Level Access Control: 
+Every database query in the backend includes the authenticated user's userId as a filter 
+condition. A user can only read or modify documents where owner_id matches their userId. 
+
+--- PDF PAGE 78 ---
+ 
+71 
+Public games are readable by all authenticated users.  Admin access is gated by a custom role 
+field in the users collection. 
+ 
+4.3.3  API Security — FastAPI Dependency Injection:  
+Every protected FastAPI endpoint uses a get_current_user dependency that decodes and 
+validates the JWT from the Authorization header. Una uthenticated requests receive a 401 
+Unauthorized response. 
+ 
+4.3.4  Input Validation — Pydantic Schemas:  
+All incoming request bodies validated by Pydantic models in schemas.py. Unexpected fields 
+are rejected and string fields are length-constrained to prevent oversized payloads. 
+ 
+4.3.5  Attack Prevention:  
+MongoDB injection is prevented by Mongoose's typed schema queries — raw string 
+interpolation into queries is never used. XSS is mitigated by React's default HTML escaping 
+in JSX. CORS is configured in FastAPI to acce pt requests only from the deployed Vercel 
+frontend origin. 
+ 
+4.4    External APIs/SDKs 
+ 
+Table 4.2 Details of APIs used in the project: 
+Name and 
+version 
+Description  Purpose  Endpoint / Function 
+Supabase JS 
+SDK (v2.x) 
+Managed Auth 
+and real -time 
+service 
+User authentication — 
+registration, login, 
+session management 
+supabase.auth.signUp(), 
+supabase.auth.signInWithPa
+ssword() 
+MongoDB 
+Atlas + 
+Mongoose 
+(v7.x) 
+Cloud-hosted 
+NoSQL database 
+and ODM 
+All database operations 
+— storing users, saved 
+games, logs, and 
+blueprint JSON 
+mongoose.connect(), 
+Model.find(), Model.save() 
+FastAPI / 
+Pydantic V2 
+HTML5 2D 
+game framework 
+& validation  
+Backend API server — 
+all /api/* endpoints  & 
+GameIR validation 
+APIRouter, Depends, 
+HTTPException 
+
+--- PDF PAGE 79 ---
+ 
+72 
+Phaser.js (v3.x 
+— CDN) 
+HTML5 2D 
+game framework 
+Renders the 
+placeholder space -
+shooter game on the 
+GamePlay page 
+Phaser.Game, Phaser.Scene, 
+this.physics 
+React.js 
+(v18.x) 
+Frontend 
+JavaScript 
+library 
+All frontend pages and 
+shared components 
+useState, useEffect, React 
+Router v6 
+Tailwind CSS 
+(v3.x) 
+Utility-first CSS 
+framework 
+Styling all UI 
+components 
+className utility classes in 
+JSX 
+Playwright for 
+Python + 
+Chromium 
+Browser 
+Automation 
+17 QA checks, 
+screenshots 
+services/qa_runner.py 
+Gemini API 
+(gemini-3.5-
+flash-lite and 
+fallbacks) 
+Hosted LLM Planner and repair 
+proposals 
+providers/openai_compat.py 
+ 
+4.5      User Interface 
+ 
+4.5.1 Landing Page — Community Gallery  
+ 
+The Landing Page is the public entry point of AETHER, accessible to both guest and registered 
+users. It displays a grid of community-shared game cards, each showing game title, genre tag, 
+like count, and comment count. A top navigation bar provides links t o Login and Register for 
+guests, and to Dashboard and Library for logged-in users. Games are sorted by trending score 
+by default. Guest users can browse and play any public game. Registered users additionally see 
+
+--- PDF PAGE 80 ---
+ 
+73 
+Like and Comment options on each card. 
+ 
+ 
+Figure 4.1: Community Gallery 
+  
+
+
+--- PDF PAGE 81 ---
+ 
+74 
+4.5.2 Login & Register Pages 
+ 
+The Login page presents an email and password form. On successful authentication the user is 
+redirected to the Dashboard. The Register page collects email, username, and password, then 
+creates an acco unt via Supabase Auth. Both pages include client -side validation with inline 
+error messages for invalid email format, short passwords, and mismatched passwords. 
+ 
+ 
+Figure 4.2: Login 
+ 
+ 
+Figure 4.3: Register 
+  
+
+
+--- PDF PAGE 82 ---
+ 
+75 
+4.5.3 Generation Loading Screen  
+ 
+After the user submits a prompt on the Dashboard, a full -screen loading state is displayed 
+showing three sequential stage indicators: Parsing Prompt → Building Blueprint → Launching 
+Game. Each stage label highlights as the pipeline progresses. This screen is displayed wh ile 
+the mock generation endpoint processes the request and prevents the user from perceiving the 
+system as frozen. 
+ 
+ 
+Figure 4.4: Game Generation Loading Screen 
+  
+
+
+--- PDF PAGE 83 ---
+ 
+76 
+4.5.4 Prompt Dashboard 
+ 
+The Dashboard is the core interaction screen for authenticated users. It contains a multi-line 
+text area for entering a natural language game description ( 1200 character limit with live 
+counter), and a Generate button. A few Prompts are shown as selectable suggestions below the 
+input. Clicking Generate calls the mock /api/generate endpoint and transitions to the Generation 
+Loading Screen. 
+ 
+Figure 4.5: Prompt Dashboard 
+ 
+4.5.5 GamePlay Screen 
+ 
+Generated games run in an 800 × 600 canvas with a HUD showing health, objective progress 
+and a legend of the player, enemy and collectible labels taken from the specification.  
+Figure 4.19: Generated Game Play Screen. 
+
+
+--- PDF PAGE 84 ---
+ 
+77 
+ 
+Figure 4.6: GamePlay Screen 
+ 
+4.5.6 Game Library 
+ 
+The Library page displays all games saved by the currently logged-in user in a card grid, sorted 
+by most recently saved. Each card sh ows game name, genre, and creation date, and provides 
+four action buttons: Play, Rename, Delete, and Share. Share calls PATCH 
+/api/games/{id}/share which sets is_public to true in MongoDB and returns a public URL. 
+Delete requires a confirmation prompt before removing the document from the database. 
+ 
+ 
+Figure 4.7: User Game Library 
+
+
+--- PDF PAGE 85 ---
+ 
+78 
+ 
+Figure 4.8: Game Library Management 
+ 
+
+
+--- PDF PAGE 86 ---
+ 
+79 
+4.5.7 Like , Share & Comment on Game Cards 
+ 
+Each game card in the Community Gallery includes a like toggle , a comment panel and a share 
+panel. Clicking the heart icon toggles the like state and calls POST /api/games/{id}/like — if 
+a like record already exists it is deleted (unlike), otherwise a new one is inserted. The comment 
+panel expands below the card, displays existing comments from GET 
+/api/games/{id}/comments, and allows the user to submit a new comment via POST 
+/api/games/{id}/comments. Guest users can view comments but are redirected to Register 
+when they attempt to like or comment. 
+ 
+ 
+Figure 4.9: Like, Share & Comment on Community Game 
+ 
+ 
+Figure 4.10: Share Game 
+ 
+
+
+--- PDF PAGE 87 ---
+ 
+80 
+ 
+Figure 4.11: Comment on Game 
+ 
+ 
+4.5.8 Lifecycle Pipeline and Manifestation Complete 
+ 
+The pipeline shows the real job status (Queued, Planning, Validating Spec, Building, Testing 
+QA, Ready) with the active job ID. When the job is ready, a Manifestation Complete card 
+offers the Play Simulation button. 
+
+
+--- PDF PAGE 88 ---
+ 
+81 
+ 
+Figure 4.12: Lifecycle Pipeline 
+ 
+4.5.9 QA Summary Report 
+ 
+After testing, the report states how many critical checks passed (for example, 17 / 17) and 
+whether any runtime errors occurred, so the result is reported truthfully. 
+ 
+Figure 4.13: QA Summary Report 
+ 
+4.5.10 What We Adapted 
+ 
+When a prompt asks for something outside the supported mechanics (for example, waves or 
+sword fighting), this notice lists how the planner mapped the request to supported mechanics. 
+ 
+
+
+--- PDF PAGE 89 ---
+ 
+82 
+ 
+Figure 4.14: Planner Adaptation Notice 
+ 
+4.5.11 Technical Trace Drawer 
+ 
+For evaluators, the drawer shows the GameIR summary (title, genre, theme, move speed, attack 
+mode, objective, enemy count, difficulty, controls), the logged events, the  QA report and the 
+raw JSON. 
+ 
+Figure 4.15: Technical Trace Drawer 
+ 
+4.6 Deployment 
+ 
+At the 60% milestone AETHER is deployed on a local Windows environment used for 
+development, testing and demonstration. The backend is a FastAPI application served by 
+Uvicorn on port 8000, and the frontend is a React application served by the Vite development 
+server on port 5173. Both are started with one command, scripts/start_all.ps1, which sets the 
+provider mode, starts the two servers, waits for the /api/v1/health endpoint to report ready, and 
+opens the Forge page. They are stopped with scripts/stop_all.ps1. The backend enables CORS 
+for the frontend origin through middleware in main.py. 
+The platform features built in the 30% milestone (registration, login, personal library,  likes, 
+comments and sharing) run inside the same backend process. Authentication uses JSON Web 
+Tokens created with hashed passwords, and the prototype data (users, saved games and social 
+interactions) is held in an in-memory store validated by Pydantic models. The 60% generation 
+pipeline adds a SQLite database (data/app.db) for jobs and events and a per -job artifact folder 
+for specifications, QA reports, screenshots and the trace. Browser QA uses headless Chromium 
+installed through Playwright and run as a subprocess with a 180-second timeout. 
+Configuration is read from a .env file in aether -backend, which holds the model provider, 
+model name, fallback chain, API key and timeouts, is excluded from version control and is 
+
+
+--- PDF PAGE 90 ---
+ 
+83 
+never sent to the browser. Cloud hosting, a persistent platform database and a hosted frontend 
+are planned for the 100% milestone 
+  
+
+--- PDF PAGE 91 ---
+ 
+84 
+Chapter 5: Testing and Evaluation 
+Once the 60% pipeline was built, systematic testing was performed to verify each component 
+and the integrated system. Backend logic is covered by 137 automated pytest tests (all passing), 
+the frontend is checked with ESLint (0 errors), the TypeScript compi ler (0 errors) and a 
+production build, and the generated games are tested with Playwright in a real browser. The 
+tests below follow the unit, functional, business-rules and integration structure. 
+ 
+5.1 Unit Testing 
+Unit testing verifies the smallest testabl e components in isolation. Tests below focus on 
+validation and access-control logic — the highest-risk areas in the current implementation. 
+ 
+Unit Test 1: validateEmail() — Email Format Validation 
+Testing Objective: To ensure the email validation utility co rrectly accepts valid emails and 
+rejects malformed or empty inputs before they reach Supabase Auth. 
+Table 5.1: Unit Test — validateEmail() 
+No. Test Case Attribute and Value Expected Result Actual Result 
+1 Valid email 
+format "ayaan@gmail.com" Returns True True 
+2 Missing @ 
+symbol "ayaangmail.com" Returns False False 
+3 Empty string "" Returns False False 
+4 Whitespace only "   " Returns False False 
+ 
+Unit Test 2: GameAccessControl() — Ownership Enforcement 
+Testing Objective: To confirm the GameAccessControl  algorithm correctly permits or denies 
+actions based on game ownership and visibility. 
+Table 5.2: Unit Test — GameAccessControl() 
+No. Test Case Attribute and Value Expected Result Actual Result 
+1 Owner deletes own 
+game 
+userId=1, gameId=10, 
+owner_id=1, action=DELETE ALLOWED ALLOWED 
+2 Non-owner deletes 
+another user's game 
+userId=2, gameId=10, 
+owner_id=1, action=DELETE DENIED DENIED 
+3 Authenticated user 
+plays a public game 
+userId=2, gameId=10, 
+is_public=True, action=PLAY ALLOWED ALLOWED 
+
+--- PDF PAGE 92 ---
+ 
+85 
+No. Test Case Attribute and Value Expected Result Actual Result 
+4 
+Authenticated user 
+plays a private game 
+they don't own 
+userId=2, gameId=10, 
+is_public=False, owner_id=1, 
+action=PLAY 
+DENIED DENIED 
+ 
+Unit Test 3: Prompt validation (POST /api/v1/games) 
+Testing Objective: To verify that empty or oversized prompts are rejected before a job is 
+created. 
+Table 5.3: Unit Test — validatePrompt() 
+No. Test Case Attribute and Value Expected Result Actual Result 
+1 Valid prompt within 
+limit 
+"A 2D platformer with 
+double jump and enemies" 
+(44 chars) 
+Job created, 202 
+Accepted, status 
+QUEUED 
+202, Queued 
+2 Empty prompt "" 
+Rejected with 
+PROMPT_INVALID 
+(400) 
+400 
+3 Prompt exceeding 
+character limit String of length 1200+ 
+Rejected with 
+PROMPT_INVALID 
+(400) 
+400 
+ 
+Unit Test 4: GameIR validation 
+Testing Objective: To ensure invalid specifications are rejected before reaching the runtime. 
+Table 5.4: Unit Test — validate_game_ir() 
+No. Test Case Attribute and Value Expected Result Actual Result 
+1 Valid sample 
+specification 
+Collect-count sample 
+spec Accepted Accepted 
+2 Too many enemy 
+entries 3 enemy entries Rejected with an 
+enemies error Rejected 
+3 Unsupported 
+enemy type type = “teleporter” Rejected Rejected 
+4 
+Incompatible 
+objective and 
+attack mode 
+objective = 
+defeat_enemies, 
+attack_mode = 
+avoid_only 
+Rejected Rejected 
+ 
+Unit Test 5: Apply_patch() function for bounded repair 
+
+--- PDF PAGE 93 ---
+ 
+86 
+Testing Objective: To confirm that repair patches change only allowed fields and stay within 
+allowed ranges. 
+Table 5.5: Unit Test — Apply_patch() 
+No. Test Case Attribute and Value Expected Result Actual Result 
+1 Patch inside the 
+allowed range enemy_count 50 → 8 
+Applied; spec v2 
+stored with a 
+before/after diff 
+Applied 
+2 
+Patch value 
+above the 
+allowed range 
+enemy_count = 60 
+(allowed 1–50) 
+Clamped to 50 or 
+rejected As expected 
+3 Patch identical to 
+the current spec No field changes Rejected as a no -
+op Rejected 
+ 
+Unit Test 6: QA runner, movement speed for slow players 
+Testing Objective: To ensure a player at the minimum speed reaches the arena wall before the 
+speed is measured. 
+Table 5.6: Unit Test — Movement Speed Check 
+No. Test Case Attribute and Value Expected Result Actual Result 
+1 
+Check on a 
+minimum-
+speed player 
+player.move_speed 
+= 100 
+movement_speed_consistent 
+passes Passed 
+2 
+Initial spec 
+of a hard 
+prompt (p06) 
+move_speed = 110, 
+15 chasers at 220, 2 
+HP 
+Movement check passes; only 
+survival checks fail, so repair is 
+triggered 
+As expected 
+ 
+Unit Test 7: run_single_job() orchestrator 
+Testing Objective: To confirm the orchestrator always reaches a terminal state and stores 
+evidence. 
+Table 5.7: Unit Test — Orchestrator 
+No. Test Case Attribute and Value Expected Result Actual Result 
+1 
+Successful 
+job (mock 
+provider) 
+Spooky wizard 
+prompt 
+PLANNING, 
+VALIDATING_SPEC, 
+BUILDING, TESTING 
+events; game_ir_v1.json, 
+qa_report_attempt_1.json, 
+agent_trace.jsonl created 
+All present 
+
+--- PDF PAGE 94 ---
+ 
+87 
+No. Test Case Attribute and Value Expected Result Actual Result 
+2 Provider 
+timeout 
+Planner returns 
+MODEL_TIMEOUT 
+Job FAILED with error code 
+MODEL_TIMEOUT and a 
+FAILED event 
+FAILED, 
+MODEL_TIMEOUT 
+3 QA failure Failing fixture 
+Failed check IDs saved in the 
+QA report, the job summary 
+and the events 
+Stored in all 
+three 
+ 
+ 
+ 
+5.2 Functional Testing 
+Functional testing validates user -facing features through simulated interactions, verifying the 
+system behaves according to its specifications. 
+ 
+Functional Test 1: User Registration and Login 
+Objective: To ensure new users can register and that valid credentials allow login while invalid 
+credentials are rejected. 
+Table 5.8: Functional Test — Registration & Login 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+1 Register with new 
+unique email 
+Email: 
+new@test.com, 
+Password: 
+Test@1234 
+Account created; 
+redirect to Dashboard 
+Account created; 
+redirected to 
+Dashboard 
+Pass 
+2 
+Register with 
+already-registered 
+email 
+Email: 
+existing@test.com, 
+Password: 
+Test@1234 
+Error: Email already 
+registered 
+Error message 
+displayed Pass 
+3 Login with correct 
+credentials 
+Email: 
+ayaan@test.com, 
+Password: 
+Test@1234 
+JWT issued; 
+Dashboard loaded 
+Dashboard loaded 
+successfully Pass 
+4 
+Login with 
+incorrect 
+password 
+Email: 
+ayaan@test.com, 
+Password: WrongPass 
+Error: Invalid 
+credentials 
+Error message 
+displayed Pass 
+ 
+Functional Test 2: Game Save and Library Display 
+Objective: To verify a game generated on the Dashboard can be saved and appears in the user's 
+Library. 
+
+--- PDF PAGE 95 ---
+ 
+88 
+Table 5.9: Functional Test — Save Game & Library 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+1 Click Save on 
+GamePlay screen 
+Authenticated user, 
+valid blueprint loaded 
+Game document 
+created in MongoDB; 
+success toast shown 
+Game saved; toast 
+displayed Pass 
+2 Open Library 
+page after saving Same user session Saved game card 
+appears in Library grid 
+Card visible in 
+Library Pass 
+3 Rename a saved 
+game 
+Click Rename, enter 
+"My Space Game" 
+Game name updated in 
+MongoDB and UI 
+Title updated 
+correctly Pass 
+4 Delete a saved 
+game 
+Click Delete, confirm 
+prompt 
+Document removed 
+from MongoDB; card 
+disappears 
+Card removed 
+without page reload Pass 
+ 
+Functional Test 3: Like and Comment on Community Gallery 
+Objective: To verify like and comment interactions update MongoDB and reflect correctly in 
+the UI. 
+Table 5.10: Functional Test — Like & Comment 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+1 Like a public 
+game card 
+Authenticated user; 
+game not previously 
+liked 
+Like count increments 
+by 1; heart icon turns 
+active 
+Count updated; icon 
+highlighted Pass 
+2 Unlike the same 
+game 
+Same user; game 
+already liked 
+Like count decrements 
+by 1; icon resets 
+Count decremented; 
+icon reset Pass 
+3 Submit a 
+comment 
+Text: "Great game!"; 
+click Submit 
+Comment stored in 
+MongoDB; displayed 
+in panel 
+Comment appeared 
+immediately Pass 
+4 Guest user clicks 
+Like Unauthenticated user Redirect to Register 
+page 
+Redirected to 
+Register Pass 
+ 
+Functional Test 4: Game generation through the Forge page 
+Objective: To ensure a prompt typed into the Forge produces a playable, tested game with 
+truthful status. 
+Table 5.11: Functional Test — Forge Generation 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+1 Generate a game 
+(mock mode) 
+“a spooky wizard 
+collecting crystals in a 
+dark dungeon while 
+ghosts chase me” 
+Timeline reaches 
+READY; QA 17/17; 
+Play Simulation button 
+shown 
+READY in 68.4 s; 
+17/17 Pass 
+
+--- PDF PAGE 96 ---
+ 
+89 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+2 Load a saved 
+demo 
+Click “Spooky 
+Crystal Dungeon” 
+Spec, events and QA 
+report load with zero 
+API calls 
+Loaded; “0 API 
+calls” shown Pass 
+3 Prompt with 
+unsupported ideas 
+“make a sword fight 
+game… enemies keep 
+spawning in waves 
+until the player dies” 
+Game created; 
+adaptation notice lists 
+changes 
+“Knight Blade 
+Arena”, melee, 
+survive 60 s, 17/17; 
+notice: waves 
+adapted to survival 
+time, sword fighting 
+adapted to melee 
+Pass 
+4 Prompt asking for 
+two attack modes 
+“player shoots arrows 
+and slashes with a 
+sword; enemies do 
+both” 
+Closest supported 
+game with a stated 
+limitation 
+Single attack mode 
+only (shooting); 
+enemies chase or 
+dash but do not use 
+sword attacks 
+Partial 
+ 
+Functional Test 5: REST API acceptance 
+Objective: To verify that the API contract behaves as specified. 
+Table 5.12: Functional Test — REST API 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+1 Health check GET /api/v1/health Provider and status 
+reported; key hidden As expected Pass 
+2 Unknown job GET 
+/api/v1/games/{unknown} 
+404 
+GAME_NOT_FOUND 404 Pass 
+3 Unapproved 
+artifact 
+GET artifact with a non -
+whitelisted name 403 403 Pass 
+4 Complete job Create job, poll, read spec, 
+QA report, events 
+READY; valid spec; 
+ordered events; QA 
+report 
+As expected Pass 
+ 
+Functional Test 6: Browser QA on demo routes 
+Objective To verify that the QA checks pass on every demo game. 
+Table 5.13: Functional Test — QA on Demo Routes 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+1 Baseline 
+archetypes 
+/play/demo, demo -
+survive, demo -melee, 
+demo-avoid 
+17/17 each 17/17 each Pass 
+
+--- PDF PAGE 97 ---
+ 
+90 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+2 Bouncer + pillars /play/demo-bouncer-
+pillars 17/17 17/17 Pass 
+3 Patroller + lanes /play/demo-patrol-
+lanes 17/17 17/17 Pass 
+4 Dasher + 
+defeat_enemies 
+/play/demo-dasher-
+defeat 17/17 17/17 Pass 
+5 Shooter + pillars /play/demo-shooter-
+pillars 17/17 17/17 Pass 
+6 Maze + collect /play/demo-maze-
+collect 17/17 17/17 Pass 
+ 
+Functional Test 7: Detection of seeded faults 
+Objective: To prove the QA checks can fail as well as pass. 
+Table 5.14: Functional Test — Known-Fault Fixtures 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+1 Restart keeps 
+health 
+Fixture 
+restart_keeps_hp QA fails Detected Pass 
+2 Win not 
+reachable Fixture no_win QA fails Detected Pass 
+3 Unplayably 
+hard arena 
+Fixture demo-too-
+hard (12 enemies at 
+240 px/s, 1 HP) 
+QA fails Detected Pass 
+ 
+ 
+5.3 Business Rules Testing 
+Decision-table-based testing is used to test the business rules defined in the functional 
+requirements. 
+Table 5.15: Business Rules Decision Table — Game Share & Access  
+Condition / Action Rule 1 Rule 2 Rule 3 Rule 4 
+User is authenticated Y Y Y N 
+
+--- PDF PAGE 98 ---
+ 
+91 
+Condition / Action Rule 1 Rule 2 Rule 3 Rule 4 
+User owns the game Y Y N — 
+Game is currently public N Y Y — 
+Action requested SHARE PLAY PLAY PLAY 
+Set is_public = true in 
+MongoDB ✓ — — — 
+Allow play action — ✓ ✓ — 
+Deny — return 401/403 — — — ✓ 
+ 
+Table 5.16: Business Rules Decision Table — QA Outcome and Repair 
+Condition / Action Rule 1 Rule 2 Rule 3 Rule 4 
+All critical checks pass Y Y N N 
+Non-critical warnings present N Y — — 
+Failed critical check is 
+patchable — — Y Y 
+Repairs used < 2 — — Y N 
+Mark READY ✓ — — — 
+Mark 
+READY_WITH_WARNINGS — ✓ — — 
+Apply patch, rebuild, re-test — — ✓ — 
+FAILED 
+(REPAIR_LIMIT_REACHED) — — — ✓ 
+
+--- PDF PAGE 99 ---
+ 
+92 
+Condition / Action Rule 1 Rule 2 Rule 3 Rule 4 
+FAILED (QA_FAILED), repair 
+skipped — — — — 
+ 
+ 
+Table 5.17: Business Rules Decision Table — GameIR Validity 
+Condition / Action Rule 1 Rule 2 Rule 3 Rule 4 
+Enemy type supported Y N Y Y 
+Numeric values within allowed 
+ranges Y — N Y 
+Objective compatible with 
+attack mode Y — — N 
+Accept specification ✓ — — — 
+Reject specification — ✓ ✓ ✓ 
+ 
+5.4 Integration Testing 
+Integration testing verifies that separate modules work together correctly through their shared 
+interfaces and data flows. 
+ 
+Integration Test 1: Generate → Save → Library Flow 
+Testing Objective: To ensure the complete user journey from prompt submission through mock 
+generation, game save, and library retrieval works as an integrated system. 
+Table 5.18: Integration Test — Generate → Save → Library 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+1 
+POST /api/generate 
+called from 
+Dashboard 
+prompt: "space 
+shooter with 
+asteroids", genre: 
+"Space Shooter" 
+200 OK with 
+hardcoded blueprint 
+JSON 
+Blueprint returned; 
+Loading screen → 
+GamePlay loaded 
+Pass 
+2 
+POST 
+/api/games/save 
+called from 
+GamePlay screen 
+JWT header attached; 
+blueprint and title in 
+body 
+201 Created; document 
+written to 
+saved_games 
+collection in 
+MongoDB 
+Document visible 
+in MongoDB Atlas 
+dashboard 
+Pass 
+
+--- PDF PAGE 100 ---
+ 
+93 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+3 
+GET 
+/api/games/library 
+called from Library 
+page 
+JWT header for same 
+user 
+200 OK; array 
+containing newly 
+saved game 
+Game card 
+rendered in Library 
+UI 
+Pass 
+ 
+Integration Test 2: Login → Protected Route → Logout 
+Testing Objective: To confirm the authentication module correctly gates protected pages and 
+that logout invalidates the session. 
+Table 5.19: Integration Test — Auth Flow 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+1 
+Unauthenticated 
+user navigates to 
+/dashboard 
+No JWT in state Redirect to /login Redirected to login Pass 
+2 
+Valid login via 
+authentication 
+endpoint 
+Email: 
+zain@test.com, 
+Password: Test@1234 
+JWT returned and 
+stored; redirect to 
+Dashboard 
+Dashboard loaded 
+with correct user Pass 
+3 
+Call protected 
+endpoint with 
+invalid JWT 
+Malformed 
+Authorization header 
+401 Unauthorized 
+from FastAPI 
+401 received; user 
+redirected to login Pass 
+ 
+Integration Test 3: Share Game → Community Gallery Visibility 
+Testing Objective: To verify the share action updates MongoDB and the game subsequently 
+appears in the public Community Gallery. 
+Table 5.20: Integration Test — Share & Gallery 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+1 
+PATCH 
+/api/games/{id}/share 
+called by owner 
+JWT of owning user; 
+game previously 
+private 
+200 OK; is_public set 
+to true in MongoDB 
+Document updated 
+in Atlas; no errors Pass 
+2 
+GET /api/games/ 
+called from Landing 
+page 
+No auth filter; public 
+games requested 
+200 OK; shared game 
+included in response 
+Game card visible 
+in Community 
+Gallery 
+Pass 
+3 Guest user plays the 
+now-public game 
+No JWT; game is 
+public 
+GamePlay screen 
+loads with shared 
+game's blueprint 
+Game playable 
+without login Pass 
+ 
+Integration Test 4: Forge → API → Orchestrator → Planner → Validator → QA 
+Testing Objective: To ensure the interfaces between frontend, API, orchestrator, validator, 
+runtime and QA runner work together. 
+
+--- PDF PAGE 101 ---
+ 
+94 
+Table 5.21: Integration Test — End to End Generation 
+No. Test Case Attribute and Value Expected Result Actual 
+Result Result 
+1 POST 
+/api/v1/games 
+Spooky wizard prompt 
+(mock provider) 202 Accepted with job ID 
+Job accepted, 
+status 
+QUEUED 
+Pass 
+2 Poll status GET /api/v1/games/{id} 
+QUEUED → PLANNING 
+→ VALIDATING_SPEC 
+→ BUILDING → 
+TESTING → READY 
+All stages 
+reached; 
+READY in 
+68.4 s 
+Pass 
+3 Read QA report GET 
+/api/v1/games/{id}/qa 
+17 checks, no critical 
+failure 17/17 passed Pass 
+ 
+Integration Test 5: Seeded fault → QA failure → repair → retest 
+Testing Objective: To ensure the QA runner, repair module, validator and runtime work 
+together in the bounded repair loop. 
+Table 5.22: Integration Test — Repair Loop 
+No. Test Case Attribute and Value Expected Result Actual Result Result 
+1 Seeded lethal spec 
+fails QA 
+Arena with too many 
+fast enemies 
+Attempt 1 fails on 
+survival checks Failed Pass 
+2 
+Patch proposed, 
+validated and 
+applied 
+Allow-listed fields 
+only 
+Spec v2 stored with 
+before/after diff Stored Pass 
+3 Same checks re-run Patched spec Attempt 2 passes, job 
+READY 
+s01: enemies 50 → 
+8, enemy speed 250 
+→ 100, player 
+speed 150 → 280, 
+health 1 → 8; 17/17 
+Pass 
+ 
+Integration Test 6: Planner ↔ model provider (timeout and fallback) 
+Testing Objective: To ensure provider failures never leave a job stuck. 
+Table 5.23: Integration Test — Provider Failure Handling 
+No. Test Case Attribute and 
+Value Expected Result Actual Result Result 
+1 Model request 
+times out Timeout after retry 
+Job FAILED with 
+MODEL_TIMEOUT; 
+trace stored 
+FAILED, 
+MODEL_TIMEOUT Pass 
+
+--- PDF PAGE 102 ---
+ 
+95 
+No. Test Case Attribute and 
+Value Expected Result Actual Result Result 
+2 Active model hits 
+quota (429) 
+Fallback chain 
+configured 
+Next model is used; 
+fallback event logged 
+[CONFIRM against 
+test_openai_compat.py] [ ] 
+3 Planner returns 
+invalid output Invalid enum value 
+One retry sends the 
+errors and allowed 
+values 
+[CONFIRM test] [ ] 
+ 
+  
+
+--- PDF PAGE 103 ---
+ 
+96 
+Chapter 6: Conclusion and Future Work 
+This chapter concludes the project and highlights future work.  
+ 
+6.1 Conclusion 
+AETHER set out to let a non -programmer turn a one -sentence game idea into a playable 
+browser game. At the 60% milestone the system does this for one archetype family and does it 
+with explicit safeguards: the model is restricted to a validated GameIR, a tea m-built runtime 
+renders it, seventeen browser checks measure the running game, and a bounded repair step 
+retests after changing only allowed parameters. The system supports five enemy behaviours, 
+four layouts, three objectives, three attack modes and five themes, keeps a persisted trace for 
+every job, and reaches a terminal state in every run. On the 12-prompt benchmark the upgraded 
+engine produced a playable game for all prompts within two repairs (Playable@3 12/12, with 
+Playable@1 at 9/12), the median tim e was 47 seconds, and 137 automated tests pass. The 
+results are preliminary: the prompt set is small, part of it was used for development, and the 
+benchmark does not measure whether games are fun. Known limitations include one attack 
+mode per game, paramet er-only repair and dependence on free -tier model quotas. Compared 
+with the SDS, the scope was narrowed from two genres to one archetype family with greater 
+mechanical variety and much stronger verification; the platform screens, library integration and 
+the QA self-healing agent are planned for integration at the 100% milestone. 
+ 
+6.2 Future Work 
+ Expand the benchmark to 50–100 held-out prompts with repeated runs and compare more 
+models, including an open-weight model on identical prompts and criteria. 
+ Add further archetypes (for example a simple platformer or lane-runner) behind the same 
+GameIR contract, and combined attack modes. 
+ Integrate Ayaan’s QA self-healing agent through an agreed API contract and evaluate it 
+across many generated games. 
+ Add a screenshot-based visual critic after deterministic QA is stable. 
+ Integrate generated games with the gallery, library and sharing features, and deploy to a 
+cloud host. 
+ Run a larger usability study and improve planner reporting of unsupported requests. 
+ Save prompt → specification → failure → repair → pass trajectories for possible 
+domain-specific model specialisation. 
+  
+
+--- PDF PAGE 104 ---
+ 
+97 
+Chapter 7: References 
+ 
+Book 
+[1] K. Wiegers and J. Beatty, Software Requirements, 3rd ed. Redmond, WA: Microsoft Press, 
+2013. 
+[2] I. Sommervil le, Software Engineering , 10th ed. Harlow, U.K.: Pearson, 2016.  
+[3] R. S. Pressman and B. R. Maxim, Software Engineering: A Practitioner’s Approach , 9th 
+ed. New York, NY: McGraw -Hill, 2020.  
+[4] S. Russell and P. Norvig, Artificial Intelligence: A Modern Approach, 4th ed. Hoboken, NJ: 
+Pearson, 2021.  
+[5] J. Gregory, Game Engine Architecture , 3rd ed. Boca Raton, FL: CRC Press, 2018.  
+[6] I. Millington and J. Funge, Artificial Intelligence for Games , 2nd ed. Burlington, MA: 
+Morgan Kaufmann, 2009.  
+[7] N. Shaker, J. Togelius, and M. J. Nelson, Procedural Content Generation in Games. Cham, 
+Switzerland: Springer, 2016.  
+[8] R. Nystrom, Game Programming Patterns. Genever Benning, 2014. 
+ 
+Article in a Journal 
+[9] J. Togelius, G. N. Yannakakis, K. O. Stanley, and C. Brown e, “Search-based procedural 
+content generation: A taxonomy and survey,” IEEE Transactions on Computational 
+Intelligence and AI in Games , vol. 3, no. 3, pp. 172 –186, Sep. 2011.  
+[10] A. Summerville et al., “Procedural content generation via machine learning (PCGML),” 
+IEEE Transactions on Games, vol. 10, no. 3, pp. 257–270, Sep. 2018. 
+ 
+Articles from Conference Proceedings (published) 
+[11] A. Madaan et al., “Self-Refine: Iterative refinement with self -feedback,” in Advances in 
+Neural Information Processing Syst ems (NeurIPS) , vol. 36, 2023.  
+[12] N. Shinn, F. Cassano, A. Gopinath, K. Narasimhan, and S. Yao, “Reflexion: Language 
+agents with verbal reinforcement learning,” in Advances in Neural Information Processing 
+Systems (NeurIPS) , vol. 36, 2023.  
+[13] X. Chen, M . Lin, N. Schärli, and D. Zhou, “Teaching large language models to self -
+debug,” in Proc. International Conference on Learning Representations (ICLR) , 2024.  
+[14] G. Todd, S. Earle, M. U. Nasir, M. C. Green, and J. Togelius, “Level generation through 
+large l anguage models,” in Proc. International Conference on the Foundations of Digital 
+Games (FDG) , 2023.  
+[15] J. Bruce et al. , “Genie: Generative interactive environments,” in Proc. International 
+Conference on Machine Learning (ICML), 2024. 
+ 
+World Wide Web 
+[16] M. Chen et al. , “Evaluating large language models trained on code.” Internet: 
+https://arxiv.org/abs/2107.03374, 2021 [Accessed: Oct. 2026].  
+[17] B. T. Willard and R. Louf, “Efficient guided generation f or large language models.” 
+Internet: https://arxiv.org/abs/2307.09702, 2023 [Accessed: Oct. 2026].  
+
+--- PDF PAGE 105 ---
+ 
+98 
+[18] M. Jones, J. Bradley, and N. Sakimura, “JSON Web Token (JWT),” RFC 7519, IETF. 
+Internet: https://www.rfc-editor.org/rfc/rfc7519, May 2015 [Accessed: Oct. 2026].  
+[19] Phaser Studio, “Phaser documentation.” Internet: https://docs.phaser.io/ [Accessed: Oct. 
+2026]. 
+[20] S. Ramírez, “FastAPI documentation.” Internet: https://fastapi.tiangolo.com/ [Accessed: 
+Oct. 2026].  
+[21] Pydantic, “Pydantic documentation.” Internet: https://docs.pydantic.dev/ [Accessed: Oct. 
+2026]. 
+[22] Microsoft, “Playwright documentation.” Internet: https://playwright.dev/docs/intro 
+[Accessed: Oct. 2026].  
+[23] Google, “Gemini API documentation.” Internet: https://ai.google.dev/gemini-api/docs 
+[Accessed: Oct. 2026].  
+[24] Google, “Gemini API: OpenAI compatibility.” Internet: https://ai.google.dev/gemini-
+api/docs/openai [Accessed: Oct. 2026].  
+[25] Meta Open Source, “React documentation.” Internet: https://react.dev/ [Accessed: Oct. 
+2026]. 
+[26] Vite, “Vite documentation.” Internet: https://vite.dev/ [Accessed: Oct. 2026].  
+[27] SQLite Consortium, “SQLite documentation.” Internet: https://www.sqlite.org/docs.html 
+[Accessed: Oct. 2026].  
+[28] pytest -dev, “pytest documentation.” Internet: https://docs.pytest.org/ [Accessed: Oct. 
+2026]. 
+[29] OWASP Foundation, “OWASP Top Ten.” Internet: https://owasp.org/www-project-top-
+ten/ [Accessed: Oct. 2026]. 
+ 
+Project Documents 
+[30] AETHER Engineering Team, “Prompt -to-Game: First Submission Engineering 
+Specification, v1.0,” internal capstone document, COMSATS University Islamabad, 2026.  
+[31] AETHER Engineering Team, “AETHER Project Guide,” repository file 
+docs/PROJECT_GUIDE.md, 2026. 
+ 
+  
+
+--- PDF PAGE 106 ---
+ 
+99 
+8 Plagiarism Report 
+ 
+
+
+--- PDF PAGE 107 ---
+ 
+100 
+ 

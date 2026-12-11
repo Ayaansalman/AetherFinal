@@ -1,0 +1,350 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "title": "Clockwork Foundry",
+        "premise": "Navigate through a hazardous industrial foundry, activating control switches to open barred security doors while timing your jumps past moving platforms and steam machinery.",
+        "genre": "platformer",
+        "theme": "industrial",
+        "difficulty": "balanced",
+        "objective": "reach_exit",
+        "collectibles_enabled": false,
+        "abilities": [
+          "double_jump"
+        ],
+        "checkpoints": true,
+        "moving_platforms": true,
+        "platform_motion": {
+          "axis": "horizontal",
+          "pattern": "sine",
+          "distance": 64,
+          "period_ms": 3000
+        },
+        "player_attack": "stomp",
+        "slippery": false,
+        "falling_icicles": false,
+        "timed_hazards": true,
+        "hazard_period_ms": 2000,
+        "exit_indicator": "glow",
+        "exit_style": "gate",
+        "collectible": "crystals",
+        "level_count": 2,
+        "topology": "ascent",
+        "levels": [
+          {
+            "title": "Assembly Line",
+            "theme": "industrial",
+            "topology": "journey",
+            "difficulty": "balanced",
+            "objective": "reach_exit",
+            "slippery": false,
+            "falling_icicles": false,
+            "timed_hazards": true,
+            "moving_platforms": true,
+            "platform_motion": {
+              "axis": "horizontal",
+              "pattern": "sine",
+              "distance": 54,
+              "period_ms": 3000
+            },
+            "player_attack": "stomp",
+            "interactions": [
+              {
+                "enable_platforms": false,
+                "disable_hazards": false,
+                "trigger": "interact",
+                "section": 1,
+                "door_section": 3,
+                "gate": "gate_a"
+              },
+              {
+                "enable_platforms": false,
+                "disable_hazards": false,
+                "trigger": "pressure",
+                "section": 3,
+                "door_section": 5,
+                "gate": "gate_b"
+              }
+            ],
+            "objectives": [
+              {
+                "kind": "unlock",
+                "count": 2,
+                "seconds": 30,
+                "enemy_behavior": null
+              }
+            ],
+            "checkpoints": true,
+            "exit_style": "gate",
+            "exit_indicator": "glow",
+            "collectible": "crystals",
+            "briefing": "Activate the assembly line switches to open the secure sector doors.",
+            "sections": [
+              {
+                "kind": "factory",
+                "length": 6,
+                "elevation": 0,
+                "gap": 1,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "challenge": "traversal"
+              },
+              {
+                "kind": "factory",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "challenge": "combat"
+              },
+              {
+                "kind": "bridge",
+                "length": 6,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": false,
+                "hazards": true,
+                "encounter": "patrol",
+                "challenge": "moving"
+              },
+              {
+                "kind": "factory",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "shooter",
+                "challenge": "hazards"
+              },
+              {
+                "kind": "factory",
+                "length": 6,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "patrol",
+                "challenge": "precision"
+              },
+              {
+                "kind": "factory",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": false,
+                "hazards": false,
+                "encounter": "patrol",
+                "challenge": "traversal"
+              }
+            ]
+          },
+          {
+            "title": "Core Chamber",
+            "theme": "industrial",
+            "topology": "ascent",
+            "difficulty": "challenging",
+            "objective": "reach_exit",
+            "slippery": false,
+            "falling_icicles": false,
+            "timed_hazards": true,
+            "moving_platforms": true,
+            "platform_motion": {
+              "axis": "vertical",
+              "pattern": "ping_pong",
+              "distance": 64,
+              "period_ms": 2500
+            },
+            "player_attack": "stomp",
+            "interactions": [
+              {
+                "enable_platforms": true,
+                "disable_hazards": false,
+                "trigger": "interact",
+                "section": 1,
+                "door_section": 4,
+                "gate": "core_gate"
+              }
+            ],
+            "objectives": [
+              {
+                "kind": "unlock",
+                "count": 1,
+                "seconds": 45,
+                "enemy_behavior": null
+              }
+            ],
+            "checkpoints": true,
+            "exit_style": "beacon",
+            "exit_indicator": "pulse",
+            "collectible": "crystals",
+            "briefing": "The final area combines all learned mechanics under tight machinery intervals.",
+            "sections": [
+              {
+                "kind": "gauntlet",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "chase",
+                "challenge": "combat"
+              },
+              {
+                "kind": "factory",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "turret",
+                "challenge": "hazards"
+              },
+              {
+                "kind": "bridge",
+                "length": 6,
+                "elevation": 1,
+                "gap": 3,
+                "enemies": false,
+                "hazards": true,
+                "encounter": "patrol",
+                "challenge": "moving"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 2,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "ambusher",
+                "challenge": "precision"
+              },
+              {
+                "kind": "factory",
+                "length": 6,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": false,
+                "hazards": false,
+                "encounter": "patrol",
+                "challenge": "exploration"
+              }
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "combat"
+          },
+          {
+            "kind": "bridge",
+            "length": 6,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "moving"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "shooter",
+            "challenge": "hazards"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "precision"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          }
+        ],
+        "unsupported": [],
+        "design_notes": [
+          "Sword melee is approximated via stomp combat abilities.",
+          "Switches precede their corresponding doors within valid zero-based section indices per level."
+        ],
+        "requested_features": [
+          {
+            "source": "The player must activate multiple switches.",
+            "capability": "switches",
+            "description": "Player activates switches to open gated security doors."
+          },
+          {
+            "source": "Switches control different doors.",
+            "capability": "switches",
+            "description": "Each switch targets a specific door section."
+          },
+          {
+            "source": "Include pressure plates and moving platforms.",
+            "capability": "pressure_plates",
+            "description": "Pressure plates serve as secondary interactive triggers alongside moving platforms."
+          },
+          {
+            "source": "Include pressure plates and moving platforms.",
+            "capability": "moving_platforms",
+            "description": "Moving platforms assist with complex gap traversal."
+          },
+          {
+            "source": "Add timed machinery hazards.",
+            "capability": "timed_hazards",
+            "description": "Timed industrial hazard cycles challenge player navigation."
+          },
+          {
+            "source": "Include a checkpoint before the final section.",
+            "capability": "checkpoints",
+            "description": "Checkpoints placed right before demanding final sections."
+          },
+          {
+            "source": "Make the final area a more difficult combination of the earlier mechanics.",
+            "capability": "multiple_levels",
+            "description": "Level 2 combines switches, moving platforms, and timed hazards into a challenging core chamber."
+          }
+        ]
+      }
+    }
+  ],
+  "maximum_corrections": 1
+}

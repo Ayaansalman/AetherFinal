@@ -1,0 +1,43 @@
+{
+  "genre": "runner",
+  "title": "Neon Flap",
+  "mode": "flap",
+  "theme": "neon",
+  "player": "bird",
+  "visual_style": "pixel",
+  "difficulty": "medium",
+  "progression": "gradual",
+  "challenge": {
+    "patterns": [
+      "single",
+      "alternating",
+      "ascending",
+      "descending",
+      "corridor",
+      "recovery"
+    ],
+    "recovery": 0.5,
+    "spacing": 1.6,
+    "precision": 0.5,
+    "transition": 75.0,
+    "sequence_length": 4,
+    "rest_every": 4
+  },
+  "exclusions": [
+    "spike"
+  ],
+  "endless": true,
+  "finish_distance": 5000.0,
+  "speed": 220.0,
+  "max_speed": 310.0,
+  "acceleration": 1.0,
+  "gravity": 1300.0,
+  "jump_impulse": 550.0,
+  "flap_impulse": 330.0,
+  "gap_height": 180.0,
+  "obstacles": [
+    "barrier"
+  ],
+  "scoring": "gaps",
+  "unsupported": []
+}

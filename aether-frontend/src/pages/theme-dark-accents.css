@@ -1,0 +1,129 @@
+/* Hand-tuned dark theme accents (loaded after the generated theme-dark.css).
+   Palette follows the Studio mockups: green-black surfaces, lime-green accent. */
+html[data-theme="dark"] {
+  --dk-bg: #0b100e;
+  --dk-panel: #101714;
+  --dk-card: #141d19;
+  --dk-raised: #19241f;
+  --dk-line: #22302a;
+  --dk-text: #e4ece6;
+  --dk-muted: #8d9c93;
+  --dk-accent: #9be36b;
+  --dk-accent-hover: #b2ef89;
+  --dk-accent-ink: #0c1a0f;
+  --dk-accent-soft: #9be36b1f;
+  background: var(--dk-bg);
+}
+html[data-theme="dark"] body:has(.studio-theme) { background: var(--dk-bg); }
+html[data-theme="dark"] .studio-theme { --ink: var(--dk-text); --muted: var(--dk-muted); --line: var(--dk-line); --paper: var(--dk-bg); --green: var(--dk-accent); color-scheme: dark; background: var(--dk-bg); color: var(--dk-text); }
+
+/* Surfaces */
+html[data-theme="dark"] .studio-header,
+html[data-theme="dark"] .creator-panel,
+html[data-theme="dark"] .copilot-panel,
+html[data-theme="dark"] .inspector-panel,
+html[data-theme="dark"] .studio-statusbar { background: var(--dk-panel); border-color: var(--dk-line); }
+html[data-theme="dark"] .canvas-panel { background: var(--dk-bg); }
+html[data-theme="dark"] .canvas-toolbar,
+html[data-theme="dark"] .panel-heading,
+html[data-theme="dark"] .copilot-tabs,
+html[data-theme="dark"] .panel-bottom { border-color: var(--dk-line); }
+html[data-theme="dark"] .world-recipe,
+html[data-theme="dark"] .copilot-card,
+html[data-theme="dark"] .dna-editor { background: var(--dk-panel); border-color: var(--dk-line); box-shadow: none; }
+html[data-theme="dark"] .recipe-card,
+html[data-theme="dark"] .preset-tile,
+html[data-theme="dark"] .example-tile,
+html[data-theme="dark"] .refine-grid button,
+html[data-theme="dark"] .asset,
+html[data-theme="dark"] .chip,
+html[data-theme="dark"] .refine-input,
+html[data-theme="dark"] .version-chip,
+html[data-theme="dark"] .studio-theme textarea,
+html[data-theme="dark"] .studio-theme select,
+html[data-theme="dark"] .studio-theme input:not([type="range"]) { background: var(--dk-card); border-color: var(--dk-line); color: var(--dk-text); }
+html[data-theme="dark"] .studio-theme textarea::placeholder,
+html[data-theme="dark"] .studio-theme input::placeholder { color: #6f7f76; }
+html[data-theme="dark"] .dna-row { border-color: var(--dk-line); }
+html[data-theme="dark"] .dna-row.dirty { background: #9be36b0d; }
+html[data-theme="dark"] .recipe-card:hover,
+html[data-theme="dark"] .preset-tile:hover:not(:disabled),
+html[data-theme="dark"] .example-tile:hover:not(:disabled) { border-color: #355045; background: var(--dk-raised); }
+html[data-theme="dark"] .tag-row span { background: #1d2a24; color: #a9bbb0; }
+html[data-theme="dark"] .version-list li.current { background: var(--dk-accent-soft); }
+html[data-theme="dark"] .icon-button:hover { background: #1c2722; }
+html[data-theme="dark"] .account-dropdown { background: var(--dk-card); border-color: var(--dk-line); }
+
+/* Accent: primary actions */
+html[data-theme="dark"] .studio-theme .primary { background: var(--dk-accent); color: var(--dk-accent-ink); }
+html[data-theme="dark"] .studio-theme .primary:hover:not(:disabled) { background: var(--dk-accent-hover); }
+html[data-theme="dark"] .studio-theme .primary:disabled { background: #3b5a33; color: #a5b9a0; opacity: 1; }
+html[data-theme="dark"] .studio-theme .ghost,
+html[data-theme="dark"] .studio-theme .secondary { background: var(--dk-card); border-color: var(--dk-line); color: var(--dk-text); }
+html[data-theme="dark"] .studio-theme .text-link { color: var(--dk-accent); }
+html[data-theme="dark"] .studio-theme button:focus-visible,
+html[data-theme="dark"] .studio-theme a:focus-visible,
+html[data-theme="dark"] .studio-theme select:focus-visible,
+html[data-theme="dark"] .studio-theme textarea:focus-visible { outline-color: var(--dk-accent); }
+html[data-theme="dark"] .studio-theme textarea:focus { border-color: #5d8a52; }
+html[data-theme="dark"] .status-dot { background: #6fdc8c; box-shadow: 0 0 6px #6fdc8c88; }
+html[data-theme="dark"] .brand-icon { background: var(--dk-accent); color: var(--dk-accent-ink); }
+
+/* Accent: selected states */
+html[data-theme="dark"] .preset-tile.selected,
+html[data-theme="dark"] .recipe-card.active,
+html[data-theme="dark"] .asset.on { border-color: var(--dk-accent); box-shadow: 0 0 0 2px var(--dk-accent-soft); background: var(--dk-raised); }
+html[data-theme="dark"] .chip.on { background: var(--dk-accent); border-color: var(--dk-accent); color: var(--dk-accent-ink); }
+html[data-theme="dark"] .switch { background: #2b3933; }
+html[data-theme="dark"] .switch.on { background: var(--dk-accent); }
+html[data-theme="dark"] .switch.on span { background: var(--dk-accent-ink); }
+html[data-theme="dark"] .stepper input[type="range"] { accent-color: var(--dk-accent); }
+html[data-theme="dark"] .stepper-labels button.on,
+html[data-theme="dark"] .segmented button.on { color: var(--dk-accent); }
+html[data-theme="dark"] .segmented { background: #0e1512; border-color: var(--dk-line); }
+html[data-theme="dark"] .segmented button.on { background: var(--dk-raised); box-shadow: none; }
+html[data-theme="dark"] .preview-tabs .active,
+html[data-theme="dark"] .copilot-tabs button.active { color: var(--dk-accent); }
+html[data-theme="dark"] .preview-tabs .active::after,
+html[data-theme="dark"] .preview-tabs .active:after,
+html[data-theme="dark"] .copilot-tabs button.active::after { background: var(--dk-accent); }
+html[data-theme="dark"] .inspector-button { background: var(--dk-card); border-color: var(--dk-line); color: var(--dk-text); }
+html[data-theme="dark"] .inspector-button.selected { border-color: var(--dk-accent); color: var(--dk-accent); }
+html[data-theme="dark"] .forge-steps li > span { background: var(--dk-card); border-color: #34443c; }
+html[data-theme="dark"] .forge-steps li.current { color: var(--dk-accent); }
+html[data-theme="dark"] .forge-steps li.current > span { background: var(--dk-accent); border-color: var(--dk-accent); color: var(--dk-accent-ink); box-shadow: 0 0 0 3px var(--dk-accent-soft); }
+html[data-theme="dark"] .forge-steps li.done { color: #93c49d; }
+html[data-theme="dark"] .forge-steps li.done > span { background: #18301f; border-color: #3f7a4c; color: var(--dk-accent); }
+html[data-theme="dark"] .forge-steps li + li::before { background: #2a3832; }
+
+/* Icons, badges, status */
+html[data-theme="dark"] .recipe-icon,
+html[data-theme="dark"] .recipe-head-icon { background: #18301f; color: var(--dk-accent); }
+html[data-theme="dark"] .icon-traversal .recipe-icon { background: #142536; color: #79b4f0; }
+html[data-theme="dark"] .icon-hazards .recipe-icon,
+html[data-theme="dark"] .icon-enemies .recipe-icon { background: #33200f; color: #f0a061; }
+html[data-theme="dark"] .icon-rewards .recipe-icon { background: #1d1f3a; color: #a2a7ff; }
+html[data-theme="dark"] .icon-mood .recipe-icon,
+html[data-theme="dark"] .icon-style .recipe-icon { background: #301b2e; color: #e39ad8; }
+html[data-theme="dark"] .refine-grid svg { color: var(--dk-accent); }
+html[data-theme="dark"] .refine-grid button:hover:not(:disabled) { border-color: var(--dk-accent); color: var(--dk-accent); background: var(--dk-raised); }
+html[data-theme="dark"] .badge.ok { background: #16301f; color: #7fe08f; }
+html[data-theme="dark"] .badge.bad { background: #3a1714; color: #ff8f80; }
+html[data-theme="dark"] .insight-list li.ok svg,
+html[data-theme="dark"] .live-tag { color: #7fe08f; }
+html[data-theme="dark"] .insight-list li.bad svg { color: #ff8f80; }
+html[data-theme="dark"] .build-steps li > span { background: #16301f; color: var(--dk-accent); }
+html[data-theme="dark"] .build-steps li.active > span { background: #3a2c12; color: #f2c46b; }
+html[data-theme="dark"] .build-steps li.failed > span { background: #3a1714; color: #ff8f80; }
+html[data-theme="dark"] .pill.subtle { background: #18301f; border-color: #2c4a35; color: #9fd8a6; }
+html[data-theme="dark"] .game-badge { background: var(--dk-card); border-color: var(--dk-line); color: #a8bdb0; }
+html[data-theme="dark"] .recipe-note { background: #2a2213; border-color: #4a3b1e; color: #e3c98f; }
+html[data-theme="dark"] .error-message { background: #2d1513; border-color: #5a2722; color: #ffb3a8; }
+html[data-theme="dark"] .dirty-dot { background: #f2b452; }
+html[data-theme="dark"] .pending-bar { background: #1a2a20; border: 1px solid #2f4a37; color: var(--dk-text); }
+html[data-theme="dark"] .pending-bar .primary { background: var(--dk-accent); color: var(--dk-accent-ink); }
+html[data-theme="dark"] .keyword-add { border-color: #2f3d36; }
+html[data-theme="dark"] .preview-frame { box-shadow: 0 12px 40px #00000080; border: 1px solid var(--dk-line); }
+html[data-theme="dark"] .theme-toggle { color: var(--dk-text); }
+html[data-theme="dark"] .asset-swatch:is(.sw-crystals, .sw-relics, .sw-patrol, .sw-chase, .sw-shooter, .sw-turret, .sw-ambusher, .sw-robot, .sw-creature, .sw-bird, .sw-cube, .sw-spike, .sw-gap, .sw-laser, .sw-barrier),
+html[data-theme="dark"] .asset-swatch:not([class*=" sw-"]) { background: #22302a; }

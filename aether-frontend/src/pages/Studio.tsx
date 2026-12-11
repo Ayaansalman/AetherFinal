@@ -1,0 +1,942 @@
+import {RunnerCanvas} from '../components/RunnerCanvas';
+import {GenerationProgress} from '../components/GenerationProgress';
+import {generationView} from '../game/generation';
+import type {RunnerIR} from '../game/runner/world';
+import { useEffect, useRef, useState } from "react";
+import { Link, Route, Routes, useParams, useNavigate } from "react-router-dom";
+import {
+  ArrowUpRight,
+  ArrowRight,
+  Braces,
+  Check,
+  ChevronDown,
+  Code2,
+  Expand,
+  Flag,
+  Layers3,
+  Loader2,
+  Play,
+  RotateCcw,
+  X,
+} from "lucide-react";
+import { AdventureCanvas } from "../components/AdventureCanvas";
+import type { AdventureIR } from "../game/adventure/types";
+import { PlatformerCanvas } from "../components/PlatformerCanvas";
+import type { PlatformerIR, StudioJob } from "../game/platformer/types";
+import "./studio.css";
+import { AccountMenu, RequireAuth } from "../components/AccountMenu";
+import { LoginPage, SignupPage } from "./Account";
+import { api, useSession } from "../lib/session";
+import { FeedPage, MyGamesPage } from "./Community";
+import { GamePage, ProfilePage } from "./GamePage";
+import { PromptPanel, type PromptState } from "../components/studio/PromptPanel";
+import { WorldRecipe } from "../components/studio/WorldRecipe";
+import { CopilotPanel } from "../components/studio/CopilotPanel";
+import { getDna, getVersions, remixGame, type GameDna, type GameVersion } from "../lib/remix";
+import "./canvas.css";
+import "./theme-dark.css";
+import "./theme-dark-accents.css";
+
+const EMPTY_FORGE: PromptState = { idea: "", preset: null, theme: null, keywords: [] };
+
+type GeneratedIR = PlatformerIR | AdventureIR | RunnerIR;
+
+const PROMPTS = [
+  ["09", "Neon Overdrive", "Create a fast-paced endless 2D runner in a neon cyberpunk city. My character should automatically run forward while I jump over spikes, gaps, and laser obstacles. Make the course become gradually faster and more challenging. Track my distance, and let me instantly restart after crashing.", "auto-runner"],
+  ["10", "Cloudwing", "Create a colorful arcade game where I control a small flying creature. The world scrolls from right to left, and pressing Space or tapping the screen makes the creature flap upward against gravity. I must fly between gaps in obstacles, earn points for each gap passed, and survive as long as possible.", "flap"],
+  ["06", "The Woodland Remedy", "Create a cozy top-down fantasy adventure in a woodland village. A village healer needs three magical herbs from the nearby forest. Let me explore the village, talk to the healer, collect the herbs, and return to complete the quest. Include charming buildings, paths, trees, friendly villagers, and colorful environments. No combat.", "village"],
+  ["07", "The Forgotten Crypt", "Create a dark top-down dungeon adventure where I explore an ancient crypt, fight skeleton guards, discover a hidden key, unlock a sealed chamber, and claim a magical relic. Include multiple connected rooms, dungeon decorations, treasure, and a clear final objective.", "crypt"],
+  [
+    "01",
+    "The Verdant Passage",
+    "Create a colorful forest platformer with collectible crystals, patrolling creatures, and a glowing shrine at the end.",
+    "forest",
+  ],
+  [
+    "02",
+    "The Copperworks",
+    "Create an industrial platformer with robotic enemies, moving platforms, dangerous machinery, and checkpoints across multiple stages.",
+    "industrial",
+  ],
+  [
+    "03",
+    "Stairway to the Stars",
+    "A challenging precision jumping platformer with moving platforms, double jump and an ascent to the top of a tower.",
+    "tower",
+  ],
+  ["05", "The Frostbound Vault", "Create a frozen underground platformer with slippery terrain, falling icicles, collectible relics, and a flashing light at the exit.", "ice"],
+  [
+    "04",
+    "A Quiet Discovery",
+    "A peaceful easy forest platformer with no enemies, no hazards, crystals and checkpoints.",
+    "peaceful",
+  ],
+  ["08", "The Amber Grove", "Create an Ansimuz Tiny RPG top-down forest adventure. Explore a mysterious grove, fight monsters, and collect a gem.", "rpg-forest"],
+];
+
+async function request<T>(url: string, options?: RequestInit): Promise<T> {
+  const res = await fetch(url, options);
+  if (!res.ok) {
+    let detail: string;
+    try {
+      const body = await res.json();
+      detail =
+        typeof body.detail === "string"
+          ? body.detail
+          : JSON.stringify(body.detail);
+    } catch {
+      detail = res.statusText;
+    }
+    throw new Error(detail || `Request failed (${res.status})`);
+  }
+  return res.json();
+}
+function Brand() {
+  return (
+    <Link className="brand" to="/">
+      <span className="brand-icon">a</span>aether
+      <span className="brand-dot">®</span>
+    </Link>
+  );
+}
+function Landing() {
+  return (
+    <div className="landing studio-theme">
+      <header className="landing-nav">
+        <Brand />
+        <nav>
+          <Link to="/explore">Explore games</Link>
+          <a href="#possibilities">What you can make</a>
+          <a href="#process">How it works</a>
+          <Link className="button primary" to="/studio">
+            Open studio <ArrowUpRight size={16} />
+          </Link>
+          <AccountMenu />
+        </nav>
+      </header>
+      <section className="hero">
+        <div className="eyebrow">
+          <span className="status-dot" /> THE SPACE BETWEEN AN IDEA AND A GAME
+        </div>
+        <h1>
+          A little imagination.
+          <br />A whole new <em>world.</em>
+        </h1>
+        <p>
+          Turn the game in your head into something you can play.
+          <br />
+          Describe your idea. Shape its world. Make it yours.
+        </p>
+        <div className="hero-actions">
+          <Link className="button primary large" to="/studio">
+            Create your first game <ArrowRight size={18} />
+          </Link>
+          <a className="text-link" href="#possibilities">
+            Explore the possibilities <span>↘</span>
+          </a>
+        </div>
+        <div className="hero-caption">
+          <span>BUILT FOR YOUR IMAGINATION</span>
+          <span>NO CODE REQUIRED</span>
+          <span>PLATFORMERS & ADVENTURES · EARLY ACCESS</span>
+        </div>
+      </section>
+      <section id="possibilities" className="worlds">
+        <div className="section-title">
+          <div>
+            <div className="eyebrow">SMALL IDEAS. PLAYABLE WORLDS.</div>
+            <h2>Where will you go first?</h2>
+          </div>
+          <p>
+            One engine. Different journeys.
+            <br />
+            Start with a direction and see where it takes you.
+          </p>
+        </div>
+        <div className="world-grid">
+          {PROMPTS.slice(0, 3).map(([n, title, prompt, key]) => (
+            <Link
+              to={`/studio?example=${key}`}
+              key={key}
+              className={`world-card ${key}`}
+            >
+              <div className="world-art">
+                <div className="pixel-sun" />
+                <div className="pixel-hill hill-back" />
+                <div className="pixel-hill" />
+                <div className="pixel-ground" />
+                <img
+                  className="world-character"
+                  src="/assets/platformer/characters.png"
+                  alt=""
+                />
+                <span className="world-tag">
+                  {key === "industrial"
+                    ? "MACHINERY & MOMENTUM"
+                    : key === "tower"
+                      ? "A LITTLE MORE CHALLENGE"
+                      : "EXPLORATION & DISCOVERY"}
+                </span>
+              </div>
+              <div className="world-info">
+                <span>
+                  {n} / {key === "tower" ? "PRECISION" : "PLATFORMER"}
+                </span>
+                <h3>
+                  {title}
+                  <ArrowUpRight size={20} />
+                </h3>
+                <p>{prompt.split(" with ")[0].slice(0, 94)}.</p>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+      <section id="process" className="process">
+        <div>
+          <div className="eyebrow">FROM “WHAT IF” TO “ONE MORE TRY”</div>
+          <h2>
+            You bring the idea.
+            <br />
+            Aether builds the path.
+          </h2>
+          <p>
+            Build platformers, top-down adventures and arcade runners. Seeded worlds,
+            real pixel artwork, and a workflow you can look inside.
+          </p>
+          <Link to="/studio" className="text-link">
+            Step into the studio <ArrowRight size={18} />
+          </Link>
+        </div>
+        <ol>
+          <li>
+            <span>01</span>
+            <div>
+              <h3>Describe your world</h3>
+              <p>
+                A forest full of crystals? A factory full of trouble? Tell us
+                the setting, the challenge, and the feeling.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span>02</span>
+            <div>
+              <h3>Watch it come together</h3>
+              <p>
+                A validated design becomes a seeded level. Inspect the actual
+                design, assets, route checks, and browser QA.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span>03</span>
+            <div>
+              <h3>Press play. Find your way.</h3>
+              <p>
+                Jump in, explore, and try again. Every game has its own route,
+                rules, and reason to keep going.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <footer>
+        <Brand />
+        <span>A PLACE FOR WORLDS THAT DON'T EXIST. YET.</span>
+        <span>Capstone · 2026</span>
+      </footer>
+    </div>
+  );
+}
+
+function Workspace({qaPlayback=false}:{qaPlayback?:boolean}) {
+  const { id } = useParams();
+  const navigate = useNavigate();
+  const query = new URLSearchParams(location.search).get("example");
+  const initial = PROMPTS.find((p) => p[3] === query) || PROMPTS[0];
+  const [prompt, setPrompt] = useState(query ? initial[2] : "");
+  const [forge, setForge] = useState<PromptState>({ ...EMPTY_FORGE, idea: query ? initial[2] : "" });
+  const loadedPrompt = useRef("");
+  const [dna, setDna] = useState<GameDna | null>(null);
+  const [versions, setVersions] = useState<GameVersion[]>([]);
+  const [pending, setPending] = useState<Record<string, unknown>>({});
+  const [applying, setApplying] = useState(false);
+  const [remixError, setRemixError] = useState("");
+  const [mode, setMode] = useState(
+    new URLSearchParams(location.search).get("mode") === "fixture"
+      ? "fixture"
+      : "live",
+  );
+  const [spec, setSpec] = useState<GeneratedIR | null>(null);
+  const [job, setJob] = useState<StudioJob | null>(null);
+  const semanticReport = job?.artifacts['semantic_requirement_report.json'] as {overall:string;requirements:{id?:string;source:string;status:string;category?:string;failure_stage?:string;ir_path:string}[]}|undefined;
+  const [activeId, setActiveId] = useState(id || "");
+  const [busy, setBusy] = useState(false),
+    [error, setError] = useState("");
+  const [pollVersion, setPollVersion] = useState(0);
+  const [inspector, setInspector] = useState(false),
+    [artifact, setArtifact] = useState("game_design.json");
+  const [restart, setRestart] = useState(0),
+    [preview, setPreview] = useState(!!query && !id);
+  const [tab, setTab] = useState("game");
+  const [expanded, setExpanded] = useState(false);
+  const [recent, setRecent] = useState<string[]>(() => {
+    try {
+      return JSON.parse(localStorage.getItem("aether-v2-jobs") || "[]");
+    } catch {
+      return [];
+    }
+  });
+  useEffect(() => {
+    const timer = setTimeout(
+      () => window.dispatchEvent(new Event("resize")),
+      0,
+    );
+    const close = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setExpanded(false);
+    };
+    window.addEventListener("keydown", close);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("keydown", close);
+    };
+  }, [expanded]);
+  useEffect(() => {
+    if (id || !query) return;
+    let current = true;
+    request<GeneratedIR>(`/fixtures/${initial[3]}.json`)
+      .then((s) => {
+        if (current) setSpec(s);
+      })
+      .catch(() => {
+        if (current)
+          setError(
+            "Example could not be loaded. Start the backend and generate a game.",
+          );
+      });
+    return () => {
+      current = false;
+    };
+  }, [id, initial, query]);
+  useEffect(() => {
+    if (!activeId) return;
+    let current = true;
+    let timer: ReturnType<typeof setTimeout>;
+    async function poll() {
+      try {
+        const data = await request<StudioJob>(`/api/v2/games/${activeId}`);
+        if (!current) return;
+        setJob(data);
+        setError("");
+        setPrompt(data.job.prompt);
+        if (loadedPrompt.current !== data.job.game_id) {
+          loadedPrompt.current = data.job.game_id;
+          setForge({ ...EMPTY_FORGE, idea: data.job.prompt });
+        }
+        const ir = data.artifacts["game_ir_v2.json"] as
+          | GeneratedIR
+          | undefined;
+        if (ir) {
+          setSpec((old) =>
+            JSON.stringify(old) === JSON.stringify(ir) ? old : ir,
+          );
+          setPreview(false);
+        }
+        const done = ["READY", "READY_WITH_WARNINGS", "FAILED"].includes(
+          data.job.status,
+        );
+        setBusy(!done);
+        if (data.job.status === "FAILED")
+          setError(
+            data.events.at(-1)?.detail ||
+              "Generation failed. Inspect the recorded events.",
+          );
+        if (!done) timer = setTimeout(poll, 1000);
+      } catch (e) {
+        if (current) {
+          setError(
+            `Backend connection: ${e instanceof Error ? e.message : String(e)}`,
+          );
+          setBusy(false);
+        }
+      }
+    }
+    poll();
+    return () => {
+      current = false;
+      clearTimeout(timer);
+    };
+  }, [activeId, pollVersion]);
+  async function reverify() {
+    if (!activeId || busy) return;
+    setBusy(true); setError("");
+    try {
+      await request(`/api/v2/games/${activeId}/verify`, {method:"POST"});
+      setPollVersion(v=>v+1);
+    } catch(e) {
+      setError(e instanceof Error ? e.message : String(e)); setBusy(false);
+    }
+  }
+  function reconnect(){setError('');setBusy(true);setPollVersion(v=>v+1);}
+  async function generate(text: string = prompt) {
+    if (busy || text.trim().length < 10) return;
+    setPrompt(text);
+    setDna(null);
+    setVersions([]);
+    setPending({});
+    setBusy(true);
+    setError("");
+    setJob(null);
+    setSpec(null);
+    setActiveId("");
+    setPreview(false);
+    try {
+      const result = await api<{ game_id: string }>("/api/v2/games", {
+        method: "POST",
+        body: JSON.stringify({ prompt: text, mode }),
+      });
+      setActiveId(result.game_id);
+      const history = [result.game_id, ...recent].slice(0, 12);
+      setRecent(history);
+      localStorage.setItem("aether-v2-jobs", JSON.stringify(history));
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e));
+      setBusy(false);
+    }
+  }
+  function example(p: string[]) {
+    setPrompt(p[2]);
+    setForge({ ...EMPTY_FORGE, idea: p[2] });
+    setDna(null);
+    setVersions([]);
+    setPending({});
+    setActiveId("");
+    setJob(null);
+    setPreview(true);
+    setError("");
+    request<GeneratedIR>(`/fixtures/${p[3]}.json`)
+      .then(setSpec)
+      .catch((e) => setError(String(e)));
+  }
+  const status = job?.job.status;
+  const viewer = useSession((state) => state.user);
+  const ownsGame = !!viewer && !!job?.job.user_id && job.job.user_id === viewer.id;
+  const [publishing, setPublishing] = useState(false);
+  const [publishError, setPublishError] = useState("");
+  async function setPublished(value: boolean) {
+    if (!job) return;
+    setPublishing(true);
+    setPublishError("");
+    try {
+      await api(`/api/me/games/${job.job.game_id}`, { method: "PATCH", body: JSON.stringify({ is_published: value }) });
+      setJob({ ...job, job: { ...job.job, is_published: value } });
+    } catch (e) {
+      setPublishError(e instanceof Error ? e.message : String(e));
+    } finally {
+      setPublishing(false);
+    }
+  }
+  const view=generationView(job,busy,error,!!activeId);
+  const terminal = !!status && ["READY", "READY_WITH_WARNINGS", "FAILED"].includes(status);
+  useEffect(() => {
+    if (!activeId || !terminal) return;
+    let current = true;
+    getDna(activeId).then((d) => { if (current) setDna(d); }).catch(() => { if (current) setDna(null); });
+    getVersions(activeId).then((v) => { if (current) setVersions(v.versions); }).catch(() => {});
+    return () => { current = false; };
+  }, [activeId, terminal, pollVersion]);
+  function openGame(gid: string) {
+    setPending({});
+    setRemixError("");
+    setDna(null);
+    setJob(null);
+    setActiveId(gid);
+    setBusy(true);
+    navigate(`/studio/play/${gid}`);
+  }
+  async function remix(changes: Record<string, unknown>, note = "", reroll = false) {
+    if (!activeId || applying || busy) return;
+    setApplying(true);
+    setRemixError("");
+    try {
+      const result = await remixGame(activeId, { changes, note, reroll });
+      const history = [result.game_id, ...recent.filter((g) => g !== result.game_id)].slice(0, 12);
+      setRecent(history);
+      localStorage.setItem("aether-v2-jobs", JSON.stringify(history));
+      openGame(result.game_id);
+    } catch (e) {
+      setRemixError(e instanceof Error ? e.message : String(e));
+    } finally {
+      setApplying(false);
+    }
+  }
+  const step = !spec && !busy && !activeId ? 1 : busy ? 2 : Object.keys(pending).length || (dna?.version ?? 1) > 1 ? 4 : 3;
+  // A game that was built and played by QA stays playable when checks fail; failures show as warnings and publishing stays QA-gated.
+  const qaFailedPlayable=!!activeId&&!busy&&view.phase==='failed'&&!!view.qa;
+  const showGame=!!spec&&(qaPlayback||preview&&!busy&&!error||view.ready||qaFailedPlayable);
+  const fallbackEvents=job?.events.filter(e=>e.stage==='MODEL_FALLBACK')??[];
+  return (
+    <div className={`workspace studio-theme ${spec ? "has-game" : ""}`}>
+      <header className="studio-header">
+        <Brand />
+        <div className="project-name">
+          Personal workspace <span>/</span>{" "}
+          <strong>{spec?.title || "Untitled world"}</strong>
+          <ChevronDown size={13} />
+        </div>
+        <Link className="header-home" to="/explore">
+          Explore games <ArrowUpRight size={14} />
+        </Link>
+        <AccountMenu />
+      </header>
+      <div className="workspace-body">
+        <PromptPanel
+          state={forge}
+          setState={setForge}
+          busy={busy || applying}
+          mode={mode}
+          setMode={setMode}
+          onGenerate={generate}
+          onNew={() => {
+            if (!busy) { setForge(EMPTY_FORGE); setPrompt(""); setSpec(null); setJob(null); setActiveId(""); setPreview(false); setError(""); setDna(null); setVersions([]); navigate('/studio'); }
+          }}
+          examples={PROMPTS}
+          onExample={example}
+          error={activeId ? "" : error}
+          recent={recent}
+          activeId={activeId}
+        />
+        <main className="canvas-panel">
+          <div className="canvas-toolbar">
+            <div className="preview-tabs">
+              <button
+                className={tab === "game" ? "active" : ""}
+                onClick={() => setTab("game")}
+              >
+                <Play size={14} /> Game preview
+              </button>
+              <button
+                className={tab === "design" ? "active" : ""}
+                onClick={() => setTab("design")}
+              >
+                <Layers3 size={15} /> Design
+              </button>
+            </div>
+            <div className="toolbar-actions">
+              <button
+                className="icon-button"
+                title="Restart game (R)"
+                aria-label="Restart game"
+                onClick={() => setRestart((v) => v + 1)}
+                disabled={!showGame}
+              >
+                <RotateCcw size={16} />
+              </button>
+              <button
+                className="icon-button"
+                title="Expand game preview"
+                aria-label="Expand game"
+                onClick={() => {
+                  setTab("game");
+                  setExpanded(true);
+                }}
+                disabled={!showGame}
+              >
+                <Expand size={16} />
+              </button>
+              <button
+                className={`inspector-button ${inspector ? "selected" : ""}`}
+                onClick={() => setInspector((v) => !v)}
+              >
+                <Code2 size={15} /> Inspector
+              </button>
+            </div>
+          </div>
+          <div className="canvas-area">
+            <ol className="forge-steps" aria-label="Progress">
+              {[["Describe", "Your world & idea"], ["Generate", "AI builds your game"], ["Playtest", "Play and check"], ["Remix", "Make it yours"]].map(([t, sub], i) => (
+                <li key={t} className={step === i + 1 ? "current" : step > i + 1 ? "done" : ""} aria-current={step === i + 1 ? "step" : undefined}>
+                  <span>{step > i + 1 ? <Check size={12} /> : i + 1}</span>
+                  <div><strong>{t}</strong><small>{sub}</small></div>
+                </li>
+              ))}
+            </ol>
+            <div className="game-heading">
+              <div>
+                <div className="eyebrow">
+                  {preview
+                    ? "EXPLORE A STARTING POINT"
+                    : busy ? "GENERATION IN PROGRESS" : !spec ? "YOUR CREATOR WORKSPACE" : "YOUR GENERATED WORLD"}
+                </div>
+                <h2>{spec?.title || (busy ? "Building your world" : error ? "Generation needs attention" : "Start with an idea")}</h2>
+              </div>
+              {ownsGame && !busy && job && (
+                job.job.is_published ? (
+                  <span className="publish-control">
+                    <span className="pill live">Published</span>
+                    <button className="text-link" disabled={publishing} onClick={() => setPublished(false)}>Unpublish</button>
+                  </span>
+                ) : (
+                  <button
+                    className="button primary publish-button"
+                    disabled={publishing || !job.job.qa_passed}
+                    title={job.job.qa_passed ? "Show this game in the public feed" : "Only games that passed QA can be published"}
+                    onClick={() => setPublished(true)}
+                  >
+                    {publishing ? <Loader2 size={14} className="spin" /> : <ArrowUpRight size={14} />} Publish
+                  </button>
+                )
+              )}
+              <span className="game-badge">
+                <span className="status-dot" />
+                {preview
+                  ? "Offline example"
+                  : qaPlayback?'QA test playback':status?.replaceAll("_", " ").toLowerCase() || (busy ? "Preparing" : "Ready for your idea")}
+              </span>
+            </div>
+            {tab === "game" ? (
+              <>
+                <div
+                  className={`preview-frame ${expanded ? "expanded-preview" : ""}`}
+                  role={expanded ? "dialog" : undefined}
+                  aria-modal={expanded || undefined}
+                  aria-label={expanded ? "Expanded game preview" : undefined}
+                >
+                  {expanded && (
+                    <button
+                      className="exit-expanded"
+                      onClick={() => setExpanded(false)}
+                      aria-label="Exit expanded game"
+                    >
+                      <X size={18} /> Back to studio <kbd>ESC</kbd>
+                    </button>
+                  )}
+                  {showGame&&spec ? (
+                    spec.genre === "runner" ? <RunnerCanvas spec={spec} restart={restart} /> : spec.genre === "adventure" ? <AdventureCanvas spec={spec} restart={restart} /> : <PlatformerCanvas spec={spec} restart={restart} />
+                  ) : (
+                    <GenerationProgress view={view}/>
+                  )}
+                  <div className="preview-frame-footer">
+                    <span>
+                      <span className="status-dot" />
+                      {preview
+                        ? "SEEDED FIXTURE · NOT AI GENERATED"
+                        : job?.job.model_id || "WAITING FOR DESIGN"}
+                    </span>
+                    <span>
+                      {spec?.theme?.toUpperCase()}{" "}
+                      <span className="footer-divider">/</span> 960 × 540
+                    </span>
+                  </div>
+                </div>
+                {showGame&&spec && <div className="game-controls">
+                  {spec.genre !== "runner" && <div>
+                    <kbd>←</kbd>
+                    <kbd>→</kbd>
+                    {spec.genre === 'adventure' && <><kbd>↑</kbd><kbd>↓</kbd></>}
+                    <span>Move</span>
+                  </div>}
+                  {!(spec.genre === "adventure" && spec.gameplay && spec.gameplay.outcome!=="quests") && <div>
+                    <kbd>{spec.genre === "adventure" ? "E" : "SPACE"}</kbd>
+                    <span>
+                      {spec.genre === "adventure" ? "Interact (E)" : spec.genre === "runner" && spec.mode === "flap" ? "Flap / tap" : "Jump"}
+                      {(spec?.genre === "platformer" ? spec.player.abilities : []).includes("double_jump")
+                        ? " / double jump"
+                        : ""}
+                    </span>
+                  </div>}
+                  {(spec?.genre === "platformer" ? spec.player.abilities : []).includes("dash") && (
+                    <div>
+                      <kbd>SHIFT</kbd>
+                      <span>Dash</span>
+                    </div>
+                  )}
+                  <div>
+                    <kbd>R</kbd>
+                    <span>Restart</span>
+                  </div>
+                  <span className="focus-hint">{spec.genre === "runner" ? `Automatic scrolling · Space or tap: ${spec.mode === "flap" ? "flap upward" : "jump"} · R: restart` : spec.genre === "adventure" && spec.gameplay && spec.gameplay.outcome!=="quests" ? "Click game to focus · WASD / arrows: move · R: restart" : "Click game to focus · WASD / arrows: move · E: interact · F/X: attack when equipped"}</span>
+                </div>}
+                {dna && !busy && dna.cards.length > 0 && (
+                  <WorldRecipe
+                    dna={dna}
+                    pending={pending}
+                    setPending={setPending}
+                    applying={applying}
+                    error={remixError}
+                    onRebuild={() => remix(pending)}
+                    onReroll={() => remix({}, "", true)}
+                  />
+                )}
+              </>
+            ) : (
+              <div className="design-view">
+                <h3>World blueprint</h3>
+                {spec?.genre === "runner" ? <><p>{spec.mode} · {spec.endless ? "Endless" : "Finite"} · Seed {spec.seed}</p><p>{spec.speed} → {spec.max_speed} px/s · {spec.scoring} scoring · Space / tap to {spec.mode === "flap" ? "flap" : "jump"}</p></> : spec?.genre === "adventure" ? <><p>{spec.areas.length} connected areas · Seed {spec.seed}</p><p>{spec.areas.map(a=>`${a.name} (${a.environment})`).join(" → ")}</p><ol>{spec.quests.map((q,i)=><li key={i}>{q.text}</li>)}</ol><p>{spec.art?.pack_id || 'Kenney Tiny Town & Tiny Dungeon'} · CC0</p></> : spec ? (
+                  <>
+                    <p>
+                      {spec.levels?.length || 1} connected stage{(spec.levels?.length || 1)>1?'s':''} · {" "}
+                      {spec.platforms.filter((p) => !p.moving).length} connected
+                      terrain sections · Seed {spec.seed}
+                    </p>
+                    <div className="level-map">
+                      {spec.platforms.map((p, i) => (
+                        <div
+                          key={i}
+                          title={`${p.kind}: x ${p.x}, y ${p.y}, width ${p.width}`}
+                          style={{
+                            left: `${((p.x * 36) / spec.width) * 100}%`,
+                            bottom: `${(1 - (p.y * 36) / spec.height) * 100}%`,
+                            width: `${((p.width * 36) / spec.width) * 100}%`,
+                          }}
+                          className={p.moving ? "moving" : ""}
+                        />
+                      ))}
+                    </div>
+                    <dl>
+                      <dt>Abilities</dt>
+                      <dd>
+                        {spec.player.abilities.join(", ") || "Run and jump"}
+                      </dd>
+                      <dt>Objective</dt>
+                      <dd>
+                        {spec.boss ? `Defeat ${spec.boss.name} · F/X combat ability` : spec.objective.required
+                          ? `Collect ${spec.objective.required} ${spec.collectible || "crystals"}, then reach the exit`
+                          : "Reach the exit"}
+                      </dd>
+                      <dt>Artwork</dt>
+                      <dd>Kenney Pixel Platformer · CC0</dd>
+                    </dl>
+                  </>
+                ) : (
+                  <p>Generate a world to inspect its blueprint.</p>
+                )}
+              </div>
+            )}
+            {(view.phase==='failed'||view.phase==='connection'||view.phase==='unverified')&&<div className="generation-outcome error-message" role="alert" data-testid="generation-outcome">
+              <strong>{qaFailedPlayable?"Playable, but some QA checks did not pass":"What went wrong"}</strong>
+              {view.failures.length?view.failures.map((failure,i)=><p key={i}>{failure}</p>):<p>{view.message}</p>}
+              <div className="generation-actions">
+                {view.phase==='connection'&&activeId?<button className="text-link" onClick={reconnect}>Reconnect</button>:<button className="text-link" onClick={()=>generate(prompt)} disabled={busy||prompt.trim().length<10}>Try generating again</button>}
+                {spec&&!!job?.artifacts['qa_report.json']&&<button className="text-link" onClick={reverify} disabled={busy}>Run QA again</button>}
+                <button className="text-link" onClick={()=>setInspector(true)}>View diagnostics</button>
+              </div>
+            </div>}
+            {publishError && <div className="error-message" role="alert">{publishError}</div>}
+            {!!fallbackEvents.length&&<div className="model-fallback-note" role="status"><strong>API model fallback</strong>{fallbackEvents.map(event=><p key={event.id}>{event.detail}</p>)}</div>}
+            {!['failed','connection','unverified'].includes(view.phase) && <div className="generation-summary">
+              <div className="summary-icon">
+                {busy ? (
+                  <Loader2 className="spin" size={18} />
+                ) : (
+                  <Flag size={18} />
+                )}
+              </div>
+              <div>
+                <strong>
+                  {busy
+                    ? "Building, one stage at a time."
+                    : preview
+                      ? "A starting point for your imagination."
+                      : ['failed','connection','unverified'].includes(view.phase)
+                        ? view.title
+                        : !spec ? "Describe it. Generate it. Play it." : "Your world, with the process included."}
+                </strong>
+                <p>
+                  {busy
+                    ? job?.events.at(-1)?.detail ||
+                      "Request accepted. Waiting for the backend."
+                    : preview
+                      ? "This is a saved deterministic example. Generate a game to create your own design."
+                      : ['failed','connection','unverified'].includes(view.phase)?view.message:!spec ? "No game has been generated. Choose an example or enter your own idea." : "Gameplay QA passed. Any reported limitations are listed below; open the Inspector for the recorded checks."}
+                </p>
+              </div>
+              <button onClick={() => setInspector(true)} className="text-link">
+                View process <ArrowRight size={15} />
+              </button>
+            </div>}
+            {semanticReport && <details className="capabilities requirement-coverage">
+              <summary>Prompt fidelity · {semanticReport.overall}</summary>
+              {semanticReport.requirements.map((req,i)=><p key={req.id??i}><strong>{req.source}</strong> — {req.category==='presentation'?'Visual presentation · ':''}{req.status.replaceAll('_',' ')}{req.failure_stage&&req.status==='failed'?` (${req.failure_stage})`:''}<br/><small>{req.id?req.id+' · ':''}{req.ir_path}</small></p>)}
+              <p>Source phrases, structured requirements and runtime evidence: semantic_requirement_report.json in the Inspector.</p>
+            </details>}
+            {spec?.requirements?.length ? <details className="capabilities requirement-coverage">
+              <summary>Requested features · {spec.requirements.length} tracked</summary>
+              {spec.requirements.map((req,i)=><p key={i}><strong>{req.source}</strong> — {req.status.replaceAll("_"," ")}</p>)}
+              <p>Construction and browser verification are separate. See requirement_report.json for evidence and extraction scope.</p>
+            </details> : null}
+            {job?.job.limitations?.length ? (
+              <div className="warnings">
+                <strong>Design limitations reported</strong>
+                {job.job.limitations.map((v, i) => (
+                  <p key={i}>{v}</p>
+                ))}
+              </div>
+            ) : null}
+            <div className="canvas-footnote">
+              <span>
+                <Layers3 size={13} /> COMPOSED FROM TESTED GAME SYSTEMS
+              </span>
+              <span>Made with Aether</span>
+            </div>
+          </div>
+        </main>
+        {!inspector && (
+          <CopilotPanel
+            dna={busy ? null : dna}
+            versions={versions}
+            activeId={activeId}
+            view={view}
+            busy={busy}
+            applying={applying}
+            onRemix={(changes, note) => remix(changes, note)}
+            onStage={(changes) => setPending({ ...pending, ...changes })}
+            onOpenVersion={openGame}
+            onRecheck={reverify}
+            canRecheck={!busy && !!spec && !!activeId && !!job?.artifacts['qa_report.json']}
+          />
+        )}
+        {inspector && (
+          <aside className="inspector-panel">
+            <div className="panel-heading">
+              <span>
+                <Braces size={15} /> Engineering Inspector
+              </span>
+              <button
+                className="icon-button"
+                onClick={() => setInspector(false)}
+                title="Close Engineering Inspector"
+                aria-label="Close inspector"
+              >
+                <X size={17} />
+              </button>
+            </div>
+            <div className="inspector-content">
+              <div className="eyebrow">ACTUAL PIPELINE EVIDENCE</div>
+              <h2>Behind the world.</h2>
+              <p className="muted">
+                Deterministic services are labeled separately from model
+                planning. Browser checks do not certify aesthetic quality.
+              </p>
+              {job ? (
+                <>
+                  <div className="provenance">
+                    <span>Source</span>
+                    <strong>
+                      {job.job.model_id || "Pending model response"}
+                    </strong>
+                    <span>Job</span>
+                    <code>{job.job.game_id.slice(0, 8)}</code>
+                  </div>
+                  <div className="event-list">
+                    {job.events.map((e) => (
+                      <div
+                        key={e.id}
+                        className={`event ${e.result === "FAILED" ? "failed" : ""}`}
+                      >
+                        <span className="event-marker">
+                          {e.result === "FAILED" ? <X size={11} /> : e.result === "START" ? (
+                            <span />
+                          ) : (
+                            <Check size={11} />
+                          )}
+                        </span>
+                        <div>
+                          <strong>{e.stage.replaceAll("_", " ")}</strong>
+                          <time>{new Date(e.ts).toLocaleTimeString()}</time>
+                          <p>{e.detail}</p>
+                          <small>{e.rationale}</small>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                  <label htmlFor="artifact-select">Persisted artifacts</label>
+                  <select
+                    id="artifact-select"
+                    value={artifact}
+                    onChange={(e) => setArtifact(e.target.value)}
+                  >
+                    {Array.from(
+                      new Set([artifact, ...Object.keys(job.artifacts)]),
+                    ).map((k) => (
+                      <option key={k}>{k}</option>
+                    ))}
+                  </select>
+                  <pre>
+                    {JSON.stringify(
+                      job.artifacts[artifact] ||
+                        "This artifact has not been produced yet.",
+                      null,
+                      2,
+                    )}
+                  </pre>
+                  <button
+                    className="button secondary"
+                    disabled={busy || !spec}
+                    onClick={reverify}
+                    title="Run browser QA again without making a model request; original evidence is retained"
+                  >
+                    <Check size={14} /> Recheck game
+                  </button>
+                  <button
+                    className="button secondary"
+                    onClick={() => {
+                      const blob = new Blob([JSON.stringify(job, null, 2)], {
+                        type: "application/json",
+                      });
+                      const url = URL.createObjectURL(blob);
+                      const a = document.createElement("a");
+                      a.href = url;
+                      a.download = `aether-${job.job.game_id}.json`;
+                      a.click();
+                      URL.revokeObjectURL(url);
+                    }}
+                  >
+                    Export engineering evidence <ArrowUpRight size={14} />
+                  </button>
+                </>
+              ) : (
+                <div className="inspector-empty">
+                  <Code2 size={26} />
+                  <h3>No generation has run yet.</h3>
+                  <p>
+                    Submit your idea to see
+                    real persisted events here.
+                  </p>
+                </div>
+              )}
+            </div>
+          </aside>
+        )}
+      </div>
+      <div className="studio-statusbar">
+        <span>
+          <span className="status-dot" /> AETHER STUDIO
+        </span>
+        <span>
+          {busy ? "GENERATION IN PROGRESS" : showGame?"READY TO EXPLORE":view.phase==='failed'?"GENERATION STOPPED":view.phase==='unverified'?"QA NOT VERIFIED":view.phase==='connection'?"CONNECTION INTERRUPTED":"READY FOR YOUR IDEA"}{" "}
+          <span className="footer-divider">/</span> PLATFORMER / ADVENTURE
+        </span>
+        <span>Artwork · {spec?.genre==='runner' ? 'Original procedural art' : spec?.genre==='adventure' && spec.art ? spec.art.pack_id==='ninja_adventure' ? 'Pixel-Boy & AAA' : 'Ansimuz' : 'Kenney'} · CC0</span>
+      </div>
+    </div>
+  );
+}
+export default function Studio() {
+  return (
+    <Routes>
+      <Route path="/" element={<Landing />} />
+      <Route path="/login" element={<LoginPage />} />
+      <Route path="/explore" element={<FeedPage />} />
+      <Route path="/g/:id" element={<GamePage />} />
+      <Route path="/u/:username" element={<ProfilePage />} />
+      <Route path="/my-games" element={<RequireAuth><MyGamesPage /></RequireAuth>} />
+      <Route path="/signup" element={<SignupPage />} />
+      <Route path="/forge" element={<RequireAuth><Workspace /></RequireAuth>} />
+      <Route path="/studio" element={<RequireAuth><Workspace /></RequireAuth>} />
+      <Route path="/studio/play/:id" element={<Workspace />} />
+      <Route path="/studio/verify/:id" element={<Workspace qaPlayback />} />
+    </Routes>
+  );
+}

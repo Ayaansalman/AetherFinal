@@ -1,0 +1,379 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "value_error",
+          "loc": [],
+          "msg": "Value error, Top-down survival requires explicit endless or finite survival gameplay, not a quest outcome"
+        }
+      ],
+      "candidate": {
+        "genre": "adventure",
+        "loop": "Top-down industrial research facility exploration and navigation, avoiding patrolling security guards, activating a switch to unlock a sealed security door, navigating a second section layout, avoiding environmental hazards, and reaching the facility exit to win.",
+        "control": "top_down",
+        "perspective": "top_down",
+        "structure": "connected_levels",
+        "loops": [
+          "exploration",
+          "survival",
+          "quest",
+          "interaction"
+        ],
+        "requirements": [
+          {
+            "source": "top-down industrial adventure",
+            "meaning": "Top-down movement perspective inside an industrial facility",
+            "capability": "top_down_movement",
+            "status": "planned",
+            "depends_on": [],
+            "verification": "top_down_horizontal_movement",
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "The player is trapped inside an abandoned research facility.",
+            "meaning": "Visual theme of an abandoned research facility",
+            "capability": "visual_theme",
+            "status": "planned",
+            "depends_on": [],
+            "verification": null,
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true,
+            "category": "presentation"
+          },
+          {
+            "source": "Security guards patrol different areas.",
+            "meaning": "Security guard entities patrolling the environment",
+            "capability": "patrol_enemies",
+            "status": "planned",
+            "depends_on": [
+              "top_down_movement"
+            ],
+            "verification": "enemy_patrol",
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "The player must avoid or navigate around them.",
+            "meaning": "Avoidance gameplay against patrol threats",
+            "capability": "health_damage",
+            "status": "planned",
+            "depends_on": [
+              "top_down_movement"
+            ],
+            "verification": "composition_health_loss",
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "Find a switch that unlocks a sealed security door.",
+            "meaning": "Activate a switch to unlock a door",
+            "capability": "quest_activate",
+            "status": "planned",
+            "depends_on": [
+              "top_down_movement"
+            ],
+            "verification": "quest_activate",
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "Include a second section with a different layout.",
+            "meaning": "Multiple distinct areas/levels",
+            "capability": "biome_regions",
+            "status": "planned",
+            "depends_on": [
+              "top_down_movement"
+            ],
+            "verification": "biome_regions",
+            "biomes": [],
+            "count": 2,
+            "scope": "separate_levels",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "Add environmental hazards.",
+            "meaning": "Environmental hazards placed in the facility",
+            "capability": "slippery_region",
+            "status": "planned",
+            "depends_on": [
+              "top_down_movement"
+            ],
+            "verification": "localized_slippery",
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "The player wins by reaching the facility exit.",
+            "meaning": "Reach the exit to finish the game",
+            "capability": "treasure_finish",
+            "status": "planned",
+            "depends_on": [
+              "top_down_movement"
+            ],
+            "verification": "adventure_completion",
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "Do not add a complex stealth detection system or boss fight.",
+            "meaning": "No complex stealth detection or boss encounters",
+            "capability": "no_combat",
+            "status": "planned",
+            "depends_on": [],
+            "verification": null,
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true,
+            "category": "exclusion"
+          }
+        ],
+        "arcade": null,
+        "gameplay": {
+          "feedback": "clear",
+          "health": 3,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "quests",
+          "duration_seconds": null,
+          "scoring": "none",
+          "archetypes": [
+            {
+              "id": "security_guard",
+              "name": "Security Guard",
+              "behavior": "patrol",
+              "speed": 50,
+              "health": 1,
+              "attack": null
+            }
+          ],
+          "spawns": [
+            {
+              "id": "guard_spawn",
+              "archetypes": [
+                "security_guard"
+              ],
+              "interval_ms": 3000,
+              "max_alive": 4,
+              "safe_radius": 220
+            }
+          ]
+        }
+      }
+    },
+    {
+      "attempt": 2,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "loc": [],
+          "msg": "Capability/control mismatch: [{\"capability\": \"patrol_enemies\", \"reason\": \"Capability requires controls platform\"}]"
+        }
+      ],
+      "candidate": {
+        "genre": "adventure",
+        "loop": "Top-down industrial research facility exploration and navigation, avoiding patrolling security guards, activating a switch to unlock a sealed security door, navigating a second section layout, avoiding environmental hazards, and reaching the facility exit to win.",
+        "control": "top_down",
+        "perspective": "top_down",
+        "structure": "connected_levels",
+        "loops": [
+          "exploration",
+          "survival",
+          "quest",
+          "interaction"
+        ],
+        "requirements": [
+          {
+            "source": "top-down industrial adventure",
+            "meaning": "Top-down movement perspective inside an industrial facility",
+            "capability": "top_down_movement",
+            "status": "planned",
+            "depends_on": [],
+            "verification": "top_down_horizontal_movement",
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "The player is trapped inside an abandoned research facility.",
+            "meaning": "Visual theme of an abandoned research facility",
+            "capability": "visual_theme",
+            "status": "planned",
+            "depends_on": [],
+            "verification": null,
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true,
+            "category": "presentation"
+          },
+          {
+            "source": "Security guards patrol different areas.",
+            "meaning": "Security guard entities patrolling the environment",
+            "capability": "patrol_enemies",
+            "status": "planned",
+            "depends_on": [
+              "top_down_movement"
+            ],
+            "verification": "enemy_patrol",
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "The player must avoid or navigate around them.",
+            "meaning": "Avoidance gameplay against patrol threats",
+            "capability": "health_damage",
+            "status": "planned",
+            "depends_on": [
+              "top_down_movement"
+            ],
+            "verification": "composition_health_loss",
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "Find a switch that unlocks a sealed security door.",
+            "meaning": "Activate a switch to unlock a door",
+            "capability": "quest_activate",
+            "status": "planned",
+            "depends_on": [
+              "top_down_movement"
+            ],
+            "verification": "quest_activate",
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "Include a second section with a different layout.",
+            "meaning": "Multiple distinct areas/levels",
+            "capability": "biome_regions",
+            "status": "planned",
+            "depends_on": [
+              "top_down_movement"
+            ],
+            "verification": "biome_regions",
+            "biomes": [],
+            "count": 2,
+            "scope": "separate_levels",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "Add environmental hazards.",
+            "meaning": "Environmental hazards placed in the facility",
+            "capability": "slippery_region",
+            "status": "planned",
+            "depends_on": [
+              "top_down_movement"
+            ],
+            "verification": "localized_slippery",
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "The player wins by reaching the facility exit.",
+            "meaning": "Reach the exit to finish the game",
+            "capability": "treasure_finish",
+            "status": "planned",
+            "depends_on": [
+              "top_down_movement"
+            ],
+            "verification": "adventure_completion",
+            "biomes": [],
+            "count": 1,
+            "scope": "game",
+            "mandatory": true,
+            "category": "mechanic"
+          },
+          {
+            "source": "Do not add a complex stealth detection system or boss fight.",
+            "meaning": "No complex stealth detection or boss encounters",
+            "capability": "no_combat",
+            "status": "planned",
+            "depends_on": [],
+            "verification": null,
+            "biomes": [],
+            "count": null,
+            "scope": "game",
+            "mandatory": true,
+            "category": "exclusion"
+          }
+        ],
+        "arcade": null,
+        "gameplay": {
+          "feedback": "clear",
+          "health": 3,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "endless",
+          "duration_seconds": null,
+          "scoring": "none",
+          "archetypes": [
+            {
+              "id": "security_guard",
+              "name": "Security Guard",
+              "behavior": "patrol",
+              "speed": 50,
+              "health": 1,
+              "attack": null
+            }
+          ],
+          "spawns": [
+            {
+              "id": "guard_spawn",
+              "archetypes": [
+                "security_guard"
+              ],
+              "interval_ms": 3000,
+              "max_alive": 4,
+              "safe_radius": 220
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "maximum_corrections": 1,
+  "original_prompt": "Create a top-down industrial adventure.\nThe player is trapped inside an abandoned research facility.\nGameplay:\n* Security guards patrol different areas.\n* The player must avoid or navigate around them.\n* Find a switch that unlocks a sealed security door.\n* Include a second section with a different layout.\n* Add environmental hazards.\n* The player wins by reaching the facility exit.\nFocus on exploration, navigation, and switch-and-door interactions. Do not add a complex stealth detection system or boss fight."
+}

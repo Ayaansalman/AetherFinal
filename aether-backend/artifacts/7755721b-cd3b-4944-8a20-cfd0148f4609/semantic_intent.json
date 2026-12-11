@@ -1,0 +1,452 @@
+{
+  "genre": "platformer",
+  "loop": "Boss battle against a single powerful knight enemy in a ruined medieval castle arena to achieve victory.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "single-level 2D platformer",
+      "meaning": "The game consists of a single level with manual run and jump platformer controls.",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "mandatory_route_edges",
+      "biomes": [],
+      "count": 1,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "ruined medieval castle arena",
+      "meaning": "The entire game takes place within a single castle arena setting.",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_arena",
+      "biomes": [],
+      "count": 1,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "exactly ONE enemy: a powerful knight boss. No smaller enemies",
+      "meaning": "There are no ordinary enemies, only a boss duel against the knight.",
+      "capability": "boss_duel",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_duel",
+      "biomes": [],
+      "count": 1,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "three recognizable attacks: a charging attack, a ranged attack, and a powerful attack with a clear warning",
+      "meaning": "The boss executes distinct volley patterns and charged attacks during the duel.",
+      "capability": "boss_patterns",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_volley",
+      "biomes": [],
+      "count": 3,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "When the boss falls below half health, increase the attack intensity",
+      "meaning": "Phase transition increases attack frequency and speed at 50% health.",
+      "capability": "boss_patterns",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_volley",
+      "biomes": [],
+      "count": 1,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "Give the boss a large visible health bar",
+      "meaning": "A prominent boss health bar is rendered on screen throughout the encounter.",
+      "capability": "boss_health_bar",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_arena",
+      "biomes": [],
+      "count": 1,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "I win only by defeating the boss",
+      "meaning": "Victory is achieved exclusively when the boss health reaches zero.",
+      "capability": "boss_defeat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_duel",
+      "biomes": [],
+      "count": 1,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "Give my character a usable combat ability",
+      "meaning": "The player character can execute projectile attacks against the boss.",
+      "capability": "projectile_attack",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "player_attack_damage",
+      "biomes": [],
+      "count": 1,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "No collectibles",
+      "meaning": "No items or collectibles exist in the arena.",
+      "capability": "no_collectibles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_arena",
+      "biomes": [],
+      "count": 0,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "no quests",
+      "meaning": "No active quests or objectives to fulfill.",
+      "capability": "no_ordinary_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_arena",
+      "biomes": [],
+      "count": 0,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "no exit gate to reach",
+      "meaning": "No exit portal or doorway needed to finish the game.",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_arena",
+      "biomes": [],
+      "count": 0,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "no additional levels",
+      "meaning": "The entire experience is self-contained in one arena.",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_arena",
+      "biomes": [],
+      "count": 1,
+      "scope": "game",
+      "mandatory": true
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "arena",
+  "loops": [
+    "combat",
+    "boss",
+    "survival"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 5,
+    "invulnerability_ms": 1000,
+    "player_attack": true,
+    "outcome": "quests",
+    "duration_seconds": null,
+    "scoring": "none",
+    "archetypes": [
+      {
+        "id": "knight_boss",
+        "name": "The Last Knight",
+        "behavior": "shooter",
+        "speed": 80,
+        "health": 30,
+        "attack": {
+          "interval_ms": 1500,
+          "shots": 5,
+          "windup_ms": 400,
+          "projectile_speed": 220,
+          "after": "repeat"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "boss_spawn",
+        "archetypes": [
+          "knight_boss"
+        ],
+        "interval_ms": 15000,
+        "max_alive": 1,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "type": "string_type",
+            "loc": [
+              "requirements",
+              1,
+              "verification"
+            ],
+            "msg": "Input should be a valid string"
+          },
+          {
+            "type": "string_type",
+            "loc": [
+              "requirements",
+              8,
+              "verification"
+            ],
+            "msg": "Input should be a valid string"
+          },
+          {
+            "type": "string_type",
+            "loc": [
+              "requirements",
+              9,
+              "verification"
+            ],
+            "msg": "Input should be a valid string"
+          },
+          {
+            "type": "string_type",
+            "loc": [
+              "requirements",
+              10,
+              "verification"
+            ],
+            "msg": "Input should be a valid string"
+          },
+          {
+            "type": "string_type",
+            "loc": [
+              "requirements",
+              11,
+              "verification"
+            ],
+            "msg": "Input should be a valid string"
+          },
+          {
+            "type": "value_error",
+            "loc": [
+              "gameplay"
+            ],
+            "msg": "Value error, Every enemy archetype must be referenced by a spawn rule"
+          }
+        ],
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Boss battle against a single powerful knight enemy in a ruined medieval castle arena to achieve victory.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "arena",
+          "loops": [
+            "combat",
+            "boss",
+            "survival"
+          ],
+          "requirements": [
+            {
+              "source": "single-level 2D platformer",
+              "meaning": "The game consists of a single level with manual run and jump platformer controls.",
+              "capability": "platform_movement",
+              "verification": "mandatory_route_edges",
+              "status": "planned",
+              "depends_on": [],
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true
+            },
+            {
+              "source": "ruined medieval castle arena",
+              "meaning": "The entire game takes place within a single castle arena setting.",
+              "capability": "single_level",
+              "verification": null,
+              "status": "planned",
+              "depends_on": [],
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true
+            },
+            {
+              "source": "exactly ONE enemy: a powerful knight boss. No smaller enemies",
+              "meaning": "There are no ordinary enemies, only a boss duel against the knight.",
+              "capability": "boss_duel",
+              "verification": "boss_duel",
+              "status": "planned",
+              "depends_on": [],
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true
+            },
+            {
+              "source": "three recognizable attacks: a charging attack, a ranged attack, and a powerful attack with a clear warning",
+              "meaning": "The boss executes distinct volley patterns and charged attacks during the duel.",
+              "capability": "boss_patterns",
+              "verification": "boss_volley",
+              "status": "planned",
+              "depends_on": [],
+              "biomes": [],
+              "count": 3,
+              "scope": "game",
+              "mandatory": true
+            },
+            {
+              "source": "When the boss falls below half health, increase the attack intensity",
+              "meaning": "Phase transition increases attack frequency and speed at 50% health.",
+              "capability": "boss_patterns",
+              "verification": "boss_volley",
+              "status": "planned",
+              "depends_on": [],
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true
+            },
+            {
+              "source": "Give the boss a large visible health bar",
+              "meaning": "A prominent boss health bar is rendered on screen throughout the encounter.",
+              "capability": "boss_health_bar",
+              "verification": "boss_arena",
+              "status": "planned",
+              "depends_on": [],
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true
+            },
+            {
+              "source": "I win only by defeating the boss",
+              "meaning": "Victory is achieved exclusively when the boss health reaches zero.",
+              "capability": "boss_defeat",
+              "verification": "boss_duel",
+              "status": "planned",
+              "depends_on": [],
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true
+            },
+            {
+              "source": "Give my character a usable combat ability",
+              "meaning": "The player character can execute projectile attacks against the boss.",
+              "capability": "projectile_attack",
+              "verification": "player_attack_damage",
+              "status": "planned",
+              "depends_on": [],
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true
+            },
+            {
+              "source": "No collectibles",
+              "meaning": "No items or collectibles exist in the arena.",
+              "capability": "no_collectibles",
+              "verification": null,
+              "status": "planned",
+              "depends_on": [],
+              "biomes": [],
+              "count": 0,
+              "scope": "game",
+              "mandatory": true
+            },
+            {
+              "source": "no quests",
+              "meaning": "No active quests or objectives to fulfill.",
+              "capability": "no_ordinary_enemies",
+              "verification": null,
+              "status": "planned",
+              "depends_on": [],
+              "biomes": [],
+              "count": 0,
+              "scope": "game",
+              "mandatory": true
+            },
+            {
+              "source": "no exit gate to reach",
+              "meaning": "No exit portal or doorway needed to finish the game.",
+              "capability": "single_level",
+              "verification": null,
+              "status": "planned",
+              "depends_on": [],
+              "biomes": [],
+              "count": 0,
+              "scope": "game",
+              "mandatory": true
+            },
+            {
+              "source": "no additional levels",
+              "meaning": "The entire experience is self-contained in one arena.",
+              "capability": "single_level",
+              "verification": null,
+              "status": "planned",
+              "depends_on": [],
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true
+            }
+          ],
+          "arcade": null,
+          "gameplay": {
+            "feedback": "clear",
+            "health": 5,
+            "invulnerability_ms": 1000,
+            "player_attack": true,
+            "outcome": "quests",
+            "duration_seconds": null,
+            "scoring": "none",
+            "archetypes": [
+              {
+                "id": "knight_boss",
+                "name": "The Last Knight",
+                "behavior": "shooter",
+                "speed": 80,
+                "health": 30,
+                "attack": {
+                  "interval_ms": 1500,
+                  "shots": 5,
+                  "windup_ms": 400,
+                  "projectile_speed": 220,
+                  "after": "repeat"
+                }
+              }
+            ],
+            "spawns": []
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "source_grounding": []
+  }
+}

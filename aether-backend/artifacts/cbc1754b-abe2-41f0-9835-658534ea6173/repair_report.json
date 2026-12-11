@@ -1,0 +1,75 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "genre": "adventure",
+        "title": "Last Stand",
+        "premise": "Survive for 60 seconds inside a dangerous arena against incoming chasing and ranged enemies.",
+        "theme": "dark",
+        "art_style": "ninja_adventure",
+        "areas": [
+          {
+            "name": "Danger Arena",
+            "environment": "dungeon",
+            "layout": "open",
+            "regions": []
+          }
+        ],
+        "actors": [],
+        "quests": [],
+        "combat": true,
+        "gameplay": {
+          "feedback": "clear",
+          "health": 3,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "survive",
+          "duration_seconds": 60,
+          "scoring": "survival_time",
+          "archetypes": [
+            {
+              "id": "chaser",
+              "name": "Chasing Enemy",
+              "behavior": "chase",
+              "speed": 80,
+              "health": 2,
+              "attack": null
+            },
+            {
+              "id": "shooter",
+              "name": "Ranged Enemy",
+              "behavior": "shooter",
+              "speed": 50,
+              "health": 2,
+              "attack": {
+                "interval_ms": 2000,
+                "shots": 3,
+                "windup_ms": 400,
+                "projectile_speed": 160,
+                "after": "repeat"
+              }
+            }
+          ],
+          "spawns": [
+            {
+              "id": "arena_spawner",
+              "archetypes": [
+                "chaser",
+                "shooter"
+              ],
+              "interval_ms": 2500,
+              "max_alive": 12,
+              "safe_radius": 200
+            }
+          ]
+        },
+        "unsupported": []
+      }
+    }
+  ],
+  "maximum": 1,
+  "scope": "One bounded design correction; typed semantic gameplay binding. No runtime substitution."
+}

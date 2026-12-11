@@ -1,0 +1,358 @@
+{
+  "genre": "platformer",
+  "loop": "Navigate through three distinct precision-platforming sections with increasing jump difficulty, utilizing moving platforms while avoiding timed hazards to reach the finish line.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "navigate a series of narrow platforms, moving platforms, and timed hazards",
+      "id": "req_3eca73dea760",
+      "meaning": "Manual run and jump controls for traversing level geometry",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Three distinct sections",
+      "id": "req_d4a1ad1b49c5",
+      "meaning": "Three sequential stages forming the level structure",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 3,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "moving platforms",
+      "id": "req_075e4ee606f8",
+      "meaning": "Platforms that translate along a path requiring precise timing",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "timed hazards",
+      "id": "req_8ec4bcce24e3",
+      "meaning": "Falling hazard cycles matching environmental traps",
+      "capability": "falling_icicles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Do not add combat",
+      "id": "req_d4d54a4cbb31",
+      "meaning": "Absence of combat mechanics or enemies",
+      "capability": "no_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "quests",
+      "id": "req_949e5c925fcb",
+      "meaning": "Absence of quests or objectives beyond reaching the finish",
+      "capability": "no_quests",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "collectibles",
+      "id": "req_abfa725c8a01",
+      "meaning": "Absence of collectible items in the level",
+      "capability": "no_collectibles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "finite",
+  "loops": [
+    "exploration",
+    "avoidance"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Navigate through three distinct precision-platforming sections with increasing jump difficulty, utilizing moving platforms while avoiding timed hazards to reach the finish line.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "finite",
+          "loops": [
+            "exploration",
+            "avoidance"
+          ],
+          "requirements": [
+            {
+              "source": "navigate a series of narrow platforms, moving platforms, and timed hazards",
+              "meaning": "Manual run and jump controls for traversing level geometry",
+              "capability": "platform_movement",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "Three distinct sections",
+              "meaning": "Three sequential stages forming the level structure",
+              "count": 3,
+              "scope": "same_level",
+              "capability": "single_level",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "moving platforms",
+              "meaning": "Platforms that translate along a path requiring precise timing",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "timed hazards",
+              "meaning": "Falling hazard cycles matching environmental traps",
+              "capability": "falling_icicles",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "Do not add combat",
+              "meaning": "Absence of combat mechanics or enemies",
+              "capability": "no_combat",
+              "status": "planned",
+              "category": "exclusion",
+              "mandatory": true
+            },
+            {
+              "source": "quests",
+              "meaning": "Absence of quests or objectives beyond reaching the finish",
+              "capability": "no_quests",
+              "status": "planned",
+              "category": "exclusion",
+              "mandatory": true
+            },
+            {
+              "source": "collectibles",
+              "meaning": "Absence of collectible items in the level",
+              "capability": "no_collectibles",
+              "status": "planned",
+              "category": "exclusion",
+              "mandatory": true
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "navigate a series of narrow platforms, moving platforms, and timed hazards",
+          "meaning": "Manual run and jump controls for traversing level geometry",
+          "capability": "platform_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "navigate a series of narrow platforms, moving platforms, and timed hazards",
+          "meaning": "Manual run and jump controls for traversing level geometry",
+          "capability": "platform_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_3eca73dea760",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Three distinct sections",
+          "meaning": "Three sequential stages forming the level structure",
+          "count": 3,
+          "scope": "same_level",
+          "capability": "single_level",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Three distinct sections",
+          "meaning": "Three sequential stages forming the level structure",
+          "count": 3,
+          "scope": "same_level",
+          "capability": "single_level",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_d4a1ad1b49c5",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "moving platforms",
+          "meaning": "Platforms that translate along a path requiring precise timing",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "moving platforms",
+          "meaning": "Platforms that translate along a path requiring precise timing",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_075e4ee606f8",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "timed hazards",
+          "meaning": "Falling hazard cycles matching environmental traps",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "timed hazards",
+          "meaning": "Falling hazard cycles matching environmental traps",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_8ec4bcce24e3",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Do not add combat",
+          "meaning": "Absence of combat mechanics or enemies",
+          "capability": "no_combat",
+          "status": "planned",
+          "category": "exclusion",
+          "mandatory": true
+        },
+        "after": {
+          "source": "Do not add combat",
+          "meaning": "Absence of combat mechanics or enemies",
+          "capability": "no_combat",
+          "status": "planned",
+          "category": "exclusion",
+          "mandatory": true,
+          "id": "req_d4d54a4cbb31",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "quests",
+          "meaning": "Absence of quests or objectives beyond reaching the finish",
+          "capability": "no_quests",
+          "status": "planned",
+          "category": "exclusion",
+          "mandatory": true
+        },
+        "after": {
+          "source": "quests",
+          "meaning": "Absence of quests or objectives beyond reaching the finish",
+          "capability": "no_quests",
+          "status": "planned",
+          "category": "exclusion",
+          "mandatory": true,
+          "id": "req_949e5c925fcb",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "collectibles",
+          "meaning": "Absence of collectible items in the level",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "category": "exclusion",
+          "mandatory": true
+        },
+        "after": {
+          "source": "collectibles",
+          "meaning": "Absence of collectible items in the level",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "category": "exclusion",
+          "mandatory": true,
+          "id": "req_abfa725c8a01",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "genre": "adventure",
+  "loop": "Explore the peaceful village, collect requested items, and deliver them to villagers to complete all quests.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "top-down village adventure",
+      "id": "req_cbe5465ca414",
+      "meaning": "Player moves freely in a top-down perspective across the village map.",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "top_down_horizontal_movement",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include at least three NPCs.",
+      "id": "req_d1d1e0c35a76",
+      "meaning": "Three distinct villager NPCs situated in different locations across the village.",
+      "capability": "quest_delivery",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement"
+      ],
+      "verification": "adventure_completion",
+      "biomes": [],
+      "count": 3,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player collects the required items.",
+      "id": "req_76b6804afbe6",
+      "meaning": "Pickable supply items scattered throughout the village grounds for player pickup.",
+      "capability": "quest_collect",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement"
+      ],
+      "verification": "quest_collect",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Delivering the correct items completes each objective.",
+      "id": "req_778f4d848bd7",
+      "meaning": "Return specific collected supplies to their respective villager NPC to resolve delivery quests.",
+      "capability": "quest_delivery",
+      "status": "planned",
+      "depends_on": [
+        "quest_collect"
+      ],
+      "verification": "adventure_completion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "No combat or enemies.",
+      "id": "req_89aa35e6b4c0",
+      "meaning": "The game contains no combat actions, damage systems, or hostile entities.",
+      "capability": "no_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "The game ends when all deliveries are completed.",
+      "id": "req_0bf44b7d5fe7",
+      "meaning": "Fulfilling all three villager delivery quests finishes the adventure successfully.",
+      "capability": "treasure_finish",
+      "status": "planned",
+      "depends_on": [
+        "quest_delivery"
+      ],
+      "verification": "adventure_completion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "world",
+  "loops": [
+    "exploration",
+    "quest",
+    "collection",
+    "interaction"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore the peaceful village, collect requested items, and deliver them to villagers to complete all quests.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "world",
+          "loops": [
+            "exploration",
+            "quest",
+            "collection",
+            "interaction"
+          ],
+          "requirements": [
+            {
+              "source": "top-down village adventure",
+              "meaning": "Player moves freely in a top-down perspective across the village map.",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "top_down_horizontal_movement",
+              "category": "mechanic"
+            },
+            {
+              "source": "Include at least three NPCs.",
+              "meaning": "Three distinct villager NPCs situated in different locations across the village.",
+              "capability": "quest_delivery",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement"
+              ],
+              "verification": "adventure_completion",
+              "count": 3,
+              "scope": "game",
+              "category": "mechanic"
+            },
+            {
+              "source": "The player collects the required items.",
+              "meaning": "Pickable supply items scattered throughout the village grounds for player pickup.",
+              "capability": "quest_collect",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement"
+              ],
+              "verification": "quest_collect",
+              "category": "mechanic"
+            },
+            {
+              "source": "Delivering the correct items completes each objective.",
+              "meaning": "Return specific collected supplies to their respective villager NPC to resolve delivery quests.",
+              "capability": "quest_delivery",
+              "status": "planned",
+              "depends_on": [
+                "quest_collect"
+              ],
+              "verification": "adventure_completion",
+              "category": "mechanic"
+            },
+            {
+              "source": "No combat or enemies.",
+              "meaning": "The game contains no combat actions, damage systems, or hostile entities.",
+              "capability": "no_combat",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "category": "exclusion"
+            },
+            {
+              "source": "The game ends when all deliveries are completed.",
+              "meaning": "Fulfilling all three villager delivery quests finishes the adventure successfully.",
+              "capability": "treasure_finish",
+              "status": "planned",
+              "depends_on": [
+                "quest_delivery"
+              ],
+              "verification": "adventure_completion",
+              "category": "mechanic"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "top-down village adventure",
+          "meaning": "Player moves freely in a top-down perspective across the village map.",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "top-down village adventure",
+          "meaning": "Player moves freely in a top-down perspective across the village map.",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "category": "mechanic",
+          "id": "req_cbe5465ca414",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Include at least three NPCs.",
+          "meaning": "Three distinct villager NPCs situated in different locations across the village.",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "adventure_completion",
+          "count": 3,
+          "scope": "game",
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include at least three NPCs.",
+          "meaning": "Three distinct villager NPCs situated in different locations across the village.",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "adventure_completion",
+          "count": 3,
+          "scope": "game",
+          "category": "mechanic",
+          "id": "req_d1d1e0c35a76",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "The player collects the required items.",
+          "meaning": "Pickable supply items scattered throughout the village grounds for player pickup.",
+          "capability": "quest_collect",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "quest_collect",
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The player collects the required items.",
+          "meaning": "Pickable supply items scattered throughout the village grounds for player pickup.",
+          "capability": "quest_collect",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement"
+          ],
+          "verification": "quest_collect",
+          "category": "mechanic",
+          "id": "req_76b6804afbe6",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Delivering the correct items completes each objective.",
+          "meaning": "Return specific collected supplies to their respective villager NPC to resolve delivery quests.",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "depends_on": [
+            "quest_collect"
+          ],
+          "verification": "adventure_completion",
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Delivering the correct items completes each objective.",
+          "meaning": "Return specific collected supplies to their respective villager NPC to resolve delivery quests.",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "depends_on": [
+            "quest_collect"
+          ],
+          "verification": "adventure_completion",
+          "category": "mechanic",
+          "id": "req_778f4d848bd7",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "No combat or enemies.",
+          "meaning": "The game contains no combat actions, damage systems, or hostile entities.",
+          "capability": "no_combat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "No combat or enemies.",
+          "meaning": "The game contains no combat actions, damage systems, or hostile entities.",
+          "capability": "no_combat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "category": "exclusion",
+          "id": "req_89aa35e6b4c0",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "The game ends when all deliveries are completed.",
+          "meaning": "Fulfilling all three villager delivery quests finishes the adventure successfully.",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "depends_on": [
+            "quest_delivery"
+          ],
+          "verification": "adventure_completion",
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The game ends when all deliveries are completed.",
+          "meaning": "Fulfilling all three villager delivery quests finishes the adventure successfully.",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "depends_on": [
+            "quest_delivery"
+          ],
+          "verification": "adventure_completion",
+          "category": "mechanic",
+          "id": "req_0bf44b7d5fe7",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

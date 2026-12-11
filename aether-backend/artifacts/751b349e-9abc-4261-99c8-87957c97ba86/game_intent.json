@@ -1,0 +1,108 @@
+{
+  "original_prompt": "Create a single-level 2D platformer called The Last Knight.\n\nThe entire game takes place in a ruined medieval castle arena.\n\nThere is exactly ONE enemy: a powerful knight boss. No smaller enemies.\n\nThe boss should have three recognizable attacks: a charging attack, a ranged attack, and a powerful attack with a clear warning before it happens.\n\nWhen the boss falls below half health, increase the attack intensity.\n\nGive the boss a large visible health bar. Give my character a usable combat ability, responsive movement, and clear attack and damage animations.\n\nI win only by defeating the boss.\n\nNo collectibles, no quests, no exit gate to reach, and no additional levels.\n\nMake the fight dramatic, challenging, and visually cohesive.",
+  "genre": "platformer",
+  "setting": "twilight",
+  "gameplay": {
+    "objectives": [],
+    "campaign_objectives": [],
+    "interactions": [],
+    "player_attack": "projectile"
+  },
+  "level_count": 1,
+  "progression": [],
+  "requested_mechanics": [
+    {
+      "id": "boss_duel",
+      "source": "boss",
+      "span": [
+        171,
+        175
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "boss_duel"
+    },
+    {
+      "id": "ranged",
+      "source": "ranged",
+      "span": [
+        268,
+        274
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_shooter"
+    }
+  ],
+  "model_requests": [],
+  "unsupported": [
+    "no quests"
+  ],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "initial_latency_ms": 3789,
+    "fallbacks": [],
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "requirement_authority": "semantic_intent.json",
+    "advisory_designer_requirements": [
+      {
+        "source": "The entire game takes place in a ruined medieval castle arena.",
+        "capability": "forest_environment",
+        "description": "Ruined medieval castle arena theme established."
+      },
+      {
+        "source": "There is exactly ONE enemy: a powerful knight boss. No smaller enemies.",
+        "capability": "boss_duel",
+        "description": "Solo boss encounter with zero ordinary minions."
+      },
+      {
+        "source": "The boss should have three recognizable attacks: a charging attack, a ranged attack, and a powerful attack with a clear warning before it happens.",
+        "capability": "boss_duel",
+        "description": "Configured boss patterns including charge and volley attacks with telegraphing."
+      },
+      {
+        "source": "Give the boss a large visible health bar.",
+        "capability": "boss_duel",
+        "description": "Boss health bar displayed on HUD."
+      },
+      {
+        "source": "Give my character a usable combat ability, responsive movement, and clear attack and damage animations.",
+        "capability": "player_projectiles",
+        "description": "Player equipped with projectile attack ability and movement modifiers."
+      },
+      {
+        "source": "I win only by defeating the boss.",
+        "capability": "combat_objective",
+        "description": "Victory condition strictly tied to boss defeat."
+      },
+      {
+        "source": "No collectibles",
+        "capability": "collectibles",
+        "description": "Collectibles disabled for this arena encounter."
+      },
+      {
+        "source": "no quests",
+        "capability": "unsupported",
+        "description": "Quest system omitted as unsupported."
+      },
+      {
+        "source": "no exit gate to reach",
+        "capability": "exit_indicator",
+        "description": "Exit gate requirement removed for arena combat loop."
+      },
+      {
+        "source": "no additional levels",
+        "capability": "multiple_levels",
+        "description": "Restricted to a single level layout."
+      }
+    ]
+  }
+}

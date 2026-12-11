@@ -1,0 +1,11 @@
+{
+  "changes": [
+    {
+      "field": "topology",
+      "before": "journey",
+      "after": "cavern",
+      "reason": "Explicit requested capability"
+    }
+  ],
+  "original_prompt": "A frozen mountain pass with slippery ledges, falling icicles and relics hidden in side paths."
+}

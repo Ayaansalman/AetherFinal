@@ -1,0 +1,511 @@
+{
+  "provider": "OpenAICompatProvider",
+  "model": "gemini-3.5-flash-lite",
+  "live": true,
+  "initial_latency_ms": 12979,
+  "fallbacks": [],
+  "validation_attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "title": "Industrial Mechanism & Switch Circuit",
+        "premise": "Navigate through a complex industrial facility by triggering switches, dodging timed machinery hazards, riding moving platforms, and using pressure plates to open secure gates.",
+        "genre": "platformer",
+        "theme": "industrial",
+        "difficulty": "challenging",
+        "objective": "collect_and_exit",
+        "abilities": [
+          "double_jump",
+          "dash"
+        ],
+        "checkpoints": true,
+        "moving_platforms": true,
+        "platform_motion": {
+          "axis": "horizontal",
+          "pattern": "sine",
+          "distance": 64,
+          "period_ms": 3000
+        },
+        "player_attack": "stomp",
+        "interactions": [
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "interact",
+            "section": 1,
+            "door_section": 3,
+            "gate": "alpha_door"
+          },
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "pressure",
+            "section": 3,
+            "door_section": 5,
+            "gate": "beta_door"
+          }
+        ],
+        "objectives": [
+          {
+            "kind": "activate",
+            "count": 2,
+            "seconds": 30,
+            "enemy_behavior": null
+          },
+          {
+            "kind": "collect",
+            "count": 5,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "slippery": false,
+        "falling_icicles": false,
+        "icicle_trigger": "mixed",
+        "hazard_period_ms": 1800,
+        "timed_hazards": true,
+        "exit_indicator": "pulse",
+        "exit_style": "gate",
+        "collectible": "relics",
+        "collectibles_enabled": true,
+        "level_count": 2,
+        "levels": [
+          {
+            "title": "Assembly Line Alpha",
+            "theme": "industrial",
+            "topology": "journey",
+            "difficulty": "balanced",
+            "objective": "collect_and_exit",
+            "slippery": false,
+            "falling_icicles": false,
+            "timed_hazards": true,
+            "moving_platforms": true,
+            "platform_motion": {
+              "axis": "horizontal",
+              "pattern": "sine",
+              "distance": 50,
+              "period_ms": 3000
+            },
+            "player_attack": "stomp",
+            "interactions": [
+              {
+                "enable_platforms": false,
+                "disable_hazards": false,
+                "trigger": "interact",
+                "section": 1,
+                "door_section": 3,
+                "gate": "gate_one"
+              }
+            ],
+            "objectives": [
+              {
+                "kind": "activate",
+                "count": 1,
+                "seconds": 30,
+                "enemy_behavior": null
+              }
+            ],
+            "checkpoints": true,
+            "exit_style": "gate",
+            "exit_indicator": "glow",
+            "collectible": "relics",
+            "briefing": "Learn the ropes of industrial switches and timed machinery.",
+            "sections": [
+              {
+                "kind": "factory",
+                "length": 6,
+                "elevation": 0,
+                "gap": 1,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 300
+                },
+                "challenge": "traversal"
+              },
+              {
+                "kind": "factory",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 300
+                },
+                "challenge": "hazards"
+              },
+              {
+                "kind": "bridge",
+                "length": 5,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": false,
+                "hazards": true,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 300
+                },
+                "challenge": "precision"
+              },
+              {
+                "kind": "factory",
+                "length": 6,
+                "elevation": 0,
+                "gap": 1,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "shooter",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 300
+                },
+                "challenge": "combat"
+              },
+              {
+                "kind": "ruins",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 300
+                },
+                "challenge": "exploration"
+              }
+            ]
+          },
+          {
+            "title": "Overclocked Core",
+            "theme": "industrial",
+            "topology": "ascent",
+            "difficulty": "challenging",
+            "objective": "collect_and_exit",
+            "slippery": false,
+            "falling_icicles": false,
+            "timed_hazards": true,
+            "moving_platforms": true,
+            "platform_motion": {
+              "axis": "vertical",
+              "pattern": "ping_pong",
+              "distance": 60,
+              "period_ms": 2500
+            },
+            "player_attack": "stomp",
+            "interactions": [
+              {
+                "enable_platforms": false,
+                "disable_hazards": false,
+                "trigger": "pressure",
+                "section": 2,
+                "door_section": 4,
+                "gate": "gate_two"
+              }
+            ],
+            "objectives": [
+              {
+                "kind": "activate",
+                "count": 1,
+                "seconds": 30,
+                "enemy_behavior": null
+              }
+            ],
+            "checkpoints": true,
+            "exit_style": "beacon",
+            "exit_indicator": "flash",
+            "collectible": "relics",
+            "briefing": "Final test combining moving platforms, pressure plates, and difficult machinery hazards.",
+            "sections": [
+              {
+                "kind": "factory",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 300
+                },
+                "challenge": "moving"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 2,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "shooter",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 300
+                },
+                "challenge": "combat"
+              },
+              {
+                "kind": "factory",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 300
+                },
+                "challenge": "precision"
+              },
+              {
+                "kind": "gauntlet",
+                "length": 7,
+                "elevation": 1,
+                "gap": 3,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "chase",
+                "ai": {
+                  "health": 2,
+                  "cooldown_ms": 1200,
+                  "telegraph_ms": 300,
+                  "radius": 350
+                },
+                "challenge": "moving"
+              },
+              {
+                "kind": "factory",
+                "length": 6,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": false,
+                "hazards": false,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 300
+                },
+                "challenge": "traversal"
+              }
+            ]
+          }
+        ],
+        "topology": "journey",
+        "sections": [
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "traversal"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "hazards"
+          },
+          {
+            "kind": "bridge",
+            "length": 5,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "precision"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "shooter",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "combat"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 7,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "chase",
+            "ai": {
+              "health": 2,
+              "cooldown_ms": 1200,
+              "telegraph_ms": 300,
+              "radius": 350
+            },
+            "challenge": "moving"
+          }
+        ],
+        "unsupported": [],
+        "design_notes": [
+          "Timed machinery hazards are approximated using falling_icicles/hazard_period machinery cycles since direct custom industrial crusher actors share the same hazard timing engine.",
+          "Sword melee combat is approximated using stomp player attacks."
+        ],
+        "requested_features": [
+          {
+            "source": "Create a 2D industrial puzzle-platformer.",
+            "capability": "factory_environment",
+            "description": "Industrial themed level design with factory tilesets and machinery."
+          },
+          {
+            "source": "The player must activate multiple switches.",
+            "capability": "switches",
+            "description": "Interactive switches placed across sections that must be activated."
+          },
+          {
+            "source": "Switches control different doors.",
+            "capability": "switches",
+            "description": "Switches link to corresponding gates and doors via interactions."
+          },
+          {
+            "source": "Include pressure plates and moving platforms.",
+            "capability": "pressure_plates",
+            "description": "Pressure plate triggers and moving platforms traversing gaps."
+          },
+          {
+            "source": "Add timed machinery hazards.",
+            "capability": "timed_hazards",
+            "description": "Timed industrial hazard cycles that activate periodically."
+          },
+          {
+            "source": "Include a checkpoint before the final section.",
+            "capability": "checkpoints",
+            "description": "Active checkpoints placed right before final challenging areas."
+          },
+          {
+            "source": "Make the final area a more difficult combination of the earlier mechanics.",
+            "capability": "moving_platforms",
+            "description": "Combined hazardous moving platform gauntlets in the final level sections."
+          }
+        ]
+      }
+    }
+  ],
+  "requirement_authority": "semantic_intent.json",
+  "advisory_designer_requirements": [
+    {
+      "source": "Create a 2D industrial puzzle-platformer.",
+      "capability": "factory_environment",
+      "description": "Industrial themed level design with factory tilesets and machinery."
+    },
+    {
+      "source": "The player must activate multiple switches.",
+      "capability": "switches",
+      "description": "Interactive switches placed across sections that must be activated."
+    },
+    {
+      "source": "Switches control different doors.",
+      "capability": "switches",
+      "description": "Switches link to corresponding gates and doors via interactions."
+    },
+    {
+      "source": "Include pressure plates and moving platforms.",
+      "capability": "pressure_plates",
+      "description": "Pressure plate triggers and moving platforms traversing gaps."
+    },
+    {
+      "source": "Add timed machinery hazards.",
+      "capability": "timed_hazards",
+      "description": "Timed industrial hazard cycles that activate periodically."
+    },
+    {
+      "source": "Include a checkpoint before the final section.",
+      "capability": "checkpoints",
+      "description": "Active checkpoints placed right before final challenging areas."
+    },
+    {
+      "source": "Make the final area a more difficult combination of the earlier mechanics.",
+      "capability": "moving_platforms",
+      "description": "Combined hazardous moving platform gauntlets in the final level sections."
+    }
+  ],
+  "normalizations": [
+    {
+      "field": "game.interactions.1",
+      "before": {
+        "enable_platforms": false,
+        "disable_hazards": false,
+        "trigger": "pressure",
+        "section": 3,
+        "door_section": 5,
+        "gate": "beta_door"
+      },
+      "after": {
+        "enable_platforms": false,
+        "disable_hazards": false,
+        "trigger": "pressure",
+        "section": 2,
+        "door_section": 4,
+        "gate": "beta_door"
+      },
+      "invariant": "0 <= switch.section < shared door.section < section count",
+      "reason": "Corrected one-based section indices"
+    }
+  ]
+}

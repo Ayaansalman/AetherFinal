@@ -1,0 +1,247 @@
+{
+  "genre": "adventure",
+  "title": "Expedition to the Ancient Vault",
+  "premise": "Explore the woodland camp and ancient ruins to recover three scattered relic fragments and return them to the expedition leader.",
+  "theme": "fantasy",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "layout": "chambers",
+      "regions": [
+        {
+          "id": "camp_clearing",
+          "name": "Camp Clearing",
+          "biome": "forest",
+          "x": 2,
+          "y": 2,
+          "width": 20,
+          "height": 26,
+          "slippery": false
+        },
+        {
+          "id": "stone_ruins",
+          "name": "Ancient Stone Ruins",
+          "biome": "dark",
+          "x": 24,
+          "y": 2,
+          "width": 22,
+          "height": 26,
+          "slippery": false
+        }
+      ],
+      "name": "Expedition Camp",
+      "environment": "village"
+    }
+  ],
+  "actors": [
+    {
+      "region": "camp_clearing",
+      "id": "elder_bram",
+      "kind": "npc",
+      "name": "Elder Bram",
+      "area": 0,
+      "role": "Expedition Leader",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome to our camp, traveler.",
+          "We seek three lost relic fragments hidden within the dark ruins."
+        ],
+        "active": [
+          "Have you found all three relic fragments yet?",
+          "Search the stone ruins carefully and watch out for stalkers."
+        ],
+        "completed": [
+          "Magnificent! You have recovered all three fragments.",
+          "Our expedition is saved, and the ancient vault is sealed in peace."
+        ]
+      }
+    },
+    {
+      "region": "stone_ruins",
+      "id": "fragment_one",
+      "kind": "item",
+      "name": "Relic Fragment A",
+      "area": 0,
+      "role": "",
+      "item": "relic_fragment_a",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "region": "stone_ruins",
+      "id": "fragment_two",
+      "kind": "item",
+      "name": "Relic Fragment B",
+      "area": 0,
+      "role": "",
+      "item": "relic_fragment_b",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "region": "stone_ruins",
+      "id": "fragment_three",
+      "kind": "item",
+      "name": "Relic Fragment C",
+      "area": 0,
+      "role": "",
+      "item": "relic_fragment_c",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "region": "camp_clearing",
+      "id": "camp_checkpoint",
+      "kind": "landmark",
+      "name": "Expedition Campfire",
+      "area": 0,
+      "role": "",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "talk",
+      "target": "elder_bram",
+      "count": 1,
+      "text": "Speak with Elder Bram at the expedition camp to learn about the relic.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "fragment_one",
+      "count": 1,
+      "text": "Find and collect the first relic fragment in the ruins.",
+      "item": "relic_fragment_a",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "fragment_two",
+      "count": 1,
+      "text": "Find and collect the second relic fragment in the ruins.",
+      "item": "relic_fragment_b",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "fragment_three",
+      "count": 1,
+      "text": "Find and collect the third relic fragment in the ruins.",
+      "item": "relic_fragment_c",
+      "delivery_items": {}
+    },
+    {
+      "kind": "deliver",
+      "target": "elder_bram",
+      "count": 1,
+      "text": "Deliver all three relic fragments back to Elder Bram.",
+      "item": "",
+      "delivery_items": {
+        "relic_fragment_a": 1,
+        "relic_fragment_b": 1,
+        "relic_fragment_c": 1
+      }
+    }
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 5,
+    "invulnerability_ms": 1000,
+    "player_attack": true,
+    "outcome": "quests",
+    "duration_seconds": null,
+    "scoring": "none",
+    "archetypes": [
+      {
+        "id": "patrol_guard",
+        "name": "Patrol Guard",
+        "behavior": "patrol",
+        "speed": 55,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "chase_stalker",
+        "name": "Chase Stalker",
+        "behavior": "chase",
+        "speed": 75,
+        "health": 2,
+        "attack": null
+      }
+    ],
+    "spawns": [
+      {
+        "id": "spawn_zone_1",
+        "archetypes": [
+          "patrol_guard",
+          "chase_stalker"
+        ],
+        "interval_ms": 3000,
+        "max_alive": 6,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "combat": true,
+  "unsupported": [
+    "inventory system via item collection storage",
+    "checkpoint respawn point",
+    "multiple distinct exploration zones via biome regions"
+  ]
+}

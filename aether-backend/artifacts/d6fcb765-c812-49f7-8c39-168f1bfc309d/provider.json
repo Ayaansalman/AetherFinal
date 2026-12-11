@@ -1,0 +1,141 @@
+{
+  "provider": "OpenAICompatProvider",
+  "model": "gemini-3.5-flash-lite",
+  "live": true,
+  "initial_latency_ms": 6785,
+  "normalizations": [],
+  "validation_attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "genre": "adventure",
+        "title": "Crypt of the Ancient Relic",
+        "premise": "Explore the ancient crypt, defeat skeleton guards, collect the hidden key to unlock the sealed chamber, and retrieve the magical relic.",
+        "theme": "dark",
+        "art_style": "ninja_adventure",
+        "areas": [
+          {
+            "name": "Ancient Crypt",
+            "environment": "dungeon",
+            "layout": "chambers",
+            "regions": [
+              {
+                "id": "crypt_halls",
+                "name": "Crypt Halls",
+                "biome": "dark",
+                "x": 1,
+                "y": 1,
+                "width": 46,
+                "height": 30,
+                "slippery": false
+              }
+            ]
+          }
+        ],
+        "actors": [
+          {
+            "id": "crypt_entrance",
+            "kind": "landmark",
+            "name": "Crypt Entrance",
+            "area": 0,
+            "region": "crypt_halls",
+            "role": "Starting point"
+          },
+          {
+            "id": "crypt_key",
+            "kind": "item",
+            "name": "Crypt Key",
+            "area": 0,
+            "region": "crypt_halls",
+            "item": "crypt_key",
+            "quantity": 1,
+            "role": "Unlocks the sealed chamber"
+          },
+          {
+            "id": "sealed_chamber_door",
+            "kind": "door",
+            "name": "Sealed Chamber Door",
+            "area": 0,
+            "region": "crypt_halls",
+            "item": "crypt_key",
+            "requires": [
+              "crypt_key"
+            ],
+            "role": "Blocks the path to the inner sanctum"
+          },
+          {
+            "id": "magical_relic",
+            "kind": "treasure",
+            "name": "Magical Relic",
+            "area": 0,
+            "region": "crypt_halls",
+            "item": "magical_relic",
+            "quantity": 1,
+            "role": "Final quest objective"
+          }
+        ],
+        "quests": [
+          {
+            "kind": "explore",
+            "target": "crypt_entrance",
+            "text": "Explore the ancient crypt and navigate its halls."
+          },
+          {
+            "kind": "collect",
+            "target": "crypt_key",
+            "count": 1,
+            "item": "crypt_key",
+            "text": "Discover the hidden key within the crypt."
+          },
+          {
+            "kind": "unlock",
+            "target": "sealed_chamber_door",
+            "item": "crypt_key",
+            "text": "Unlock the sealed chamber using the crypt key."
+          },
+          {
+            "kind": "collect",
+            "target": "magical_relic",
+            "count": 1,
+            "item": "magical_relic",
+            "text": "Claim the magical relic to complete your adventure."
+          }
+        ],
+        "combat": true,
+        "gameplay": {
+          "feedback": "clear",
+          "health": 5,
+          "invulnerability_ms": 1000,
+          "player_attack": true,
+          "outcome": "quests",
+          "duration_seconds": null,
+          "scoring": "none",
+          "archetypes": [
+            {
+              "id": "skeleton_guard",
+              "name": "Skeleton Guard",
+              "behavior": "chase",
+              "speed": 60,
+              "health": 3,
+              "attack": null
+            }
+          ],
+          "spawns": [
+            {
+              "id": "crypt_spawns",
+              "archetypes": [
+                "skeleton_guard"
+              ],
+              "interval_ms": 3000,
+              "max_alive": 6,
+              "safe_radius": 220
+            }
+          ]
+        },
+        "unsupported": []
+      }
+    }
+  ]
+}

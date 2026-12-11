@@ -1,0 +1,20 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "Whispering Forest",
+      "passed": true,
+      "reachable_tiles": 1296,
+      "destinations": 2
+    },
+    {
+      "id": "Discover the hidden sanctuary",
+      "passed": true,
+      "target": "vista",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    }
+  ],
+  "scope": "Flood-fill destinations and ordered resource prerequisites; browser verifies actual gameplay."
+}

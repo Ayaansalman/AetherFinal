@@ -1,0 +1,98 @@
+{
+  "changes": [
+    {
+      "field": "gameplay",
+      "before": {
+        "feedback": "clear",
+        "health": 3,
+        "invulnerability_ms": 1000,
+        "player_attack": false,
+        "outcome": "endless",
+        "duration_seconds": null,
+        "scoring": "survival_time",
+        "archetypes": [
+          {
+            "id": "chaser",
+            "name": "Chaser",
+            "behavior": "chase",
+            "speed": 85,
+            "health": 1,
+            "attack": null
+          },
+          {
+            "id": "shooter",
+            "name": "Shooter",
+            "behavior": "shooter",
+            "speed": 40,
+            "health": 1,
+            "attack": {
+              "interval_ms": 1000,
+              "shots": 5,
+              "windup_ms": 300,
+              "projectile_speed": 200,
+              "after": "despawn"
+            }
+          }
+        ],
+        "spawns": [
+          {
+            "id": "arena_spawn",
+            "archetypes": [
+              "chaser",
+              "shooter"
+            ],
+            "interval_ms": 2000,
+            "max_alive": 25,
+            "safe_radius": 200
+          }
+        ]
+      },
+      "after": {
+        "feedback": "clear",
+        "health": 3,
+        "invulnerability_ms": 1000,
+        "player_attack": false,
+        "outcome": "endless",
+        "duration_seconds": null,
+        "scoring": "survival_time",
+        "archetypes": [
+          {
+            "id": "chaser",
+            "name": "Chaser",
+            "behavior": "chase",
+            "speed": 85,
+            "health": 1,
+            "attack": null
+          },
+          {
+            "id": "shooter",
+            "name": "Shooter",
+            "behavior": "shooter",
+            "speed": 40,
+            "health": 1,
+            "attack": {
+              "interval_ms": 1000,
+              "shots": 5,
+              "windup_ms": 300,
+              "projectile_speed": 200,
+              "after": "despawn"
+            }
+          }
+        ],
+        "spawns": [
+          {
+            "id": "arena_spawn",
+            "archetypes": [
+              "chaser",
+              "shooter"
+            ],
+            "interval_ms": 2500,
+            "max_alive": 20,
+            "safe_radius": 200
+          }
+        ]
+      },
+      "reason": "Typed semantic behavior contract binds construction"
+    }
+  ]
+}

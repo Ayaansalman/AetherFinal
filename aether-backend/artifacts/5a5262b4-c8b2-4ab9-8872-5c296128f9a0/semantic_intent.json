@@ -1,0 +1,512 @@
+{
+  "genre": "runner",
+  "loop": "Automatic forward movement through an industrial factory obstacle course, jumping over obstacles while speed and difficulty gradually increase, with instant restart upon collision.",
+  "control": "auto_jump",
+  "requirements": [
+    {
+      "source": "Automatic forward movement.",
+      "id": "req_942929e84bfc",
+      "meaning": "Player moves forward automatically without manual horizontal input.",
+      "capability": "auto_run",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "runner_input",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Jump to avoid obstacles.",
+      "id": "req_f1eab617a186",
+      "meaning": "Player can jump over obstacles blocking the path.",
+      "capability": "endless_obstacles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "endless_bounded_state",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include varied obstacle spacing and combinations.",
+      "id": "req_cb68edd6cf1a",
+      "meaning": "Procedurally generated obstacle configurations featuring varied spacing.",
+      "capability": "endless_obstacles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "endless_bounded_state",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Gradually increase speed and difficulty.",
+      "id": "req_ef9d077d4c54",
+      "meaning": "Game speed and obstacle intensity scale progressively over time.",
+      "capability": "endless_obstacles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "endless_bounded_state",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Display distance travelled.",
+      "id": "req_da814caa5112",
+      "meaning": "UI tracks and displays the distance the player has covered.",
+      "capability": "distance_score",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "score_once",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Provide instant restart after collision.",
+      "id": "req_b48c945b73ac",
+      "meaning": "Colliding with an obstacle immediately restarts the run.",
+      "capability": "restart",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "rapid_restart",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Industrial factory environment.",
+      "id": "req_6cb84951c724",
+      "meaning": "Visual theme set inside an industrial factory.",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "Machinery, pipes, warning lights, and factory-themed backgrounds.",
+      "id": "req_1328968efa3e",
+      "meaning": "Backgrounds and foreground props feature industrial machinery, pipes, and warning lights.",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "Make the setting visually distinct from a forest or neon runner.",
+      "id": "req_e17258711169",
+      "meaning": "Art assets and color palette adhere strictly to industrial factory aesthetics.",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    }
+  ],
+  "arcade": {
+    "difficulty": "hard",
+    "progression": "gradual",
+    "theme": "factory",
+    "player": "robot",
+    "endless": true,
+    "exclusions": [
+      "barrier"
+    ]
+  },
+  "perspective": "side_scrolling",
+  "structure": "endless",
+  "loops": [
+    "survival",
+    "avoidance"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "runner",
+          "loop": "Automatic forward movement through an industrial factory obstacle course, jumping over obstacles while speed and difficulty gradually increase, with instant restart upon collision.",
+          "control": "auto_jump",
+          "perspective": "side_scrolling",
+          "structure": "endless",
+          "loops": [
+            "survival",
+            "avoidance"
+          ],
+          "requirements": [
+            {
+              "source": "Automatic forward movement.",
+              "meaning": "Player moves forward automatically without manual horizontal input.",
+              "capability": "auto_run",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "runner_input",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Jump to avoid obstacles.",
+              "meaning": "Player can jump over obstacles blocking the path.",
+              "capability": "endless_obstacles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "endless_bounded_state",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include varied obstacle spacing and combinations.",
+              "meaning": "Procedurally generated obstacle configurations featuring varied spacing.",
+              "capability": "endless_obstacles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "endless_bounded_state",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Gradually increase speed and difficulty.",
+              "meaning": "Game speed and obstacle intensity scale progressively over time.",
+              "capability": "endless_obstacles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "endless_bounded_state",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Display distance travelled.",
+              "meaning": "UI tracks and displays the distance the player has covered.",
+              "capability": "distance_score",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "score_once",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Provide instant restart after collision.",
+              "meaning": "Colliding with an obstacle immediately restarts the run.",
+              "capability": "restart",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "rapid_restart",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Industrial factory environment.",
+              "meaning": "Visual theme set inside an industrial factory.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "Machinery, pipes, warning lights, and factory-themed backgrounds.",
+              "meaning": "Backgrounds and foreground props feature industrial machinery, pipes, and warning lights.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "Make the setting visually distinct from a forest or neon runner.",
+              "meaning": "Art assets and color palette adhere strictly to industrial factory aesthetics.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "mandatory": true,
+              "category": "presentation"
+            }
+          ],
+          "arcade": {
+            "difficulty": "hard",
+            "progression": "gradual",
+            "theme": "factory",
+            "player": "robot",
+            "endless": true,
+            "exclusions": [
+              "barrier"
+            ]
+          },
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "Automatic forward movement.",
+          "meaning": "Player moves forward automatically without manual horizontal input.",
+          "capability": "auto_run",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "runner_input",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Automatic forward movement.",
+          "meaning": "Player moves forward automatically without manual horizontal input.",
+          "capability": "auto_run",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "runner_input",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_942929e84bfc",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Jump to avoid obstacles.",
+          "meaning": "Player can jump over obstacles blocking the path.",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "endless_bounded_state",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Jump to avoid obstacles.",
+          "meaning": "Player can jump over obstacles blocking the path.",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "endless_bounded_state",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_f1eab617a186",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Include varied obstacle spacing and combinations.",
+          "meaning": "Procedurally generated obstacle configurations featuring varied spacing.",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "endless_bounded_state",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include varied obstacle spacing and combinations.",
+          "meaning": "Procedurally generated obstacle configurations featuring varied spacing.",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "endless_bounded_state",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_cb68edd6cf1a",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Gradually increase speed and difficulty.",
+          "meaning": "Game speed and obstacle intensity scale progressively over time.",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "endless_bounded_state",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Gradually increase speed and difficulty.",
+          "meaning": "Game speed and obstacle intensity scale progressively over time.",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "endless_bounded_state",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_ef9d077d4c54",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Display distance travelled.",
+          "meaning": "UI tracks and displays the distance the player has covered.",
+          "capability": "distance_score",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "score_once",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Display distance travelled.",
+          "meaning": "UI tracks and displays the distance the player has covered.",
+          "capability": "distance_score",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "score_once",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_da814caa5112",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Provide instant restart after collision.",
+          "meaning": "Colliding with an obstacle immediately restarts the run.",
+          "capability": "restart",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "rapid_restart",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Provide instant restart after collision.",
+          "meaning": "Colliding with an obstacle immediately restarts the run.",
+          "capability": "restart",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "rapid_restart",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_b48c945b73ac",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "Industrial factory environment.",
+          "meaning": "Visual theme set inside an industrial factory.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Industrial factory environment.",
+          "meaning": "Visual theme set inside an industrial factory.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_6cb84951c724",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "Machinery, pipes, warning lights, and factory-themed backgrounds.",
+          "meaning": "Backgrounds and foreground props feature industrial machinery, pipes, and warning lights.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Machinery, pipes, warning lights, and factory-themed backgrounds.",
+          "meaning": "Backgrounds and foreground props feature industrial machinery, pipes, and warning lights.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_1328968efa3e",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "Make the setting visually distinct from a forest or neon runner.",
+          "meaning": "Art assets and color palette adhere strictly to industrial factory aesthetics.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Make the setting visually distinct from a forest or neon runner.",
+          "meaning": "Art assets and color palette adhere strictly to industrial factory aesthetics.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_e17258711169",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

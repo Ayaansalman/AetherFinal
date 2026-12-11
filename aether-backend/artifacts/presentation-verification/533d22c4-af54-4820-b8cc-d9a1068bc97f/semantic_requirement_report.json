@@ -1,0 +1,40 @@
+{
+  "behavior_preserved": true,
+  "control_preserved": true,
+  "arcade_constraints": {
+    "difficulty": {
+      "requested": "easy",
+      "actual": "easy",
+      "preserved": true
+    },
+    "progression": {
+      "requested": "gradual",
+      "actual": "gradual",
+      "preserved": true
+    },
+    "theme": {
+      "requested": "forest",
+      "actual": "forest",
+      "preserved": true
+    },
+    "player": {
+      "requested": "robot",
+      "actual": "robot",
+      "preserved": true
+    },
+    "endless": {
+      "requested": true,
+      "actual": true,
+      "preserved": true
+    },
+    "exclusions": {
+      "requested": [],
+      "actual": [],
+      "preserved": true
+    }
+  },
+  "unsupported_core": [],
+  "overall": "PASS",
+  "requirements": [],
+  "scope": "Structured construction witnesses plus specific runtime checks; visual style needs human review."
+}

@@ -1,0 +1,4 @@
+{
+  "changes": [],
+  "original_prompt": "Create a 2D one-on-one boss fight called The Last Knight.\nThe entire game takes place inside one carefully designed arena.\nGameplay:\n* The player fights one powerful knight.\n* The boss has a visible health bar.\n* The boss can perform a charging attack, a projectile volley, and a heavy slam.\n* Attacks should have visible warning indicators before they happen.\n* The player has an attack ability using the available combat controls.\n* The player must learn the boss's attack patterns and find opportunities to retaliate.\nVictory conditions:\n* The only way to win is to reduce the boss's health to zero.\n* No collectibles.\n* No quests.\n* No NPCs.\n* No exit gate.\n* No additional levels.\nMake the arena visually cohesive and give the encounter a clear beginning, combat phase, and victory state. Use available hit effects and warning flashes rather than inventing unsupported animation systems."
+}

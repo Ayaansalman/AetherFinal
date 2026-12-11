@@ -1,0 +1,443 @@
+{
+  "genre": "adventure",
+  "loop": "Explore connected dungeon chambers, find a key, unlock a sealed door, defeat enemies, and recover the artifact in the final room.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "Explore connected dungeon chambers.",
+      "id": "req_24824692d56a",
+      "meaning": "Player moves through top-down connected dungeon chambers.",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Find a key needed to unlock a sealed door.",
+      "id": "req_3f632709394b",
+      "meaning": "Collect a key item in the dungeon.",
+      "capability": "quest_collect",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "unlock a sealed door.",
+      "id": "req_03f22800ab11",
+      "meaning": "Use the key to open a locked door.",
+      "capability": "quest_unlock",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include patrolling and chasing enemies.",
+      "id": "req_1f2bf9034d04",
+      "meaning": "Enemies patrol areas or chase the player.",
+      "capability": "enemy_roles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Add a ranged enemy in a separate chamber.",
+      "id": "req_3746f0669f9e",
+      "meaning": "Shooter enemy archetype attacking at range.",
+      "capability": "enemy_spawning",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The final room contains the artifact.",
+      "id": "req_3cf75c0ceb37",
+      "meaning": "Reach the final room and collect the artifact to win.",
+      "capability": "treasure_finish",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "combat",
+    "quest",
+    "collection"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 5,
+    "invulnerability_ms": 1000,
+    "player_attack": true,
+    "outcome": "quests",
+    "duration_seconds": null,
+    "scoring": "none",
+    "archetypes": [
+      {
+        "id": "crypt_patroller",
+        "name": "Crypt Patroller",
+        "behavior": "patrol",
+        "speed": 60,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "crypt_chaser",
+        "name": "Crypt Chaser",
+        "behavior": "chase",
+        "speed": 75,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "crypt_shooter",
+        "name": "Crypt Shooter",
+        "behavior": "shooter",
+        "speed": 40,
+        "health": 3,
+        "attack": {
+          "interval_ms": 1800,
+          "shots": 3,
+          "windup_ms": 300,
+          "projectile_speed": 160,
+          "after": "repeat"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "dungeon_spawner",
+        "archetypes": [
+          "crypt_patroller",
+          "crypt_chaser",
+          "crypt_shooter"
+        ],
+        "interval_ms": 3000,
+        "max_alive": 6,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore connected dungeon chambers, find a key, unlock a sealed door, defeat enemies, and recover the artifact in the final room.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "combat",
+            "quest",
+            "collection"
+          ],
+          "requirements": [
+            {
+              "source": "Explore connected dungeon chambers.",
+              "meaning": "Player moves through top-down connected dungeon chambers.",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "Find a key needed to unlock a sealed door.",
+              "meaning": "Collect a key item in the dungeon.",
+              "capability": "quest_collect",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "count": 1
+            },
+            {
+              "source": "unlock a sealed door.",
+              "meaning": "Use the key to open a locked door.",
+              "capability": "quest_unlock",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "count": 1
+            },
+            {
+              "source": "Include patrolling and chasing enemies.",
+              "meaning": "Enemies patrol areas or chase the player.",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "Add a ranged enemy in a separate chamber.",
+              "meaning": "Shooter enemy archetype attacking at range.",
+              "capability": "enemy_spawning",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "The final room contains the artifact.",
+              "meaning": "Reach the final room and collect the artifact to win.",
+              "capability": "treasure_finish",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "count": 1
+            }
+          ],
+          "gameplay": {
+            "feedback": "clear",
+            "health": 5,
+            "invulnerability_ms": 1000,
+            "player_attack": true,
+            "outcome": "quests",
+            "duration_seconds": null,
+            "scoring": "none",
+            "archetypes": [
+              {
+                "id": "crypt_patroller",
+                "name": "Crypt Patroller",
+                "behavior": "patrol",
+                "speed": 60,
+                "health": 2
+              },
+              {
+                "id": "crypt_chaser",
+                "name": "Crypt Chaser",
+                "behavior": "chase",
+                "speed": 75,
+                "health": 2
+              },
+              {
+                "id": "crypt_shooter",
+                "name": "Crypt Shooter",
+                "behavior": "shooter",
+                "speed": 40,
+                "health": 3,
+                "attack": {
+                  "interval_ms": 1800,
+                  "shots": 3,
+                  "windup_ms": 300,
+                  "projectile_speed": 160,
+                  "after": "repeat"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "dungeon_spawner",
+                "archetypes": [
+                  "crypt_patroller",
+                  "crypt_chaser",
+                  "crypt_shooter"
+                ],
+                "interval_ms": 3000,
+                "max_alive": 6,
+                "safe_radius": 220
+              }
+            ]
+          },
+          "arcade": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "Explore connected dungeon chambers.",
+          "meaning": "Player moves through top-down connected dungeon chambers.",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "Explore connected dungeon chambers.",
+          "meaning": "Player moves through top-down connected dungeon chambers.",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_24824692d56a",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Find a key needed to unlock a sealed door.",
+          "meaning": "Collect a key item in the dungeon.",
+          "capability": "quest_collect",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "count": 1
+        },
+        "after": {
+          "source": "Find a key needed to unlock a sealed door.",
+          "meaning": "Collect a key item in the dungeon.",
+          "capability": "quest_collect",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "count": null,
+          "id": "req_3f632709394b",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "unlock a sealed door.",
+          "meaning": "Use the key to open a locked door.",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "count": 1
+        },
+        "after": {
+          "source": "unlock a sealed door.",
+          "meaning": "Use the key to open a locked door.",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "count": null,
+          "id": "req_03f22800ab11",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Include patrolling and chasing enemies.",
+          "meaning": "Enemies patrol areas or chase the player.",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "Include patrolling and chasing enemies.",
+          "meaning": "Enemies patrol areas or chase the player.",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_1f2bf9034d04",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Add a ranged enemy in a separate chamber.",
+          "meaning": "Shooter enemy archetype attacking at range.",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "Add a ranged enemy in a separate chamber.",
+          "meaning": "Shooter enemy archetype attacking at range.",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_3746f0669f9e",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "The final room contains the artifact.",
+          "meaning": "Reach the final room and collect the artifact to win.",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "count": 1
+        },
+        "after": {
+          "source": "The final room contains the artifact.",
+          "meaning": "Reach the final room and collect the artifact to win.",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "count": null,
+          "id": "req_3cf75c0ceb37",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "genre": "platformer",
+  "loop": "Navigate side-scrolling platformer levels, collect magical crystals, avoid patrolling enemies, and reach the ancient forest gate.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "Run, jump, and double-jump across platforms.",
+      "id": "platform_movement",
+      "meaning": "Player moves horizontally, jumps, and double-jumps across platform layouts.",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "mandatory_route_edges",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Collect 8 magical crystals.",
+      "id": "crystal_collectibles",
+      "meaning": "Collect 8 magical crystals placed across the levels to unlock the exit.",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 8,
+      "scope": "separate_levels",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "Include patrolling enemies.",
+      "id": "patrol_enemies",
+      "meaning": "Patrolling enemies move along platforms acting as obstacles.",
+      "capability": "patrol_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "enemy_patrol",
+      "biomes": [],
+      "count": null,
+      "scope": "separate_levels",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Build three connected levels with increasing difficulty.",
+      "id": "connected_forest_levels",
+      "meaning": "Three distinct connected levels representing open forest, dense forest, and ancient ruins.",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 3,
+      "scope": "separate_levels",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "Do not add NPC quests",
+      "id": "no_quests",
+      "meaning": "Excludes NPC quest structures.",
+      "capability": "no_quests",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "or unnecessary combat systems.",
+      "id": "no_combat",
+      "meaning": "Excludes combat systems and player weapon attacks.",
+      "capability": "no_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "avoidance",
+    "collection"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Navigate side-scrolling platformer levels, collect magical crystals, avoid patrolling enemies, and reach the ancient forest gate.",
+          "control": "platform",
+          "requirements": [
+            {
+              "source": "Run, jump, and double-jump across platforms.",
+              "id": "platform_movement",
+              "meaning": "Player moves horizontally, jumps, and double-jumps across platform layouts.",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Collect 8 magical crystals.",
+              "id": "crystal_collectibles",
+              "meaning": "Collect 8 magical crystals placed across the levels to unlock the exit.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [
+                "forest"
+              ],
+              "count": 8,
+              "scope": "separate_levels",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include patrolling enemies.",
+              "id": "patrol_enemies",
+              "meaning": "Patrolling enemies move along platforms acting as obstacles.",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "enemy_patrol",
+              "biomes": [],
+              "count": null,
+              "scope": "separate_levels",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Build three connected levels with increasing difficulty.",
+              "id": "connected_forest_levels",
+              "meaning": "Three distinct connected levels representing open forest, dense forest, and ancient ruins.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [
+                "forest"
+              ],
+              "count": 3,
+              "scope": "separate_levels",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "Do not add NPC quests",
+              "id": "no_quests",
+              "meaning": "Excludes NPC quest structures.",
+              "capability": "no_quests",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "or unnecessary combat systems.",
+              "id": "no_combat",
+              "meaning": "Excludes combat systems and player weapon attacks.",
+              "capability": "no_combat",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            }
+          ],
+          "arcade": null,
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "avoidance",
+            "collection"
+          ],
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Collect 8 magical crystals.",
+          "id": "crystal_collectibles",
+          "meaning": "Collect 8 magical crystals placed across the levels to unlock the exit.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [
+            "forest"
+          ],
+          "count": 8,
+          "scope": "separate_levels",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Collect 8 magical crystals.",
+          "id": "crystal_collectibles",
+          "meaning": "Collect 8 magical crystals placed across the levels to unlock the exit.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 8,
+          "scope": "separate_levels",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Build three connected levels with increasing difficulty.",
+          "id": "connected_forest_levels",
+          "meaning": "Three distinct connected levels representing open forest, dense forest, and ancient ruins.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [
+            "forest"
+          ],
+          "count": 3,
+          "scope": "separate_levels",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Build three connected levels with increasing difficulty.",
+          "id": "connected_forest_levels",
+          "meaning": "Three distinct connected levels representing open forest, dense forest, and ancient ruins.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 3,
+          "scope": "separate_levels",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

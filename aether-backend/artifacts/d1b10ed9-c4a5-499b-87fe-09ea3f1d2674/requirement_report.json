@@ -1,0 +1,41 @@
+{
+  "scope": "Explicit phrase extraction plus model-enumerated requests; subjective style requires human review.",
+  "requirements": [
+    {
+      "id": "moving_platforms",
+      "source": "Moving platforms",
+      "span": [
+        121,
+        137
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "moving_platform_motion"
+    },
+    {
+      "id": "timed_hazards",
+      "source": "Timed hazards",
+      "span": [
+        174,
+        187
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "timed_hazard_cycle"
+    },
+    {
+      "id": "checkpoints",
+      "source": "Checkpoints",
+      "span": [
+        191,
+        202
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "checkpoint_respawn"
+    }
+  ],
+  "changes": [],
+  "unsupported": [],
+  "overall": "PASS"
+}

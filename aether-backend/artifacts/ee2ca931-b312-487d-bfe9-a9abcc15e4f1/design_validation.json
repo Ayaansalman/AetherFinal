@@ -1,0 +1,340 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "value_error",
+          "loc": [],
+          "msg": "Value error, Top-down survival requires explicit endless or finite survival gameplay, not a quest outcome"
+        }
+      ],
+      "candidate": {
+        "genre": "adventure",
+        "loop": "Explore the abandoned laboratory, avoid environmental hazards, defeat or evade guards, activate the security switch, collect the access card, and reach the final exit.",
+        "control": "top_down",
+        "perspective": "top_down",
+        "structure": "connected_levels",
+        "loops": [
+          "exploration",
+          "combat",
+          "quest",
+          "survival"
+        ],
+        "requirements": [
+          {
+            "source": "top-down adventure",
+            "meaning": "Top-down movement model",
+            "capability": "top_down_movement",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game"
+          },
+          {
+            "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+            "meaning": "Patrol guard enemies",
+            "capability": "patrol_enemies",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game"
+          },
+          {
+            "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+            "meaning": "Chasing and ranged enemy archetypes",
+            "capability": "enemy_roles",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game"
+          },
+          {
+            "source": "The player has three health points.",
+            "meaning": "Player health points pool",
+            "capability": "health_damage",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game",
+            "count": 3
+          },
+          {
+            "source": "Include two laboratory sections connected by corridors.",
+            "meaning": "Two biome sections in the laboratory",
+            "capability": "biome_regions",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game",
+            "count": 2,
+            "biomes": [
+              "dark",
+              "forest"
+            ]
+          },
+          {
+            "source": "A switch must be activated to unlock the final security door.",
+            "meaning": "Activate a switch for progression",
+            "capability": "quest_activate",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game"
+          },
+          {
+            "source": "A switch must be activated to unlock the final security door.",
+            "meaning": "Unlock the final door using the switch",
+            "capability": "quest_unlock",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game"
+          },
+          {
+            "source": "Include a collectible access card stored in the player's inventory.",
+            "meaning": "Collect an access card item",
+            "capability": "quest_collect",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game",
+            "count": 1
+          },
+          {
+            "source": "The player must reach the exit.",
+            "meaning": "Reach the final treasure / finish exit",
+            "capability": "treasure_finish",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game"
+          }
+        ],
+        "gameplay": {
+          "feedback": "clear",
+          "health": 3,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "quests",
+          "scoring": "none",
+          "archetypes": [
+            {
+              "id": "patrol_guard",
+              "name": "Patrol Guard",
+              "behavior": "patrol",
+              "speed": 60,
+              "health": 2
+            },
+            {
+              "id": "chase_bot",
+              "name": "Chasing Bot",
+              "behavior": "chase",
+              "speed": 75,
+              "health": 2
+            },
+            {
+              "id": "ranged_droid",
+              "name": "Ranged Droid",
+              "behavior": "shooter",
+              "speed": 45,
+              "health": 2,
+              "attack": {
+                "interval_ms": 2000,
+                "shots": 3,
+                "windup_ms": 400,
+                "projectile_speed": 160,
+                "after": "repeat"
+              }
+            }
+          ],
+          "spawns": [
+            {
+              "id": "lab_spawns",
+              "archetypes": [
+                "patrol_guard",
+                "chase_bot",
+                "ranged_droid"
+              ],
+              "interval_ms": 3000,
+              "max_alive": 6,
+              "safe_radius": 220
+            }
+          ]
+        },
+        "arcade": null
+      }
+    },
+    {
+      "attempt": 2,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "loc": [],
+          "msg": "Capability/control mismatch: [{\"capability\": \"patrol_enemies\", \"reason\": \"Capability requires controls platform\"}]"
+        }
+      ],
+      "candidate": {
+        "genre": "adventure",
+        "loop": "Explore the abandoned laboratory, avoid environmental hazards, defeat or evade guards, activate the security switch, collect the access card, and reach the final exit.",
+        "control": "top_down",
+        "perspective": "top_down",
+        "structure": "connected_levels",
+        "loops": [
+          "exploration",
+          "combat",
+          "quest",
+          "survival"
+        ],
+        "requirements": [
+          {
+            "source": "top-down adventure",
+            "meaning": "Top-down movement model",
+            "capability": "top_down_movement",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game"
+          },
+          {
+            "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+            "meaning": "Patrol guard enemies",
+            "capability": "patrol_enemies",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game"
+          },
+          {
+            "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+            "meaning": "Chasing and ranged enemy archetypes",
+            "capability": "enemy_roles",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game"
+          },
+          {
+            "source": "The player has three health points.",
+            "meaning": "Player health points pool",
+            "capability": "health_damage",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game",
+            "count": 3
+          },
+          {
+            "source": "Include two laboratory sections connected by corridors.",
+            "meaning": "Two biome sections in the laboratory",
+            "capability": "biome_regions",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game",
+            "count": 2,
+            "biomes": [
+              "dark",
+              "forest"
+            ]
+          },
+          {
+            "source": "A switch must be activated to unlock the final security door.",
+            "meaning": "Activate a switch for progression",
+            "capability": "quest_activate",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game"
+          },
+          {
+            "source": "A switch must be activated to unlock the final security door.",
+            "meaning": "Unlock the final door using the switch",
+            "capability": "quest_unlock",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game"
+          },
+          {
+            "source": "Include a collectible access card stored in the player's inventory.",
+            "meaning": "Collect an access card item",
+            "capability": "quest_collect",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game",
+            "count": 1
+          },
+          {
+            "source": "The player must reach the exit.",
+            "meaning": "Reach the final treasure / finish exit",
+            "capability": "treasure_finish",
+            "status": "planned",
+            "category": "mechanic",
+            "mandatory": true,
+            "scope": "game"
+          }
+        ],
+        "gameplay": {
+          "feedback": "clear",
+          "health": 3,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "survive",
+          "duration_seconds": 120,
+          "scoring": "survival_time",
+          "archetypes": [
+            {
+              "id": "patrol_guard",
+              "name": "Patrol Guard",
+              "behavior": "patrol",
+              "speed": 60,
+              "health": 2
+            },
+            {
+              "id": "chase_bot",
+              "name": "Chasing Bot",
+              "behavior": "chase",
+              "speed": 75,
+              "health": 2
+            },
+            {
+              "id": "ranged_droid",
+              "name": "Ranged Droid",
+              "behavior": "shooter",
+              "speed": 45,
+              "health": 2,
+              "attack": {
+                "interval_ms": 2000,
+                "shots": 3,
+                "windup_ms": 400,
+                "projectile_speed": 160,
+                "after": "repeat"
+              }
+            }
+          ],
+          "spawns": [
+            {
+              "id": "lab_spawns",
+              "archetypes": [
+                "patrol_guard",
+                "chase_bot",
+                "ranged_droid"
+              ],
+              "interval_ms": 3000,
+              "max_alive": 6,
+              "safe_radius": 220
+            }
+          ]
+        },
+        "arcade": null
+      }
+    }
+  ],
+  "maximum_corrections": 1,
+  "original_prompt": "Create a top-down adventure inside an abandoned laboratory.\nGameplay:\n* Include patrol guards, chasing enemies, and ranged enemies.\n* The player has three health points.\n* Include two laboratory sections connected by corridors.\n* A switch must be activated to unlock the final security door.\n* Include a collectible access card stored in the player's inventory.\n* Add environmental hazards.\n* The player must reach the exit.\nMake the switch, access card, and door part of one coherent objective."
+}

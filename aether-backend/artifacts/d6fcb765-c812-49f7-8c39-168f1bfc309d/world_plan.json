@@ -1,0 +1,79 @@
+{
+  "seed": 1192271824,
+  "areas": [
+    {
+      "name": "Ancient Crypt",
+      "layout": "chambers",
+      "method": "chambers survival grammar",
+      "zones": [
+        {
+          "name": "Entrance hall",
+          "x": 8,
+          "y": 23
+        },
+        {
+          "name": "Guard chamber",
+          "x": 7,
+          "y": 7
+        },
+        {
+          "name": "Forgotten archive",
+          "x": 22,
+          "y": 8
+        },
+        {
+          "name": "Reliquary approach",
+          "x": 23,
+          "y": 23
+        },
+        {
+          "name": "Sealed sanctum",
+          "x": 39,
+          "y": 23
+        }
+      ],
+      "buildings": 0,
+      "trees": 0,
+      "relationships": [
+        {
+          "actor": "crypt_entrance",
+          "role": "landmark",
+          "location": {
+            "x": 24,
+            "y": 16
+          },
+          "requires": []
+        },
+        {
+          "actor": "crypt_key",
+          "role": "item",
+          "location": {
+            "x": 23,
+            "y": 14
+          },
+          "requires": []
+        },
+        {
+          "actor": "sealed_chamber_door",
+          "role": "door",
+          "location": {
+            "x": 37,
+            "y": 15
+          },
+          "requires": [
+            "crypt_key"
+          ]
+        },
+        {
+          "actor": "magical_relic",
+          "role": "treasure",
+          "location": {
+            "x": 39,
+            "y": 16
+          },
+          "requires": []
+        }
+      ]
+    }
+  ]
+}

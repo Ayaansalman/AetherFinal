@@ -1,0 +1,479 @@
+{
+  "genre": "platformer",
+  "loop": "Industrial puzzle-platformer navigation and switch activation",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "automated factory",
+      "id": "req_de084146ed9e",
+      "meaning": "Visual theme set in an industrial factory",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "puzzle-platformer",
+      "id": "req_f91517347106",
+      "meaning": "Manual run and jump platformer controls with puzzle elements",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "find and activate two switches",
+      "id": "req_2d02cb1354a9",
+      "meaning": "Two switches that must be activated to progress",
+      "capability": "switch_gate",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 2,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Each switch opens its corresponding security door",
+      "id": "req_86fe18909fb6",
+      "meaning": "Shared gate dependency where switches open corresponding security doors",
+      "capability": "switch_gate",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "moving platforms",
+      "id": "req_bc9baea4ed5c",
+      "meaning": "Platforms that move along a path for traversal",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "timed machinery hazards",
+      "id": "req_5966572f63c4",
+      "meaning": "Patrolling or timing machinery hazards acting as enemies/obstacles",
+      "capability": "patrol_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Build multiple factory sections connected by corridors",
+      "id": "req_4feb0a42f553",
+      "meaning": "Multiple interconnected levels or sections",
+      "capability": "single_level",
+      "status": "unsupported",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "separate_levels",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "No boss fight",
+      "id": "req_732848b0d827",
+      "meaning": "No boss fight present in the game",
+      "capability": "no_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "collectibles",
+      "id": "req_e3153aacaf8f",
+      "meaning": "No collectibles present in the game",
+      "capability": "no_collectibles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "unrelated quests",
+      "id": "req_6be51ef7e789",
+      "meaning": "No side quests or unrelated NPCs",
+      "capability": "no_ordinary_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "survival",
+    "quest",
+    "interaction"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Industrial puzzle-platformer navigation and switch activation",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "survival",
+            "quest",
+            "interaction"
+          ],
+          "gameplay": null,
+          "arcade": null,
+          "requirements": [
+            {
+              "source": "automated factory",
+              "meaning": "Visual theme set in an industrial factory",
+              "capability": "visual_theme",
+              "status": "planned",
+              "category": "presentation"
+            },
+            {
+              "source": "puzzle-platformer",
+              "meaning": "Manual run and jump platformer controls with puzzle elements",
+              "capability": "platform_movement",
+              "status": "planned",
+              "category": "mechanic"
+            },
+            {
+              "source": "find and activate two switches",
+              "meaning": "Two switches that must be activated to progress",
+              "capability": "switch_gate",
+              "status": "planned",
+              "count": 2,
+              "category": "mechanic"
+            },
+            {
+              "source": "Each switch opens its corresponding security door",
+              "meaning": "Shared gate dependency where switches open corresponding security doors",
+              "capability": "switch_gate",
+              "status": "planned",
+              "scope": "same_level",
+              "count": 2,
+              "category": "mechanic"
+            },
+            {
+              "source": "moving platforms",
+              "meaning": "Platforms that move along a path for traversal",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "category": "mechanic"
+            },
+            {
+              "source": "timed machinery hazards",
+              "meaning": "Patrolling or timing machinery hazards acting as enemies/obstacles",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "category": "mechanic"
+            },
+            {
+              "source": "Build multiple factory sections connected by corridors",
+              "meaning": "Multiple interconnected levels or sections",
+              "capability": "single_level",
+              "status": "unsupported",
+              "scope": "separate_levels",
+              "category": "mechanic"
+            },
+            {
+              "source": "No boss fight",
+              "meaning": "No boss fight present in the game",
+              "capability": "no_combat",
+              "status": "planned",
+              "category": "exclusion"
+            },
+            {
+              "source": "collectibles",
+              "meaning": "No collectibles present in the game",
+              "capability": "no_collectibles",
+              "status": "planned",
+              "category": "exclusion"
+            },
+            {
+              "source": "unrelated quests",
+              "meaning": "No side quests or unrelated NPCs",
+              "capability": "no_ordinary_enemies",
+              "status": "planned",
+              "category": "exclusion"
+            }
+          ]
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "automated factory",
+          "meaning": "Visual theme set in an industrial factory",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation"
+        },
+        "after": {
+          "source": "automated factory",
+          "meaning": "Visual theme set in an industrial factory",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "id": "req_de084146ed9e",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "puzzle-platformer",
+          "meaning": "Manual run and jump platformer controls with puzzle elements",
+          "capability": "platform_movement",
+          "status": "planned",
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "puzzle-platformer",
+          "meaning": "Manual run and jump platformer controls with puzzle elements",
+          "capability": "platform_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "id": "req_f91517347106",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "find and activate two switches",
+          "meaning": "Two switches that must be activated to progress",
+          "capability": "switch_gate",
+          "status": "planned",
+          "count": 2,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "find and activate two switches",
+          "meaning": "Two switches that must be activated to progress",
+          "capability": "switch_gate",
+          "status": "planned",
+          "count": 2,
+          "category": "mechanic",
+          "id": "req_2d02cb1354a9",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Each switch opens its corresponding security door",
+          "meaning": "Shared gate dependency where switches open corresponding security doors",
+          "capability": "switch_gate",
+          "status": "planned",
+          "scope": "same_level",
+          "count": 2,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Each switch opens its corresponding security door",
+          "meaning": "Shared gate dependency where switches open corresponding security doors",
+          "capability": "switch_gate",
+          "status": "planned",
+          "scope": "same_level",
+          "count": null,
+          "category": "mechanic",
+          "id": "req_86fe18909fb6",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "moving platforms",
+          "meaning": "Platforms that move along a path for traversal",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "moving platforms",
+          "meaning": "Platforms that move along a path for traversal",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "category": "mechanic",
+          "id": "req_bc9baea4ed5c",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "timed machinery hazards",
+          "meaning": "Patrolling or timing machinery hazards acting as enemies/obstacles",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "timed machinery hazards",
+          "meaning": "Patrolling or timing machinery hazards acting as enemies/obstacles",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "category": "mechanic",
+          "id": "req_5966572f63c4",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "Build multiple factory sections connected by corridors",
+          "meaning": "Multiple interconnected levels or sections",
+          "capability": "single_level",
+          "status": "unsupported",
+          "scope": "separate_levels",
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Build multiple factory sections connected by corridors",
+          "meaning": "Multiple interconnected levels or sections",
+          "capability": "single_level",
+          "status": "unsupported",
+          "scope": "separate_levels",
+          "category": "mechanic",
+          "id": "req_4feb0a42f553",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "No boss fight",
+          "meaning": "No boss fight present in the game",
+          "capability": "no_combat",
+          "status": "planned",
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "No boss fight",
+          "meaning": "No boss fight present in the game",
+          "capability": "no_combat",
+          "status": "planned",
+          "category": "exclusion",
+          "id": "req_732848b0d827",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "collectibles",
+          "meaning": "No collectibles present in the game",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "collectibles",
+          "meaning": "No collectibles present in the game",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "category": "exclusion",
+          "id": "req_e3153aacaf8f",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.9",
+        "before": {
+          "source": "unrelated quests",
+          "meaning": "No side quests or unrelated NPCs",
+          "capability": "no_ordinary_enemies",
+          "status": "planned",
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "unrelated quests",
+          "meaning": "No side quests or unrelated NPCs",
+          "capability": "no_ordinary_enemies",
+          "status": "planned",
+          "category": "exclusion",
+          "id": "req_6be51ef7e789",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

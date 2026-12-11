@@ -1,0 +1,358 @@
+[
+  {
+    "id": "genre_assets_gravity",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "snapshot": {
+        "behavior": null,
+        "feedback": {},
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": null,
+        "regions": [],
+        "ready": true,
+        "generation": 1,
+        "genre": "adventure",
+        "area": 0,
+        "x": 400,
+        "y": 560,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE"
+        ],
+        "objective": "Discover the hidden sanctuary",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "vista",
+            "kind": "landmark",
+            "x": 1168,
+            "y": 272,
+            "health": 2,
+            "role": "",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1152,
+              "y": 256,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjagreen",
+        "playerFrame": 0,
+        "animation": "ninja_ninjagreen:down:idle",
+        "selectedAssets": [
+          "ninja_ninjagreen",
+          "ninja_terrain",
+          "ninja_tree"
+        ],
+        "missingAssets": []
+      },
+      "asset_http_failures": []
+    }
+  },
+  {
+    "id": "top_down_horizontal_movement",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "before": 400,
+      "after": 436.1666666666664
+    }
+  },
+  {
+    "id": "top_down_vertical_movement",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "before_y": 80,
+      "after_y": 56.749999999999964
+    }
+  },
+  {
+    "id": "registered_animation_frames",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "observed_frames": [
+        7,
+        11,
+        15,
+        7,
+        11,
+        7,
+        11
+      ],
+      "asset": "ninja_ninjagreen"
+    }
+  },
+  {
+    "id": "directional_art_and_pack",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "directions": [
+        "ninja_ninjagreen:left:idle",
+        "ninja_ninjagreen:up:idle",
+        "ninja_ninjagreen:down:idle"
+      ],
+      "selected_assets": [
+        "ninja_ninjagreen",
+        "ninja_terrain",
+        "ninja_tree"
+      ]
+    }
+  },
+  {
+    "id": "environment_collision",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "adjacent_wall": [
+        1,
+        1,
+        -1,
+        0,
+        "ArrowLeft"
+      ],
+      "after": [
+        42,
+        48
+      ]
+    }
+  },
+  {
+    "id": "quest_0_explore",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "behavior": null,
+      "feedback": {},
+      "projectiles": [],
+      "hostileProjectiles": 0,
+      "questMode": true,
+      "score": 0,
+      "localBiome": null,
+      "regions": [],
+      "ready": true,
+      "generation": 2,
+      "genre": "adventure",
+      "area": 0,
+      "x": 1135,
+      "y": 272,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "COMPLETED"
+      ],
+      "objective": "All quests complete \u2014 use the glowing exit.",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "vista",
+          "kind": "landmark",
+          "x": 1168,
+          "y": 272,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1152,
+            "y": 256,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjagreen",
+      "playerFrame": 0,
+      "animation": "ninja_ninjagreen:down:idle",
+      "selectedAssets": [
+        "ninja_ninjagreen",
+        "ninja_terrain",
+        "ninja_tree"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "quest_explore",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "checks": [
+        "quest_0_explore"
+      ]
+    }
+  },
+  {
+    "id": "adventure_completion",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "behavior": null,
+      "feedback": {},
+      "projectiles": [],
+      "hostileProjectiles": 0,
+      "questMode": true,
+      "score": 0,
+      "localBiome": null,
+      "regions": [],
+      "ready": true,
+      "generation": 2,
+      "genre": "adventure",
+      "area": 0,
+      "x": 1392,
+      "y": 528,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "COMPLETED"
+      ],
+      "objective": "All quests complete \u2014 use the glowing exit.",
+      "health": 5,
+      "won": true,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "vista",
+          "kind": "landmark",
+          "x": 1168,
+          "y": 272,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1152,
+            "y": 256,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjagreen",
+      "playerFrame": 0,
+      "animation": "ninja_ninjagreen:down:idle",
+      "selectedAssets": [
+        "ninja_ninjagreen",
+        "ninja_terrain",
+        "ninja_tree"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "whole_game_restart",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": {
+      "behavior": null,
+      "feedback": {},
+      "projectiles": [],
+      "hostileProjectiles": 0,
+      "questMode": true,
+      "score": 0,
+      "localBiome": null,
+      "regions": [],
+      "ready": true,
+      "generation": 3,
+      "genre": "adventure",
+      "area": 0,
+      "x": 400,
+      "y": 560,
+      "vx": 0,
+      "vy": 0,
+      "gravity": 0,
+      "inventory": {},
+      "quests": [
+        "ACTIVE"
+      ],
+      "objective": "Discover the hidden sanctuary",
+      "health": 5,
+      "won": false,
+      "lost": false,
+      "dialogue": [],
+      "unlocked": [],
+      "activated": [],
+      "actors": [
+        {
+          "id": "vista",
+          "kind": "landmark",
+          "x": 1168,
+          "y": 272,
+          "health": 2,
+          "role": "",
+          "behavior": "chase",
+          "animation": null,
+          "body": {
+            "x": 1152,
+            "y": 256,
+            "width": 32,
+            "height": 32,
+            "enabled": true
+          }
+        }
+      ],
+      "assetPack": "ninja_adventure",
+      "playerTexture": "ninja_ninjagreen",
+      "playerFrame": 0,
+      "animation": "ninja_ninjagreen:down:idle",
+      "selectedAssets": [
+        "ninja_ninjagreen",
+        "ninja_terrain",
+        "ninja_tree"
+      ],
+      "missingAssets": []
+    }
+  },
+  {
+    "id": "no_runtime_exceptions",
+    "passed": true,
+    "critical": true,
+    "category": "adventure",
+    "details": []
+  }
+]

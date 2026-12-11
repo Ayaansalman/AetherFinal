@@ -1,0 +1,70 @@
+{
+  "genre": "adventure",
+  "title": "Last Stand",
+  "premise": "Survive as long as possible by dodging continuously spawning chasers and shooters in a futuristic arena, accumulating a survival time score until health reaches zero.",
+  "theme": "dark",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "layout": "open",
+      "regions": [],
+      "name": "Futuristic Arena",
+      "environment": "dungeon"
+    }
+  ],
+  "actors": [],
+  "quests": [],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 3,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "endless",
+    "duration_seconds": null,
+    "scoring": "survival_time",
+    "archetypes": [
+      {
+        "id": "chaser",
+        "name": "Chaser",
+        "behavior": "chase",
+        "speed": 85,
+        "health": 1,
+        "attack": null
+      },
+      {
+        "id": "shooter",
+        "name": "Shooter",
+        "behavior": "shooter",
+        "speed": 40,
+        "health": 1,
+        "attack": {
+          "interval_ms": 1000,
+          "shots": 5,
+          "windup_ms": 300,
+          "projectile_speed": 200,
+          "after": "despawn"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "arena_spawn",
+        "archetypes": [
+          "chaser",
+          "shooter"
+        ],
+        "interval_ms": 2500,
+        "max_alive": 20,
+        "safe_radius": 200
+      }
+    ]
+  },
+  "combat": true,
+  "unsupported": [
+    "inventory",
+    "quests",
+    "collectibles",
+    "npc conversations",
+    "exit gates"
+  ]
+}

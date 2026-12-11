@@ -1,0 +1,44 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "The Frozen Garden",
+      "passed": true,
+      "reachable_tiles": 1365,
+      "destinations": 6
+    },
+    {
+      "id": "Speak with Elena the healer in the magical forest.",
+      "passed": true,
+      "target": "healer_elena",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Find the Frost Blossom in the snowy ruins.",
+      "passed": true,
+      "target": "magical_flower_1",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Find the Ice Lily in the snowy ruins.",
+      "passed": true,
+      "target": "magical_flower_2",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    },
+    {
+      "id": "Return both magical flowers to Elena to complete your quest.",
+      "passed": true,
+      "target": "healer_elena",
+      "target_reachable": true,
+      "prior_objectives_valid": true,
+      "missing_resources": []
+    }
+  ],
+  "scope": "Flood-fill destinations and ordered resource prerequisites; browser verifies actual gameplay."
+}

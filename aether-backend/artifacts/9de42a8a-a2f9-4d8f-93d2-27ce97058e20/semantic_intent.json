@@ -1,0 +1,371 @@
+{
+  "genre": "adventure",
+  "loop": "Survive as long as possible by dodging chasers and shooter enemies in a futuristic arena, earning score based on survival time.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "I control a character with exactly 3 health points.",
+      "meaning": "Player has 3 health points and loses health upon taking damage.",
+      "capability": "health_damage",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_health_loss",
+      "biomes": [],
+      "count": 3,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "Enemies continuously spawn at random valid locations around the arena.",
+      "meaning": "Enemies spawn continuously at random valid safe locations inside the arena.",
+      "capability": "enemy_spawning",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement",
+        "health_damage"
+      ],
+      "verification": "composition_safe_spawning",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "Each enemy is randomly assigned one of two behaviors:\n\n- Chaser: Pursues me and deals damage on contact.\n- Shooter: Stays at a distance, fires exactly 5 bullets with 1 second between shots, and disappears immediately after firing the fifth bullet.",
+      "meaning": "Enemies have distinct archetype roles and behaviors: chase and shooter.",
+      "capability": "enemy_roles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_enemy_roles",
+      "biomes": [],
+      "count": 2,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "Shooter: Stays at a distance, fires exactly 5 bullets with 1 second between shots, and disappears immediately after firing the fifth bullet.",
+      "meaning": "Shooter archetype executes timed projectile attack sequences of 5 shots spaced 1 second apart before despawning.",
+      "capability": "attack_sequence",
+      "status": "planned",
+      "depends_on": [
+        "enemy_roles",
+        "health_damage"
+      ],
+      "verification": "composition_attack_sequence",
+      "biomes": [],
+      "count": 5,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "My score is the number of seconds I survive.",
+      "meaning": "Score tracks elapsed survival time in seconds.",
+      "capability": "survival_time",
+      "status": "planned",
+      "depends_on": [
+        "health_damage"
+      ],
+      "verification": "composition_survival_score",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "Do not include inventory",
+      "meaning": "Exclude inventory systems and items.",
+      "capability": "no_inventory",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "no_inventory_check",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+      "meaning": "Exclude quest objectives and logs.",
+      "capability": "no_quests",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "no_quests_check",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+      "meaning": "Exclude non-player characters and dialog interactions.",
+      "capability": "no_npcs",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "no_npcs_check",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+      "meaning": "Exclude level exit gates or doors.",
+      "capability": "no_exit",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "no_exit_check",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "arena",
+  "loops": [
+    "survival",
+    "combat",
+    "avoidance"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 3,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "endless",
+    "duration_seconds": null,
+    "scoring": "survival_time",
+    "archetypes": [
+      {
+        "id": "chaser",
+        "name": "Chaser",
+        "behavior": "chase",
+        "speed": 80,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "shooter",
+        "name": "Shooter",
+        "behavior": "shooter",
+        "speed": 40,
+        "health": 2,
+        "attack": {
+          "interval_ms": 1000,
+          "shots": 5,
+          "windup_ms": 350,
+          "projectile_speed": 180,
+          "after": "despawn"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "arena_spawn",
+        "archetypes": [
+          "chaser",
+          "shooter"
+        ],
+        "interval_ms": 1800,
+        "max_alive": 16,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "requirements.2.source must quote an exact contiguous substring of the original prompt; invalid source: 'Each enemy is randomly assigned one of two behaviors: Chaser and Shooter.'"
+          }
+        ],
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Survive as long as possible by dodging chasers and shooter enemies in a futuristic arena, earning score based on survival time.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "arena",
+          "loops": [
+            "survival",
+            "combat",
+            "avoidance"
+          ],
+          "gameplay": {
+            "feedback": "clear",
+            "health": 3,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "endless",
+            "duration_seconds": null,
+            "scoring": "survival_time",
+            "archetypes": [
+              {
+                "id": "chaser",
+                "name": "Chaser",
+                "behavior": "chase",
+                "speed": 80,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "shooter",
+                "name": "Shooter",
+                "behavior": "shooter",
+                "speed": 40,
+                "health": 2,
+                "attack": {
+                  "interval_ms": 1000,
+                  "shots": 5,
+                  "windup_ms": 350,
+                  "projectile_speed": 180,
+                  "after": "despawn"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "arena_spawn",
+                "archetypes": [
+                  "chaser",
+                  "shooter"
+                ],
+                "interval_ms": 1800,
+                "max_alive": 16,
+                "safe_radius": 220
+              }
+            ]
+          },
+          "arcade": null,
+          "requirements": [
+            {
+              "source": "I control a character with exactly 3 health points.",
+              "meaning": "Player has 3 health points and loses health upon taking damage.",
+              "capability": "health_damage",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "composition_health_loss",
+              "count": 3,
+              "mandatory": true
+            },
+            {
+              "source": "Enemies continuously spawn at random valid locations around the arena.",
+              "meaning": "Enemies spawn continuously at random valid safe locations inside the arena.",
+              "capability": "enemy_spawning",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement",
+                "health_damage"
+              ],
+              "verification": "composition_safe_spawning",
+              "mandatory": true
+            },
+            {
+              "source": "Each enemy is randomly assigned one of two behaviors: Chaser and Shooter.",
+              "meaning": "Enemies have distinct archetype roles and behaviors: chase and shooter.",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "composition_enemy_roles",
+              "count": 2,
+              "mandatory": true
+            },
+            {
+              "source": "Shooter: Stays at a distance, fires exactly 5 bullets with 1 second between shots, and disappears immediately after firing the fifth bullet.",
+              "meaning": "Shooter archetype executes timed projectile attack sequences of 5 shots spaced 1 second apart before despawning.",
+              "capability": "attack_sequence",
+              "status": "planned",
+              "depends_on": [
+                "enemy_roles",
+                "health_damage"
+              ],
+              "verification": "composition_attack_sequence",
+              "count": 5,
+              "mandatory": true
+            },
+            {
+              "source": "My score is the number of seconds I survive.",
+              "meaning": "Score tracks elapsed survival time in seconds.",
+              "capability": "survival_time",
+              "status": "planned",
+              "depends_on": [
+                "health_damage"
+              ],
+              "verification": "composition_survival_score",
+              "mandatory": true
+            },
+            {
+              "source": "Do not include inventory",
+              "meaning": "Exclude inventory systems and items.",
+              "capability": "no_inventory",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "no_inventory_check",
+              "mandatory": true
+            },
+            {
+              "source": "Do not include quests",
+              "meaning": "Exclude quest objectives and logs.",
+              "capability": "no_quests",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "no_quests_check",
+              "mandatory": true
+            },
+            {
+              "source": "Do not include NPC conversations",
+              "meaning": "Exclude non-player characters and dialog interactions.",
+              "capability": "no_npcs",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "no_npcs_check",
+              "mandatory": true
+            },
+            {
+              "source": "Do not include exit gates",
+              "meaning": "Exclude level exit gates or doors.",
+              "capability": "no_exit",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "no_exit_check",
+              "mandatory": true
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.6.source",
+        "before": "Do not include quests",
+        "after": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+        "reason": "Expanded ordered quote tokens to their original source sentence"
+      },
+      {
+        "field": "requirements.7.source",
+        "before": "Do not include NPC conversations",
+        "after": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+        "reason": "Expanded ordered quote tokens to their original source sentence"
+      },
+      {
+        "field": "requirements.8.source",
+        "before": "Do not include exit gates",
+        "after": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+        "reason": "Expanded ordered quote tokens to their original source sentence"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{"ts": "2026-10-22T17:31:37.942765+00:00", "game_id": "9cbc304d-00d4-4eed-8afd-4f1b5fa4f3a7", "event": "PLANNING_START", "payload": {"prompt": "a robot surviving against waves of flying drones while gathering energy batteries"}}
+{"ts": "2026-10-22T17:31:37.986768+00:00", "game_id": "9cbc304d-00d4-4eed-8afd-4f1b5fa4f3a7", "event": "PLANNING_SUCCESS", "payload": {"title": "Fake Game 2", "limitations": []}}
+{"ts": "2026-10-22T17:31:38.023855+00:00", "game_id": "9cbc304d-00d4-4eed-8afd-4f1b5fa4f3a7", "event": "VALIDATING_START", "payload": {}}
+{"ts": "2026-10-22T17:31:38.040856+00:00", "game_id": "9cbc304d-00d4-4eed-8afd-4f1b5fa4f3a7", "event": "VALIDATING_SUCCESS", "payload": {"valid": true}}
+{"ts": "2026-10-22T17:31:38.097402+00:00", "game_id": "9cbc304d-00d4-4eed-8afd-4f1b5fa4f3a7", "event": "BUILDING_START", "payload": {}}
+{"ts": "2026-10-22T17:31:38.134921+00:00", "game_id": "9cbc304d-00d4-4eed-8afd-4f1b5fa4f3a7", "event": "BUILDING_SUCCESS", "payload": {"game_url": "http://localhost:5173/play/9cbc304d-00d4-4eed-8afd-4f1b5fa4f3a7"}}
+{"ts": "2026-10-22T17:31:38.174923+00:00", "game_id": "9cbc304d-00d4-4eed-8afd-4f1b5fa4f3a7", "event": "TESTING_START", "payload": {"attempt": 1}}
+{"ts": "2026-10-22T17:31:38.241619+00:00", "game_id": "9cbc304d-00d4-4eed-8afd-4f1b5fa4f3a7", "event": "COMPLETED", "payload": {"status": "READY", "qa_summary": {"passed": 5, "failed": 0, "critical_failed": []}, "attempt": 1}}

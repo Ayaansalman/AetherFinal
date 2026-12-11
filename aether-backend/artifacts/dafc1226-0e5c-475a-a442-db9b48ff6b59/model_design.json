@@ -1,0 +1,64 @@
+{
+  "genre": "adventure",
+  "title": "Last Stand",
+  "premise": "Survive for 60 seconds inside a dangerous arena against relentless chasing and ranged enemies.",
+  "theme": "dark",
+  "art_style": "ninja_adventure",
+  "combat": true,
+  "areas": [
+    {
+      "name": "Survival Arena",
+      "environment": "ruins",
+      "layout": "open",
+      "regions": []
+    }
+  ],
+  "actors": [],
+  "quests": [],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 3,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "survive",
+    "duration_seconds": 60,
+    "scoring": "survival_time",
+    "archetypes": [
+      {
+        "id": "chasing_enemy",
+        "name": "Chaser",
+        "behavior": "chase",
+        "speed": 75,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "ranged_enemy",
+        "name": "Ranged Shooter",
+        "behavior": "shooter",
+        "speed": 50,
+        "health": 2,
+        "attack": {
+          "interval_ms": 2000,
+          "shots": 3,
+          "windup_ms": 350,
+          "projectile_speed": 180,
+          "after": "repeat"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "arena_spawns",
+        "archetypes": [
+          "chasing_enemy",
+          "ranged_enemy"
+        ],
+        "interval_ms": 2000,
+        "max_alive": 16,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "unsupported": []
+}

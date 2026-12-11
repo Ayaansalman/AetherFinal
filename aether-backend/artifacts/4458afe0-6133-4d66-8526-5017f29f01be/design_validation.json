@@ -1,0 +1,477 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "loc": [],
+          "msg": "single_level area count was not preserved"
+        }
+      ],
+      "candidate": {
+        "genre": "adventure",
+        "title": "Five Chambers of the Crypt",
+        "premise": "Explore the dungeon through five connected chambers with distinct purposes, solve a switch-and-door puzzle, deal with patrol and ranged enemies, and reach the final treasure.",
+        "theme": "dark",
+        "art_style": "ninja_adventure",
+        "areas": [
+          {
+            "name": "Dungeon Crypt",
+            "environment": "dungeon",
+            "layout": "chambers",
+            "regions": [
+              {
+                "id": "intro_room",
+                "name": "Introductory Chamber",
+                "biome": "dark",
+                "x": 2,
+                "y": 2,
+                "width": 8,
+                "height": 8
+              },
+              {
+                "id": "patrol_room",
+                "name": "Patrol Chamber",
+                "biome": "dark",
+                "x": 11,
+                "y": 2,
+                "width": 9,
+                "height": 8
+              },
+              {
+                "id": "ranged_room",
+                "name": "Ranged Chamber",
+                "biome": "dark",
+                "x": 21,
+                "y": 2,
+                "width": 9,
+                "height": 8
+              },
+              {
+                "id": "puzzle_room",
+                "name": "Puzzle Chamber",
+                "biome": "dark",
+                "x": 31,
+                "y": 2,
+                "width": 8,
+                "height": 8
+              },
+              {
+                "id": "treasure_room",
+                "name": "Treasure Chamber",
+                "biome": "dark",
+                "x": 40,
+                "y": 2,
+                "width": 7,
+                "height": 7
+              }
+            ]
+          }
+        ],
+        "actors": [
+          {
+            "id": "intro_landmark",
+            "kind": "landmark",
+            "name": "Crypt Entrance",
+            "area": 0,
+            "region": "intro_room",
+            "dialogue": {
+              "greeting": [
+                "Welcome to the five chambers."
+              ],
+              "active": [
+                "Venture forth into the darkness."
+              ],
+              "completed": [
+                "You are on your way."
+              ]
+            }
+          },
+          {
+            "id": "patrol_guard_npc",
+            "kind": "enemy",
+            "name": "Patrol Guard",
+            "area": 0,
+            "region": "patrol_room",
+            "behavior": "patrol"
+          },
+          {
+            "id": "ranged_sentinel_npc",
+            "kind": "enemy",
+            "name": "Ranged Sentinel",
+            "area": 0,
+            "region": "ranged_room",
+            "behavior": "shooter"
+          },
+          {
+            "id": "puzzle_switch",
+            "kind": "switch",
+            "name": "Dungeon Switch",
+            "area": 0,
+            "region": "puzzle_room",
+            "dialogue": {
+              "greeting": [
+                "A heavy stone switch."
+              ],
+              "active": [
+                "Pull the switch to open the barrier."
+              ],
+              "completed": [
+                "The switch has been activated."
+              ]
+            }
+          },
+          {
+            "id": "puzzle_door",
+            "kind": "door",
+            "name": "Chamber Gate",
+            "area": 0,
+            "region": "puzzle_room",
+            "requires": [
+              "puzzle_switch"
+            ],
+            "dialogue": {
+              "greeting": [
+                "A locked stone door blocking the way."
+              ],
+              "active": [
+                "It requires the switch to be activated."
+              ],
+              "completed": [
+                "The gate stands open."
+              ]
+            }
+          },
+          {
+            "id": "final_treasure",
+            "kind": "treasure",
+            "name": "Ancient Treasure",
+            "area": 0,
+            "region": "treasure_room",
+            "dialogue": {
+              "greeting": [
+                "The final treasure awaits."
+              ],
+              "active": [
+                "Reach the treasure to complete your journey."
+              ],
+              "completed": [
+                "Treasure claimed!"
+              ]
+            }
+          }
+        ],
+        "quests": [
+          {
+            "kind": "explore",
+            "target": "intro_landmark",
+            "text": "Step into the introductory chamber of the crypt."
+          },
+          {
+            "kind": "activate",
+            "target": "puzzle_switch",
+            "text": "Activate the switch in the puzzle chamber."
+          },
+          {
+            "kind": "unlock",
+            "target": "puzzle_door",
+            "text": "Unlock the chamber gate using the switch."
+          },
+          {
+            "kind": "explore",
+            "target": "final_treasure",
+            "text": "Reach the final treasure chamber to complete the adventure."
+          }
+        ],
+        "combat": true,
+        "gameplay": {
+          "feedback": "clear",
+          "health": 5,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "quests",
+          "scoring": "none",
+          "archetypes": [
+            {
+              "id": "patrol_guard",
+              "name": "Patrol Guard",
+              "behavior": "patrol",
+              "speed": 60,
+              "health": 2,
+              "attack": null
+            },
+            {
+              "id": "ranged_sentinel",
+              "name": "Ranged Sentinel",
+              "behavior": "shooter",
+              "speed": 40,
+              "health": 2,
+              "attack": {
+                "interval_ms": 2000,
+                "shots": 3,
+                "windup_ms": 400,
+                "projectile_speed": 150,
+                "after": "repeat"
+              }
+            }
+          ],
+          "spawns": [
+            {
+              "id": "dungeon_spawner",
+              "archetypes": [
+                "patrol_guard",
+                "ranged_sentinel"
+              ],
+              "interval_ms": 3000,
+              "max_alive": 4,
+              "safe_radius": 200
+            }
+          ]
+        },
+        "unsupported": []
+      }
+    },
+    {
+      "attempt": 2,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "loc": [],
+          "msg": "single_level area count was not preserved"
+        }
+      ],
+      "candidate": {
+        "genre": "adventure",
+        "title": "Five Chambers of the Crypt",
+        "premise": "Explore the dungeon through five connected chambers with distinct purposes, solve a switch-and-door puzzle, deal with patrol and ranged enemies, and reach the final treasure.",
+        "theme": "dark",
+        "art_style": "ninja_adventure",
+        "areas": [
+          {
+            "name": "Dungeon Crypt",
+            "environment": "dungeon",
+            "layout": "chambers",
+            "regions": [
+              {
+                "id": "intro_room",
+                "name": "Introductory Chamber",
+                "biome": "dark",
+                "x": 2,
+                "y": 2,
+                "width": 8,
+                "height": 8
+              },
+              {
+                "id": "patrol_room",
+                "name": "Patrol Chamber",
+                "biome": "dark",
+                "x": 11,
+                "y": 2,
+                "width": 9,
+                "height": 8
+              },
+              {
+                "id": "ranged_room",
+                "name": "Ranged Chamber",
+                "biome": "dark",
+                "x": 21,
+                "y": 2,
+                "width": 9,
+                "height": 8
+              },
+              {
+                "id": "puzzle_room",
+                "name": "Puzzle Chamber",
+                "biome": "dark",
+                "x": 31,
+                "y": 2,
+                "width": 8,
+                "height": 8
+              },
+              {
+                "id": "treasure_room",
+                "name": "Treasure Chamber",
+                "biome": "dark",
+                "x": 40,
+                "y": 2,
+                "width": 7,
+                "height": 7
+              }
+            ]
+          },
+          {
+            "name": "Dungeon Depths",
+            "environment": "dungeon",
+            "layout": "chambers"
+          }
+        ],
+        "actors": [
+          {
+            "id": "intro_landmark",
+            "kind": "landmark",
+            "name": "Crypt Entrance",
+            "area": 0,
+            "region": "intro_room",
+            "dialogue": {
+              "greeting": [
+                "Welcome to the five chambers."
+              ],
+              "active": [
+                "Venture forth into the darkness."
+              ],
+              "completed": [
+                "You are on your way."
+              ]
+            }
+          },
+          {
+            "id": "patrol_guard_npc",
+            "kind": "enemy",
+            "name": "Patrol Guard",
+            "area": 0,
+            "region": "patrol_room",
+            "behavior": "patrol"
+          },
+          {
+            "id": "ranged_sentinel_npc",
+            "kind": "enemy",
+            "name": "Ranged Sentinel",
+            "area": 0,
+            "region": "ranged_room",
+            "behavior": "shooter"
+          },
+          {
+            "id": "puzzle_switch",
+            "kind": "switch",
+            "name": "Dungeon Switch",
+            "area": 0,
+            "region": "puzzle_room",
+            "dialogue": {
+              "greeting": [
+                "A heavy stone switch."
+              ],
+              "active": [
+                "Pull the switch to open the barrier."
+              ],
+              "completed": [
+                "The switch has been activated."
+              ]
+            }
+          },
+          {
+            "id": "puzzle_door",
+            "kind": "door",
+            "name": "Chamber Gate",
+            "area": 0,
+            "region": "puzzle_room",
+            "requires": [
+              "puzzle_switch"
+            ],
+            "dialogue": {
+              "greeting": [
+                "A locked stone door blocking the way."
+              ],
+              "active": [
+                "It requires the switch to be activated."
+              ],
+              "completed": [
+                "The gate stands open."
+              ]
+            }
+          },
+          {
+            "id": "final_treasure",
+            "kind": "treasure",
+            "name": "Ancient Treasure",
+            "area": 0,
+            "region": "treasure_room",
+            "dialogue": {
+              "greeting": [
+                "The final treasure awaits."
+              ],
+              "active": [
+                "Reach the treasure to complete your journey."
+              ],
+              "completed": [
+                "Treasure claimed!"
+              ]
+            }
+          }
+        ],
+        "quests": [
+          {
+            "kind": "explore",
+            "target": "intro_landmark",
+            "text": "Step into the introductory chamber of the crypt."
+          },
+          {
+            "kind": "activate",
+            "target": "puzzle_switch",
+            "text": "Activate the switch in the puzzle chamber."
+          },
+          {
+            "kind": "unlock",
+            "target": "puzzle_door",
+            "text": "Unlock the chamber gate using the switch."
+          },
+          {
+            "kind": "explore",
+            "target": "final_treasure",
+            "text": "Reach the final treasure chamber to complete the adventure."
+          }
+        ],
+        "combat": true,
+        "gameplay": {
+          "feedback": "clear",
+          "health": 5,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "quests",
+          "scoring": "none",
+          "archetypes": [
+            {
+              "id": "patrol_guard",
+              "name": "Patrol Guard",
+              "behavior": "patrol",
+              "speed": 60,
+              "health": 2,
+              "attack": null
+            },
+            {
+              "id": "ranged_sentinel",
+              "name": "Ranged Sentinel",
+              "behavior": "shooter",
+              "speed": 40,
+              "health": 2,
+              "attack": {
+                "interval_ms": 2000,
+                "shots": 3,
+                "windup_ms": 400,
+                "projectile_speed": 150,
+                "after": "repeat"
+              }
+            }
+          ],
+          "spawns": [
+            {
+              "id": "dungeon_spawner",
+              "archetypes": [
+                "patrol_guard",
+                "ranged_sentinel"
+              ],
+              "interval_ms": 3000,
+              "max_alive": 4,
+              "safe_radius": 200
+            }
+          ]
+        },
+        "unsupported": []
+      }
+    }
+  ],
+  "maximum_corrections": 1,
+  "original_prompt": "Create a top-down dungeon with five connected chambers.\nEach chamber should have a different layout and purpose:\n* An introductory chamber.\n* A chamber containing patrol enemies.\n* A chamber containing a ranged enemy.\n* A chamber with a switch-and-door puzzle.\n* A final treasure chamber.\nThe player must explore the dungeon and reach the treasure.\nDo not simply duplicate the same room five times."
+}

@@ -1,0 +1,130 @@
+{
+  "scope": "Explicit phrase extraction plus model-enumerated requests; subjective style requires human review.",
+  "requirements": [
+    {
+      "id": "factory_environment",
+      "source": "industrial",
+      "span": [
+        12,
+        22
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "environment_composition"
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        458,
+        468
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_patrol"
+    },
+    {
+      "id": "moving_platforms",
+      "source": "moving platforms",
+      "span": [
+        272,
+        288
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "moving_platform_motion"
+    },
+    {
+      "id": "timed_hazards",
+      "source": "dangerous machinery",
+      "span": [
+        309,
+        328
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "timed_hazard_cycle"
+    },
+    {
+      "id": "switches",
+      "source": "switches",
+      "span": [
+        194,
+        202
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "switch_door"
+    }
+  ],
+  "changes": [
+    {
+      "field": "topology",
+      "before": "journey",
+      "after": "terraces",
+      "reason": "Explicit requested capability"
+    },
+    {
+      "field": "gameplay",
+      "before": {
+        "objectives": [
+          {
+            "kind": "unlock",
+            "count": 0,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [
+          {
+            "trigger": "interact",
+            "section": 2,
+            "door_section": 5,
+            "gate": "factory_gate"
+          },
+          {
+            "trigger": "interact",
+            "section": 6,
+            "door_section": 5,
+            "gate": "factory_gate"
+          }
+        ],
+        "player_attack": "stomp"
+      },
+      "after": {
+        "objectives": [
+          {
+            "kind": "unlock",
+            "count": 0,
+            "seconds": 30,
+            "enemy_behavior": null
+          },
+          {
+            "kind": "activate",
+            "count": 0,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [
+          {
+            "trigger": "interact",
+            "section": 2,
+            "door_section": 5,
+            "gate": "factory_gate"
+          },
+          {
+            "trigger": "interact",
+            "section": 6,
+            "door_section": 5,
+            "gate": "factory_gate"
+          }
+        ],
+        "player_attack": "stomp"
+      },
+      "reason": "Explicit gameplay requirements composed into registered components"
+    }
+  ],
+  "unsupported": [],
+  "overall": "PASS"
+}

@@ -1,0 +1,11 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "captured-gemini-3.5-flash-lite"
+    }
+  ],
+  "maximum": 1,
+  "scope": "One bounded design correction; typed semantic gameplay binding. No runtime substitution."
+}

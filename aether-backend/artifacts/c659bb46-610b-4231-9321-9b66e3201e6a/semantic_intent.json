@@ -1,0 +1,209 @@
+{
+  "genre": "platformer",
+  "loop": "platformer puzzle and avoidance",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "2D industrial puzzle-platformer called Factory Lockdown",
+      "meaning": "Manual run and jump platformer movement",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "mandatory_route_edges",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "activate TWO separate switches located in different parts of the level",
+      "meaning": "Two switches required to open the final security gate",
+      "capability": "switch_gate",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "shared_gate_dependency",
+      "biomes": [],
+      "count": 2,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "first switch activates moving platforms that let me cross a dangerous machinery pit",
+      "meaning": "Switch 1 controls moving platforms over a hazard pit",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "moving_platform_motion",
+      "biomes": [],
+      "count": 1,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "patrolling robot guards",
+      "meaning": "Enemies patrol parts of the factory",
+      "capability": "patrol_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "enemy_patrol",
+      "biomes": [],
+      "count": 2,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "No collectible requirements",
+      "meaning": "No items or collectibles required for completion",
+      "capability": "no_collectibles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "no_collectibles",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    },
+    {
+      "source": "industrial machinery, animated warning lights, moving parts, distinct environmental areas",
+      "meaning": "Industrial factory visual theme",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "visual_theme",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "survival",
+    "quest",
+    "avoidance",
+    "interaction"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 3,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "quests",
+    "duration_seconds": null,
+    "scoring": "none",
+    "archetypes": [],
+    "spawns": []
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "requirements.0.source must quote an exact contiguous substring of the original prompt; invalid source: 'manual run/jump puzzle-platformer'"
+          }
+        ],
+        "candidate": {
+          "genre": "platformer",
+          "loop": "platformer puzzle and avoidance",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "survival",
+            "quest",
+            "avoidance",
+            "interaction"
+          ],
+          "requirements": [
+            {
+              "source": "manual run/jump puzzle-platformer",
+              "meaning": "Manual run and jump platformer movement",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "mandatory": true
+            },
+            {
+              "source": "activate TWO separate switches located in different parts of the level",
+              "meaning": "Two switches required to open the final security gate",
+              "capability": "switch_gate",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "shared_gate_dependency",
+              "count": 2,
+              "mandatory": true
+            },
+            {
+              "source": "first switch activates moving platforms that let me cross a dangerous machinery pit",
+              "meaning": "Switch 1 controls moving platforms over a hazard pit",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "moving_platform_motion",
+              "count": 1,
+              "mandatory": true
+            },
+            {
+              "source": "patrolling robot guards",
+              "meaning": "Enemies patrol parts of the factory",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "enemy_patrol",
+              "count": 2,
+              "mandatory": true
+            },
+            {
+              "source": "No collectible requirements",
+              "meaning": "No items or collectibles required for completion",
+              "capability": "no_collectibles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "no_collectibles",
+              "mandatory": true
+            },
+            {
+              "source": "industrial machinery, animated warning lights, moving parts, distinct environmental areas",
+              "meaning": "Industrial factory visual theme",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "visual_theme",
+              "mandatory": true
+            }
+          ],
+          "gameplay": {
+            "feedback": "clear",
+            "health": 3,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "quests",
+            "duration_seconds": null,
+            "scoring": "none",
+            "archetypes": [],
+            "spawns": []
+          },
+          "arcade": null
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "source_grounding": []
+  }
+}

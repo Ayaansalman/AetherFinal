@@ -1,0 +1,75 @@
+{
+  "design_hash": "ee3d9c053cb71be7",
+  "source": "model",
+  "cards": [
+    {
+      "id": "setting_and_structure",
+      "title": "World Setting",
+      "icon": "setting",
+      "summary": "Ascend a treacherous frozen mountain pass across 2 challenging stages.",
+      "tags": [
+        "Ice",
+        "Cavern"
+      ],
+      "controls": [
+        "theme",
+        "difficulty",
+        "topology",
+        "level_count"
+      ]
+    },
+    {
+      "id": "movement",
+      "title": "Traversal",
+      "icon": "traversal",
+      "summary": "Leap across long gaps and navigate slippery ledges with advanced moves.",
+      "tags": [
+        "Platforming",
+        "Slippery"
+      ],
+      "controls": [
+        "double_jump",
+        "dash",
+        "gap_size",
+        "moving_platforms",
+        "slippery"
+      ]
+    },
+    {
+      "id": "perils",
+      "title": "Hazards & Foes",
+      "icon": "hazards",
+      "summary": "Survive falling icicles, spikes, and aggressive patrols in the frost.",
+      "tags": [
+        "Danger",
+        "Combat"
+      ],
+      "controls": [
+        "enemy_density",
+        "enemy_types",
+        "player_attack",
+        "spikes",
+        "falling_icicles",
+        "timed_hazards"
+      ]
+    },
+    {
+      "id": "goals",
+      "title": "Rewards & Exit",
+      "icon": "rewards",
+      "summary": "Recover scattered relics and reach the glowing exit beacon to finish.",
+      "tags": [
+        "Relics",
+        "Beacon"
+      ],
+      "controls": [
+        "collectibles_enabled",
+        "collectible",
+        "objective",
+        "checkpoints",
+        "exit_style",
+        "exit_indicator"
+      ]
+    }
+  ]
+}

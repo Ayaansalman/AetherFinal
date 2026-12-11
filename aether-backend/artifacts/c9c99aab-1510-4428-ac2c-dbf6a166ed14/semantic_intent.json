@@ -1,0 +1,396 @@
+{
+  "genre": "platformer",
+  "loop": "Platform and traverse dangerous icy terrain with moving platforms and timing hazards.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "Challenging 2D ice-themed platformer",
+      "id": "req_2597758596cd",
+      "meaning": "Manual run and jump platforming mechanics.",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "mandatory_route_edges",
+      "biomes": [
+        "snow"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Ice surfaces should have noticeably slippery movement.",
+      "id": "req_277fa5cfc040",
+      "meaning": "Slippery ice platform physics with reduced traction and momentum.",
+      "capability": "slippery_platforms",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "slippery_momentum",
+      "biomes": [
+        "snow"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include moving platforms.",
+      "id": "req_1e4330807727",
+      "meaning": "Moving platforms that transport the player across gaps.",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "moving_platform_motion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Add timed environmental hazards.",
+      "id": "req_d97f27848eec",
+      "meaning": "Falling icicle hazards with a regular drop and reset cycle.",
+      "capability": "falling_icicles",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "falling_icicle_cycle",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "ice-themed platformer",
+      "id": "req_a3510b2bc302",
+      "meaning": "Visual ice and snow theme.",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [
+        "snow"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "avoidance"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Platform and traverse dangerous icy terrain with moving platforms and timing hazards.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "avoidance"
+          ],
+          "gameplay": null,
+          "requirements": [
+            {
+              "source": "Challenging 2D ice-themed platformer",
+              "meaning": "Manual run and jump platforming mechanics.",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "biomes": [
+                "snow",
+                "frozen_lake"
+              ],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Ice surfaces should have noticeably slippery movement.",
+              "meaning": "Slippery ice platform physics with reduced traction and momentum.",
+              "capability": "slippery_platforms",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "slippery_momentum",
+              "biomes": [
+                "snow",
+                "frozen_lake"
+              ],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include moving platforms.",
+              "meaning": "Moving platforms that transport the player across gaps.",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "moving_platform_motion",
+              "biomes": [
+                "snow"
+              ],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Add timed environmental hazards.",
+              "meaning": "Falling icicle hazards with a regular drop and reset cycle.",
+              "capability": "falling_icicles",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "falling_icicle_cycle",
+              "biomes": [
+                "snow"
+              ],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "ice-themed platformer",
+              "meaning": "Visual ice and snow theme.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [
+                "snow",
+                "frozen_lake"
+              ],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            }
+          ],
+          "arcade": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "Challenging 2D ice-themed platformer",
+          "meaning": "Manual run and jump platforming mechanics.",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [
+            "snow",
+            "frozen_lake"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Challenging 2D ice-themed platformer",
+          "meaning": "Manual run and jump platforming mechanics.",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [
+            "snow"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_2597758596cd"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Ice surfaces should have noticeably slippery movement.",
+          "meaning": "Slippery ice platform physics with reduced traction and momentum.",
+          "capability": "slippery_platforms",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "slippery_momentum",
+          "biomes": [
+            "snow",
+            "frozen_lake"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Ice surfaces should have noticeably slippery movement.",
+          "meaning": "Slippery ice platform physics with reduced traction and momentum.",
+          "capability": "slippery_platforms",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "slippery_momentum",
+          "biomes": [
+            "snow"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_277fa5cfc040"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Include moving platforms.",
+          "meaning": "Moving platforms that transport the player across gaps.",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "moving_platform_motion",
+          "biomes": [
+            "snow"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include moving platforms.",
+          "meaning": "Moving platforms that transport the player across gaps.",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_1e4330807727"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Add timed environmental hazards.",
+          "meaning": "Falling icicle hazards with a regular drop and reset cycle.",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "falling_icicle_cycle",
+          "biomes": [
+            "snow"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Add timed environmental hazards.",
+          "meaning": "Falling icicle hazards with a regular drop and reset cycle.",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_d97f27848eec"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "ice-themed platformer",
+          "meaning": "Visual ice and snow theme.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [
+            "snow",
+            "frozen_lake"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "ice-themed platformer",
+          "meaning": "Visual ice and snow theme.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [
+            "snow"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_a3510b2bc302"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

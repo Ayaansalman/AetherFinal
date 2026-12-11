@@ -1,0 +1,19 @@
+{
+  "runtime": "Phaser 3 Arcade",
+  "genre": "platformer",
+  "schema_version": "2.0",
+  "seed": 1952507730,
+  "game_url": "http://localhost:5173/studio/play/c9c99aab-1510-4428-ac2c-dbf6a166ed14",
+  "capabilities": [
+    "ice_environment",
+    "slippery",
+    "moving_platforms",
+    "timed_hazards",
+    "checkpoints"
+  ],
+  "moving_platforms": true,
+  "level_count": 3,
+  "topology": "cavern",
+  "exit_style": "beacon",
+  "exit_indicator": "glow"
+}

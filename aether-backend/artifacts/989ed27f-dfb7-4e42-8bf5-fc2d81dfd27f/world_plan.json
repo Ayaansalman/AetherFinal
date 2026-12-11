@@ -1,0 +1,72 @@
+{
+  "seed": 2385504849,
+  "areas": [
+    {
+      "name": "Realm of Two Seasons",
+      "layout": "woodland",
+      "method": "woodland survival grammar",
+      "zones": [
+        {
+          "name": "Trailhead",
+          "x": 13,
+          "y": 17
+        },
+        {
+          "name": "Herbalist clearing",
+          "x": 36,
+          "y": 9
+        },
+        {
+          "name": "Deepwood grove",
+          "x": 38,
+          "y": 24
+        },
+        {
+          "name": "Frost Valley",
+          "x": 34,
+          "y": 3
+        }
+      ],
+      "buildings": 0,
+      "trees": 18,
+      "relationships": [
+        {
+          "actor": "herbalist_elanor",
+          "role": "npc",
+          "location": {
+            "x": 13,
+            "y": 15
+          },
+          "requires": []
+        },
+        {
+          "actor": "sunbloom",
+          "role": "item",
+          "location": {
+            "x": 10,
+            "y": 15
+          },
+          "requires": []
+        },
+        {
+          "actor": "frost_pass",
+          "role": "landmark",
+          "location": {
+            "x": 37,
+            "y": 24
+          },
+          "requires": []
+        },
+        {
+          "actor": "frostlily",
+          "role": "item",
+          "location": {
+            "x": 33,
+            "y": 15
+          },
+          "requires": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "genre": "adventure",
+  "title": "The Frozen Garden",
+  "premise": "Explore a continuous magical world split between a lush forest and an ancient snowy ruin, helping a local healer retrieve rare magical flowers.",
+  "theme": "fantasy",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "layout": "auto",
+      "regions": [
+        {
+          "id": "forest_half",
+          "name": "Magical Forest",
+          "biome": "forest",
+          "x": 1,
+          "y": 1,
+          "width": 24,
+          "height": 28,
+          "slippery": false
+        },
+        {
+          "id": "snow_half",
+          "name": "Frozen Ruins",
+          "biome": "snow",
+          "x": 25,
+          "y": 1,
+          "width": 22,
+          "height": 28,
+          "slippery": true
+        }
+      ],
+      "name": "The Frozen Garden",
+      "environment": "forest"
+    }
+  ],
+  "actors": [
+    {
+      "region": "forest_half",
+      "id": "healer_elena",
+      "kind": "npc",
+      "name": "Elena",
+      "area": 0,
+      "role": "Forest Healer",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler, to our peaceful sanctuary.",
+          "Could you help me gather ingredients from the frozen ruins?"
+        ],
+        "active": [
+          "Have you found the two magical flowers in the snowy ruins yet?",
+          "Be careful on the slippery ice over in the ruins."
+        ],
+        "completed": [
+          "Oh, thank you so much! These flowers are radiant.",
+          "The garden is truly blessed by your kind help."
+        ]
+      }
+    },
+    {
+      "region": "snow_half",
+      "id": "magical_flower_1",
+      "kind": "item",
+      "name": "Frost Blossom",
+      "area": 0,
+      "role": "",
+      "item": "frost_blossom",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "region": "snow_half",
+      "id": "magical_flower_2",
+      "kind": "item",
+      "name": "Ice Lily",
+      "area": 0,
+      "role": "",
+      "item": "ice_lily",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "talk",
+      "target": "healer_elena",
+      "count": 1,
+      "text": "Speak with Elena the healer in the magical forest.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "magical_flower_1",
+      "count": 1,
+      "text": "Find the Frost Blossom in the snowy ruins.",
+      "item": "frost_blossom",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "magical_flower_2",
+      "count": 1,
+      "text": "Find the Ice Lily in the snowy ruins.",
+      "item": "ice_lily",
+      "delivery_items": {}
+    },
+    {
+      "kind": "deliver",
+      "target": "healer_elena",
+      "count": 1,
+      "text": "Return both magical flowers to Elena to complete your quest.",
+      "item": "",
+      "delivery_items": {
+        "frost_blossom": 1,
+        "ice_lily": 1
+      }
+    }
+  ],
+  "gameplay": null,
+  "combat": false,
+  "unsupported": [
+    "Animated environmental details beyond standard biome tiles"
+  ]
+}

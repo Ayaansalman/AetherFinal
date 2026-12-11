@@ -1,0 +1,31 @@
+{
+  "original_prompt": "Create a top-down survival game where I must dodge enemy projectiles and survive as long as possible. I have three health points. Enemies continuously spawn at random valid positions. Each spawned enemy randomly becomes either a chaser or a shooter. Chasers pursue the player. Shooters fire five bullets, with one second between consecutive shots, then disappear. The game ends when my health reaches zero, and my score is based on how long I survive. Do not include quests, inventory, NPC conversations, collectibles, or exit gates.",
+  "genre": "adventure",
+  "setting": "dark",
+  "gameplay": {
+    "combat": true,
+    "quests": []
+  },
+  "areas": [
+    {
+      "regions": [],
+      "name": "Survival Arena",
+      "environment": "dungeon"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "CapturedGeminiReplay",
+    "model": "captured-gemini-3.5-flash-lite",
+    "live": true,
+    "initial_latency_ms": 0,
+    "normalizations": [],
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "captured-gemini-3.5-flash-lite"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "changes": [
+    {
+      "field": "gameplay",
+      "before": {
+        "feedback": "clear",
+        "health": 5,
+        "invulnerability_ms": 1000,
+        "player_attack": true,
+        "outcome": "quests",
+        "scoring": "none",
+        "archetypes": [
+          {
+            "id": "skeleton_guard",
+            "name": "Skeleton Guard",
+            "behavior": "chase",
+            "speed": 60,
+            "health": 2,
+            "attack": null
+          }
+        ],
+        "spawns": [
+          {
+            "id": "crypt_spawn",
+            "archetypes": [
+              "skeleton_guard"
+            ],
+            "interval_ms": 3000,
+            "max_alive": 6,
+            "safe_radius": 220
+          }
+        ]
+      },
+      "after": {
+        "feedback": "clear",
+        "health": 5,
+        "invulnerability_ms": 1000,
+        "player_attack": true,
+        "outcome": "quests",
+        "duration_seconds": null,
+        "scoring": "none",
+        "archetypes": [
+          {
+            "id": "skeleton_guard",
+            "name": "Skeleton Guard",
+            "behavior": "chase",
+            "speed": 60,
+            "health": 2,
+            "attack": null
+          }
+        ],
+        "spawns": [
+          {
+            "id": "crypt_spawn",
+            "archetypes": [
+              "skeleton_guard"
+            ],
+            "interval_ms": 3000,
+            "max_alive": 6,
+            "safe_radius": 220
+          }
+        ]
+      },
+      "reason": "Typed semantic behavior contract binds construction"
+    }
+  ]
+}

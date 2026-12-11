@@ -1,0 +1,457 @@
+{
+  "genre": "adventure",
+  "loop": "Explore the forest, navigate the icy region, enter the industrial facility, activate a switch to open a locked door, collect items, and reach the facility exit.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "The player starts in a forest",
+      "id": "req_f4d5602a5a16",
+      "meaning": "Player begins exploration in a forest biome",
+      "capability": "biome_regions",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [
+        "forest"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player travels through an icy region",
+      "id": "req_e47d72a356e0",
+      "meaning": "Player moves into a snow/icy region",
+      "capability": "biome_regions",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [
+        "snow"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The icy region affects movement",
+      "id": "req_6acd2ad0bec0",
+      "meaning": "Icy region applies slippery movement mechanics",
+      "capability": "slippery_region",
+      "status": "planned",
+      "depends_on": [
+        "biome_regions"
+      ],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player enters an industrial facility",
+      "id": "req_990b186aafc3",
+      "meaning": "Player enters an industrial theme area",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "Inside, the player must activate a switch to open a locked door",
+      "id": "req_bda6530c8b78",
+      "meaning": "Activate a switch to unlock a door for progression",
+      "capability": "quest_activate",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include a simple collection objective",
+      "id": "req_590fa8386727",
+      "meaning": "Collect objective items",
+      "capability": "quest_collect",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "End the game when the player reaches the facility exit",
+      "id": "req_81e58b5f90a6",
+      "meaning": "Reach the final exit to finish the adventure",
+      "capability": "treasure_finish",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Make the environments visually different and ensure the player can understand how to navigate between them",
+      "id": "req_fcd0ecd4f2a3",
+      "meaning": "Distinct biome presentation with clear pathways",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "Do not require animated transitions between environments",
+      "id": "req_dafeb8e697d9",
+      "meaning": "No animated scene transitions required",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "quest",
+    "collection"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore the forest, navigate the icy region, enter the industrial facility, activate a switch to open a locked door, collect items, and reach the facility exit.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "quest",
+            "collection"
+          ],
+          "requirements": [
+            {
+              "source": "The player starts in a forest",
+              "meaning": "Player begins exploration in a forest biome",
+              "capability": "biome_regions",
+              "status": "planned",
+              "biomes": [
+                "forest"
+              ],
+              "category": "presentation"
+            },
+            {
+              "source": "The player travels through an icy region",
+              "meaning": "Player moves into a snow/icy region",
+              "capability": "biome_regions",
+              "status": "planned",
+              "biomes": [
+                "snow"
+              ],
+              "category": "presentation"
+            },
+            {
+              "source": "The icy region affects movement",
+              "meaning": "Icy region applies slippery movement mechanics",
+              "capability": "slippery_region",
+              "status": "planned",
+              "depends_on": [
+                "biome_regions"
+              ],
+              "category": "mechanic"
+            },
+            {
+              "source": "The player enters an industrial facility",
+              "meaning": "Player enters an industrial theme area",
+              "capability": "visual_theme",
+              "status": "planned",
+              "biomes": [],
+              "category": "presentation"
+            },
+            {
+              "source": "Inside, the player must activate a switch to open a locked door",
+              "meaning": "Activate a switch to unlock a door for progression",
+              "capability": "quest_activate",
+              "status": "planned",
+              "category": "mechanic"
+            },
+            {
+              "source": "Include a simple collection objective",
+              "meaning": "Collect objective items",
+              "capability": "quest_collect",
+              "status": "planned",
+              "count": 1,
+              "category": "mechanic"
+            },
+            {
+              "source": "End the game when the player reaches the facility exit",
+              "meaning": "Reach the final exit to finish the adventure",
+              "capability": "treasure_finish",
+              "status": "planned",
+              "category": "mechanic"
+            },
+            {
+              "source": "Make the environments visually different and ensure the player can understand how to navigate between them",
+              "meaning": "Distinct biome presentation with clear pathways",
+              "capability": "visual_theme",
+              "status": "planned",
+              "category": "presentation"
+            },
+            {
+              "source": "Do not require animated transitions between environments",
+              "meaning": "No animated scene transitions required",
+              "capability": "visual_theme",
+              "status": "planned",
+              "category": "presentation"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "The player starts in a forest",
+          "meaning": "Player begins exploration in a forest biome",
+          "capability": "biome_regions",
+          "status": "planned",
+          "biomes": [
+            "forest"
+          ],
+          "category": "presentation"
+        },
+        "after": {
+          "source": "The player starts in a forest",
+          "meaning": "Player begins exploration in a forest biome",
+          "capability": "biome_regions",
+          "status": "planned",
+          "biomes": [
+            "forest"
+          ],
+          "category": "mechanic",
+          "id": "req_f4d5602a5a16",
+          "mandatory": true
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "The player travels through an icy region",
+          "meaning": "Player moves into a snow/icy region",
+          "capability": "biome_regions",
+          "status": "planned",
+          "biomes": [
+            "snow"
+          ],
+          "category": "presentation"
+        },
+        "after": {
+          "source": "The player travels through an icy region",
+          "meaning": "Player moves into a snow/icy region",
+          "capability": "biome_regions",
+          "status": "planned",
+          "biomes": [
+            "snow"
+          ],
+          "category": "mechanic",
+          "id": "req_e47d72a356e0",
+          "mandatory": true
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "The icy region affects movement",
+          "meaning": "Icy region applies slippery movement mechanics",
+          "capability": "slippery_region",
+          "status": "planned",
+          "depends_on": [
+            "biome_regions"
+          ],
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The icy region affects movement",
+          "meaning": "Icy region applies slippery movement mechanics",
+          "capability": "slippery_region",
+          "status": "planned",
+          "depends_on": [
+            "biome_regions"
+          ],
+          "category": "mechanic",
+          "id": "req_6acd2ad0bec0",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "The player enters an industrial facility",
+          "meaning": "Player enters an industrial theme area",
+          "capability": "visual_theme",
+          "status": "planned",
+          "biomes": [],
+          "category": "presentation"
+        },
+        "after": {
+          "source": "The player enters an industrial facility",
+          "meaning": "Player enters an industrial theme area",
+          "capability": "visual_theme",
+          "status": "planned",
+          "biomes": [],
+          "category": "presentation",
+          "id": "req_990b186aafc3"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Inside, the player must activate a switch to open a locked door",
+          "meaning": "Activate a switch to unlock a door for progression",
+          "capability": "quest_activate",
+          "status": "planned",
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Inside, the player must activate a switch to open a locked door",
+          "meaning": "Activate a switch to unlock a door for progression",
+          "capability": "quest_activate",
+          "status": "planned",
+          "category": "mechanic",
+          "id": "req_bda6530c8b78",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Include a simple collection objective",
+          "meaning": "Collect objective items",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": 1,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include a simple collection objective",
+          "meaning": "Collect objective items",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": null,
+          "category": "mechanic",
+          "id": "req_590fa8386727",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "End the game when the player reaches the facility exit",
+          "meaning": "Reach the final exit to finish the adventure",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "End the game when the player reaches the facility exit",
+          "meaning": "Reach the final exit to finish the adventure",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "category": "mechanic",
+          "id": "req_81e58b5f90a6",
+          "mandatory": true,
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "Make the environments visually different and ensure the player can understand how to navigate between them",
+          "meaning": "Distinct biome presentation with clear pathways",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Make the environments visually different and ensure the player can understand how to navigate between them",
+          "meaning": "Distinct biome presentation with clear pathways",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "id": "req_fcd0ecd4f2a3",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "Do not require animated transitions between environments",
+          "meaning": "No animated scene transitions required",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Do not require animated transitions between environments",
+          "meaning": "No animated scene transitions required",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "id": "req_dafeb8e697d9",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

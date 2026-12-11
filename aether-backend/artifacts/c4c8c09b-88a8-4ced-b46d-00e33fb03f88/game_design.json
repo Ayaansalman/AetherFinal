@@ -1,0 +1,142 @@
+{
+  "boss": {
+    "name": "The Last Knight",
+    "health": 20,
+    "telegraph_ms": 800,
+    "cooldown_ms": 1500,
+    "patterns": [
+      "charge",
+      "volley",
+      "slam"
+    ],
+    "victory": "boss_defeat",
+    "ordinary_enemies": 0
+  },
+  "collectibles_enabled": false,
+  "title": "The Last Knight",
+  "premise": "A decisive one-on-one duel against The Last Knight in a closed arena. Learn his charging, volley, and slam patterns, anticipate his telegraphs, and strike when he is vulnerable.",
+  "genre": "platformer",
+  "theme": "industrial",
+  "difficulty": "challenging",
+  "objective": "reach_exit",
+  "abilities": [],
+  "checkpoints": false,
+  "moving_platforms": false,
+  "platform_motion": {
+    "axis": "horizontal",
+    "pattern": "sine",
+    "distance": 54,
+    "period_ms": 3000
+  },
+  "player_attack": "projectile",
+  "interactions": [],
+  "objectives": [
+    {
+      "kind": "defeat",
+      "count": 1,
+      "seconds": 30,
+      "enemy_behavior": null
+    }
+  ],
+  "campaign_objectives": [],
+  "slippery": false,
+  "falling_icicles": false,
+  "icicle_trigger": "mixed",
+  "hazard_period_ms": 2200,
+  "timed_hazards": false,
+  "exit_indicator": "none",
+  "exit_style": "shrine",
+  "collectible": "crystals",
+  "level_count": 1,
+  "levels": [],
+  "topology": "cavern",
+  "sections": [
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "combat"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "combat"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "combat"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "combat"
+    },
+    {
+      "kind": "gauntlet",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "combat"
+    }
+  ],
+  "unsupported": [],
+  "design_notes": [
+    "Player projectile attack is used to approximate ranged combat capabilities against the boss.",
+    "No collectibles, quests, NPCs, exit gates, or additional levels are included as per requirements.",
+    "Arena is bounded and dedicated solely to the single-duel boss encounter."
+  ],
+  "requested_features": []
+}

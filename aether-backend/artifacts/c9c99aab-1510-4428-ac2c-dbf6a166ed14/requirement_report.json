@@ -1,0 +1,105 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "ice_environment",
+      "source": "ice",
+      "span": [
+        24,
+        27
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "ice_composition",
+      "model_sources": [],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "ice_environment",
+        "qa": null
+      }
+    },
+    {
+      "id": "slippery",
+      "source": "slippery",
+      "span": [
+        99,
+        107
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "slippery_momentum",
+      "model_sources": [],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "slippery",
+        "qa": null
+      }
+    },
+    {
+      "id": "moving_platforms",
+      "source": "moving platforms",
+      "span": [
+        220,
+        236
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "moving_platform_motion",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "moving_platforms",
+        "qa": "moving_platform_motion"
+      }
+    },
+    {
+      "id": "timed_hazards",
+      "source": "dangerous machinery",
+      "span": [
+        122,
+        141
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "timed_hazard_cycle",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "timed_hazards",
+        "qa": "timed_hazard_cycle"
+      }
+    },
+    {
+      "id": "checkpoints",
+      "source": "checkpoints",
+      "span": [
+        339,
+        350
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "checkpoint_respawn",
+      "model_sources": [],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "checkpoints",
+        "qa": null
+      }
+    }
+  ],
+  "changes": [
+    {
+      "field": "topology",
+      "before": "ascent",
+      "after": "cavern",
+      "reason": "Explicit requested capability"
+    }
+  ],
+  "unsupported": [],
+  "overall": "WARN"
+}

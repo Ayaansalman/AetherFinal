@@ -1,0 +1,79 @@
+{
+  "changes": [
+    {
+      "field": "topology",
+      "before": "journey",
+      "after": "terraces",
+      "reason": "Explicit requested capability"
+    },
+    {
+      "field": "gameplay",
+      "before": {
+        "objectives": [
+          {
+            "kind": "activate",
+            "count": 2,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "interact",
+            "section": 2,
+            "door_section": 5,
+            "gate": "sec_alpha"
+          },
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "pressure",
+            "section": 6,
+            "door_section": 9,
+            "gate": "sec_beta"
+          }
+        ],
+        "player_attack": "stomp"
+      },
+      "after": {
+        "objectives": [
+          {
+            "kind": "activate",
+            "count": 2,
+            "seconds": 30,
+            "enemy_behavior": null
+          },
+          {
+            "kind": "unlock",
+            "count": 0,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "interact",
+            "section": 2,
+            "door_section": 5,
+            "gate": "sec_alpha"
+          },
+          {
+            "enable_platforms": false,
+            "disable_hazards": false,
+            "trigger": "pressure",
+            "section": 6,
+            "door_section": 9,
+            "gate": "sec_beta"
+          }
+        ],
+        "player_attack": "stomp"
+      },
+      "reason": "Explicit gameplay requirements composed into registered components"
+    }
+  ],
+  "original_prompt": "Create a 2D industrial puzzle-platformer called Factory Lockdown.\nThe player is trapped inside an automated factory. The final security gate is locked.\nGameplay:\n* The player must find and activate two switches.\n* Each switch opens its corresponding security door.\n* Add moving platforms and timed machinery hazards.\n* Include pressure plates where appropriate.\n* Make switches visible and place them before the doors they control.\n* Show clear visual feedback when a switch or door is activated.\nLevel design:\n* Build multiple factory sections connected by corridors.\n* Include machinery rooms, narrow passages, elevated walkways, and hazardous areas.\n* Make the final section more challenging than the opening.\nThe objective is to activate the required switches and reach the final exit.\nNo boss fight, collectibles, or unrelated quests."
+}

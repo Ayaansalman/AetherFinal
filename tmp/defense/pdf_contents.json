@@ -1,0 +1,130 @@
+[
+  {
+    "title": "How to use this guide tonight",
+    "page": 4
+  },
+  {
+    "title": "1 What AETHER is",
+    "page": 4
+  },
+  {
+    "title": "2 Know which version you are defending",
+    "page": 5
+  },
+  {
+    "title": "3 Backbone supporting pillars and presentation",
+    "page": 7
+  },
+  {
+    "title": "4 Tools and technologies with their actual responsibilities",
+    "page": 8
+  },
+  {
+    "title": "5 The complete prompt to game journey",
+    "page": 9
+  },
+  {
+    "title": "6 Data flow and storage in concrete terms",
+    "page": 12
+  },
+  {
+    "title": "7 Semantic intent down to the fields",
+    "page": 13
+  },
+  {
+    "title": "8 What deterministic and procedural actually mean",
+    "page": 14
+  },
+  {
+    "title": "9 Platformer construction in detail",
+    "page": 15
+  },
+  {
+    "title": "10 Platformer physics and runtime execution",
+    "page": 16
+  },
+  {
+    "title": "11 Boss encounters and their hard boundaries",
+    "page": 17
+  },
+  {
+    "title": "12 Adventure generation and map assembly",
+    "page": 18
+  },
+  {
+    "title": "13 Adventure runtime state and interaction",
+    "page": 19
+  },
+  {
+    "title": "14 Composed top-down survival behavior",
+    "page": 20
+  },
+  {
+    "title": "15 Runner and flap generation",
+    "page": 20
+  },
+  {
+    "title": "16 Asset handling and visual consistency",
+    "page": 21
+  },
+  {
+    "title": "17 QA and what it actually establishes",
+    "page": 22
+  },
+  {
+    "title": "18 What happens when QA fails",
+    "page": 23
+  },
+  {
+    "title": "19 Failure handling beyond QA",
+    "page": 24
+  },
+  {
+    "title": "20 Security and deployment facts you must not confuse",
+    "page": 25
+  },
+  {
+    "title": "21 What the current verification results mean",
+    "page": 26
+  },
+  {
+    "title": "22 Report correction sheet",
+    "page": 27
+  },
+  {
+    "title": "23 Demonstrate coding effort with concrete evidence",
+    "page": 28
+  },
+  {
+    "title": "24 Demo plan and recovery",
+    "page": 29
+  },
+  {
+    "title": "25 Evaluator question bank with defensible answers",
+    "page": 30
+  },
+  {
+    "title": "26 Debugging questions by symptom",
+    "page": 38
+  },
+  {
+    "title": "27 Facts to memorize and claims to avoid",
+    "page": 38
+  },
+  {
+    "title": "28 Source references and deeper reading",
+    "page": 40
+  },
+  {
+    "title": "29 A final rehearsal exercise",
+    "page": 43
+  },
+  {
+    "title": "30 Concrete examples from the saved specifications",
+    "page": 43
+  },
+  {
+    "title": "31 File atlas and where to find the code",
+    "page": 45
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "original_prompt": "Create an easy automatic forest runner with obstacles and distance scoring.",
+  "genre": "runner",
+  "control": "ground",
+  "endless": true,
+  "semantic": {
+    "genre": "runner",
+    "loop": "Deterministic fixture interpretation",
+    "control": "auto_jump",
+    "requirements": [],
+    "arcade": {
+      "difficulty": "easy",
+      "progression": "gradual",
+      "theme": "forest",
+      "player": "robot",
+      "endless": true,
+      "exclusions": []
+    },
+    "perspective": null,
+    "structure": null,
+    "loops": [],
+    "gameplay": null
+  }
+}

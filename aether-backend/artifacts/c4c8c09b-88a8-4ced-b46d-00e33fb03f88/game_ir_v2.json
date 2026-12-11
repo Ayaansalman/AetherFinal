@@ -1,0 +1,398 @@
+{
+  "boss": {
+    "name": "The Last Knight",
+    "health": 20,
+    "telegraph_ms": 800,
+    "cooldown_ms": 1500,
+    "patterns": [
+      "charge",
+      "volley",
+      "slam"
+    ],
+    "victory": "boss_defeat",
+    "ordinary_enemies": 0
+  },
+  "title": "The Last Knight",
+  "width": 1080,
+  "height": 648,
+  "spawn": {
+    "x": 160.0,
+    "y": 475.0
+  },
+  "objective": {
+    "type": "boss_defeat",
+    "required": 0,
+    "total": 0
+  },
+  "platforms": [
+    {
+      "activation_sources": [],
+      "x": 0,
+      "y": 14,
+      "width": 8,
+      "kind": "ruins",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 8,
+      "y": 14,
+      "width": 8,
+      "kind": "ruins",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 16,
+      "y": 14,
+      "width": 8,
+      "kind": "ruins",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 24,
+      "y": 14,
+      "width": 6,
+      "kind": "ruins",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    }
+  ],
+  "entities": [
+    {
+      "disabled_by": [],
+      "boss": {
+        "name": "The Last Knight",
+        "health": 20,
+        "telegraph_ms": 800,
+        "cooldown_ms": 1500,
+        "patterns": [
+          "charge",
+          "volley",
+          "slam"
+        ],
+        "victory": "boss_defeat",
+        "ordinary_enemies": 0
+      },
+      "id": "arena_boss",
+      "x": 832.0,
+      "y": 470.0,
+      "kind": "enemy",
+      "platform": 2,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    }
+  ],
+  "camera_mode": "follow",
+  "theme": "industrial",
+  "slippery": false,
+  "exit_style": "gate",
+  "exit_indicator": "none",
+  "collectible": "crystals",
+  "difficulty": "balanced",
+  "briefing": "F / X attacks. Dodge charges and volleys; jump over the ground slam.",
+  "topology": "journey",
+  "goals": [
+    {
+      "kind": "defeat",
+      "count": 1,
+      "seconds": 30,
+      "enemy_behavior": null,
+      "id": "defeat_boss",
+      "targets": [
+        "arena_boss"
+      ]
+    }
+  ],
+  "links": [],
+  "player_attack": "projectile",
+  "schema_version": "2.0",
+  "genre": "platformer",
+  "seed": 91175194,
+  "tile_size": 36,
+  "player": {
+    "speed": 250,
+    "jump": 490,
+    "gravity": 1100,
+    "health": 5,
+    "abilities": []
+  },
+  "levels": [],
+  "campaign_goals": [],
+  "requirements": [
+    {
+      "id": "boss_duel",
+      "source": "boss",
+      "span": [
+        23,
+        27
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "boss_duel",
+      "model_sources": [
+        "Boss duel"
+      ],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "boss_duel",
+        "qa": "boss_duel"
+      }
+    },
+    {
+      "source": "one-on-one boss fight called The Last Knight",
+      "id": "req_c5cb8e38749f",
+      "meaning": "Boss duel against The Last Knight",
+      "capability": "boss_duel",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "boss_duel",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "boss_duel",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "boss",
+      "runtime_check": "boss_duel",
+      "runtime_verified": true
+    },
+    {
+      "source": "The boss has a visible health bar",
+      "id": "req_438e39faf57c",
+      "meaning": "Boss health bar displayed during combat",
+      "capability": "boss_health_bar",
+      "status": "verified",
+      "depends_on": [
+        "boss_duel"
+      ],
+      "verification": "boss_arena",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "boss_health_bar",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "boss.health",
+      "runtime_check": "boss_arena",
+      "runtime_verified": true
+    },
+    {
+      "source": "The boss can perform a charging attack, a projectile volley, and a heavy slam",
+      "id": "req_c945b56a4924",
+      "meaning": "Boss executes charging, projectile volley, and slam patterns",
+      "capability": "boss_patterns",
+      "status": "verified",
+      "depends_on": [
+        "boss_duel"
+      ],
+      "verification": "boss_volley",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "boss_patterns",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "boss.patterns",
+      "runtime_check": "boss_volley",
+      "runtime_verified": true
+    },
+    {
+      "source": "The only way to win is to reduce the boss's health to zero",
+      "id": "req_8009165cc314",
+      "meaning": "Victory achieved by depleting boss health",
+      "capability": "boss_defeat",
+      "status": "verified",
+      "depends_on": [
+        "boss_health_bar"
+      ],
+      "verification": "boss_duel",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "boss_defeat",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "boss.victory",
+      "runtime_check": "boss_duel",
+      "runtime_verified": true
+    },
+    {
+      "source": "The player has an attack ability using the available combat controls",
+      "id": "req_facb7fec588e",
+      "meaning": "Player can attack the boss using combat controls",
+      "capability": "projectile_attack",
+      "status": "verified",
+      "depends_on": [],
+      "verification": "player_attack_damage",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "projectile_attack",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "player_attack",
+      "runtime_check": "player_attack_damage",
+      "runtime_verified": true
+    },
+    {
+      "source": "No collectibles",
+      "id": "req_e322084faa34",
+      "meaning": "Exclusion of all collectibles",
+      "capability": "no_collectibles",
+      "status": "validated_constraint",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 0,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion",
+      "requested_capability": "no_collectibles",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "entities",
+      "runtime_check": null,
+      "runtime_verified": false
+    },
+    {
+      "source": "No quests",
+      "id": "req_a31d6aa97f5a",
+      "meaning": "Exclusion of all quests",
+      "capability": "no_quests",
+      "status": "validated_constraint",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 0,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion",
+      "requested_capability": "no_quests",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "gameplay",
+      "runtime_check": null,
+      "runtime_verified": false
+    },
+    {
+      "source": "No NPCs",
+      "id": "req_3ef492d8a0ce",
+      "meaning": "Exclusion of all non-player characters",
+      "capability": "no_npcs",
+      "status": "validated_constraint",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 0,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion",
+      "requested_capability": "no_npcs",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "gameplay",
+      "runtime_check": null,
+      "runtime_verified": false
+    },
+    {
+      "source": "No exit gate",
+      "id": "req_f71c0dad01a9",
+      "meaning": "Exclusion of exit gates",
+      "capability": "no_exit",
+      "status": "validated_constraint",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 0,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion",
+      "requested_capability": "no_exit",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "gameplay",
+      "runtime_check": null,
+      "runtime_verified": false
+    },
+    {
+      "source": "No additional levels",
+      "id": "req_6201e01d180f",
+      "meaning": "Single level arena gameplay",
+      "capability": "single_level",
+      "status": "validated_constraint",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic",
+      "requested_capability": "single_level",
+      "bound_biomes": [],
+      "constructed": true,
+      "failure_stage": null,
+      "ir_path": "areas/levels",
+      "runtime_check": null,
+      "runtime_verified": false
+    }
+  ],
+  "asset_pack": "kenney_pixel_platformer"
+}

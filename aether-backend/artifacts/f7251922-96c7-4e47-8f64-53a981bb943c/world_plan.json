@@ -1,0 +1,20 @@
+{
+  "seed": 1942968182,
+  "areas": [
+    {
+      "name": "Futuristic Arena",
+      "layout": "open",
+      "method": "open survival grammar",
+      "zones": [
+        {
+          "name": "Open survival field",
+          "x": 10,
+          "y": 16
+        }
+      ],
+      "buildings": 0,
+      "trees": 0,
+      "relationships": []
+    }
+  ]
+}

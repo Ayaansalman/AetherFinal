@@ -1,0 +1,325 @@
+{
+  "genre": "platformer",
+  "loop": "platformer_puzzle_escape",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "automated factory",
+      "id": "req_de084146ed9e",
+      "meaning": "Industrial machinery and automated factory environment",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "activate TWO separate switches",
+      "id": "req_d11f6eb5bcca",
+      "meaning": "Two separate switches required to progress",
+      "capability": "switch_gate",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 2,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "moving platforms that let me cross a dangerous machinery pit",
+      "id": "req_480182e08605",
+      "meaning": "Moving platforms bridging a machinery pit",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "patrolling robot guards",
+      "id": "req_4e4f53e212dd",
+      "meaning": "Patrolling robot enemies in the level",
+      "capability": "patrol_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "avoid enemies instead of fighting them",
+      "id": "req_81f592bfe1d5",
+      "meaning": "Combat is optional, enemies can be avoided",
+      "capability": "no_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "No collectible requirements",
+      "id": "req_bed19b41fb49",
+      "meaning": "No items or collectibles are required to finish",
+      "capability": "no_collectibles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "avoidance",
+    "interaction"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "platformer_puzzle_escape",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "avoidance",
+            "interaction"
+          ],
+          "requirements": [
+            {
+              "source": "automated factory",
+              "meaning": "Industrial machinery and automated factory environment",
+              "capability": "visual_theme",
+              "status": "planned",
+              "category": "presentation"
+            },
+            {
+              "source": "activate TWO separate switches",
+              "meaning": "Two separate switches required to progress",
+              "capability": "switch_gate",
+              "status": "planned",
+              "count": 2,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "moving platforms that let me cross a dangerous machinery pit",
+              "meaning": "Moving platforms bridging a machinery pit",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "patrolling robot guards",
+              "meaning": "Patrolling robot enemies in the level",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "avoid enemies instead of fighting them",
+              "meaning": "Combat is optional, enemies can be avoided",
+              "capability": "no_combat",
+              "status": "planned",
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "No collectible requirements",
+              "meaning": "No items or collectibles are required to finish",
+              "capability": "no_collectibles",
+              "status": "planned",
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "automated factory",
+          "meaning": "Industrial machinery and automated factory environment",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation"
+        },
+        "after": {
+          "source": "automated factory",
+          "meaning": "Industrial machinery and automated factory environment",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "id": "req_de084146ed9e",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "activate TWO separate switches",
+          "meaning": "Two separate switches required to progress",
+          "capability": "switch_gate",
+          "status": "planned",
+          "count": 2,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "activate TWO separate switches",
+          "meaning": "Two separate switches required to progress",
+          "capability": "switch_gate",
+          "status": "planned",
+          "count": 2,
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_d11f6eb5bcca",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "moving platforms that let me cross a dangerous machinery pit",
+          "meaning": "Moving platforms bridging a machinery pit",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "moving platforms that let me cross a dangerous machinery pit",
+          "meaning": "Moving platforms bridging a machinery pit",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_480182e08605",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "patrolling robot guards",
+          "meaning": "Patrolling robot enemies in the level",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "patrolling robot guards",
+          "meaning": "Patrolling robot enemies in the level",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_4e4f53e212dd",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "avoid enemies instead of fighting them",
+          "meaning": "Combat is optional, enemies can be avoided",
+          "capability": "no_combat",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "avoid enemies instead of fighting them",
+          "meaning": "Combat is optional, enemies can be avoided",
+          "capability": "no_combat",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_81f592bfe1d5",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "No collectible requirements",
+          "meaning": "No items or collectibles are required to finish",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "No collectible requirements",
+          "meaning": "No items or collectibles are required to finish",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_bed19b41fb49",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

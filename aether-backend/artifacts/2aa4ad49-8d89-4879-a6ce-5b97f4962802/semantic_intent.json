@@ -1,0 +1,488 @@
+{
+  "genre": "adventure",
+  "loop": "Explore connected rooms in an ancient crypt, fight skeleton guards, find a key to unlock a sealed chamber, and claim the final treasure.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "dark top-down dungeon adventure",
+      "id": "req_574bbd3b4954",
+      "meaning": "Top-down movement through dungeon areas",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "top_down_horizontal_movement",
+      "biomes": [
+        "dark"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "fight skeleton guards",
+      "id": "req_6d9201ac311c",
+      "meaning": "Combat with enemies in adventure mode",
+      "capability": "adventure_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "adventure_combat",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "discover a hidden key",
+      "id": "req_b6769a0033ec",
+      "meaning": "Collect a key item for progression",
+      "capability": "quest_collect",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "quest_collect",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "unlock a sealed chamber",
+      "id": "req_83a8e50c7340",
+      "meaning": "Unlock a door using the collected key",
+      "capability": "quest_unlock",
+      "status": "planned",
+      "depends_on": [
+        "quest_collect"
+      ],
+      "verification": "quest_unlock",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "claim a magical relic",
+      "id": "req_a5853ac087ea",
+      "meaning": "Reach the final treasure to complete the adventure",
+      "capability": "treasure_finish",
+      "status": "planned",
+      "depends_on": [
+        "quest_unlock"
+      ],
+      "verification": "adventure_completion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "multiple connected rooms",
+      "id": "req_8f86472f6e21",
+      "meaning": "Single level with connected room areas",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "combat",
+    "quest"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 5,
+    "invulnerability_ms": 1000,
+    "player_attack": true,
+    "outcome": "quests",
+    "duration_seconds": null,
+    "scoring": "none",
+    "archetypes": [
+      {
+        "id": "skeleton_guard",
+        "name": "Skeleton Guard",
+        "behavior": "chase",
+        "speed": 60,
+        "health": 2,
+        "attack": null
+      }
+    ],
+    "spawns": [
+      {
+        "id": "crypt_spawn",
+        "archetypes": [
+          "skeleton_guard"
+        ],
+        "interval_ms": 3000,
+        "max_alive": 6,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore connected rooms in an ancient crypt, fight skeleton guards, find a key to unlock a sealed chamber, and claim the final treasure.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "combat",
+            "quest"
+          ],
+          "requirements": [
+            {
+              "source": "dark top-down dungeon adventure",
+              "id": null,
+              "meaning": "Top-down movement through dungeon areas",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "top_down_horizontal_movement",
+              "biomes": [
+                "dark"
+              ],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "fight skeleton guards",
+              "id": null,
+              "meaning": "Combat with enemies in adventure mode",
+              "capability": "adventure_combat",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "adventure_combat",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "discover a hidden key",
+              "id": null,
+              "meaning": "Collect a key item for progression",
+              "capability": "quest_collect",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "quest_collect",
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "unlock a sealed chamber",
+              "id": null,
+              "meaning": "Unlock a door using the collected key",
+              "capability": "quest_unlock",
+              "status": "planned",
+              "depends_on": [
+                "quest_collect"
+              ],
+              "verification": "quest_unlock",
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "claim a magical relic",
+              "id": null,
+              "meaning": "Reach the final treasure to complete the adventure",
+              "capability": "treasure_finish",
+              "status": "planned",
+              "depends_on": [
+                "quest_unlock"
+              ],
+              "verification": "adventure_completion",
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "multiple connected rooms",
+              "id": null,
+              "meaning": "Single level with connected room areas",
+              "capability": "single_level",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            }
+          ],
+          "arcade": null,
+          "gameplay": {
+            "feedback": "clear",
+            "health": 5,
+            "invulnerability_ms": 1000,
+            "player_attack": true,
+            "outcome": "quests",
+            "duration_seconds": null,
+            "scoring": "none",
+            "archetypes": [
+              {
+                "id": "skeleton_guard",
+                "name": "Skeleton Guard",
+                "behavior": "chase",
+                "speed": 60,
+                "health": 2,
+                "attack": null
+              }
+            ],
+            "spawns": [
+              {
+                "id": "crypt_spawn",
+                "archetypes": [
+                  "skeleton_guard"
+                ],
+                "interval_ms": 3000,
+                "max_alive": 6,
+                "safe_radius": 220
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "dark top-down dungeon adventure",
+          "id": null,
+          "meaning": "Top-down movement through dungeon areas",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [
+            "dark"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "dark top-down dungeon adventure",
+          "id": "req_574bbd3b4954",
+          "meaning": "Top-down movement through dungeon areas",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [
+            "dark"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "fight skeleton guards",
+          "id": null,
+          "meaning": "Combat with enemies in adventure mode",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "adventure_combat",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "fight skeleton guards",
+          "id": "req_6d9201ac311c",
+          "meaning": "Combat with enemies in adventure mode",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "adventure_combat",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "discover a hidden key",
+          "id": null,
+          "meaning": "Collect a key item for progression",
+          "capability": "quest_collect",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "quest_collect",
+          "biomes": [],
+          "count": 1,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "discover a hidden key",
+          "id": "req_b6769a0033ec",
+          "meaning": "Collect a key item for progression",
+          "capability": "quest_collect",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "quest_collect",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "unlock a sealed chamber",
+          "id": null,
+          "meaning": "Unlock a door using the collected key",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "depends_on": [
+            "quest_collect"
+          ],
+          "verification": "quest_unlock",
+          "biomes": [],
+          "count": 1,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "unlock a sealed chamber",
+          "id": "req_83a8e50c7340",
+          "meaning": "Unlock a door using the collected key",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "depends_on": [
+            "quest_collect"
+          ],
+          "verification": "quest_unlock",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "claim a magical relic",
+          "id": null,
+          "meaning": "Reach the final treasure to complete the adventure",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "depends_on": [
+            "quest_unlock"
+          ],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": 1,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "claim a magical relic",
+          "id": "req_a5853ac087ea",
+          "meaning": "Reach the final treasure to complete the adventure",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "depends_on": [
+            "quest_unlock"
+          ],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "multiple connected rooms",
+          "id": null,
+          "meaning": "Single level with connected room areas",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "multiple connected rooms",
+          "id": "req_8f86472f6e21",
+          "meaning": "Single level with connected room areas",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

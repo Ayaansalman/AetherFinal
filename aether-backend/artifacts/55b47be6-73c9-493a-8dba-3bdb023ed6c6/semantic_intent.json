@@ -1,0 +1,22 @@
+{
+  "genre": "runner",
+  "loop": "Deterministic fixture interpretation",
+  "control": "auto_jump",
+  "requirements": [],
+  "arcade": {
+    "difficulty": "easy",
+    "progression": "stable",
+    "theme": "forest",
+    "player": "creature",
+    "endless": true,
+    "exclusions": []
+  },
+  "perspective": null,
+  "structure": null,
+  "loops": [],
+  "gameplay": null,
+  "provenance": {
+    "provider": "fixture",
+    "live": false
+  }
+}

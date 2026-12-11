@@ -1,0 +1,79 @@
+{
+  "genre": "adventure",
+  "title": "Laboratory Outbreak",
+  "premise": "Trapped in a hostile alien laboratory, a lone space pilot must evade relentless hunters and self-destructing blaster drones for 60 frantic seconds.",
+  "theme": "fantasy",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "regions": [],
+      "name": "Alien Laboratory",
+      "environment": "dungeon"
+    }
+  ],
+  "actors": [],
+  "quests": [],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 4,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "survive",
+    "duration_seconds": 60,
+    "scoring": "survival_time",
+    "archetypes": [
+      {
+        "id": "hunter",
+        "name": "Alien Hunter",
+        "behavior": "chase",
+        "speed": 85,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "blaster",
+        "name": "Alien Blaster",
+        "behavior": "shooter",
+        "speed": 40,
+        "health": 2,
+        "attack": {
+          "interval_ms": 500,
+          "shots": 3,
+          "windup_ms": 300,
+          "projectile_speed": 200,
+          "after": "despawn"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "lab_spawner_early",
+        "archetypes": [
+          "hunter",
+          "blaster"
+        ],
+        "interval_ms": 2000,
+        "max_alive": 12,
+        "safe_radius": 240
+      },
+      {
+        "id": "lab_spawner_intense",
+        "archetypes": [
+          "hunter",
+          "blaster"
+        ],
+        "interval_ms": 1000,
+        "max_alive": 25,
+        "safe_radius": 200
+      }
+    ]
+  },
+  "combat": true,
+  "unsupported": [
+    "No inventory",
+    "No fetch quests",
+    "No keys",
+    "No dialogue",
+    "No collectible objectives"
+  ]
+}

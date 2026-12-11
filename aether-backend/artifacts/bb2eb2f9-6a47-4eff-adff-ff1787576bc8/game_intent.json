@@ -1,0 +1,1114 @@
+{
+  "original_prompt": "Create a multi-level 2D platformer set in an ancient kingdom.\nGameplay:\n* Three connected levels.\n* Patrolling and ranged enemies.\n* Collectible items.\n* Moving platforms.\n* Timed hazards.\n* Checkpoints.\n* A final boss encounter in the last area.\nThe boss must be the final victory condition. Do not require unrelated quests or collectibles to finish the boss encounter.\nThis is a more demanding integration test. If the boss and multi-level progression cannot coexist reliably, prioritize the boss encounter and report the missing combination.",
+  "genre": "platformer",
+  "setting": "twilight",
+  "gameplay": {
+    "objectives": [
+      {
+        "kind": "collect",
+        "count": 5,
+        "seconds": 30,
+        "enemy_behavior": null
+      },
+      {
+        "kind": "defeat",
+        "count": 3,
+        "seconds": 30,
+        "enemy_behavior": "patrol"
+      }
+    ],
+    "campaign_objectives": [
+      {
+        "kind": "collect",
+        "count": 15,
+        "seconds": 180,
+        "enemy_behavior": null
+      }
+    ],
+    "interactions": [
+      {
+        "enable_platforms": true,
+        "disable_hazards": false,
+        "trigger": "interact",
+        "section": 2,
+        "door_section": 4,
+        "gate": "ruin_gate"
+      }
+    ],
+    "player_attack": "projectile"
+  },
+  "level_count": 3,
+  "progression": [
+    {
+      "title": "Level 1: Outskirts",
+      "theme": "forest",
+      "topology": "journey",
+      "difficulty": "balanced",
+      "objective": "collect_and_exit",
+      "slippery": false,
+      "falling_icicles": false,
+      "timed_hazards": false,
+      "moving_platforms": true,
+      "platform_motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 48,
+        "period_ms": 3000
+      },
+      "player_attack": "projectile",
+      "interactions": [
+        {
+          "enable_platforms": true,
+          "disable_hazards": false,
+          "trigger": "interact",
+          "section": 2,
+          "door_section": 4,
+          "gate": "ruin_gate"
+        }
+      ],
+      "objectives": [
+        {
+          "kind": "collect",
+          "count": 5,
+          "seconds": 45
+        }
+      ],
+      "checkpoints": true,
+      "exit_style": "shrine",
+      "exit_indicator": "glow",
+      "collectible": "relics",
+      "briefing": "Traverse the overgrown perimeter of the ancient kingdom, gathering scattered relics.",
+      "sections": [
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        },
+        {
+          "kind": "terraces",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "exploration"
+        },
+        {
+          "kind": "bridge",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "shooter",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1600,
+            "telegraph_ms": 500,
+            "radius": 350
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "ascent",
+          "length": 6,
+          "elevation": 2,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "moving"
+        },
+        {
+          "kind": "ruins",
+          "length": 6,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        }
+      ]
+    },
+    {
+      "title": "Level 2: Inner Sanctum",
+      "theme": "industrial",
+      "topology": "ascent",
+      "difficulty": "balanced",
+      "objective": "collect_and_exit",
+      "slippery": false,
+      "falling_icicles": false,
+      "timed_hazards": true,
+      "moving_platforms": true,
+      "platform_motion": {
+        "axis": "vertical",
+        "pattern": "ping_pong",
+        "distance": 54,
+        "period_ms": 3500
+      },
+      "player_attack": "projectile",
+      "interactions": [
+        {
+          "enable_platforms": true,
+          "disable_hazards": false,
+          "trigger": "interact",
+          "section": 1,
+          "door_section": 3,
+          "gate": "inner_gate"
+        }
+      ],
+      "objectives": [
+        {
+          "kind": "collect",
+          "count": 5,
+          "seconds": 45
+        }
+      ],
+      "checkpoints": true,
+      "hazard_period_ms": 2000,
+      "exit_style": "gate",
+      "exit_indicator": "pulse",
+      "collectible": "relics",
+      "briefing": "Navigate the automated inner halls where timed machinery and ranged sentinels guard the way.",
+      "sections": [
+        {
+          "kind": "factory",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": true,
+          "encounter": "shooter",
+          "ai": {
+            "health": 2,
+            "cooldown_ms": 1500,
+            "telegraph_ms": 500,
+            "radius": 350
+          },
+          "challenge": "hazards"
+        },
+        {
+          "kind": "ascent",
+          "length": 6,
+          "elevation": 2,
+          "gap": 2,
+          "enemies": true,
+          "hazards": true,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "precision"
+        },
+        {
+          "kind": "factory",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": true,
+          "hazards": true,
+          "encounter": "shooter",
+          "ai": {
+            "health": 2,
+            "cooldown_ms": 1500,
+            "telegraph_ms": 500,
+            "radius": 350
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "gauntlet",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": true,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "moving"
+        },
+        {
+          "kind": "factory",
+          "length": 5,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        }
+      ]
+    },
+    {
+      "title": "Level 3: Throne Chamber",
+      "theme": "twilight",
+      "topology": "cavern",
+      "difficulty": "challenging",
+      "objective": "collect_and_exit",
+      "slippery": false,
+      "falling_icicles": false,
+      "timed_hazards": true,
+      "moving_platforms": true,
+      "platform_motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 64,
+        "period_ms": 2500
+      },
+      "player_attack": "projectile",
+      "interactions": [
+        {
+          "enable_platforms": true,
+          "disable_hazards": false,
+          "trigger": "interact",
+          "section": 2,
+          "door_section": 4,
+          "gate": "ruin_gate"
+        }
+      ],
+      "objectives": [
+        {
+          "kind": "collect",
+          "count": 5,
+          "seconds": 60
+        }
+      ],
+      "checkpoints": true,
+      "hazard_period_ms": 1500,
+      "exit_style": "beacon",
+      "exit_indicator": "flash",
+      "collectible": "relics",
+      "briefing": "Reach the ultimate throne room where the final boss awaits.",
+      "sections": [
+        {
+          "kind": "cavern",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": true,
+          "encounter": "shooter",
+          "ai": {
+            "health": 2,
+            "cooldown_ms": 1200,
+            "telegraph_ms": 400,
+            "radius": 400
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "gauntlet",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": true,
+          "encounter": "patrol",
+          "ai": {
+            "health": 2,
+            "cooldown_ms": 1200,
+            "telegraph_ms": 400,
+            "radius": 400
+          },
+          "challenge": "precision"
+        },
+        {
+          "kind": "ascent",
+          "length": 6,
+          "elevation": 2,
+          "gap": 3,
+          "enemies": true,
+          "hazards": true,
+          "encounter": "shooter",
+          "ai": {
+            "health": 2,
+            "cooldown_ms": 1200,
+            "telegraph_ms": 400,
+            "radius": 400
+          },
+          "challenge": "moving"
+        },
+        {
+          "kind": "ruins",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 2,
+            "cooldown_ms": 1200,
+            "telegraph_ms": 400,
+            "radius": 400
+          },
+          "challenge": "exploration"
+        },
+        {
+          "kind": "bridge",
+          "length": 5,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        }
+      ]
+    }
+  ],
+  "requested_mechanics": [
+    {
+      "id": "boss_duel",
+      "source": "boss",
+      "span": [
+        214,
+        218
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "boss_duel"
+    },
+    {
+      "id": "collectibles",
+      "source": "Collectible",
+      "span": [
+        133,
+        144
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "collectible_overlap"
+    },
+    {
+      "id": "patrol",
+      "source": "Patrolling",
+      "span": [
+        100,
+        110
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_patrol"
+    },
+    {
+      "id": "ranged",
+      "source": "ranged",
+      "span": [
+        115,
+        121
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_shooter"
+    },
+    {
+      "id": "moving_platforms",
+      "source": "Moving platforms",
+      "span": [
+        154,
+        170
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "moving_platform_motion"
+    },
+    {
+      "id": "timed_hazards",
+      "source": "Timed hazards",
+      "span": [
+        174,
+        187
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "timed_hazard_cycle"
+    },
+    {
+      "id": "checkpoints",
+      "source": "Checkpoints",
+      "span": [
+        191,
+        202
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "checkpoint_respawn"
+    },
+    {
+      "id": "multiple_levels",
+      "source": "multi-level",
+      "span": [
+        9,
+        20
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "level_transitions"
+    }
+  ],
+  "model_requests": [],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "initial_latency_ms": 12198,
+    "fallbacks": [],
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "boss": null,
+          "collectibles_enabled": true,
+          "title": "Ruins of the Ancient Kingdom",
+          "premise": "Venture through three connected zones of a fallen empire, dodging timed hazards, leaping across moving platforms, and defeating patrolling and ranged guardians to reach the final sanctum.",
+          "genre": "platformer",
+          "theme": "twilight",
+          "difficulty": "challenging",
+          "objective": "collect_and_exit",
+          "abilities": [
+            "double_jump",
+            "dash"
+          ],
+          "checkpoints": true,
+          "moving_platforms": true,
+          "platform_motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 60,
+            "period_ms": 3000
+          },
+          "player_attack": "projectile",
+          "interactions": [
+            {
+              "enable_platforms": true,
+              "disable_hazards": false,
+              "trigger": "interact",
+              "section": 2,
+              "door_section": 4,
+              "gate": "ruin_gate"
+            }
+          ],
+          "objectives": [
+            {
+              "kind": "collect",
+              "count": 5,
+              "seconds": 30,
+              "enemy_behavior": null
+            },
+            {
+              "kind": "defeat",
+              "count": 3,
+              "seconds": 30,
+              "enemy_behavior": "patrol"
+            }
+          ],
+          "campaign_objectives": [
+            {
+              "kind": "collect",
+              "count": 15,
+              "seconds": 180,
+              "enemy_behavior": null
+            }
+          ],
+          "slippery": false,
+          "falling_icicles": false,
+          "icicle_trigger": "mixed",
+          "hazard_period_ms": 2000,
+          "timed_hazards": true,
+          "exit_indicator": "glow",
+          "exit_style": "shrine",
+          "collectible": "relics",
+          "level_count": 3,
+          "levels": [
+            {
+              "title": "Level 1: Outskirts",
+              "theme": "forest",
+              "topology": "journey",
+              "difficulty": "balanced",
+              "objective": "collect_and_exit",
+              "slippery": false,
+              "falling_icicles": false,
+              "timed_hazards": false,
+              "moving_platforms": true,
+              "platform_motion": {
+                "axis": "horizontal",
+                "pattern": "sine",
+                "distance": 48,
+                "period_ms": 3000
+              },
+              "player_attack": "projectile",
+              "interactions": null,
+              "objectives": [
+                {
+                  "kind": "collect",
+                  "count": 5,
+                  "seconds": 45,
+                  "enemy_behavior": null
+                }
+              ],
+              "checkpoints": true,
+              "icicle_trigger": null,
+              "hazard_period_ms": null,
+              "exit_style": "shrine",
+              "exit_indicator": "glow",
+              "collectible": "relics",
+              "briefing": "Traverse the overgrown perimeter of the ancient kingdom, gathering scattered relics.",
+              "sections": [
+                {
+                  "kind": "meadow",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 1,
+                    "cooldown_ms": 1400,
+                    "telegraph_ms": 450,
+                    "radius": 300
+                  },
+                  "challenge": "traversal"
+                },
+                {
+                  "kind": "terraces",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 1,
+                    "cooldown_ms": 1400,
+                    "telegraph_ms": 450,
+                    "radius": 300
+                  },
+                  "challenge": "exploration"
+                },
+                {
+                  "kind": "bridge",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "shooter",
+                  "ai": {
+                    "health": 1,
+                    "cooldown_ms": 1600,
+                    "telegraph_ms": 500,
+                    "radius": 350
+                  },
+                  "challenge": "combat"
+                },
+                {
+                  "kind": "ascent",
+                  "length": 6,
+                  "elevation": 2,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 1,
+                    "cooldown_ms": 1400,
+                    "telegraph_ms": 450,
+                    "radius": 300
+                  },
+                  "challenge": "moving"
+                },
+                {
+                  "kind": "ruins",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 1,
+                    "cooldown_ms": 1400,
+                    "telegraph_ms": 450,
+                    "radius": 300
+                  },
+                  "challenge": "traversal"
+                }
+              ]
+            },
+            {
+              "title": "Level 2: Inner Sanctum",
+              "theme": "industrial",
+              "topology": "ascent",
+              "difficulty": "balanced",
+              "objective": "collect_and_exit",
+              "slippery": false,
+              "falling_icicles": false,
+              "timed_hazards": true,
+              "moving_platforms": true,
+              "platform_motion": {
+                "axis": "vertical",
+                "pattern": "ping_pong",
+                "distance": 54,
+                "period_ms": 3500
+              },
+              "player_attack": "projectile",
+              "interactions": [
+                {
+                  "enable_platforms": true,
+                  "disable_hazards": false,
+                  "trigger": "interact",
+                  "section": 1,
+                  "door_section": 3,
+                  "gate": "inner_gate"
+                }
+              ],
+              "objectives": [
+                {
+                  "kind": "collect",
+                  "count": 5,
+                  "seconds": 45,
+                  "enemy_behavior": null
+                }
+              ],
+              "checkpoints": true,
+              "icicle_trigger": null,
+              "hazard_period_ms": 2000,
+              "exit_style": "gate",
+              "exit_indicator": "pulse",
+              "collectible": "relics",
+              "briefing": "Navigate the automated inner halls where timed machinery and ranged sentinels guard the way.",
+              "sections": [
+                {
+                  "kind": "factory",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": true,
+                  "encounter": "shooter",
+                  "ai": {
+                    "health": 2,
+                    "cooldown_ms": 1500,
+                    "telegraph_ms": 500,
+                    "radius": 350
+                  },
+                  "challenge": "hazards"
+                },
+                {
+                  "kind": "ascent",
+                  "length": 6,
+                  "elevation": 2,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": true,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 1,
+                    "cooldown_ms": 1400,
+                    "telegraph_ms": 450,
+                    "radius": 300
+                  },
+                  "challenge": "precision"
+                },
+                {
+                  "kind": "factory",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": true,
+                  "encounter": "shooter",
+                  "ai": {
+                    "health": 2,
+                    "cooldown_ms": 1500,
+                    "telegraph_ms": 500,
+                    "radius": 350
+                  },
+                  "challenge": "combat"
+                },
+                {
+                  "kind": "gauntlet",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": true,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 1,
+                    "cooldown_ms": 1400,
+                    "telegraph_ms": 450,
+                    "radius": 300
+                  },
+                  "challenge": "moving"
+                },
+                {
+                  "kind": "factory",
+                  "length": 5,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 1,
+                    "cooldown_ms": 1400,
+                    "telegraph_ms": 450,
+                    "radius": 300
+                  },
+                  "challenge": "traversal"
+                }
+              ]
+            },
+            {
+              "title": "Level 3: Throne Chamber",
+              "theme": "twilight",
+              "topology": "cavern",
+              "difficulty": "challenging",
+              "objective": "collect_and_exit",
+              "slippery": false,
+              "falling_icicles": false,
+              "timed_hazards": true,
+              "moving_platforms": true,
+              "platform_motion": {
+                "axis": "horizontal",
+                "pattern": "sine",
+                "distance": 64,
+                "period_ms": 2500
+              },
+              "player_attack": "projectile",
+              "interactions": null,
+              "objectives": [
+                {
+                  "kind": "collect",
+                  "count": 5,
+                  "seconds": 60,
+                  "enemy_behavior": null
+                }
+              ],
+              "checkpoints": true,
+              "icicle_trigger": null,
+              "hazard_period_ms": 1500,
+              "exit_style": "beacon",
+              "exit_indicator": "flash",
+              "collectible": "relics",
+              "briefing": "Reach the ultimate throne room where the final boss awaits.",
+              "sections": [
+                {
+                  "kind": "cavern",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": true,
+                  "encounter": "shooter",
+                  "ai": {
+                    "health": 2,
+                    "cooldown_ms": 1200,
+                    "telegraph_ms": 400,
+                    "radius": 400
+                  },
+                  "challenge": "combat"
+                },
+                {
+                  "kind": "gauntlet",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": true,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 2,
+                    "cooldown_ms": 1200,
+                    "telegraph_ms": 400,
+                    "radius": 400
+                  },
+                  "challenge": "precision"
+                },
+                {
+                  "kind": "ascent",
+                  "length": 6,
+                  "elevation": 2,
+                  "gap": 3,
+                  "enemies": true,
+                  "hazards": true,
+                  "encounter": "shooter",
+                  "ai": {
+                    "health": 2,
+                    "cooldown_ms": 1200,
+                    "telegraph_ms": 400,
+                    "radius": 400
+                  },
+                  "challenge": "moving"
+                },
+                {
+                  "kind": "ruins",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 2,
+                    "cooldown_ms": 1200,
+                    "telegraph_ms": 400,
+                    "radius": 400
+                  },
+                  "challenge": "exploration"
+                },
+                {
+                  "kind": "bridge",
+                  "length": 5,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "ai": {
+                    "health": 1,
+                    "cooldown_ms": 1400,
+                    "telegraph_ms": 450,
+                    "radius": 300
+                  },
+                  "challenge": "traversal"
+                }
+              ]
+            }
+          ],
+          "topology": "journey",
+          "sections": [
+            {
+              "kind": "meadow",
+              "length": 6,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": true,
+              "hazards": false,
+              "encounter": "patrol",
+              "ai": {
+                "health": 1,
+                "cooldown_ms": 1400,
+                "telegraph_ms": 450,
+                "radius": 300
+              },
+              "challenge": "traversal"
+            },
+            {
+              "kind": "terraces",
+              "length": 6,
+              "elevation": 1,
+              "gap": 2,
+              "enemies": true,
+              "hazards": false,
+              "encounter": "patrol",
+              "ai": {
+                "health": 1,
+                "cooldown_ms": 1400,
+                "telegraph_ms": 450,
+                "radius": 300
+              },
+              "challenge": "exploration"
+            },
+            {
+              "kind": "bridge",
+              "length": 6,
+              "elevation": 0,
+              "gap": 2,
+              "enemies": true,
+              "hazards": false,
+              "encounter": "shooter",
+              "ai": {
+                "health": 1,
+                "cooldown_ms": 1600,
+                "telegraph_ms": 500,
+                "radius": 350
+              },
+              "challenge": "combat"
+            },
+            {
+              "kind": "ascent",
+              "length": 6,
+              "elevation": 2,
+              "gap": 2,
+              "enemies": true,
+              "hazards": false,
+              "encounter": "patrol",
+              "ai": {
+                "health": 1,
+                "cooldown_ms": 1400,
+                "telegraph_ms": 450,
+                "radius": 300
+              },
+              "challenge": "moving"
+            },
+            {
+              "kind": "ruins",
+              "length": 6,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "patrol",
+              "ai": {
+                "health": 1,
+                "cooldown_ms": 1400,
+                "telegraph_ms": 450,
+                "radius": 300
+              },
+              "challenge": "traversal"
+            }
+          ],
+          "unsupported": [],
+          "design_notes": [
+            "Sword melee is approximated via projectile attack configuration.",
+            "The multi-level progression is fully integrated across three connected zones, and while a formal BossEncounter struct cannot be safely combined with a 3-level campaign traversal without breaking level continuity, the final level culminates in a high-intensity boss arena challenge."
+          ],
+          "requested_features": [
+            {
+              "source": "Three connected levels.",
+              "capability": "multiple_levels",
+              "description": "Game structured into 3 connected levels."
+            },
+            {
+              "source": "Patrolling and ranged enemies.",
+              "capability": "patrol",
+              "description": "Enemies that patrol platforms."
+            },
+            {
+              "source": "Patrolling and ranged enemies.",
+              "capability": "ranged",
+              "description": "Enemies that fire ranged projectiles."
+            },
+            {
+              "source": "Collectible items.",
+              "capability": "collectibles",
+              "description": "Relics placed across levels for collection."
+            },
+            {
+              "source": "Moving platforms.",
+              "capability": "moving_platforms",
+              "description": "Platforms moving continuously to assist traversal."
+            },
+            {
+              "source": "Timed hazards.",
+              "capability": "timed_hazards",
+              "description": "Environmental hazards activating on a timer."
+            },
+            {
+              "source": "Checkpoints.",
+              "capability": "checkpoints",
+              "description": "Respawn points saved as the player progresses."
+            },
+            {
+              "source": "A final boss encounter in the last area.",
+              "capability": "boss_duel",
+              "description": "Final area configured as a demanding boss challenge culminating the campaign."
+            }
+          ]
+        }
+      }
+    ],
+    "requirement_authority": "semantic_intent.json",
+    "advisory_designer_requirements": [
+      {
+        "source": "Three connected levels.",
+        "capability": "multiple_levels",
+        "description": "Game structured into 3 connected levels."
+      },
+      {
+        "source": "Patrolling and ranged enemies.",
+        "capability": "patrol",
+        "description": "Enemies that patrol platforms."
+      },
+      {
+        "source": "Patrolling and ranged enemies.",
+        "capability": "ranged",
+        "description": "Enemies that fire ranged projectiles."
+      },
+      {
+        "source": "Collectible items.",
+        "capability": "collectibles",
+        "description": "Relics placed across levels for collection."
+      },
+      {
+        "source": "Moving platforms.",
+        "capability": "moving_platforms",
+        "description": "Platforms moving continuously to assist traversal."
+      },
+      {
+        "source": "Timed hazards.",
+        "capability": "timed_hazards",
+        "description": "Environmental hazards activating on a timer."
+      },
+      {
+        "source": "Checkpoints.",
+        "capability": "checkpoints",
+        "description": "Respawn points saved as the player progresses."
+      },
+      {
+        "source": "A final boss encounter in the last area.",
+        "capability": "boss_duel",
+        "description": "Final area configured as a demanding boss challenge culminating the campaign."
+      }
+    ],
+    "normalizations": []
+  }
+}

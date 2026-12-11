@@ -1,0 +1,79 @@
+{
+  "design_hash": "7bb8d264110672da",
+  "source": "model",
+  "cards": [
+    {
+      "id": "vault_setting",
+      "title": "Vault Setting",
+      "icon": "setting",
+      "summary": "Configure the twilight frost cavern atmosphere and challenge level.",
+      "tags": [
+        "Frost",
+        "Twilight",
+        "Cavern"
+      ],
+      "controls": [
+        "theme",
+        "difficulty",
+        "level_count"
+      ]
+    },
+    {
+      "id": "frost_traversal",
+      "title": "Traversal",
+      "icon": "traversal",
+      "summary": "Master agile leaps, dashes, and moving platforms across icy chasms.",
+      "tags": [
+        "Platformer",
+        "Agility",
+        "Ice"
+      ],
+      "controls": [
+        "topology",
+        "double_jump",
+        "dash",
+        "gap_size",
+        "moving_platforms",
+        "slippery"
+      ]
+    },
+    {
+      "id": "cavern_dangers",
+      "title": "Hazards & Foes",
+      "icon": "hazards",
+      "summary": "Evade sharp spikes and swarming patrollers in the deep freeze.",
+      "tags": [
+        "Danger",
+        "Enemies",
+        "Spikes"
+      ],
+      "controls": [
+        "enemy_density",
+        "enemy_types",
+        "player_attack",
+        "spikes",
+        "falling_icicles",
+        "timed_hazards"
+      ]
+    },
+    {
+      "id": "relic_rewards",
+      "title": "Relics & Goals",
+      "icon": "rewards",
+      "summary": "Collect ancient relics and navigate safely to the exit.",
+      "tags": [
+        "Relics",
+        "Objective",
+        "Escape"
+      ],
+      "controls": [
+        "collectibles_enabled",
+        "collectible",
+        "objective",
+        "checkpoints",
+        "exit_style",
+        "exit_indicator"
+      ]
+    }
+  ]
+}

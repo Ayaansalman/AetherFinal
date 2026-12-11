@@ -1,0 +1,367 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            5,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        },
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            6,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        },
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            7,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        },
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            8,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        },
+        {
+          "type": "string_type",
+          "loc": [
+            "requirements",
+            9,
+            "verification"
+          ],
+          "msg": "Input should be a valid string"
+        }
+      ],
+      "candidate": {
+        "genre": "adventure",
+        "loop": "Survive the alien laboratory for 60 seconds against spawning shooter and chaser enemies with 4 HP.",
+        "control": "top_down",
+        "perspective": "top_down",
+        "structure": "arena",
+        "loops": [
+          "survival",
+          "combat",
+          "avoidance"
+        ],
+        "requirements": [
+          {
+            "source": "viewed from above",
+            "meaning": "Top-down perspective and movement controls",
+            "capability": "top_down_movement",
+            "status": "planned",
+            "verification": "top_down_horizontal_movement",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "I have 4 HP",
+            "meaning": "Player starts with 4 health points and loses upon depletion",
+            "capability": "health_damage",
+            "status": "planned",
+            "verification": "composition_health_loss",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "hold out for 60 seconds",
+            "meaning": "Win condition is surviving for a duration of 60 seconds",
+            "capability": "survival_time",
+            "status": "planned",
+            "verification": "composition_survival_score",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "two alien types. Some hunt me down, while others stay back and launch 3 energy shots at me, half a second apart, before self-destructing",
+            "meaning": "Enemies consist of chasers and timed shooters with projectile sequences",
+            "capability": "enemy_roles",
+            "status": "planned",
+            "verification": "composition_enemy_roles",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "Enemies should appear at unpredictable but fair positions",
+            "meaning": "Spawning system places enemies at safe radius intervals",
+            "capability": "enemy_spawning",
+            "status": "planned",
+            "verification": "composition_safe_spawning",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "I don't want any fetch quests, keys, dialogue, or collectible objectives",
+            "meaning": "No quests or inventory items are present",
+            "capability": "no_inventory",
+            "status": "planned",
+            "verification": null,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "no fetch quests, keys, dialogue, or collectible objectives",
+            "meaning": "No quests or NPCs are present",
+            "capability": "no_quests",
+            "status": "planned",
+            "verification": null,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "no fetch quests, keys, dialogue, or collectible objectives",
+            "meaning": "No NPCs are present",
+            "capability": "no_npcs",
+            "status": "planned",
+            "verification": null,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "no fetch quests, keys, dialogue, or collectible objectives",
+            "meaning": "No collectible items are present",
+            "capability": "no_collectibles",
+            "status": "planned",
+            "verification": null,
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "atmospheric, with animated energy effects and distinct enemy appearances",
+            "meaning": "Visual theme applied to the laboratory arena",
+            "capability": "visual_theme",
+            "status": "planned",
+            "verification": null,
+            "scope": "game",
+            "mandatory": true
+          }
+        ],
+        "gameplay": {
+          "feedback": "clear",
+          "health": 4,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "survive",
+          "duration_seconds": 60,
+          "scoring": "survival_time",
+          "archetypes": [
+            {
+              "id": "alien_chaser",
+              "name": "Hunter Drone",
+              "behavior": "chase",
+              "speed": 95,
+              "health": 2,
+              "attack": null
+            },
+            {
+              "id": "alien_shooter",
+              "name": "Energy Turret",
+              "behavior": "shooter",
+              "speed": 0,
+              "health": 2,
+              "attack": {
+                "interval_ms": 500,
+                "shots": 3,
+                "windup_ms": 300,
+                "projectile_speed": 220,
+                "after": "despawn"
+              }
+            }
+          ],
+          "spawns": [
+            {
+              "id": "lab_spawner",
+              "archetypes": [
+                "alien_chaser",
+                "alien_shooter"
+              ],
+              "interval_ms": 1500,
+              "max_alive": 16,
+              "safe_radius": 220
+            }
+          ]
+        }
+      }
+    },
+    {
+      "attempt": 2,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "loc": [],
+          "msg": "requirements.6.source must quote an exact contiguous substring of the original prompt; invalid source: 'no fetch quests, keys, dialogue, or collectible objectives'"
+        }
+      ],
+      "candidate": {
+        "genre": "adventure",
+        "loop": "Survive the alien laboratory for 60 seconds against spawning shooter and chaser enemies with 4 HP.",
+        "control": "top_down",
+        "perspective": "top_down",
+        "structure": "arena",
+        "loops": [
+          "survival",
+          "combat",
+          "avoidance"
+        ],
+        "requirements": [
+          {
+            "source": "viewed from above",
+            "meaning": "Top-down perspective and movement controls",
+            "capability": "top_down_movement",
+            "status": "planned",
+            "verification": "top_down_horizontal_movement",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "I have 4 HP",
+            "meaning": "Player starts with 4 health points and loses upon depletion",
+            "capability": "health_damage",
+            "status": "planned",
+            "verification": "composition_health_loss",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "hold out for 60 seconds",
+            "meaning": "Win condition is surviving for a duration of 60 seconds",
+            "capability": "survival_time",
+            "status": "planned",
+            "verification": "composition_survival_score",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "two alien types. Some hunt me down, while others stay back and launch 3 energy shots at me, half a second apart, before self-destructing",
+            "meaning": "Enemies consist of chasers and timed shooters with projectile sequences",
+            "capability": "enemy_roles",
+            "status": "planned",
+            "verification": "composition_enemy_roles",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "Enemies should appear at unpredictable but fair positions",
+            "meaning": "Spawning system places enemies at safe radius intervals",
+            "capability": "enemy_spawning",
+            "status": "planned",
+            "verification": "composition_safe_spawning",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "I don't want any fetch quests, keys, dialogue, or collectible objectives",
+            "meaning": "No quests or inventory items are present",
+            "capability": "no_inventory",
+            "status": "planned",
+            "verification": "no_inventory",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "no fetch quests, keys, dialogue, or collectible objectives",
+            "meaning": "No quests or NPCs are present",
+            "capability": "no_quests",
+            "status": "planned",
+            "verification": "no_quests",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "no fetch quests, keys, dialogue, or collectible objectives",
+            "meaning": "No NPCs are present",
+            "capability": "no_npcs",
+            "status": "planned",
+            "verification": "no_npcs",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "no fetch quests, keys, dialogue, or collectible objectives",
+            "meaning": "No collectible items are present",
+            "capability": "no_collectibles",
+            "status": "planned",
+            "verification": "no_collectibles",
+            "scope": "game",
+            "mandatory": true
+          },
+          {
+            "source": "atmospheric, with animated energy effects and distinct enemy appearances",
+            "meaning": "Visual theme applied to the laboratory arena",
+            "capability": "visual_theme",
+            "status": "planned",
+            "verification": "visual_theme",
+            "scope": "game",
+            "mandatory": true
+          }
+        ],
+        "gameplay": {
+          "feedback": "clear",
+          "health": 4,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "survive",
+          "duration_seconds": 60,
+          "scoring": "survival_time",
+          "archetypes": [
+            {
+              "id": "alien_chaser",
+              "name": "Hunter Drone",
+              "behavior": "chase",
+              "speed": 95,
+              "health": 2,
+              "attack": null
+            },
+            {
+              "id": "alien_shooter",
+              "name": "Energy Turret",
+              "behavior": "shooter",
+              "speed": 0,
+              "health": 2,
+              "attack": {
+                "interval_ms": 500,
+                "shots": 3,
+                "windup_ms": 300,
+                "projectile_speed": 220,
+                "after": "despawn"
+              }
+            }
+          ],
+          "spawns": [
+            {
+              "id": "lab_spawner",
+              "archetypes": [
+                "alien_chaser",
+                "alien_shooter"
+              ],
+              "interval_ms": 1500,
+              "max_alive": 16,
+              "safe_radius": 220
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "maximum_corrections": 1,
+  "original_prompt": "Make me a frantic arcade survival game viewed from above.\n\nI'm a tiny space pilot trapped inside an alien laboratory. I have 4 HP, and I need to hold out for 60 seconds to escape.\n\nThere are two alien types. Some hunt me down, while others stay back and launch 3 energy shots at me, half a second apart, before self-destructing.\n\nEnemies should appear at unpredictable but fair positions. Make the final 20 seconds noticeably more intense.\n\nI win if I survive the full minute, and lose if I run out of health.\n\nI don't want any fetch quests, keys, dialogue, or collectible objectives. Make the laboratory atmospheric, with animated energy effects and distinct enemy appearances."
+}

@@ -1,0 +1,1375 @@
+{
+  "genre": "adventure",
+  "loop": "Explore the abandoned laboratory, avoid environmental hazards, activate switches, collect the access card, unlock the security door, and reach the exit.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "top-down adventure",
+      "id": "req_c143709ba080",
+      "meaning": "Top-down adventure gameplay perspective and movement",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "top_down_horizontal_movement",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+      "id": "req_4c15f31c7d5c",
+      "meaning": "Patrol guard archetype",
+      "capability": "enemy_roles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_enemy_roles",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+      "id": "req_b0f64344ff90",
+      "meaning": "Chasing enemy archetype",
+      "capability": "enemy_roles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_enemy_roles",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+      "id": "req_5cdeaf8cea39",
+      "meaning": "Ranged enemy archetype",
+      "capability": "attack_sequence",
+      "status": "planned",
+      "depends_on": [
+        "enemy_roles",
+        "health_damage"
+      ],
+      "verification": "composition_attack_sequence",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player has three health points.",
+      "id": "req_12212f91216e",
+      "meaning": "Player health pool of 3",
+      "capability": "health_damage",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_health_loss",
+      "biomes": [],
+      "count": 3,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include two laboratory sections connected by corridors.",
+      "id": "req_0e044a873011",
+      "meaning": "Two distinct connected map areas",
+      "capability": "biome_regions",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "biome_regions",
+      "biomes": [],
+      "count": 2,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "A switch must be activated to unlock the final security door.",
+      "id": "req_f64dfdfc3360",
+      "meaning": "Activate a switch to complete an objective",
+      "capability": "quest_activate",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "quest_activate",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include a collectible access card stored in the player's inventory.",
+      "id": "req_af013ca8c0c5",
+      "meaning": "Collect an item for inventory and quest progression",
+      "capability": "quest_collect",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "quest_collect",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "A switch must be activated to unlock the final security door.",
+      "id": "req_2109172c5248",
+      "meaning": "Unlock the final security door using the switch and access card",
+      "capability": "quest_unlock",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "quest_unlock",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player must reach the exit.",
+      "id": "req_dd6432bfd40e",
+      "meaning": "Reach the treasure or final exit to complete the adventure",
+      "capability": "treasure_finish",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "adventure_completion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "abandoned laboratory",
+      "id": "req_ab275d5c9ada",
+      "meaning": "Laboratory visual theme",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "combat",
+    "quest"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 3,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "quests",
+    "duration_seconds": null,
+    "scoring": "none",
+    "archetypes": [
+      {
+        "id": "patrol_guard",
+        "name": "Patrol Guard",
+        "behavior": "patrol",
+        "speed": 60,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "chase_bot",
+        "name": "Chasing Droid",
+        "behavior": "chase",
+        "speed": 75,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "ranged_turret",
+        "name": "Security Turret",
+        "behavior": "shooter",
+        "speed": 0,
+        "health": 3,
+        "attack": {
+          "interval_ms": 2000,
+          "shots": 5,
+          "windup_ms": 400,
+          "projectile_speed": 160,
+          "after": "repeat"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "lab_spawn",
+        "archetypes": [
+          "patrol_guard",
+          "chase_bot",
+          "ranged_turret"
+        ],
+        "interval_ms": 4000,
+        "max_alive": 6,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "Capability/control mismatch: [{\"capability\": \"patrol_enemies\", \"reason\": \"Capability requires controls platform\"}]"
+          }
+        ],
+        "candidate": {
+          "genre": "adventure",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loop": "Explore the abandoned laboratory, avoid environmental hazards, activate switches, collect the access card, unlock the security door, and reach the exit.",
+          "loops": [
+            "exploration",
+            "combat",
+            "quest"
+          ],
+          "control": "top_down",
+          "arcade": null,
+          "requirements": [
+            {
+              "source": "top-down adventure",
+              "meaning": "Top-down adventure gameplay perspective and movement",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "top_down_horizontal_movement",
+              "biomes": [],
+              "count": null
+            },
+            {
+              "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+              "meaning": "Patrol guard archetype",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "enemy_patrol",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+              "meaning": "Chasing enemy archetype",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "composition_enemy_roles",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+              "meaning": "Ranged enemy archetype",
+              "capability": "attack_sequence",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [
+                "enemy_roles",
+                "health_damage"
+              ],
+              "verification": "composition_attack_sequence",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "The player has three health points.",
+              "meaning": "Player health pool of 3",
+              "capability": "health_damage",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "composition_health_loss",
+              "biomes": [],
+              "count": 3
+            },
+            {
+              "source": "Include two laboratory sections connected by corridors.",
+              "meaning": "Two distinct connected map areas",
+              "capability": "biome_regions",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "biome_regions",
+              "biomes": [],
+              "count": 2
+            },
+            {
+              "source": "A switch must be activated to unlock the final security door.",
+              "meaning": "Activate a switch to complete an objective",
+              "capability": "quest_activate",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "quest_activate",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "Include a collectible access card stored in the player's inventory.",
+              "meaning": "Collect an item for inventory and quest progression",
+              "capability": "quest_collect",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "quest_collect",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "A switch must be activated to unlock the final security door.",
+              "meaning": "Unlock the final security door using the switch and access card",
+              "capability": "quest_unlock",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "quest_unlock",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "The player must reach the exit.",
+              "meaning": "Reach the treasure or final exit to complete the adventure",
+              "capability": "treasure_finish",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "adventure_completion",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "abandoned laboratory",
+              "meaning": "Laboratory visual theme",
+              "capability": "visual_theme",
+              "status": "planned",
+              "category": "presentation",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null
+            }
+          ],
+          "gameplay": {
+            "feedback": "clear",
+            "health": 3,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "quests",
+            "duration_seconds": null,
+            "scoring": "none",
+            "archetypes": [
+              {
+                "id": "patrol_guard",
+                "name": "Patrol Guard",
+                "behavior": "patrol",
+                "speed": 60,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "chase_bot",
+                "name": "Chasing Droid",
+                "behavior": "chase",
+                "speed": 75,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "ranged_turret",
+                "name": "Security Turret",
+                "behavior": "shooter",
+                "speed": 0,
+                "health": 3,
+                "attack": {
+                  "interval_ms": 2000,
+                  "shots": 5,
+                  "windup_ms": 400,
+                  "projectile_speed": 160,
+                  "after": "repeat"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "lab_spawn",
+                "archetypes": [
+                  "patrol_guard",
+                  "chase_bot",
+                  "ranged_turret"
+                ],
+                "interval_ms": 4000,
+                "max_alive": 6,
+                "safe_radius": 220
+              }
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loop": "Explore the abandoned laboratory, avoid environmental hazards, activate switches, collect the access card, unlock the security door, and reach the exit.",
+          "loops": [
+            "exploration",
+            "combat",
+            "quest"
+          ],
+          "control": "top_down",
+          "arcade": null,
+          "requirements": [
+            {
+              "source": "top-down adventure",
+              "meaning": "Top-down adventure gameplay perspective and movement",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "top_down_horizontal_movement",
+              "biomes": [],
+              "count": null
+            },
+            {
+              "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+              "meaning": "Patrol guard archetype",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "composition_enemy_roles",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+              "meaning": "Chasing enemy archetype",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "composition_enemy_roles",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+              "meaning": "Ranged enemy archetype",
+              "capability": "attack_sequence",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [
+                "enemy_roles",
+                "health_damage"
+              ],
+              "verification": "composition_attack_sequence",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "The player has three health points.",
+              "meaning": "Player health pool of 3",
+              "capability": "health_damage",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "composition_health_loss",
+              "biomes": [],
+              "count": 3
+            },
+            {
+              "source": "Include two laboratory sections connected by corridors.",
+              "meaning": "Two distinct connected map areas",
+              "capability": "biome_regions",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "biome_regions",
+              "biomes": [],
+              "count": 2
+            },
+            {
+              "source": "A switch must be activated to unlock the final security door.",
+              "meaning": "Activate a switch to complete an objective",
+              "capability": "quest_activate",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "quest_activate",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "Include a collectible access card stored in the player's inventory.",
+              "meaning": "Collect an item for inventory and quest progression",
+              "capability": "quest_collect",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "quest_collect",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "A switch must be activated to unlock the final security door.",
+              "meaning": "Unlock the final security door using the switch and access card",
+              "capability": "quest_unlock",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "quest_unlock",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "The player must reach the exit.",
+              "meaning": "Reach the treasure or final exit to complete the adventure",
+              "capability": "treasure_finish",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": "adventure_completion",
+              "biomes": [],
+              "count": 1
+            },
+            {
+              "source": "abandoned laboratory",
+              "meaning": "Laboratory visual theme",
+              "capability": "visual_theme",
+              "status": "planned",
+              "category": "presentation",
+              "mandatory": true,
+              "scope": "game",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null
+            }
+          ],
+          "gameplay": {
+            "feedback": "clear",
+            "health": 3,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "quests",
+            "duration_seconds": null,
+            "scoring": "none",
+            "archetypes": [
+              {
+                "id": "patrol_guard",
+                "name": "Patrol Guard",
+                "behavior": "patrol",
+                "speed": 60,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "chase_bot",
+                "name": "Chasing Droid",
+                "behavior": "chase",
+                "speed": 75,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "ranged_turret",
+                "name": "Security Turret",
+                "behavior": "shooter",
+                "speed": 0,
+                "health": 3,
+                "attack": {
+                  "interval_ms": 2000,
+                  "shots": 5,
+                  "windup_ms": 400,
+                  "projectile_speed": 160,
+                  "after": "repeat"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "lab_spawn",
+                "archetypes": [
+                  "patrol_guard",
+                  "chase_bot",
+                  "ranged_turret"
+                ],
+                "interval_ms": 4000,
+                "max_alive": 6,
+                "safe_radius": 220
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "top-down adventure",
+          "meaning": "Top-down adventure gameplay perspective and movement",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null
+        },
+        "after": {
+          "source": "top-down adventure",
+          "meaning": "Top-down adventure gameplay perspective and movement",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "id": "req_c143709ba080"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+          "meaning": "Patrol guard archetype",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "enemy_patrol",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+          "meaning": "Patrol guard archetype",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "enemy_patrol",
+          "biomes": [],
+          "count": null,
+          "id": "req_62e68a7b5707"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+          "meaning": "Chasing enemy archetype",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+          "meaning": "Chasing enemy archetype",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "biomes": [],
+          "count": null,
+          "id": "req_b0f64344ff90"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+          "meaning": "Ranged enemy archetype",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [
+            "enemy_roles",
+            "health_damage"
+          ],
+          "verification": "composition_attack_sequence",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+          "meaning": "Ranged enemy archetype",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [
+            "enemy_roles",
+            "health_damage"
+          ],
+          "verification": "composition_attack_sequence",
+          "biomes": [],
+          "count": null,
+          "id": "req_5cdeaf8cea39"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "The player has three health points.",
+          "meaning": "Player health pool of 3",
+          "capability": "health_damage",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "composition_health_loss",
+          "biomes": [],
+          "count": 3
+        },
+        "after": {
+          "source": "The player has three health points.",
+          "meaning": "Player health pool of 3",
+          "capability": "health_damage",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "composition_health_loss",
+          "biomes": [],
+          "count": 3,
+          "id": "req_12212f91216e"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Include two laboratory sections connected by corridors.",
+          "meaning": "Two distinct connected map areas",
+          "capability": "biome_regions",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "biome_regions",
+          "biomes": [],
+          "count": 2
+        },
+        "after": {
+          "source": "Include two laboratory sections connected by corridors.",
+          "meaning": "Two distinct connected map areas",
+          "capability": "biome_regions",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "biome_regions",
+          "biomes": [],
+          "count": 2,
+          "id": "req_0e044a873011"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "A switch must be activated to unlock the final security door.",
+          "meaning": "Activate a switch to complete an objective",
+          "capability": "quest_activate",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "quest_activate",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "A switch must be activated to unlock the final security door.",
+          "meaning": "Activate a switch to complete an objective",
+          "capability": "quest_activate",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "quest_activate",
+          "biomes": [],
+          "count": null,
+          "id": "req_f64dfdfc3360"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "Include a collectible access card stored in the player's inventory.",
+          "meaning": "Collect an item for inventory and quest progression",
+          "capability": "quest_collect",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "quest_collect",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "Include a collectible access card stored in the player's inventory.",
+          "meaning": "Collect an item for inventory and quest progression",
+          "capability": "quest_collect",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "quest_collect",
+          "biomes": [],
+          "count": null,
+          "id": "req_af013ca8c0c5"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "A switch must be activated to unlock the final security door.",
+          "meaning": "Unlock the final security door using the switch and access card",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "quest_unlock",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "A switch must be activated to unlock the final security door.",
+          "meaning": "Unlock the final security door using the switch and access card",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "quest_unlock",
+          "biomes": [],
+          "count": null,
+          "id": "req_2109172c5248"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.9",
+        "before": {
+          "source": "The player must reach the exit.",
+          "meaning": "Reach the treasure or final exit to complete the adventure",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "The player must reach the exit.",
+          "meaning": "Reach the treasure or final exit to complete the adventure",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "id": "req_dd6432bfd40e"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.10",
+        "before": {
+          "source": "abandoned laboratory",
+          "meaning": "Laboratory visual theme",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null
+        },
+        "after": {
+          "source": "abandoned laboratory",
+          "meaning": "Laboratory visual theme",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "id": "req_ab275d5c9ada"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "top-down adventure",
+          "meaning": "Top-down adventure gameplay perspective and movement",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null
+        },
+        "after": {
+          "source": "top-down adventure",
+          "meaning": "Top-down adventure gameplay perspective and movement",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "id": "req_c143709ba080"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+          "meaning": "Patrol guard archetype",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+          "meaning": "Patrol guard archetype",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "biomes": [],
+          "count": null,
+          "id": "req_4c15f31c7d5c"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+          "meaning": "Chasing enemy archetype",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+          "meaning": "Chasing enemy archetype",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "biomes": [],
+          "count": null,
+          "id": "req_b0f64344ff90"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+          "meaning": "Ranged enemy archetype",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [
+            "enemy_roles",
+            "health_damage"
+          ],
+          "verification": "composition_attack_sequence",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "Include patrol guards, chasing enemies, and ranged enemies.",
+          "meaning": "Ranged enemy archetype",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [
+            "enemy_roles",
+            "health_damage"
+          ],
+          "verification": "composition_attack_sequence",
+          "biomes": [],
+          "count": null,
+          "id": "req_5cdeaf8cea39"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "The player has three health points.",
+          "meaning": "Player health pool of 3",
+          "capability": "health_damage",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "composition_health_loss",
+          "biomes": [],
+          "count": 3
+        },
+        "after": {
+          "source": "The player has three health points.",
+          "meaning": "Player health pool of 3",
+          "capability": "health_damage",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "composition_health_loss",
+          "biomes": [],
+          "count": 3,
+          "id": "req_12212f91216e"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Include two laboratory sections connected by corridors.",
+          "meaning": "Two distinct connected map areas",
+          "capability": "biome_regions",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "biome_regions",
+          "biomes": [],
+          "count": 2
+        },
+        "after": {
+          "source": "Include two laboratory sections connected by corridors.",
+          "meaning": "Two distinct connected map areas",
+          "capability": "biome_regions",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "biome_regions",
+          "biomes": [],
+          "count": 2,
+          "id": "req_0e044a873011"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "A switch must be activated to unlock the final security door.",
+          "meaning": "Activate a switch to complete an objective",
+          "capability": "quest_activate",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "quest_activate",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "A switch must be activated to unlock the final security door.",
+          "meaning": "Activate a switch to complete an objective",
+          "capability": "quest_activate",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "quest_activate",
+          "biomes": [],
+          "count": null,
+          "id": "req_f64dfdfc3360"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "Include a collectible access card stored in the player's inventory.",
+          "meaning": "Collect an item for inventory and quest progression",
+          "capability": "quest_collect",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "quest_collect",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "Include a collectible access card stored in the player's inventory.",
+          "meaning": "Collect an item for inventory and quest progression",
+          "capability": "quest_collect",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "quest_collect",
+          "biomes": [],
+          "count": null,
+          "id": "req_af013ca8c0c5"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "A switch must be activated to unlock the final security door.",
+          "meaning": "Unlock the final security door using the switch and access card",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "quest_unlock",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "A switch must be activated to unlock the final security door.",
+          "meaning": "Unlock the final security door using the switch and access card",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "quest_unlock",
+          "biomes": [],
+          "count": null,
+          "id": "req_2109172c5248"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.9",
+        "before": {
+          "source": "The player must reach the exit.",
+          "meaning": "Reach the treasure or final exit to complete the adventure",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": 1
+        },
+        "after": {
+          "source": "The player must reach the exit.",
+          "meaning": "Reach the treasure or final exit to complete the adventure",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "id": "req_dd6432bfd40e"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.10",
+        "before": {
+          "source": "abandoned laboratory",
+          "meaning": "Laboratory visual theme",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null
+        },
+        "after": {
+          "source": "abandoned laboratory",
+          "meaning": "Laboratory visual theme",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": true,
+          "scope": "game",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "id": "req_ab275d5c9ada"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

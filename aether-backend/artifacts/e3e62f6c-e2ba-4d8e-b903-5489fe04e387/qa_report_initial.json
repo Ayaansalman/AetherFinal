@@ -1,0 +1,5775 @@
+{
+  "overall": "FAIL",
+  "checks": [
+    {
+      "id": "canvas_and_assets",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": {
+        "missing": [],
+        "http_failures": []
+      }
+    },
+    {
+      "id": "horizontal_movement",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.7095230589291792,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 659.3999999999986,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1545.0000000000027,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 450.10524579772357
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 486891299,
+          "time": 4553.9
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.9737908228387656,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 636.6499999999978,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1535.2500000000034,
+              "y": 305.3,
+              "vx": 65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 449.50482501920584
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 123.25,
+          "y": 480,
+          "vx": 209.99999999999994,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 486891299,
+          "time": 5153.9
+        }
+      }
+    },
+    {
+      "id": "jump_gravity_landing",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.858114016012051,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 685.3999999999995,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1571.000000000001,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 422.9811164839638
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 486891299,
+          "time": 5637.3
+        },
+        "airborne": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.51139391096084,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 670.2333333333323,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1555.8333333333353,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 441.770133269711
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 405.83333333333337,
+          "vx": 0,
+          "vy": -270.0000000000002,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 486891299,
+          "time": 6103.9
+        },
+        "landed": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.9114820156216967,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 631.233333333331,
+              "y": 413.3,
+              "vx": 65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1549.3333333333358,
+              "y": 305.3,
+              "vx": 65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "warning",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 437.11826910522524
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 486891299,
+          "time": 7270.5
+        }
+      }
+    },
+    {
+      "id": "double_jump",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before_second_jump": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.683363555084989,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 661.5666666666654,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1547.1666666666692,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 449.5048250192058
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 3,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 377.6388888888889,
+          "vx": 0,
+          "vy": -86.66666666666684,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 486891299,
+          "time": 7903.8
+        },
+        "after_second_jump": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.5331863073194492,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 648.5666666666649,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1534.1666666666702,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 452.9707596969166
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 3,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 320.58333333333337,
+          "vx": 0,
+          "vy": -343.3333333333335,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 486891299,
+          "time": 8103.8
+        }
+      }
+    },
+    {
+      "id": "environment_composition",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "theme": "ice",
+        "method": "Runtime theme/asset witness; screenshots require human visual review"
+      }
+    },
+    {
+      "id": "ice_composition",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "levelTitle": "Frostpeak Pass",
+        "topology": "cavern",
+        "objective": {
+          "type": "collect_and_exit",
+          "required": 7,
+          "total": 11
+        },
+        "goals": [],
+        "progress": {
+          "defeat": [],
+          "activate": [],
+          "unlock": [],
+          "collect": []
+        },
+        "triggers": [],
+        "doors": [],
+        "feedback": {},
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 476
+        },
+        "exitAlpha": 0.9785114656477604,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "id": "L1_enemy_4",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 687.5666666666663,
+            "y": 413.3,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_11",
+            "behavior": "shooter",
+            "phase": "idle",
+            "health": 1,
+            "x": 1029.6000000000001,
+            "y": 341.3,
+            "vx": 0
+          },
+          {
+            "id": "L1_enemy_16",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1573.1666666666674,
+            "y": 305.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 752.4,
+            "y": 212,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1389.6000000000001,
+            "y": 140,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [],
+        "movingPlatforms": [
+          {
+            "x": 432,
+            "y": 421.4169668796321
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 4,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 486891299,
+        "time": 8437.1
+      }
+    },
+    {
+      "id": "exit_indicator_animation",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "mode": "glow",
+        "style": "beacon",
+        "observed_alpha": [
+          0.9527959782297521,
+          0.8290096702892968,
+          0.6614152397434809,
+          0.5544598561705609,
+          0.5002885194256463,
+          0.5270390063099868,
+          0.6303721077246784,
+          0.7583144470489588
+        ]
+      }
+    },
+    {
+      "id": "slippery_momentum",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "released": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.6106276401642786,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 656.1499999999985,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1541.750000000003,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 452.270772144586
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 5,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 159.91666666666663,
+          "y": 480,
+          "vx": 250,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 486891299,
+          "time": 10670.4
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.5051475580996585,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 643.149999999998,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1528.7500000000039,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 451.57419486124786
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 5,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 206.01666666666665,
+          "y": 480,
+          "vx": 214,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 486891299,
+          "time": 10870.4
+        }
+      }
+    },
+    {
+      "id": "moving_platform_motion",
+      "passed": false,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "before": [
+          {
+            "x": 432,
+            "y": 418.23059307921596
+          }
+        ],
+        "after": [
+          {
+            "x": 432,
+            "y": 452.270772144586
+          }
+        ]
+      }
+    },
+    {
+      "id": "enemy_patrol",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+        "before": {
+          "id": "L1_enemy_4",
+          "behavior": "patrol",
+          "phase": "idle",
+          "health": 1,
+          "x": 690.8166666666664,
+          "y": 413.3,
+          "vx": -65
+        },
+        "after": {
+          "id": "L1_enemy_4",
+          "behavior": "patrol",
+          "phase": "idle",
+          "health": 1,
+          "x": 664.8166666666655,
+          "y": 413.3,
+          "vx": -65
+        }
+      }
+    },
+    {
+      "id": "enemy_shooter",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.9517097560966147,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 684.3166666666662,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "reposition",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1569.9166666666677,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 426.0418150458757
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 8,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 929.6000000000001,
+          "y": 332.91666666666663,
+          "vx": 0,
+          "vy": 36.666666666666664,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 486891299,
+          "time": 12703.6
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 1
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.7444564673499708,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 700.5666666666667,
+              "y": 413.3,
+              "vx": 65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "recover",
+              "health": 1,
+              "x": 1071.7666666666655,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1618.6666666666642,
+              "y": 305.3,
+              "vx": 65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "warning",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 357.0292403030834
+            }
+          ],
+          "shotsFired": 1,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 8,
+          "landedPlatforms": [
+            0,
+            4
+          ],
+          "x": 877.8166666666666,
+          "y": 356.5833333333333,
+          "vx": -82,
+          "vy": 276.6666666666667,
+          "grounded": false,
+          "health": 2,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 486891299,
+          "time": 14653.5
+        }
+      }
+    },
+    {
+      "id": "enemy_behaviors",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "behaviors": [
+          "patrol",
+          "shooter"
+        ]
+      }
+    },
+    {
+      "id": "falling_icicle_cycle",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "method": "Player enters proximity trigger; real warning, falling physics, terrain collision and player damage",
+        "trigger": "proximity",
+        "period_ms": 2000,
+        "states": [
+          "falling",
+          "spent",
+          "warning"
+        ],
+        "samples": [
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 2
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.8333791276262441,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 673.4833333333324,
+                "y": 413.3,
+                "vx": -65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "windup",
+                "health": 1,
+                "x": 1029.6000000000001,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1559.083333333335,
+                "y": 305.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "warning",
+                "x": 752.4,
+                "y": 212,
+                "activations": 0,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1389.6000000000001,
+                "y": 140,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 439.52831041625524
+              }
+            ],
+            "shotsFired": 0,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 752.4,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 3,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 15170.1
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 2
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.6596895834532117,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 660.483333333332,
+                "y": 413.3,
+                "vx": -65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "windup",
+                "health": 1,
+                "x": 1029.6000000000001,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1546.083333333336,
+                "y": 305.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "warning",
+                "x": 752.4,
+                "y": 212,
+                "activations": 0,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1389.6000000000001,
+                "y": 140,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 450.10524579772357
+              }
+            ],
+            "shotsFired": 0,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 752.4,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 3,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 15353.5
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 2
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.5318195858909069,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 650.7333333333316,
+                "y": 413.3,
+                "vx": -65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1029.6000000000001,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1536.3333333333367,
+                "y": 305.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "falling",
+                "x": 752.4,
+                "y": 220.38888888888889,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1389.6000000000001,
+                "y": 140,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 452.9707596969166
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 752.4,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 3,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 15536.8
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 2
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.5046030041502424,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 635.5666666666644,
+                "y": 413.3,
+                "vx": -65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1029.6000000000001,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1534.1666666666702,
+                "y": 305.3,
+                "vx": 65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "falling",
+                "x": 752.4,
+                "y": 288.25,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1389.6000000000001,
+                "y": 140,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 448.1421142223601
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 752.4,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 3,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 15720.1
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 2
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.6090972853681413,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 630.1499999999976,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1029.6000000000001,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1546.083333333336,
+                "y": 305.3,
+                "vx": 65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "falling",
+                "x": 752.4,
+                "y": 383.58333333333337,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1389.6000000000001,
+                "y": 140,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 437.11826910522524
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 749.7833333333333,
+            "y": 404.97222222222223,
+            "vx": -157,
+            "vy": -181.66666666666666,
+            "grounded": false,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "jump",
+            "seed": 486891299,
+            "time": 15953.5
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 2
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.8139606943986091,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 645.3166666666648,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1029.6000000000001,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1561.2500000000016,
+                "y": 305.3,
+                "vx": 65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 752.4,
+                "y": 404.8888888888889,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1389.6000000000001,
+                "y": 140,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 416.612250988784
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 718.3999999999999,
+            "y": 394.6666666666667,
+            "vx": -115,
+            "vy": 74.99999999999999,
+            "grounded": false,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "fall",
+            "seed": 486891299,
+            "time": 16170.2
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 2
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.9672722365763822,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 659.3999999999986,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1029.6000000000001,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1575.333333333334,
+                "y": 305.3,
+                "vx": 65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 752.4,
+                "y": 404.8888888888889,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1389.6000000000001,
+                "y": 140,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 395.0202388407474
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 698.0333333333331,
+            "y": 408,
+            "vx": -76,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "run",
+            "seed": 486891299,
+            "time": 16386.8
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 2
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.9955718126821722,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 671.3166666666657,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1029.6000000000001,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1587.2499999999998,
+                "y": 305.3,
+                "vx": 65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 752.4,
+                "y": 404.8888888888889,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "waiting",
+                "x": 1389.6000000000001,
+                "y": 140,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 378.15874063340397
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 687.3999999999996,
+            "y": 408,
+            "vx": -43,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "run",
+            "seed": 486891299,
+            "time": 16570.1
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 2
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.9043195553224481,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 682.1499999999994,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1029.6000000000001,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1598.0833333333323,
+                "y": 305.3,
+                "vx": 65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 752.4,
+                "y": 404.8888888888889,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "warning",
+                "x": 1389.6000000000001,
+                "y": 140,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 366.16718427000234
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.9833333333329,
+            "y": 408,
+            "vx": -13,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 16786.8
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 2
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.7333803048940395,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 698.4,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1029.6000000000001,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1614.3333333333312,
+                "y": 305.3,
+                "vx": 65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 752.4,
+                "y": 404.8888888888889,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "warning",
+                "x": 1389.6000000000001,
+                "y": 140,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 357.26294902232286
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.6166666666662,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 16970.1
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 2
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.5742060640688262,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 711.4000000000004,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1029.6000000000001,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1627.3333333333303,
+                "y": 305.3,
+                "vx": 65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 752.4,
+                "y": 404.8888888888889,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "warning",
+                "x": 1389.6000000000001,
+                "y": 140,
+                "activations": 0,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 359.3492872178326
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.6166666666662,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 17170.1
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 2
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.5024616431238292,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 722.2333333333341,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "idle",
+                "health": 1,
+                "x": 1029.6000000000001,
+                "y": 341.3,
+                "vx": -85
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1638.1666666666629,
+                "y": 305.3,
+                "vx": 65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 752.4,
+                "y": 404.8888888888889,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "falling",
+                "x": 1389.6000000000001,
+                "y": 151.25,
+                "activations": 1,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 367.17548382687727
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.6166666666662,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 17336.8
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 3
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.5389180186244963,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 735.2333333333346,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "windup",
+                "health": 1,
+                "x": 1028.1833333333334,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1651.166666666662,
+                "y": 305.3,
+                "vx": 65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 752.4,
+                "y": 404.8888888888889,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "falling",
+                "x": 1389.6000000000001,
+                "y": 209.41666666666666,
+                "activations": 1,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 382.465364986277
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.6166666666662,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 17536.7
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 3
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.673625051231156,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 747.1500000000017,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "windup",
+                "health": 1,
+                "x": 1028.1833333333334,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1663.0833333333278,
+                "y": 305.3,
+                "vx": 65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 752.4,
+                "y": 404.8888888888889,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "falling",
+                "x": 1389.6000000000001,
+                "y": 301.38888888888886,
+                "activations": 1,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 399.9826337631522
+              }
+            ],
+            "shotsFired": 1,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.6166666666662,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 17720.1
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 3
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.8522465942097746,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 760.1500000000021,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1028.1833333333334,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1676.083333333327,
+                "y": 305.3,
+                "vx": 65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 752.4,
+                "y": 404.8888888888889,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "spent",
+                "x": 1389.6000000000001,
+                "y": 332.88888888888886,
+                "activations": 1,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 419.83281572999687
+              }
+            ],
+            "shotsFired": 2,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.6166666666662,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 17920.1
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 3
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.988328690089543,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 773.1500000000026,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1028.1833333333334,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1667.4166666666608,
+                "y": 305.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "warning",
+                "x": 752.4,
+                "y": 212,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "spent",
+                "x": 1389.6000000000001,
+                "y": 332.88888888888886,
+                "activations": 1,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 437.1182691052246
+              }
+            ],
+            "shotsFired": 2,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.6166666666662,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 18103.4
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 3
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.9746084237974407,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 787.2333333333364,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1028.1833333333334,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1653.3333333333285,
+                "y": 305.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "warning",
+                "x": 752.4,
+                "y": 212,
+                "activations": 1,
+                "trigger": "proximity"
+              },
+              {
+                "state": "spent",
+                "x": 1389.6000000000001,
+                "y": 332.88888888888886,
+                "activations": 1,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 449.5048250192054
+              }
+            ],
+            "shotsFired": 2,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.6166666666662,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 18353.3
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 3
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.8454574016081416,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 800.2333333333369,
+                "y": 413.3,
+                "vx": 65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1028.1833333333334,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1640.3333333333294,
+                "y": 305.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "falling",
+                "x": 752.4,
+                "y": 212,
+                "activations": 2,
+                "trigger": "proximity"
+              },
+              {
+                "state": "spent",
+                "x": 1389.6000000000001,
+                "y": 332.88888888888886,
+                "activations": 1,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 452.9707596969166
+              }
+            ],
+            "shotsFired": 2,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.6166666666662,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 18553.3
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 3
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.671867506900407,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 813.2333333333373,
+                "y": 413.3,
+                "vx": -65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1028.1833333333334,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1627.3333333333303,
+                "y": 305.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "falling",
+                "x": 752.4,
+                "y": 251.83333333333334,
+                "activations": 2,
+                "trigger": "proximity"
+              },
+              {
+                "state": "spent",
+                "x": 1389.6000000000001,
+                "y": 332.88888888888886,
+                "activations": 1,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 448.14211422236065
+              }
+            ],
+            "shotsFired": 2,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.6166666666662,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 18736.7
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 3
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.538918018624496,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 800.2333333333369,
+                "y": 413.3,
+                "vx": -65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1028.1833333333334,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1614.3333333333312,
+                "y": 305.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "falling",
+                "x": 752.4,
+                "y": 335.6666666666667,
+                "activations": 2,
+                "trigger": "proximity"
+              },
+              {
+                "state": "spent",
+                "x": 1389.6000000000001,
+                "y": 332.88888888888886,
+                "activations": 1,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 435.85380526495493
+              }
+            ],
+            "shotsFired": 2,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.6166666666662,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 18936.7
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 3
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.501746487793885,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 789.4000000000032,
+                "y": 413.3,
+                "vx": -65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1028.1833333333334,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1603.4999999999986,
+                "y": 305.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 752.4,
+                "y": 394.08333333333337,
+                "activations": 2,
+                "trigger": "proximity"
+              },
+              {
+                "state": "spent",
+                "x": 1389.6000000000001,
+                "y": 332.88888888888886,
+                "activations": 1,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 421.4169668796331
+              }
+            ],
+            "shotsFired": 2,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.6166666666662,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 19103.3
+          },
+          {
+            "ready": true,
+            "levelIndex": 0,
+            "levelCount": 1,
+            "levelTitle": "Frostpeak Pass",
+            "topology": "cavern",
+            "objective": {
+              "type": "collect_and_exit",
+              "required": 7,
+              "total": 11
+            },
+            "goals": [],
+            "progress": {
+              "defeat": [],
+              "activate": [],
+              "unlock": [],
+              "collect": [
+                "L1_crystal_3"
+              ]
+            },
+            "triggers": [],
+            "doors": [],
+            "feedback": {
+              "windup": 3
+            },
+            "playerShotsFired": 0,
+            "playerAttack": "stomp",
+            "respawn": {
+              "x": 90,
+              "y": 476
+            },
+            "exitAlpha": 0.5971385487824146,
+            "exitStyle": "beacon",
+            "enemies": [
+              {
+                "id": "L1_enemy_4",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 778.5666666666694,
+                "y": 413.3,
+                "vx": -65
+              },
+              {
+                "id": "L1_enemy_11",
+                "behavior": "shooter",
+                "phase": "recover",
+                "health": 1,
+                "x": 1028.1833333333334,
+                "y": 341.3,
+                "vx": 0
+              },
+              {
+                "id": "L1_enemy_16",
+                "behavior": "patrol",
+                "phase": "idle",
+                "health": 1,
+                "x": 1592.666666666666,
+                "y": 305.3,
+                "vx": -65
+              }
+            ],
+            "icicles": [
+              {
+                "state": "spent",
+                "x": 752.4,
+                "y": 394.08333333333337,
+                "activations": 2,
+                "trigger": "proximity"
+              },
+              {
+                "state": "spent",
+                "x": 1389.6000000000001,
+                "y": 332.88888888888886,
+                "activations": 1,
+                "trigger": "timer"
+              }
+            ],
+            "machines": [],
+            "movingPlatforms": [
+              {
+                "x": 432,
+                "y": 405.00000000000074
+              }
+            ],
+            "shotsFired": 2,
+            "slippery": true,
+            "environment": "ice",
+            "terrainTexture": "ice",
+            "generation": 9,
+            "landedPlatforms": [
+              0,
+              3
+            ],
+            "x": 682.6166666666662,
+            "y": 408,
+            "vx": 0,
+            "vy": 0,
+            "grounded": true,
+            "health": 2,
+            "crystals": 1,
+            "state": "playing",
+            "checkpoint": -1,
+            "missingAssets": [],
+            "animation": "idle",
+            "seed": 486891299,
+            "time": 19286.6
+          }
+        ]
+      }
+    },
+    {
+      "id": "falling_icicle_reset",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "method": "Leave proximity volume after terrain collision and observe cooldown/reset",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_3"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 4
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.6851464987806238,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 657.2333333333319,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "recover",
+              "health": 1,
+              "x": 1025.3500000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1584,
+              "y": 305.3,
+              "vx": 65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 2,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 1,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 438.34360178203383
+            }
+          ],
+          "shotsFired": 3,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 9,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 486891299,
+          "time": 21136.6
+        }
+      }
+    },
+    {
+      "id": "timer_icicle",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "levelTitle": "Frostpeak Pass",
+        "topology": "cavern",
+        "objective": {
+          "type": "collect_and_exit",
+          "required": 7,
+          "total": 11
+        },
+        "goals": [],
+        "progress": {
+          "defeat": [],
+          "activate": [],
+          "unlock": [],
+          "collect": []
+        },
+        "triggers": [],
+        "doors": [],
+        "feedback": {
+          "windup": 4
+        },
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 476
+        },
+        "exitAlpha": 0.524586248108626,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "id": "L1_enemy_4",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 713.5666666666672,
+            "y": 413.3,
+            "vx": 65
+          },
+          {
+            "id": "L1_enemy_11",
+            "behavior": "shooter",
+            "phase": "idle",
+            "health": 1,
+            "x": 1029.6000000000001,
+            "y": 341.3,
+            "vx": 0
+          },
+          {
+            "id": "L1_enemy_16",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1627.3333333333303,
+            "y": 305.3,
+            "vx": 65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 752.4,
+            "y": 212,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "falling",
+            "x": 1389.6000000000001,
+            "y": 143.58333333333331,
+            "activations": 1,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [],
+        "movingPlatforms": [
+          {
+            "x": 432,
+            "y": 360.4951749807942
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 10,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 486891299,
+        "time": 23719.9
+      }
+    },
+    {
+      "id": "mandatory_route_edges",
+      "passed": true,
+      "critical": true,
+      "category": "level_layout",
+      "details": {
+        "method": "Isolated launch positions; actual keyboard jumps, physics, observed landings or an actual destination exit collision. Registered alternate surfaces are included. This is not a full autonomous playthrough.",
+        "edges": [
+          {
+            "from": 0,
+            "to": 9,
+            "landed": true,
+            "route": "registered alternate",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "levelTitle": "Frostpeak Pass",
+              "topology": "cavern",
+              "objective": {
+                "type": "collect_and_exit",
+                "required": 7,
+                "total": 11
+              },
+              "goals": [],
+              "progress": {
+                "defeat": [],
+                "activate": [],
+                "unlock": [],
+                "collect": [
+                  "L1_crystal_0",
+                  "L1_crystal_1"
+                ]
+              },
+              "triggers": [],
+              "doors": [],
+              "feedback": {
+                "windup": 4
+              },
+              "playerShotsFired": 0,
+              "playerAttack": "stomp",
+              "respawn": {
+                "x": 90,
+                "y": 476
+              },
+              "exitAlpha": 0.6727457514062631,
+              "exitStyle": "beacon",
+              "enemies": [
+                {
+                  "id": "L1_enemy_4",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 749.3166666666684,
+                  "y": 413.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_11",
+                  "behavior": "shooter",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1029.6000000000001,
+                  "y": 341.3,
+                  "vx": 0
+                },
+                {
+                  "id": "L1_enemy_16",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1665.2499999999943,
+                  "y": 305.3,
+                  "vx": 65
+                }
+              ],
+              "icicles": [
+                {
+                  "state": "waiting",
+                  "x": 752.4,
+                  "y": 212,
+                  "activations": 0,
+                  "trigger": "proximity"
+                },
+                {
+                  "state": "falling",
+                  "x": 1389.6000000000001,
+                  "y": 311.5833333333333,
+                  "activations": 1,
+                  "trigger": "timer"
+                }
+              ],
+              "machines": [],
+              "movingPlatforms": [
+                {
+                  "x": 432,
+                  "y": 399.9826337631522
+                }
+              ],
+              "shotsFired": 0,
+              "slippery": true,
+              "environment": "ice",
+              "terrainTexture": "ice",
+              "generation": 12,
+              "landedPlatforms": [
+                0
+              ],
+              "x": 430.72222222222274,
+              "y": 366.9826337631522,
+              "vx": 0,
+              "vy": 99.77655655414537,
+              "grounded": true,
+              "health": 3,
+              "crystals": 2,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 486891299,
+              "time": 27319.7
+            }
+          },
+          {
+            "from": 9,
+            "to": 17,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "levelTitle": "Frostpeak Pass",
+              "topology": "cavern",
+              "objective": {
+                "type": "collect_and_exit",
+                "required": 7,
+                "total": 11
+              },
+              "goals": [],
+              "progress": {
+                "defeat": [],
+                "activate": [],
+                "unlock": [],
+                "collect": [
+                  "L1_crystal_1",
+                  "L1_crystal_2",
+                  "L1_crystal_3"
+                ]
+              },
+              "triggers": [],
+              "doors": [],
+              "feedback": {
+                "windup": 5
+              },
+              "playerShotsFired": 0,
+              "playerAttack": "stomp",
+              "respawn": {
+                "x": 504,
+                "y": 413
+              },
+              "exitAlpha": 0.9859926227208806,
+              "exitStyle": "beacon",
+              "enemies": [
+                {
+                  "id": "L1_enemy_4",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 677.8166666666659,
+                  "y": 413.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_11",
+                  "behavior": "shooter",
+                  "phase": "recover",
+                  "health": 1,
+                  "x": 994.1833333333344,
+                  "y": 341.3,
+                  "vx": 0
+                },
+                {
+                  "id": "L1_enemy_16",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1589.4166666666663,
+                  "y": 305.3,
+                  "vx": 65
+                }
+              ],
+              "icicles": [
+                {
+                  "state": "falling",
+                  "x": 752.4,
+                  "y": 251.83333333333334,
+                  "activations": 1,
+                  "trigger": "proximity"
+                },
+                {
+                  "state": "waiting",
+                  "x": 1389.6000000000001,
+                  "y": 140,
+                  "activations": 0,
+                  "trigger": "timer"
+                }
+              ],
+              "machines": [],
+              "movingPlatforms": [
+                {
+                  "x": 432,
+                  "y": 372.8817308947746
+                }
+              ],
+              "shotsFired": 1,
+              "slippery": true,
+              "environment": "ice",
+              "terrainTexture": "ice",
+              "generation": 13,
+              "landedPlatforms": [
+                0,
+                1,
+                3
+              ],
+              "x": 716.6999999999989,
+              "y": 408,
+              "vx": -35.66666666666659,
+              "vy": 0,
+              "grounded": true,
+              "health": 3,
+              "crystals": 3,
+              "state": "playing",
+              "checkpoint": 1,
+              "missingAssets": [],
+              "animation": "run",
+              "seed": 486891299,
+              "time": 29303
+            }
+          },
+          {
+            "from": 17,
+            "to": 25,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "levelTitle": "Frostpeak Pass",
+              "topology": "cavern",
+              "objective": {
+                "type": "collect_and_exit",
+                "required": 7,
+                "total": 11
+              },
+              "goals": [],
+              "progress": {
+                "defeat": [
+                  "L1_enemy_11"
+                ],
+                "activate": [],
+                "unlock": [],
+                "collect": [
+                  "L1_crystal_3",
+                  "L1_crystal_7",
+                  "L1_crystal_8"
+                ]
+              },
+              "triggers": [],
+              "doors": [],
+              "feedback": {
+                "windup": 6,
+                "impact": 1,
+                "defeat": 1
+              },
+              "playerShotsFired": 0,
+              "playerAttack": "stomp",
+              "respawn": {
+                "x": 90,
+                "y": 476
+              },
+              "exitAlpha": 0.8671865529810856,
+              "exitStyle": "beacon",
+              "enemies": [
+                {
+                  "id": "L1_enemy_4",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 682.1499999999994,
+                  "y": 413.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_16",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1600.2499999999989,
+                  "y": 305.3,
+                  "vx": 65
+                }
+              ],
+              "icicles": [
+                {
+                  "state": "spent",
+                  "x": 752.4,
+                  "y": 404.8888888888889,
+                  "activations": 1,
+                  "trigger": "proximity"
+                },
+                {
+                  "state": "warning",
+                  "x": 1389.6000000000001,
+                  "y": 140,
+                  "activations": 0,
+                  "trigger": "timer"
+                }
+              ],
+              "machines": [],
+              "movingPlatforms": [
+                {
+                  "x": 432,
+                  "y": 362.6185155427713
+                }
+              ],
+              "shotsFired": 1,
+              "slippery": true,
+              "environment": "ice",
+              "terrainTexture": "ice",
+              "generation": 14,
+              "landedPlatforms": [
+                0,
+                3,
+                4
+              ],
+              "x": 1023.2277777777764,
+              "y": 309.5,
+              "vx": 0,
+              "vy": -245.00000000000003,
+              "grounded": false,
+              "health": 2,
+              "crystals": 3,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "jump",
+              "seed": 486891299,
+              "time": 31486.2
+            }
+          },
+          {
+            "from": 25,
+            "to": 36,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "levelTitle": "Frostpeak Pass",
+              "topology": "cavern",
+              "objective": {
+                "type": "collect_and_exit",
+                "required": 7,
+                "total": 11
+              },
+              "goals": [],
+              "progress": {
+                "defeat": [],
+                "activate": [],
+                "unlock": [],
+                "collect": [
+                  "L1_crystal_12"
+                ]
+              },
+              "triggers": [],
+              "doors": [],
+              "feedback": {
+                "windup": 7,
+                "impact": 1,
+                "defeat": 1
+              },
+              "playerShotsFired": 0,
+              "playerAttack": "stomp",
+              "respawn": {
+                "x": 90,
+                "y": 476
+              },
+              "exitAlpha": 0.9894187143163435,
+              "exitStyle": "beacon",
+              "enemies": [
+                {
+                  "id": "L1_enemy_4",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 677.8166666666659,
+                  "y": 413.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_11",
+                  "behavior": "shooter",
+                  "phase": "recover",
+                  "health": 1,
+                  "x": 994.7666666666661,
+                  "y": 341.3,
+                  "vx": 0
+                },
+                {
+                  "id": "L1_enemy_16",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1591.5833333333328,
+                  "y": 305.3,
+                  "vx": 65
+                }
+              ],
+              "icicles": [
+                {
+                  "state": "waiting",
+                  "x": 752.4,
+                  "y": 212,
+                  "activations": 0,
+                  "trigger": "proximity"
+                },
+                {
+                  "state": "waiting",
+                  "x": 1389.6000000000001,
+                  "y": 140,
+                  "activations": 0,
+                  "trigger": "timer"
+                }
+              ],
+              "machines": [],
+              "movingPlatforms": [
+                {
+                  "x": 432,
+                  "y": 371.65639821796793
+                }
+              ],
+              "shotsFired": 1,
+              "slippery": true,
+              "environment": "ice",
+              "terrainTexture": "ice",
+              "generation": 15,
+              "landedPlatforms": [
+                0,
+                4,
+                5
+              ],
+              "x": 1430.0500000000034,
+              "y": 336,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 3,
+              "crystals": 1,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 486891299,
+              "time": 33469.5
+            }
+          },
+          {
+            "from": 36,
+            "to": 42,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "levelTitle": "Frostpeak Pass",
+              "topology": "cavern",
+              "objective": {
+                "type": "collect_and_exit",
+                "required": 7,
+                "total": 11
+              },
+              "goals": [],
+              "progress": {
+                "defeat": [],
+                "activate": [],
+                "unlock": [],
+                "collect": [
+                  "L1_crystal_14",
+                  "L1_crystal_15"
+                ]
+              },
+              "triggers": [],
+              "doors": [],
+              "feedback": {
+                "windup": 8,
+                "impact": 1,
+                "defeat": 1
+              },
+              "playerShotsFired": 0,
+              "playerAttack": "stomp",
+              "respawn": {
+                "x": 90,
+                "y": 476
+              },
+              "exitAlpha": 0.9762067631165049,
+              "exitStyle": "beacon",
+              "enemies": [
+                {
+                  "id": "L1_enemy_4",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 674.5666666666658,
+                  "y": 413.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_11",
+                  "behavior": "shooter",
+                  "phase": "recover",
+                  "health": 1,
+                  "x": 1029.6000000000001,
+                  "y": 341.3,
+                  "vx": 0
+                },
+                {
+                  "id": "L1_enemy_16",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1590.4999999999995,
+                  "y": 305.3,
+                  "vx": 65
+                }
+              ],
+              "icicles": [
+                {
+                  "state": "waiting",
+                  "x": 752.4,
+                  "y": 212,
+                  "activations": 0,
+                  "trigger": "proximity"
+                },
+                {
+                  "state": "waiting",
+                  "x": 1389.6000000000001,
+                  "y": 140,
+                  "activations": 0,
+                  "trigger": "timer"
+                }
+              ],
+              "machines": [],
+              "movingPlatforms": [
+                {
+                  "x": 432,
+                  "y": 371.65639821796793
+                }
+              ],
+              "shotsFired": 1,
+              "slippery": true,
+              "environment": "ice",
+              "terrainTexture": "ice",
+              "generation": 16,
+              "landedPlatforms": [
+                0,
+                5,
+                6
+              ],
+              "x": 1649.3555555555588,
+              "y": 300,
+              "vx": -9.666666666666593,
+              "vy": 0,
+              "grounded": true,
+              "health": 3,
+              "crystals": 2,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 486891299,
+              "time": 35402.7
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collectible_overlap",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled placement into a real crystal overlap",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 8,
+            "impact": 1,
+            "defeat": 1
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.8237308375663571,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 674.5666666666658,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1560.1666666666683,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 438.3436017820319
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 17,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 378,
+          "y": 429.80555555555554,
+          "vx": 0,
+          "vy": 238.33333333333337,
+          "grounded": false,
+          "health": 3,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 486891299,
+          "time": 35902.7
+        }
+      }
+    },
+    {
+      "id": "checkpoint_respawn",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled overlap and fall; actual checkpoint/respawn logic",
+        "activated": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 8,
+            "impact": 1,
+            "defeat": 1
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 504,
+            "y": 413
+          },
+          "exitAlpha": 0.6239345813297892,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 659.3999999999986,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1545.0000000000027,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 450.6507127821674
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 17,
+          "landedPlatforms": [
+            0,
+            1
+          ],
+          "x": 504,
+          "y": 444,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": 1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 486891299,
+          "time": 36119.3
+        },
+        "respawn": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 8,
+            "impact": 1,
+            "defeat": 1
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 504,
+            "y": 413
+          },
+          "exitAlpha": 0.5040886197760646,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 637.7333333333312,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1534.1666666666702,
+              "y": 305.3,
+              "vx": 65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 449.50482501920584
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 17,
+          "landedPlatforms": [
+            0,
+            1
+          ],
+          "x": 504,
+          "y": 416.50482501920584,
+          "vx": 0,
+          "vy": -36.02524671106721,
+          "grounded": true,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": 1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 486891299,
+          "time": 36436
+        }
+      }
+    },
+    {
+      "id": "locked_exit",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled exit overlap without required crystals",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_15"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 8,
+            "impact": 2,
+            "defeat": 2
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.9218091714923157,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 679.9833333333327,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1565.5833333333346,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 433.2136921100387
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 19,
+          "landedPlatforms": [
+            0,
+            6
+          ],
+          "x": 1656,
+          "y": 300,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 486891299,
+          "time": 38802.5
+        }
+      }
+    },
+    {
+      "id": "level_settings",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 8,
+            "impact": 2,
+            "defeat": 2
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.988328690089543,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 690.8166666666664,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1576.4166666666672,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 416.61225098878407
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 20,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 486891299,
+          "time": 39035.9
+        }
+      }
+    },
+    {
+      "id": "win_condition",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled collection and gate overlaps through all stages, not an autonomous completion",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [
+              "L1_enemy_11"
+            ],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0",
+              "L1_crystal_1",
+              "L1_crystal_2",
+              "L1_crystal_3",
+              "L1_crystal_7",
+              "L1_crystal_8",
+              "L1_crystal_9",
+              "L1_crystal_10",
+              "L1_crystal_12",
+              "L1_crystal_14",
+              "L1_crystal_15"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 9,
+            "impact": 3,
+            "defeat": 3
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.9981427886243712,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 646.3999999999982,
+              "y": 413.3,
+              "vx": 65
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1562.3333333333348,
+              "y": 305.3,
+              "vx": 65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "spent",
+              "x": 752.4,
+              "y": 404.88888888888886,
+              "activations": 1,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 414.9797611592524
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 20,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 1656,
+          "y": 288,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 11,
+          "state": "won",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 486891299,
+          "time": 40685.8
+        }
+      }
+    },
+    {
+      "id": "restart_after_victory",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "levelTitle": "Frostpeak Pass",
+        "topology": "cavern",
+        "objective": {
+          "type": "collect_and_exit",
+          "required": 7,
+          "total": 11
+        },
+        "goals": [],
+        "progress": {
+          "defeat": [],
+          "activate": [],
+          "unlock": [],
+          "collect": []
+        },
+        "triggers": [],
+        "doors": [],
+        "feedback": {
+          "windup": 9,
+          "impact": 3,
+          "defeat": 3
+        },
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 476
+        },
+        "exitAlpha": 0.8847359392005689,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "id": "L1_enemy_4",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 676.7333333333326,
+            "y": 413.3,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_11",
+            "behavior": "shooter",
+            "phase": "idle",
+            "health": 1,
+            "x": 1029.6000000000001,
+            "y": 341.3,
+            "vx": 0
+          },
+          {
+            "id": "L1_enemy_16",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1562.3333333333348,
+            "y": 305.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 752.4,
+            "y": 212,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1389.6000000000001,
+            "y": 140,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [],
+        "movingPlatforms": [
+          {
+            "x": 432,
+            "y": 435.8538052649539
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 21,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 486891299,
+        "time": 41169.2
+      }
+    },
+    {
+      "id": "hazard_damage",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled overlap with real hazard or enemy",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_3"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 10,
+            "impact": 3,
+            "defeat": 3
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.797752637915764,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 672.3999999999991,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "windup",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1558.0000000000018,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "warning",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 440.6709516229149
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 22,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 732.4000000000001,
+          "y": 394.6666666666667,
+          "vx": 115,
+          "vy": 74.99999999999999,
+          "grounded": false,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 486891299,
+          "time": 41702.5
+        }
+      }
+    },
+    {
+      "id": "loss_condition",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Test hook invokes damage on final level to exercise health exhaustion",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Frostpeak Pass",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 11
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 10,
+            "impact": 3,
+            "defeat": 3
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.8924253703402719,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 684.3166666666662,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1029.6000000000001,
+              "y": 341.3,
+              "vx": 0
+            },
+            {
+              "id": "L1_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1569.9166666666677,
+              "y": 305.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 752.4,
+              "y": 212,
+              "activations": 0,
+              "trigger": "proximity"
+            },
+            {
+              "state": "waiting",
+              "x": 1389.6000000000001,
+              "y": 140,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 427.5346350137228
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 23,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 100.36666666666665,
+          "y": 468.5,
+          "vx": 0,
+          "vy": 0,
+          "grounded": false,
+          "health": 0,
+          "crystals": 0,
+          "state": "lost",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 486891299,
+          "time": 42202.4
+        }
+      }
+    },
+    {
+      "id": "restart_reset",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "levelTitle": "Frostpeak Pass",
+        "topology": "cavern",
+        "objective": {
+          "type": "collect_and_exit",
+          "required": 7,
+          "total": 11
+        },
+        "goals": [],
+        "progress": {
+          "defeat": [],
+          "activate": [],
+          "unlock": [],
+          "collect": []
+        },
+        "triggers": [],
+        "doors": [],
+        "feedback": {
+          "windup": 10,
+          "impact": 3,
+          "defeat": 3
+        },
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 476
+        },
+        "exitAlpha": 0.9500597760062128,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "id": "L1_enemy_4",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 684.3166666666662,
+            "y": 413.3,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_11",
+            "behavior": "shooter",
+            "phase": "idle",
+            "health": 1,
+            "x": 1029.6000000000001,
+            "y": 341.3,
+            "vx": 0
+          },
+          {
+            "id": "L1_enemy_16",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1569.9166666666677,
+            "y": 305.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 752.4,
+            "y": 212,
+            "activations": 0,
+            "trigger": "proximity"
+          },
+          {
+            "state": "waiting",
+            "x": 1389.6000000000001,
+            "y": 140,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [],
+        "movingPlatforms": [
+          {
+            "x": 432,
+            "y": 426.0418150458757
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 24,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 486891299,
+        "time": 42552.4
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": []
+    }
+  ],
+  "page_errors": [],
+  "screenshot": "gameplay.png",
+  "scope": "Controlled-position functional browser verification, not autonomous completion or enjoyment assessment."
+}

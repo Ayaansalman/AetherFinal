@@ -1,0 +1,15 @@
+{
+  "runtime": "Phaser 3 Arcade",
+  "genre": "platformer",
+  "schema_version": "2.0",
+  "seed": 91175194,
+  "game_url": "http://localhost:5173/studio/play/c4c8c09b-88a8-4ced-b46d-00e33fb03f88",
+  "capabilities": [
+    "boss_duel"
+  ],
+  "moving_platforms": false,
+  "level_count": 1,
+  "topology": "cavern",
+  "exit_style": "gate",
+  "exit_indicator": "none"
+}

@@ -1,0 +1,246 @@
+{
+  "genre": "platformer",
+  "loop": "Activate two switches to open the security gate and escape the factory.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "Create a 2D industrial puzzle-platformer called Factory Lockdown.",
+      "id": "req_24e7416fc4c7",
+      "meaning": "Manual run and jump controls for platformer gameplay.",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The final security gate is locked. To escape, I must activate TWO separate switches located in different parts of the level.",
+      "id": "req_e0b3a058c24f",
+      "meaning": "Two switches required to open the security gate.",
+      "capability": "switch_gate",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 2,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The first switch activates moving platforms that let me cross a dangerous machinery pit.",
+      "id": "req_3a45c7622833",
+      "meaning": "Moving platforms activated by the first switch.",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Add patrolling robot guards",
+      "id": "req_79682ec99a3e",
+      "meaning": "Patrolling robot guards in the factory level.",
+      "capability": "patrol_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "No collectible requirements.",
+      "id": "req_2af3da2214d2",
+      "meaning": "No collectibles in the game.",
+      "capability": "no_collectibles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "industrial",
+      "id": "req_ad0b67452b01",
+      "meaning": "Industrial theme for the factory setting.",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": false,
+      "category": "presentation"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "interaction",
+    "avoidance"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "Resume",
+    "model": "saved-live-gemini-interpretation",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "saved-live-gemini-interpretation",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Activate two switches to open the security gate and escape the factory.",
+          "control": "platform",
+          "requirements": [
+            {
+              "source": "Create a 2D industrial puzzle-platformer called Factory Lockdown.",
+              "id": "req_24e7416fc4c7",
+              "meaning": "Manual run and jump controls for platformer gameplay.",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The final security gate is locked. To escape, I must activate TWO separate switches located in different parts of the level.",
+              "id": "req_e0b3a058c24f",
+              "meaning": "Two switches required to open the security gate.",
+              "capability": "switch_gate",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": 2,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The first switch activates moving platforms that let me cross a dangerous machinery pit.",
+              "id": "req_3a45c7622833",
+              "meaning": "Moving platforms activated by the first switch.",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Add patrolling robot guards",
+              "id": "req_79682ec99a3e",
+              "meaning": "Patrolling robot guards in the factory level.",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "No collectible requirements.",
+              "id": "req_2af3da2214d2",
+              "meaning": "No collectibles in the game.",
+              "capability": "unsupported",
+              "status": "unsupported",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "industrial",
+              "id": "req_ad0b67452b01",
+              "meaning": "Industrial theme for the factory setting.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": false,
+              "category": "presentation"
+            }
+          ],
+          "arcade": null,
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "interaction",
+            "avoidance"
+          ],
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "No collectible requirements.",
+          "id": "req_2af3da2214d2",
+          "meaning": "No collectibles in the game.",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "No collectible requirements.",
+          "id": "req_2af3da2214d2",
+          "meaning": "No collectibles in the game.",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

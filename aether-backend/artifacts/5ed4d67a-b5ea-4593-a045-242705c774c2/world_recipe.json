@@ -1,0 +1,79 @@
+{
+  "design_hash": "fd2097eced60010b",
+  "source": "model",
+  "cards": [
+    {
+      "id": "environment",
+      "title": "Environment",
+      "icon": "setting",
+      "summary": "Ascend a treacherous frozen mountain pass in this icy platformer climb.",
+      "tags": [
+        "Ice",
+        "Ascent",
+        "Challenging"
+      ],
+      "controls": [
+        "theme",
+        "difficulty",
+        "topology",
+        "level_count"
+      ]
+    },
+    {
+      "id": "movement",
+      "title": "Traversal",
+      "icon": "traversal",
+      "summary": "Master slippery ledges and soaring jumps to conquer the freezing heights.",
+      "tags": [
+        "Jump",
+        "Platforms",
+        "Slippery"
+      ],
+      "controls": [
+        "double_jump",
+        "dash",
+        "gap_size",
+        "moving_platforms",
+        "slippery"
+      ]
+    },
+    {
+      "id": "danger",
+      "title": "Hazards",
+      "icon": "hazards",
+      "summary": "Survive hostile foes and lethal falling icicles along the icy slopes.",
+      "tags": [
+        "Icicles",
+        "Enemies",
+        "Traps"
+      ],
+      "controls": [
+        "enemy_density",
+        "enemy_types",
+        "player_attack",
+        "spikes",
+        "falling_icicles",
+        "timed_hazards"
+      ]
+    },
+    {
+      "id": "goals",
+      "title": "Objectives",
+      "icon": "progression",
+      "summary": "Gather scattered relics and locate the glowing beacon to complete each stage.",
+      "tags": [
+        "Relics",
+        "Exit",
+        "Checkpoints"
+      ],
+      "controls": [
+        "collectibles_enabled",
+        "collectible",
+        "objective",
+        "checkpoints",
+        "exit_style",
+        "exit_indicator"
+      ]
+    }
+  ]
+}

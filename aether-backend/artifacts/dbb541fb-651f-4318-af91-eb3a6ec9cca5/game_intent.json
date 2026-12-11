@@ -1,0 +1,152 @@
+{
+  "original_prompt": "Create an endless 2D side-scrolling runner called Neon Overdrive.\nThe player automatically runs through a futuristic neon city.\nGameplay:\n* The player moves forward automatically.\n* Space makes the player jump.\n* Obstacles appear continuously.\n* Include gaps and different obstacle arrangements.\n* Gradually increase the running speed.\n* Increase difficulty as distance increases.\n* Display distance and the player's best score.\n* Provide an immediate restart after failure.\nVisual design:\n* Use a dark futuristic city environment.\n* Include neon lights and a strong visual identity.\n* Avoid using the same obstacle arrangement repeatedly.\nThe game should become progressively harder while remaining playable.",
+  "genre": "runner",
+  "control": "ground",
+  "endless": true,
+  "semantic": {
+    "genre": "runner",
+    "loop": "Endless runner arcade loop where the player automatically runs through a futuristic neon city, jumping over obstacles and gaps while speed and difficulty gradually increase.",
+    "control": "auto_jump",
+    "requirements": [
+      {
+        "source": "The player automatically runs through a futuristic neon city.",
+        "id": "req_b9649ecf8cc8",
+        "meaning": "Automatic horizontal movement without player input required for running.",
+        "capability": "auto_run",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "runner_input",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Space makes the player jump.",
+        "id": "req_39bdad6e6e51",
+        "meaning": "Manual jump triggered by key press to clear obstacles.",
+        "capability": "endless_obstacles",
+        "status": "planned",
+        "depends_on": [
+          "auto_run"
+        ],
+        "verification": "endless_bounded_state",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Obstacles appear continuously.",
+        "id": "req_5c6f0ae3c8ba",
+        "meaning": "Endless spawning of obstacles in the runner path.",
+        "capability": "endless_obstacles",
+        "status": "planned",
+        "depends_on": [
+          "auto_run"
+        ],
+        "verification": "endless_bounded_state",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Include gaps and different obstacle arrangements.",
+        "id": "req_9486ddf3476c",
+        "meaning": "Various obstacle layouts and floor gaps to test jumping precision.",
+        "capability": "gap_score",
+        "status": "planned",
+        "depends_on": [
+          "endless_obstacles"
+        ],
+        "verification": "score_once",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Display distance and the player's best score.",
+        "id": "req_80ab9cc4bd6a",
+        "meaning": "Score tracking based on distance traveled with high score persistence.",
+        "capability": "distance_score",
+        "status": "planned",
+        "depends_on": [
+          "auto_run"
+        ],
+        "verification": "score_once",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Provide an immediate restart after failure.",
+        "id": "req_7136d76810f4",
+        "meaning": "Rapid restart capability upon player death or failure.",
+        "capability": "restart",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "rapid_restart",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Use a dark futuristic city environment.",
+        "id": "req_b1fdc460c247",
+        "meaning": "Dark cybernetic cityscape visual styling.",
+        "capability": "visual_theme",
+        "status": "planned",
+        "depends_on": [],
+        "verification": null,
+        "biomes": [
+          "dark"
+        ],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "presentation"
+      },
+      {
+        "source": "Include neon lights and a strong visual identity.",
+        "id": "req_f9037dfcb642",
+        "meaning": "Neon glowing aesthetics and vibrant runner presentation.",
+        "capability": "visual_theme",
+        "status": "planned",
+        "depends_on": [],
+        "verification": null,
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "presentation"
+      }
+    ],
+    "arcade": {
+      "difficulty": "hard",
+      "progression": "gradual",
+      "theme": "neon",
+      "player": "robot",
+      "endless": true,
+      "exclusions": [
+        "barrier"
+      ]
+    },
+    "perspective": "side_scrolling",
+    "structure": "endless",
+    "loops": [
+      "survival",
+      "avoidance"
+    ],
+    "gameplay": null
+  }
+}

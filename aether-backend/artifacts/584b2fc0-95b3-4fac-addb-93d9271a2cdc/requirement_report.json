@@ -1,0 +1,80 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "factory_environment",
+      "source": "industrial",
+      "span": [
+        10,
+        20
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "environment_composition",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "factory_environment",
+        "qa": "environment_composition"
+      }
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        106,
+        116
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "enemy_patrol",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "patrol",
+        "qa": "enemy_patrol"
+      }
+    },
+    {
+      "id": "moving_platforms",
+      "source": "moving machinery",
+      "span": [
+        128,
+        144
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "moving_platform_motion",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "moving_platforms",
+        "qa": "moving_platform_motion"
+      }
+    },
+    {
+      "id": "switches",
+      "source": "switches",
+      "span": [
+        58,
+        66
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "switch_door",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "switches",
+        "qa": "switch_door"
+      }
+    }
+  ],
+  "changes": [],
+  "unsupported": [],
+  "overall": "PASS"
+}

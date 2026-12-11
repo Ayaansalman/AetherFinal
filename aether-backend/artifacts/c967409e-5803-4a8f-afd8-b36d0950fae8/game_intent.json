@@ -1,0 +1,1165 @@
+{
+  "original_prompt": "Create a 2D side-scrolling platformer called Forest Explorer.\nThe player is an adventurer exploring an ancient forest. Build three connected levels with increasing difficulty.\nGameplay:\n* Run, jump, and double-jump across platforms.\n* Collect 8 magical crystals.\n* Include patrolling enemies.\n* Add elevated platforms, gaps, and environmental obstacles.\n* Place a checkpoint in each level.\n* The final level should lead to an ancient forest gate.\nLevel design:\n* Level 1: Open forest with simple jumps and collectibles.\n* Level 2: Dense forest with elevated platforms and enemies.\n* Level 3: Ancient ruins with more difficult platforming.\nMake the layouts meaningfully different rather than reusing the same platform arrangement. The player wins by reaching the final gate with the required crystals.\nDo not add NPC quests or unnecessary combat systems.",
+  "genre": "platformer",
+  "setting": "forest",
+  "gameplay": {
+    "objectives": [],
+    "campaign_objectives": [],
+    "interactions": [],
+    "player_attack": "stomp"
+  },
+  "level_count": 3,
+  "progression": [
+    {
+      "title": "Open Forest",
+      "theme": "forest",
+      "topology": "journey",
+      "difficulty": "relaxed",
+      "objective": "collect_and_exit",
+      "slippery": false,
+      "falling_icicles": false,
+      "timed_hazards": false,
+      "moving_platforms": false,
+      "player_attack": "stomp",
+      "checkpoints": true,
+      "exit_style": "gate",
+      "exit_indicator": "glow",
+      "collectible": "crystals",
+      "briefing": "Explore the peaceful open forest outskirts and collect the first scattered crystals.",
+      "sections": [
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        },
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 1,
+          "gap": 1,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "exploration"
+        },
+        {
+          "kind": "bridge",
+          "length": 5,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        },
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "exploration"
+        },
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        }
+      ]
+    },
+    {
+      "title": "Dense Forest",
+      "theme": "forest",
+      "topology": "ascent",
+      "difficulty": "balanced",
+      "objective": "collect_and_exit",
+      "slippery": false,
+      "falling_icicles": false,
+      "timed_hazards": false,
+      "moving_platforms": false,
+      "player_attack": "stomp",
+      "checkpoints": true,
+      "exit_style": "gate",
+      "exit_indicator": "glow",
+      "collectible": "crystals",
+      "briefing": "Push deeper into the canopy where elevated branches and patrolling wildlife appear.",
+      "sections": [
+        {
+          "kind": "ascent",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "ascent",
+          "length": 6,
+          "elevation": 2,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "precision"
+        },
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "ascent",
+          "length": 5,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "precision"
+        },
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 1,
+          "gap": 1,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "combat"
+        }
+      ]
+    },
+    {
+      "title": "Ancient Ruins",
+      "theme": "forest",
+      "topology": "terraces",
+      "difficulty": "challenging",
+      "objective": "collect_and_exit",
+      "slippery": false,
+      "falling_icicles": false,
+      "timed_hazards": false,
+      "moving_platforms": false,
+      "player_attack": "stomp",
+      "checkpoints": true,
+      "exit_style": "gate",
+      "exit_indicator": "flash",
+      "collectible": "crystals",
+      "briefing": "Navigate the crumbling ancient ruins, master double-jumps over wide gaps, and reach the final gate.",
+      "sections": [
+        {
+          "kind": "ruins",
+          "length": 6,
+          "elevation": 1,
+          "gap": 3,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "precision"
+        },
+        {
+          "kind": "ruins",
+          "length": 6,
+          "elevation": 2,
+          "gap": 3,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "terraces",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "precision"
+        },
+        {
+          "kind": "ruins",
+          "length": 5,
+          "elevation": 2,
+          "gap": 3,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "ruins",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "exploration"
+        }
+      ]
+    }
+  ],
+  "requested_mechanics": [
+    {
+      "id": "forest_environment",
+      "source": "Forest",
+      "span": [
+        45,
+        51
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "environment_composition"
+    },
+    {
+      "id": "collectibles",
+      "source": "Collect 8 magical crystal",
+      "span": [
+        235,
+        260
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "collectible_overlap"
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        273,
+        283
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_patrol"
+    },
+    {
+      "id": "checkpoints",
+      "source": "checkpoint",
+      "span": [
+        364,
+        374
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "checkpoint_respawn"
+    },
+    {
+      "id": "multiple_levels",
+      "source": "three connected levels",
+      "span": [
+        125,
+        147
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "level_transitions"
+    },
+    {
+      "id": "double_jump",
+      "source": "double-jump",
+      "span": [
+        203,
+        214
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "double_jump"
+    }
+  ],
+  "model_requests": [],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "initial_latency_ms": 10439,
+    "fallbacks": [],
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "type": "literal_error",
+            "loc": [
+              "levels",
+              0,
+              "sections",
+              2,
+              "kind"
+            ],
+            "msg": "Input should be 'meadow', 'ruins', 'factory', 'ascent', 'gauntlet', 'cavern', 'terraces' or 'bridge'"
+          }
+        ],
+        "candidate": {
+          "boss": null,
+          "collectibles_enabled": true,
+          "title": "Forest Explorer",
+          "premise": "An adventurer explores an ancient forest across three connected levels, gathering magical crystals and leaping across gaps to reach the ancient forest gate.",
+          "genre": "platformer",
+          "theme": "forest",
+          "difficulty": "balanced",
+          "objective": "collect_and_exit",
+          "abilities": [
+            "double_jump"
+          ],
+          "checkpoints": true,
+          "moving_platforms": false,
+          "player_attack": "stomp",
+          "slippery": false,
+          "falling_icicles": false,
+          "icicle_trigger": "mixed",
+          "hazard_period_ms": 2200,
+          "timed_hazards": false,
+          "exit_indicator": "glow",
+          "exit_style": "gate",
+          "collectible": "crystals",
+          "level_count": 3,
+          "levels": [
+            {
+              "title": "Open Forest",
+              "theme": "forest",
+              "topology": "journey",
+              "difficulty": "relaxed",
+              "objective": "collect_and_exit",
+              "slippery": false,
+              "falling_icicles": false,
+              "timed_hazards": false,
+              "moving_platforms": false,
+              "player_attack": "stomp",
+              "checkpoints": true,
+              "exit_style": "gate",
+              "exit_indicator": "glow",
+              "collectible": "crystals",
+              "briefing": "Explore the peaceful open forest outskirts and collect the first scattered crystals.",
+              "sections": [
+                {
+                  "kind": "meadow",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "traversal"
+                },
+                {
+                  "kind": "meadow",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "exploration"
+                },
+                {
+                  "kind": "bridges",
+                  "length": 5,
+                  "elevation": 0,
+                  "gap": 2,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "traversal"
+                },
+                {
+                  "kind": "meadow",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "exploration"
+                },
+                {
+                  "kind": "meadow",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "traversal"
+                }
+              ]
+            },
+            {
+              "title": "Dense Forest",
+              "theme": "forest",
+              "topology": "ascent",
+              "difficulty": "balanced",
+              "objective": "collect_and_exit",
+              "slippery": false,
+              "falling_icicles": false,
+              "timed_hazards": false,
+              "moving_platforms": false,
+              "player_attack": "stomp",
+              "checkpoints": true,
+              "exit_style": "gate",
+              "exit_indicator": "glow",
+              "collectible": "crystals",
+              "briefing": "Push deeper into the canopy where elevated branches and patrolling wildlife appear.",
+              "sections": [
+                {
+                  "kind": "ascent",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "combat"
+                },
+                {
+                  "kind": "ascent",
+                  "length": 6,
+                  "elevation": 2,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "precision"
+                },
+                {
+                  "kind": "meadow",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "combat"
+                },
+                {
+                  "kind": "ascent",
+                  "length": 5,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "precision"
+                },
+                {
+                  "kind": "meadow",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 1,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "combat"
+                }
+              ]
+            },
+            {
+              "title": "Ancient Ruins",
+              "theme": "forest",
+              "topology": "terraces",
+              "difficulty": "challenging",
+              "objective": "collect_and_exit",
+              "slippery": false,
+              "falling_icicles": false,
+              "timed_hazards": false,
+              "moving_platforms": false,
+              "player_attack": "stomp",
+              "checkpoints": true,
+              "exit_style": "gate",
+              "exit_indicator": "flash",
+              "collectible": "crystals",
+              "briefing": "Navigate the crumbling ancient ruins, master double-jumps over wide gaps, and reach the final gate.",
+              "sections": [
+                {
+                  "kind": "ruins",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 3,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "precision"
+                },
+                {
+                  "kind": "ruins",
+                  "length": 6,
+                  "elevation": 2,
+                  "gap": 3,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "combat"
+                },
+                {
+                  "kind": "terraces",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "precision"
+                },
+                {
+                  "kind": "ruins",
+                  "length": 5,
+                  "elevation": 2,
+                  "gap": 3,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "combat"
+                },
+                {
+                  "kind": "ruins",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 2,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "exploration"
+                }
+              ]
+            }
+          ],
+          "topology": "journey",
+          "sections": [
+            {
+              "kind": "meadow",
+              "length": 6,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "patrol",
+              "challenge": "traversal"
+            },
+            {
+              "kind": "meadow",
+              "length": 6,
+              "elevation": 1,
+              "gap": 1,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "patrol",
+              "challenge": "exploration"
+            },
+            {
+              "kind": "bridge",
+              "length": 5,
+              "elevation": 0,
+              "gap": 2,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "patrol",
+              "challenge": "traversal"
+            },
+            {
+              "kind": "meadow",
+              "length": 6,
+              "elevation": 1,
+              "gap": 2,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "patrol",
+              "challenge": "exploration"
+            },
+            {
+              "kind": "meadow",
+              "length": 6,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "patrol",
+              "challenge": "traversal"
+            }
+          ],
+          "unsupported": [],
+          "design_notes": [
+            "Combat system uses stomp melee as an approximation for basic creature interaction while adhering to minimal combat needs.",
+            "Levels are connected sequentially with progressive difficulty as requested."
+          ],
+          "requested_features": [
+            {
+              "source": "Run, jump, and double-jump across platforms.",
+              "capability": "double_jump",
+              "description": "Enables double jump ability for traversing wide gaps."
+            },
+            {
+              "source": "Collect 8 magical crystals.",
+              "capability": "collectibles",
+              "description": "Places magical crystals throughout the levels for collection."
+            },
+            {
+              "source": "Include patrolling enemies.",
+              "capability": "patrol",
+              "description": "Spawns patrolling enemies in dense forest and ruins levels."
+            },
+            {
+              "source": "Add elevated platforms, gaps, and environmental obstacles.",
+              "capability": "forest_environment",
+              "description": "Constructs elevated platforms and gaps using forest and ruins themes."
+            },
+            {
+              "source": "Build three connected levels with increasing difficulty.",
+              "capability": "multiple_levels",
+              "description": "Creates three connected levels with ascending difficulty."
+            },
+            {
+              "source": "Place a checkpoint in each level.",
+              "capability": "checkpoints",
+              "description": "Enables checkpoints in every level."
+            },
+            {
+              "source": "The final level should lead to an ancient forest gate.",
+              "capability": "exit_indicator",
+              "description": "Configures an exit gate with indicators for level completion."
+            },
+            {
+              "source": "Do not add NPC quests or unnecessary combat systems.",
+              "capability": "combat_objective",
+              "description": "Keeps combat minimal and focused purely on exploration and traversal without NPC quests."
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "boss": null,
+          "collectibles_enabled": true,
+          "title": "Forest Explorer",
+          "premise": "An adventurer explores an ancient forest across three connected levels, gathering magical crystals and leaping across gaps to reach the ancient forest gate.",
+          "genre": "platformer",
+          "theme": "forest",
+          "difficulty": "balanced",
+          "objective": "collect_and_exit",
+          "abilities": [
+            "double_jump"
+          ],
+          "checkpoints": true,
+          "moving_platforms": false,
+          "player_attack": "stomp",
+          "slippery": false,
+          "falling_icicles": false,
+          "icicle_trigger": "mixed",
+          "hazard_period_ms": 2200,
+          "timed_hazards": false,
+          "exit_indicator": "glow",
+          "exit_style": "gate",
+          "collectible": "crystals",
+          "level_count": 3,
+          "levels": [
+            {
+              "title": "Open Forest",
+              "theme": "forest",
+              "topology": "journey",
+              "difficulty": "relaxed",
+              "objective": "collect_and_exit",
+              "slippery": false,
+              "falling_icicles": false,
+              "timed_hazards": false,
+              "moving_platforms": false,
+              "player_attack": "stomp",
+              "checkpoints": true,
+              "exit_style": "gate",
+              "exit_indicator": "glow",
+              "collectible": "crystals",
+              "briefing": "Explore the peaceful open forest outskirts and collect the first scattered crystals.",
+              "sections": [
+                {
+                  "kind": "meadow",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "traversal"
+                },
+                {
+                  "kind": "meadow",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "exploration"
+                },
+                {
+                  "kind": "bridge",
+                  "length": 5,
+                  "elevation": 0,
+                  "gap": 2,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "traversal"
+                },
+                {
+                  "kind": "meadow",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "exploration"
+                },
+                {
+                  "kind": "meadow",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 1,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "traversal"
+                }
+              ]
+            },
+            {
+              "title": "Dense Forest",
+              "theme": "forest",
+              "topology": "ascent",
+              "difficulty": "balanced",
+              "objective": "collect_and_exit",
+              "slippery": false,
+              "falling_icicles": false,
+              "timed_hazards": false,
+              "moving_platforms": false,
+              "player_attack": "stomp",
+              "checkpoints": true,
+              "exit_style": "gate",
+              "exit_indicator": "glow",
+              "collectible": "crystals",
+              "briefing": "Push deeper into the canopy where elevated branches and patrolling wildlife appear.",
+              "sections": [
+                {
+                  "kind": "ascent",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "combat"
+                },
+                {
+                  "kind": "ascent",
+                  "length": 6,
+                  "elevation": 2,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "precision"
+                },
+                {
+                  "kind": "meadow",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "combat"
+                },
+                {
+                  "kind": "ascent",
+                  "length": 5,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "precision"
+                },
+                {
+                  "kind": "meadow",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 1,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "combat"
+                }
+              ]
+            },
+            {
+              "title": "Ancient Ruins",
+              "theme": "forest",
+              "topology": "terraces",
+              "difficulty": "challenging",
+              "objective": "collect_and_exit",
+              "slippery": false,
+              "falling_icicles": false,
+              "timed_hazards": false,
+              "moving_platforms": false,
+              "player_attack": "stomp",
+              "checkpoints": true,
+              "exit_style": "gate",
+              "exit_indicator": "flash",
+              "collectible": "crystals",
+              "briefing": "Navigate the crumbling ancient ruins, master double-jumps over wide gaps, and reach the final gate.",
+              "sections": [
+                {
+                  "kind": "ruins",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 3,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "precision"
+                },
+                {
+                  "kind": "ruins",
+                  "length": 6,
+                  "elevation": 2,
+                  "gap": 3,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "combat"
+                },
+                {
+                  "kind": "terraces",
+                  "length": 6,
+                  "elevation": 1,
+                  "gap": 2,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "precision"
+                },
+                {
+                  "kind": "ruins",
+                  "length": 5,
+                  "elevation": 2,
+                  "gap": 3,
+                  "enemies": true,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "combat"
+                },
+                {
+                  "kind": "ruins",
+                  "length": 6,
+                  "elevation": 0,
+                  "gap": 2,
+                  "enemies": false,
+                  "hazards": false,
+                  "encounter": "patrol",
+                  "challenge": "exploration"
+                }
+              ]
+            }
+          ],
+          "topology": "journey",
+          "sections": [
+            {
+              "kind": "meadow",
+              "length": 6,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "patrol",
+              "challenge": "traversal"
+            },
+            {
+              "kind": "meadow",
+              "length": 6,
+              "elevation": 1,
+              "gap": 1,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "patrol",
+              "challenge": "exploration"
+            },
+            {
+              "kind": "bridge",
+              "length": 5,
+              "elevation": 0,
+              "gap": 2,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "patrol",
+              "challenge": "traversal"
+            },
+            {
+              "kind": "meadow",
+              "length": 6,
+              "elevation": 1,
+              "gap": 2,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "patrol",
+              "challenge": "exploration"
+            },
+            {
+              "kind": "meadow",
+              "length": 6,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": false,
+              "hazards": false,
+              "encounter": "patrol",
+              "challenge": "traversal"
+            }
+          ],
+          "unsupported": [],
+          "design_notes": [
+            "Combat system uses stomp melee as an approximation for basic creature interaction while adhering to minimal combat needs.",
+            "Levels are connected sequentially with progressive difficulty as requested."
+          ],
+          "requested_features": [
+            {
+              "source": "Run, jump, and double-jump across platforms.",
+              "capability": "double_jump",
+              "description": "Enables double jump ability for traversing wide gaps."
+            },
+            {
+              "source": "Collect 8 magical crystals.",
+              "capability": "collectibles",
+              "description": "Places magical crystals throughout the levels for collection."
+            },
+            {
+              "source": "Include patrolling enemies.",
+              "capability": "patrol",
+              "description": "Spawns patrolling enemies in dense forest and ruins levels."
+            },
+            {
+              "source": "Add elevated platforms, gaps, and environmental obstacles.",
+              "capability": "forest_environment",
+              "description": "Constructs elevated platforms and gaps using forest and ruins themes."
+            },
+            {
+              "source": "Build three connected levels with increasing difficulty.",
+              "capability": "multiple_levels",
+              "description": "Creates three connected levels with ascending difficulty."
+            },
+            {
+              "source": "Place a checkpoint in each level.",
+              "capability": "checkpoints",
+              "description": "Enables checkpoints in every level."
+            },
+            {
+              "source": "The final level should lead to an ancient forest gate.",
+              "capability": "exit_indicator",
+              "description": "Configures an exit gate with indicators for level completion."
+            },
+            {
+              "source": "Do not add NPC quests or unnecessary combat systems.",
+              "capability": "combat_objective",
+              "description": "Keeps combat minimal and focused purely on exploration and traversal without NPC quests."
+            }
+          ]
+        }
+      }
+    ],
+    "requirement_authority": "semantic_intent.json",
+    "advisory_designer_requirements": [
+      {
+        "source": "Run, jump, and double-jump across platforms.",
+        "capability": "double_jump",
+        "description": "Enables double jump ability for traversing wide gaps."
+      },
+      {
+        "source": "Collect 8 magical crystals.",
+        "capability": "collectibles",
+        "description": "Places magical crystals throughout the levels for collection."
+      },
+      {
+        "source": "Include patrolling enemies.",
+        "capability": "patrol",
+        "description": "Spawns patrolling enemies in dense forest and ruins levels."
+      },
+      {
+        "source": "Add elevated platforms, gaps, and environmental obstacles.",
+        "capability": "forest_environment",
+        "description": "Constructs elevated platforms and gaps using forest and ruins themes."
+      },
+      {
+        "source": "Build three connected levels with increasing difficulty.",
+        "capability": "multiple_levels",
+        "description": "Creates three connected levels with ascending difficulty."
+      },
+      {
+        "source": "Place a checkpoint in each level.",
+        "capability": "checkpoints",
+        "description": "Enables checkpoints in every level."
+      },
+      {
+        "source": "The final level should lead to an ancient forest gate.",
+        "capability": "exit_indicator",
+        "description": "Configures an exit gate with indicators for level completion."
+      },
+      {
+        "source": "Do not add NPC quests or unnecessary combat systems.",
+        "capability": "combat_objective",
+        "description": "Keeps combat minimal and focused purely on exploration and traversal without NPC quests."
+      },
+      {
+        "source": "Run, jump, and double-jump across platforms.",
+        "capability": "double_jump",
+        "description": "Enables double jump ability for traversing wide gaps."
+      },
+      {
+        "source": "Collect 8 magical crystals.",
+        "capability": "collectibles",
+        "description": "Places magical crystals throughout the levels for collection."
+      },
+      {
+        "source": "Include patrolling enemies.",
+        "capability": "patrol",
+        "description": "Spawns patrolling enemies in dense forest and ruins levels."
+      },
+      {
+        "source": "Add elevated platforms, gaps, and environmental obstacles.",
+        "capability": "forest_environment",
+        "description": "Constructs elevated platforms and gaps using forest and ruins themes."
+      },
+      {
+        "source": "Build three connected levels with increasing difficulty.",
+        "capability": "multiple_levels",
+        "description": "Creates three connected levels with ascending difficulty."
+      },
+      {
+        "source": "Place a checkpoint in each level.",
+        "capability": "checkpoints",
+        "description": "Enables checkpoints in every level."
+      },
+      {
+        "source": "The final level should lead to an ancient forest gate.",
+        "capability": "exit_indicator",
+        "description": "Configures an exit gate with indicators for level completion."
+      },
+      {
+        "source": "Do not add NPC quests or unnecessary combat systems.",
+        "capability": "combat_objective",
+        "description": "Keeps combat minimal and focused purely on exploration and traversal without NPC quests."
+      }
+    ],
+    "normalizations": []
+  }
+}

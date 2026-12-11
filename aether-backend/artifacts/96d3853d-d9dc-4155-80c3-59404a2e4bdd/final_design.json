@@ -1,0 +1,138 @@
+{
+  "boss": {
+    "name": "Knight Sentinel",
+    "health": 24,
+    "telegraph_ms": 700,
+    "cooldown_ms": 1200,
+    "patterns": [
+      "charge",
+      "volley",
+      "slam"
+    ],
+    "victory": "boss_defeat",
+    "ordinary_enemies": 0
+  },
+  "collectibles_enabled": false,
+  "title": "The Last Knight",
+  "premise": "A grueling one-on-one duel against a legendary ruined castle sentinel in a bounded medieval arena.",
+  "genre": "platformer",
+  "theme": "industrial",
+  "difficulty": "challenging",
+  "objective": "reach_exit",
+  "abilities": [],
+  "checkpoints": false,
+  "moving_platforms": false,
+  "platform_motion": {
+    "axis": "horizontal",
+    "pattern": "sine",
+    "distance": 54,
+    "period_ms": 3000
+  },
+  "player_attack": "projectile",
+  "interactions": [],
+  "objectives": [],
+  "campaign_objectives": [],
+  "slippery": false,
+  "falling_icicles": false,
+  "icicle_trigger": "mixed",
+  "hazard_period_ms": 2200,
+  "timed_hazards": false,
+  "exit_indicator": "none",
+  "exit_style": "gate",
+  "collectible": "crystals",
+  "level_count": 1,
+  "levels": [],
+  "topology": "journey",
+  "sections": [
+    {
+      "kind": "ruins",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "shooter",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "traversal"
+    },
+    {
+      "kind": "ruins",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "shooter",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "traversal"
+    },
+    {
+      "kind": "ruins",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "shooter",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "traversal"
+    },
+    {
+      "kind": "ruins",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "shooter",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "traversal"
+    },
+    {
+      "kind": "ruins",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "shooter",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "traversal"
+    }
+  ],
+  "unsupported": [
+    "No exit gate to reach",
+    "No additional levels"
+  ],
+  "design_notes": [
+    "Projectile combat represents the player's usable ranged combat ability (F/X keys).",
+    "Boss battle takes place in a closed castle arena with no ordinary minions or collectibles.",
+    "Victory is achieved solely by depleting the boss's health bar."
+  ],
+  "requested_features": []
+}

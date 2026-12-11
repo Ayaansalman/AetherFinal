@@ -1,0 +1,484 @@
+{
+  "genre": "adventure",
+  "loop": "Explore the forest to find three magical flowers, collect them in inventory, and return to Elena the healer to deliver them and complete the quest.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "top-down 2D adventure",
+      "id": "req_eb2124bb4c3d",
+      "meaning": "Top-down movement in the game world",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "top_down_horizontal_movement",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "peaceful forest village",
+      "id": "req_d6428a41856b",
+      "meaning": "Forest biome setting for the adventure",
+      "capability": "biome_regions",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "biome_regions",
+      "biomes": [
+        "forest"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Elena needs help",
+      "id": "req_443aabfe9e44",
+      "meaning": "NPC dialogue and quest objective setup",
+      "capability": "quest_explore",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "quest_explore",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "collects the flowers",
+      "id": "req_1424fc53a55b",
+      "meaning": "Quest item collection mechanic",
+      "capability": "quest_collect",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "quest_collect",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "returns to Elena and delivers the flowers",
+      "id": "req_b39f871857e4",
+      "meaning": "Quest delivery mechanic returning items to an NPC",
+      "capability": "quest_delivery",
+      "status": "planned",
+      "depends_on": [
+        "quest_collect"
+      ],
+      "verification": "adventure_completion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "no enemies or combat",
+      "id": "req_c64c062491c1",
+      "meaning": "Exclusion of ordinary enemies and combat mechanics",
+      "capability": "no_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "no enemies or combat",
+      "id": "req_8df07537942d",
+      "meaning": "Exclusion of ordinary enemies from spawning",
+      "capability": "no_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "quest",
+    "collection",
+    "interaction"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore the forest to find three magical flowers, collect them in inventory, and return to Elena the healer to deliver them and complete the quest.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "quest",
+            "collection",
+            "interaction"
+          ],
+          "gameplay": null,
+          "arcade": null,
+          "requirements": [
+            {
+              "source": "top-down 2D adventure",
+              "id": null,
+              "meaning": "Top-down movement in the game world",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "top_down_horizontal_movement",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "peaceful forest village",
+              "id": null,
+              "meaning": "Forest biome setting for the adventure",
+              "capability": "biome_regions",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "biome_regions",
+              "biomes": [
+                "forest"
+              ],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "Elena needs help",
+              "id": null,
+              "meaning": "NPC dialogue and quest objective setup",
+              "capability": "quest_explore",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "quest_explore",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "collects the flowers",
+              "id": null,
+              "meaning": "Quest item collection mechanic",
+              "capability": "quest_collect",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "quest_collect",
+              "biomes": [],
+              "count": 3,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "returns to Elena and delivers the flowers",
+              "id": null,
+              "meaning": "Quest delivery mechanic returning items to an NPC",
+              "capability": "quest_delivery",
+              "status": "planned",
+              "depends_on": [
+                "quest_collect"
+              ],
+              "verification": "adventure_completion",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "no enemies or combat",
+              "id": null,
+              "meaning": "Exclusion of ordinary enemies and combat mechanics",
+              "capability": "no_combat",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "no enemies or combat",
+              "id": null,
+              "meaning": "Exclusion of ordinary enemies from spawning",
+              "capability": "no_ordinary_enemies",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            }
+          ]
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "top-down 2D adventure",
+          "id": null,
+          "meaning": "Top-down movement in the game world",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "top-down 2D adventure",
+          "id": "req_eb2124bb4c3d",
+          "meaning": "Top-down movement in the game world",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "peaceful forest village",
+          "id": null,
+          "meaning": "Forest biome setting for the adventure",
+          "capability": "biome_regions",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "biome_regions",
+          "biomes": [
+            "forest"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "peaceful forest village",
+          "id": "req_d6428a41856b",
+          "meaning": "Forest biome setting for the adventure",
+          "capability": "biome_regions",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "biome_regions",
+          "biomes": [
+            "forest"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Elena needs help",
+          "id": null,
+          "meaning": "NPC dialogue and quest objective setup",
+          "capability": "quest_explore",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "quest_explore",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Elena needs help",
+          "id": "req_443aabfe9e44",
+          "meaning": "NPC dialogue and quest objective setup",
+          "capability": "quest_explore",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "quest_explore",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "collects the flowers",
+          "id": null,
+          "meaning": "Quest item collection mechanic",
+          "capability": "quest_collect",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "quest_collect",
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "collects the flowers",
+          "id": "req_1424fc53a55b",
+          "meaning": "Quest item collection mechanic",
+          "capability": "quest_collect",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "quest_collect",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "returns to Elena and delivers the flowers",
+          "id": null,
+          "meaning": "Quest delivery mechanic returning items to an NPC",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "depends_on": [
+            "quest_collect"
+          ],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "returns to Elena and delivers the flowers",
+          "id": "req_b39f871857e4",
+          "meaning": "Quest delivery mechanic returning items to an NPC",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "depends_on": [
+            "quest_collect"
+          ],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "no enemies or combat",
+          "id": null,
+          "meaning": "Exclusion of ordinary enemies and combat mechanics",
+          "capability": "no_combat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "no enemies or combat",
+          "id": "req_c64c062491c1",
+          "meaning": "Exclusion of ordinary enemies and combat mechanics",
+          "capability": "no_combat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "no enemies or combat",
+          "id": null,
+          "meaning": "Exclusion of ordinary enemies from spawning",
+          "capability": "no_ordinary_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "no enemies or combat",
+          "id": "req_8df07537942d",
+          "meaning": "Exclusion of ordinary enemies from spawning",
+          "capability": "no_combat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

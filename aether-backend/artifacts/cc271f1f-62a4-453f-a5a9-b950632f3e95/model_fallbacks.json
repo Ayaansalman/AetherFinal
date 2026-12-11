@@ -1,0 +1,10 @@
+{
+  "events": [
+    {
+      "from_model": "gemini-3.5-flash",
+      "to_model": "gemini-3.5-flash-lite",
+      "reason": "provider unavailable",
+      "timestamp": "2026-12-11T03:18:05.470255+00:00"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "boss_duel",
+      "source": "boss",
+      "span": [
+        171,
+        175
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "boss_duel",
+      "model_sources": [
+        "Boss duel"
+      ],
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "boss_duel",
+        "qa": null
+      }
+    },
+    {
+      "id": "ranged",
+      "source": "ranged",
+      "span": [
+        268,
+        274
+      ],
+      "supported": true,
+      "status": "construction_failed",
+      "runtime_check": "enemy_shooter",
+      "constructed": false,
+      "verified": false,
+      "evidence": {
+        "spec": "ranged",
+        "qa": null
+      }
+    },
+    {
+      "id": "unsupported",
+      "source": "no quests",
+      "supported": false,
+      "status": "unsupported",
+      "verified": false
+    }
+  ],
+  "changes": [],
+  "unsupported": [
+    "no quests"
+  ],
+  "overall": "FAIL"
+}

@@ -1,0 +1,95 @@
+{
+  "original_prompt": "Create a top-down survival arena game called Last Stand.\nThe player must survive for 60 seconds inside a dangerous arena.\nGameplay:\n* The player starts with three health points.\n* Enemies enter the arena over time.\n* Include chasing enemies and ranged enemies.\n* Ranged enemies should fire short bursts of projectiles.\n* Enemies should create increasing pressure as the timer progresses.\n* Display remaining health, survival time, and score.\n* The player loses when health reaches zero.\n* The player wins by surviving the full duration.\nKeep the arena compact and readable. Focus on enemy behavior and survival rather than quests or exploration.\nThis is an experimental combination to test enemy spawning and ranged attacks; verify those behaviors in the generated game.",
+  "genre": "adventure",
+  "setting": "dark",
+  "gameplay": {
+    "combat": true,
+    "quests": []
+  },
+  "areas": [
+    {
+      "layout": "open",
+      "regions": [],
+      "name": "Arena",
+      "environment": "dungeon"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "initial_latency_ms": 3159,
+    "normalizations": [],
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "title": "Last Stand",
+          "premise": "Survive for 60 seconds inside a dangerous arena against relentless chasing and ranged enemies.",
+          "theme": "dark",
+          "art_style": "ninja_adventure",
+          "areas": [
+            {
+              "name": "Arena",
+              "environment": "dungeon",
+              "layout": "open"
+            }
+          ],
+          "actors": [],
+          "quests": [],
+          "combat": true,
+          "gameplay": {
+            "feedback": "clear",
+            "health": 3,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "survive",
+            "duration_seconds": 60,
+            "scoring": "survival_time",
+            "archetypes": [
+              {
+                "id": "chaser",
+                "name": "Chasing Enemy",
+                "behavior": "chase",
+                "speed": 85,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "shooter",
+                "name": "Ranged Enemy",
+                "behavior": "shooter",
+                "speed": 50,
+                "health": 2,
+                "attack": {
+                  "interval_ms": 2000,
+                  "shots": 3,
+                  "windup_ms": 400,
+                  "projectile_speed": 160,
+                  "after": "repeat"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "arena_spawn",
+                "archetypes": [
+                  "chaser",
+                  "shooter"
+                ],
+                "interval_ms": 2200,
+                "max_alive": 12,
+                "safe_radius": 200
+              }
+            ]
+          },
+          "unsupported": []
+        }
+      }
+    ]
+  }
+}

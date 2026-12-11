@@ -1,0 +1,11 @@
+{
+  "changes": [
+    {
+      "field": "collectible",
+      "before": "relics",
+      "after": "crystals",
+      "reason": "Explicit requested capability"
+    }
+  ],
+  "original_prompt": "Create a multi-level 2D platformer set in an ancient kingdom.\nGameplay:\n* Three connected levels.\n* Patrolling and ranged enemies.\n* Collectible items.\n* Moving platforms.\n* Timed hazards.\n* Checkpoints.\n* A final boss encounter in the last area.\nThe boss must be the final victory condition. Do not require unrelated quests or collectibles to finish the boss encounter.\nThis is a more demanding integration test. If the boss and multi-level progression cannot coexist reliably, prioritize the boss encounter and report the missing combination."
+}

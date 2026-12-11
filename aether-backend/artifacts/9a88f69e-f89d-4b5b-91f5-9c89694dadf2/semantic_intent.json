@@ -1,0 +1,892 @@
+{
+  "genre": "adventure",
+  "loop": "Survive as long as possible by dodging continuously spawning chasers and shooters in a futuristic arena, accumulating a survival time score until health reaches zero.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "top-down bullet-survival game",
+      "id": "req_968e144a9c8d",
+      "meaning": "Top-down movement control model in a single arena",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "top_down_horizontal_movement",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "exactly 3 health points",
+      "id": "req_310fc217e482",
+      "meaning": "Player health points initialized to exactly 3",
+      "capability": "health_damage",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_health_loss",
+      "biomes": [],
+      "count": 3,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Enemies continuously spawn at random valid locations around the arena.",
+      "id": "req_fb005fe0f236",
+      "meaning": "Continuous enemy spawning at random valid arena locations",
+      "capability": "enemy_spawning",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement",
+        "health_damage"
+      ],
+      "verification": "composition_safe_spawning",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Each enemy is randomly assigned one of two behaviors:\n\n- Chaser: Pursues me and deals damage on contact.\n- Shooter",
+      "id": "req_65f5224ef13b",
+      "meaning": "Two enemy roles (chaser and shooter) assigned randomly on spawn",
+      "capability": "enemy_roles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_enemy_roles",
+      "biomes": [],
+      "count": 2,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "fires exactly 5 bullets with 1 second between shots, and disappears immediately after firing the fifth bullet.",
+      "id": "req_e5d73429c438",
+      "meaning": "Shooter enemy attack sequence firing exactly 5 shots at 1 second intervals before despawning",
+      "capability": "attack_sequence",
+      "status": "planned",
+      "depends_on": [
+        "enemy_roles",
+        "health_damage"
+      ],
+      "verification": "composition_attack_sequence",
+      "biomes": [],
+      "count": 5,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "My score is the number of seconds I survive.",
+      "id": "req_294098d4c7ec",
+      "meaning": "Survival time scoring based on seconds elapsed",
+      "capability": "survival_time",
+      "status": "planned",
+      "depends_on": [
+        "health_damage"
+      ],
+      "verification": "composition_survival_score",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Do not include inventory",
+      "id": "req_3ba2ef6bec67",
+      "meaning": "No inventory mechanics present in the game",
+      "capability": "no_inventory",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+      "id": "req_5366f1789d31",
+      "meaning": "No quest mechanics present in the game",
+      "capability": "no_quests",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+      "id": "req_3460279465b1",
+      "meaning": "No collectible items present in the game",
+      "capability": "no_collectibles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+      "id": "req_e8922ce1d4f3",
+      "meaning": "No NPC characters or conversations present in the game",
+      "capability": "no_npcs",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+      "id": "req_462cfc2e84be",
+      "meaning": "No exit gates or level transitions present in the game",
+      "capability": "no_exit",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Use proper animated sprites, projectile effects, damage feedback, and a visually appealing futuristic arena.",
+      "id": "req_b6ee1a13ae7a",
+      "meaning": "Futuristic visual theme presentation with animated sprites, projectile effects, and damage feedback",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "arena",
+  "loops": [
+    "survival",
+    "combat",
+    "avoidance"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 3,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "endless",
+    "duration_seconds": null,
+    "scoring": "survival_time",
+    "archetypes": [
+      {
+        "id": "chaser",
+        "name": "Chaser",
+        "behavior": "chase",
+        "speed": 85,
+        "health": 1,
+        "attack": null
+      },
+      {
+        "id": "shooter",
+        "name": "Shooter",
+        "behavior": "shooter",
+        "speed": 40,
+        "health": 1,
+        "attack": {
+          "interval_ms": 1000,
+          "shots": 5,
+          "windup_ms": 300,
+          "projectile_speed": 200,
+          "after": "despawn"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "arena_spawn",
+        "archetypes": [
+          "chaser",
+          "shooter"
+        ],
+        "interval_ms": 2500,
+        "max_alive": 20,
+        "safe_radius": 200
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Survive as long as possible by dodging continuously spawning chasers and shooters in a futuristic arena, accumulating a survival time score until health reaches zero.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "arena",
+          "loops": [
+            "survival",
+            "combat",
+            "avoidance"
+          ],
+          "requirements": [
+            {
+              "source": "top-down bullet-survival game",
+              "meaning": "Top-down movement control model in a single arena",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "top_down_horizontal_movement",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "exactly 3 health points",
+              "meaning": "Player health points initialized to exactly 3",
+              "capability": "health_damage",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "composition_health_loss",
+              "biomes": [],
+              "count": 3,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Enemies continuously spawn at random valid locations around the arena.",
+              "meaning": "Continuous enemy spawning at random valid arena locations",
+              "capability": "enemy_spawning",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement",
+                "health_damage"
+              ],
+              "verification": "composition_safe_spawning",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Each enemy is randomly assigned one of two behaviors: Chaser... Shooter...",
+              "meaning": "Two enemy roles (chaser and shooter) assigned randomly on spawn",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "composition_enemy_roles",
+              "biomes": [],
+              "count": 2,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "fires exactly 5 bullets with 1 second between shots, and disappears immediately after firing the fifth bullet.",
+              "meaning": "Shooter enemy attack sequence firing exactly 5 shots at 1 second intervals before despawning",
+              "capability": "attack_sequence",
+              "status": "planned",
+              "depends_on": [
+                "enemy_roles",
+                "health_damage"
+              ],
+              "verification": "composition_attack_sequence",
+              "biomes": [],
+              "count": 5,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "My score is the number of seconds I survive.",
+              "meaning": "Survival time scoring based on seconds elapsed",
+              "capability": "survival_time",
+              "status": "planned",
+              "depends_on": [
+                "health_damage"
+              ],
+              "verification": "composition_survival_score",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Do not include inventory",
+              "meaning": "No inventory mechanics present in the game",
+              "capability": "no_inventory",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "Do not include ... quests",
+              "meaning": "No quest mechanics present in the game",
+              "capability": "no_quests",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "Do not include ... collectibles",
+              "meaning": "No collectible items present in the game",
+              "capability": "no_collectibles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "Do not include ... NPC conversations",
+              "meaning": "No NPC characters or conversations present in the game",
+              "capability": "no_npcs",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "Do not include ... or exit gates.",
+              "meaning": "No exit gates or level transitions present in the game",
+              "capability": "no_exit",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "Use proper animated sprites, projectile effects, damage feedback, and a visually appealing futuristic arena.",
+              "meaning": "Futuristic visual theme presentation with animated sprites, projectile effects, and damage feedback",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            }
+          ],
+          "arcade": null,
+          "gameplay": {
+            "feedback": "clear",
+            "health": 3,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "endless",
+            "duration_seconds": null,
+            "scoring": "survival_time",
+            "archetypes": [
+              {
+                "id": "chaser",
+                "name": "Chaser",
+                "behavior": "chase",
+                "speed": 85,
+                "health": 1,
+                "attack": null
+              },
+              {
+                "id": "shooter",
+                "name": "Shooter",
+                "behavior": "shooter",
+                "speed": 40,
+                "health": 1,
+                "attack": {
+                  "interval_ms": 1000,
+                  "shots": 5,
+                  "windup_ms": 300,
+                  "projectile_speed": 200,
+                  "after": "despawn"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "arena_spawn",
+                "archetypes": [
+                  "chaser",
+                  "shooter"
+                ],
+                "interval_ms": 2500,
+                "max_alive": 20,
+                "safe_radius": 200
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "top-down bullet-survival game",
+          "meaning": "Top-down movement control model in a single arena",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "top-down bullet-survival game",
+          "meaning": "Top-down movement control model in a single arena",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_968e144a9c8d"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "exactly 3 health points",
+          "meaning": "Player health points initialized to exactly 3",
+          "capability": "health_damage",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_health_loss",
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "exactly 3 health points",
+          "meaning": "Player health points initialized to exactly 3",
+          "capability": "health_damage",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_health_loss",
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_310fc217e482"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Enemies continuously spawn at random valid locations around the arena.",
+          "meaning": "Continuous enemy spawning at random valid arena locations",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement",
+            "health_damage"
+          ],
+          "verification": "composition_safe_spawning",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Enemies continuously spawn at random valid locations around the arena.",
+          "meaning": "Continuous enemy spawning at random valid arena locations",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement",
+            "health_damage"
+          ],
+          "verification": "composition_safe_spawning",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_fb005fe0f236"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Each enemy is randomly assigned one of two behaviors: Chaser... Shooter...",
+          "meaning": "Two enemy roles (chaser and shooter) assigned randomly on spawn",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "biomes": [],
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Each enemy is randomly assigned one of two behaviors: Chaser... Shooter...",
+          "meaning": "Two enemy roles (chaser and shooter) assigned randomly on spawn",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "biomes": [],
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_65f5224ef13b"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "fires exactly 5 bullets with 1 second between shots, and disappears immediately after firing the fifth bullet.",
+          "meaning": "Shooter enemy attack sequence firing exactly 5 shots at 1 second intervals before despawning",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "depends_on": [
+            "enemy_roles",
+            "health_damage"
+          ],
+          "verification": "composition_attack_sequence",
+          "biomes": [],
+          "count": 5,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "fires exactly 5 bullets with 1 second between shots, and disappears immediately after firing the fifth bullet.",
+          "meaning": "Shooter enemy attack sequence firing exactly 5 shots at 1 second intervals before despawning",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "depends_on": [
+            "enemy_roles",
+            "health_damage"
+          ],
+          "verification": "composition_attack_sequence",
+          "biomes": [],
+          "count": 5,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_e5d73429c438"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "My score is the number of seconds I survive.",
+          "meaning": "Survival time scoring based on seconds elapsed",
+          "capability": "survival_time",
+          "status": "planned",
+          "depends_on": [
+            "health_damage"
+          ],
+          "verification": "composition_survival_score",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "My score is the number of seconds I survive.",
+          "meaning": "Survival time scoring based on seconds elapsed",
+          "capability": "survival_time",
+          "status": "planned",
+          "depends_on": [
+            "health_damage"
+          ],
+          "verification": "composition_survival_score",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_294098d4c7ec"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "Do not include inventory",
+          "meaning": "No inventory mechanics present in the game",
+          "capability": "no_inventory",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Do not include inventory",
+          "meaning": "No inventory mechanics present in the game",
+          "capability": "no_inventory",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_3ba2ef6bec67"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "Do not include ... quests",
+          "meaning": "No quest mechanics present in the game",
+          "capability": "no_quests",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Do not include ... quests",
+          "meaning": "No quest mechanics present in the game",
+          "capability": "no_quests",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_5366f1789d31"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "Do not include ... collectibles",
+          "meaning": "No collectible items present in the game",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Do not include ... collectibles",
+          "meaning": "No collectible items present in the game",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_3460279465b1"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.9",
+        "before": {
+          "source": "Do not include ... NPC conversations",
+          "meaning": "No NPC characters or conversations present in the game",
+          "capability": "no_npcs",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Do not include ... NPC conversations",
+          "meaning": "No NPC characters or conversations present in the game",
+          "capability": "no_npcs",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_e8922ce1d4f3"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.10",
+        "before": {
+          "source": "Do not include ... or exit gates.",
+          "meaning": "No exit gates or level transitions present in the game",
+          "capability": "no_exit",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Do not include ... or exit gates.",
+          "meaning": "No exit gates or level transitions present in the game",
+          "capability": "no_exit",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_462cfc2e84be"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.11",
+        "before": {
+          "source": "Use proper animated sprites, projectile effects, damage feedback, and a visually appealing futuristic arena.",
+          "meaning": "Futuristic visual theme presentation with animated sprites, projectile effects, and damage feedback",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Use proper animated sprites, projectile effects, damage feedback, and a visually appealing futuristic arena.",
+          "meaning": "Futuristic visual theme presentation with animated sprites, projectile effects, and damage feedback",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_b6ee1a13ae7a"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3.source",
+        "before": "Each enemy is randomly assigned one of two behaviors: Chaser... Shooter...",
+        "after": "Each enemy is randomly assigned one of two behaviors:\n\n- Chaser: Pursues me and deals damage on contact.\n- Shooter",
+        "reason": "Expanded ordered quote tokens to their original source sentence"
+      },
+      {
+        "field": "requirements.7.source",
+        "before": "Do not include ... quests",
+        "after": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+        "reason": "Expanded ordered quote tokens to their original source sentence"
+      },
+      {
+        "field": "requirements.8.source",
+        "before": "Do not include ... collectibles",
+        "after": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+        "reason": "Expanded ordered quote tokens to their original source sentence"
+      },
+      {
+        "field": "requirements.9.source",
+        "before": "Do not include ... NPC conversations",
+        "after": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+        "reason": "Expanded ordered quote tokens to their original source sentence"
+      },
+      {
+        "field": "requirements.10.source",
+        "before": "Do not include ... or exit gates.",
+        "after": "Do not include inventory, quests, collectibles, NPC conversations, or exit gates.",
+        "reason": "Expanded ordered quote tokens to their original source sentence"
+      }
+    ]
+  }
+}

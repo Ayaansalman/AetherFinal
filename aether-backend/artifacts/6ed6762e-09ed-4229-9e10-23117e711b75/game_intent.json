@@ -1,0 +1,127 @@
+{
+  "original_prompt": "Create an industrial platformer where I must activate two switches to open a security gate while avoiding patrolling guards and moving machinery. The exit should only become available after both switches are activated.",
+  "genre": "platformer",
+  "setting": "industrial",
+  "gameplay": {
+    "objectives": [
+      {
+        "kind": "unlock",
+        "count": 0,
+        "seconds": 30,
+        "enemy_behavior": null
+      },
+      {
+        "kind": "activate",
+        "count": 0,
+        "seconds": 30,
+        "enemy_behavior": null
+      }
+    ],
+    "campaign_objectives": [],
+    "interactions": [
+      {
+        "trigger": "interact",
+        "section": 2,
+        "door_section": 7,
+        "gate": "sec_gate"
+      },
+      {
+        "trigger": "interact",
+        "section": 5,
+        "door_section": 7,
+        "gate": "sec_gate"
+      }
+    ],
+    "player_attack": "stomp"
+  },
+  "level_count": 1,
+  "progression": [],
+  "requested_mechanics": [
+    {
+      "id": "factory_environment",
+      "source": "industrial",
+      "span": [
+        10,
+        20
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "environment_composition"
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        106,
+        116
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_patrol"
+    },
+    {
+      "id": "moving_platforms",
+      "source": "moving machinery",
+      "span": [
+        128,
+        144
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "moving_platform_motion"
+    },
+    {
+      "id": "switches",
+      "source": "switches",
+      "span": [
+        58,
+        66
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "switch_door"
+    }
+  ],
+  "model_requests": [
+    {
+      "source": "industrial platformer",
+      "capability": "factory_environment",
+      "description": "Game staged in an industrial factory setting with timed hazards."
+    },
+    {
+      "source": "activate two switches to open a security gate",
+      "capability": "switches",
+      "description": "Two interactable switches linked to a security gate door."
+    },
+    {
+      "source": "avoiding patrolling guards",
+      "capability": "patrol",
+      "description": "Patrolling guard enemies moving back and forth across platforms."
+    },
+    {
+      "source": "moving machinery",
+      "capability": "moving_platforms",
+      "description": "Moving platforms acting as industrial machinery obstacles."
+    },
+    {
+      "source": "exit should only become available after both switches are activated",
+      "capability": "combat_objective",
+      "description": "Exit door is locked until all required switches are flipped."
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "CapturedGeminiReplay",
+    "model": "captured-gemini-3.5-flash-lite",
+    "live": true,
+    "initial_latency_ms": 0,
+    "fallbacks": [],
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "captured-gemini-3.5-flash-lite"
+      }
+    ]
+  }
+}

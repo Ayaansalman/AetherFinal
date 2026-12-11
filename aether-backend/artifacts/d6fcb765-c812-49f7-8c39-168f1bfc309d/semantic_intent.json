@@ -1,0 +1,728 @@
+{
+  "genre": "adventure",
+  "loop": "Explore the ancient crypt, defeat skeleton guards, collect the hidden key to unlock the sealed chamber, and retrieve the magical relic.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "dark top-down dungeon adventure",
+      "id": "req_574bbd3b4954",
+      "meaning": "Top-down movement in a dark dungeon setting",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [
+        "dark"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "explore an ancient crypt",
+      "id": "req_9af799bc39ae",
+      "meaning": "Explore interconnected dungeon rooms",
+      "capability": "quest_explore",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "fight skeleton guards",
+      "id": "req_756546101815",
+      "meaning": "Combat against monster enemies in adventure areas",
+      "capability": "adventure_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "discover a hidden key",
+      "id": "req_69b36f99b1e1",
+      "meaning": "Collect a key item required for progression",
+      "capability": "quest_collect",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "unlock a sealed chamber",
+      "id": "req_f4e69c11133a",
+      "meaning": "Unlock a door using the discovered key",
+      "capability": "quest_unlock",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "claim a magical relic",
+      "id": "req_48d3642abef5",
+      "meaning": "Reach and collect the final treasure to finish",
+      "capability": "treasure_finish",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "dungeon decorations",
+      "id": "req_a78c8d99e2d0",
+      "meaning": "Environmental artwork and visual theme for the dungeon",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": false,
+      "category": "presentation"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "combat",
+    "quest",
+    "collection"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 5,
+    "invulnerability_ms": 1000,
+    "player_attack": true,
+    "outcome": "quests",
+    "duration_seconds": null,
+    "scoring": "none",
+    "archetypes": [
+      {
+        "id": "skeleton_guard",
+        "name": "Skeleton Guard",
+        "behavior": "chase",
+        "speed": 60,
+        "health": 3,
+        "attack": null
+      }
+    ],
+    "spawns": [
+      {
+        "id": "crypt_spawns",
+        "archetypes": [
+          "skeleton_guard"
+        ],
+        "interval_ms": 3000,
+        "max_alive": 6,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "type": "literal_error",
+            "loc": [
+              "requirements",
+              1,
+              "scope"
+            ],
+            "msg": "Input should be 'game', 'same_level' or 'separate_levels'"
+          }
+        ],
+        "candidate": {
+          "genre": "adventure",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loop": "Explore the ancient crypt, defeat skeleton guards, collect the hidden key to unlock the sealed chamber, and retrieve the magical relic.",
+          "loops": [
+            "exploration",
+            "combat",
+            "quest",
+            "collection"
+          ],
+          "control": "top_down",
+          "requirements": [
+            {
+              "source": "dark top-down dungeon adventure",
+              "meaning": "Top-down movement in a dark dungeon setting",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "biomes": [
+                "dark"
+              ],
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "explore an ancient crypt",
+              "meaning": "Explore interconnected dungeon rooms",
+              "capability": "quest_explore",
+              "status": "planned",
+              "scope": "connected_levels",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "fight skeleton guards",
+              "meaning": "Combat against monster enemies in adventure areas",
+              "capability": "adventure_combat",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "discover a hidden key",
+              "meaning": "Collect a key item required for progression",
+              "capability": "quest_collect",
+              "status": "planned",
+              "count": 1,
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "unlock a sealed chamber",
+              "meaning": "Unlock a door using the discovered key",
+              "capability": "quest_unlock",
+              "status": "planned",
+              "count": 1,
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "claim a magical relic",
+              "meaning": "Reach and collect the final treasure to finish",
+              "capability": "treasure_finish",
+              "status": "planned",
+              "count": 1,
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "dungeon decorations",
+              "meaning": "Environmental artwork and visual theme for the dungeon",
+              "capability": "visual_theme",
+              "status": "planned",
+              "category": "presentation",
+              "mandatory": false
+            }
+          ],
+          "arcade": null,
+          "gameplay": {
+            "feedback": "clear",
+            "health": 5,
+            "invulnerability_ms": 1000,
+            "player_attack": true,
+            "outcome": "quests",
+            "duration_seconds": null,
+            "scoring": "none",
+            "archetypes": [
+              {
+                "id": "skeleton_guard",
+                "name": "Skeleton Guard",
+                "behavior": "chase",
+                "speed": 60,
+                "health": 3,
+                "attack": null
+              }
+            ],
+            "spawns": [
+              {
+                "id": "crypt_spawns",
+                "archetypes": [
+                  "skeleton_guard"
+                ],
+                "interval_ms": 3000,
+                "max_alive": 6,
+                "safe_radius": 220
+              }
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loop": "Explore the ancient crypt, defeat skeleton guards, collect the hidden key to unlock the sealed chamber, and retrieve the magical relic.",
+          "loops": [
+            "exploration",
+            "combat",
+            "quest",
+            "collection"
+          ],
+          "control": "top_down",
+          "requirements": [
+            {
+              "source": "dark top-down dungeon adventure",
+              "meaning": "Top-down movement in a dark dungeon setting",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "biomes": [
+                "dark"
+              ],
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "explore an ancient crypt",
+              "meaning": "Explore interconnected dungeon rooms",
+              "capability": "quest_explore",
+              "status": "planned",
+              "scope": "same_level",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "fight skeleton guards",
+              "meaning": "Combat against monster enemies in adventure areas",
+              "capability": "adventure_combat",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "discover a hidden key",
+              "meaning": "Collect a key item required for progression",
+              "capability": "quest_collect",
+              "status": "planned",
+              "count": 1,
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "unlock a sealed chamber",
+              "meaning": "Unlock a door using the discovered key",
+              "capability": "quest_unlock",
+              "status": "planned",
+              "count": 1,
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "claim a magical relic",
+              "meaning": "Reach and collect the final treasure to finish",
+              "capability": "treasure_finish",
+              "status": "planned",
+              "count": 1,
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "dungeon decorations",
+              "meaning": "Environmental artwork and visual theme for the dungeon",
+              "capability": "visual_theme",
+              "status": "planned",
+              "category": "presentation",
+              "mandatory": false
+            }
+          ],
+          "arcade": null,
+          "gameplay": {
+            "feedback": "clear",
+            "health": 5,
+            "invulnerability_ms": 1000,
+            "player_attack": true,
+            "outcome": "quests",
+            "duration_seconds": null,
+            "scoring": "none",
+            "archetypes": [
+              {
+                "id": "skeleton_guard",
+                "name": "Skeleton Guard",
+                "behavior": "chase",
+                "speed": 60,
+                "health": 3,
+                "attack": null
+              }
+            ],
+            "spawns": [
+              {
+                "id": "crypt_spawns",
+                "archetypes": [
+                  "skeleton_guard"
+                ],
+                "interval_ms": 3000,
+                "max_alive": 6,
+                "safe_radius": 220
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "dark top-down dungeon adventure",
+          "meaning": "Top-down movement in a dark dungeon setting",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "biomes": [
+            "dark"
+          ],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "dark top-down dungeon adventure",
+          "meaning": "Top-down movement in a dark dungeon setting",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "biomes": [
+            "dark"
+          ],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_574bbd3b4954"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "explore an ancient crypt",
+          "meaning": "Explore interconnected dungeon rooms",
+          "capability": "quest_explore",
+          "status": "planned",
+          "scope": "connected_levels",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "explore an ancient crypt",
+          "meaning": "Explore interconnected dungeon rooms",
+          "capability": "quest_explore",
+          "status": "planned",
+          "scope": "connected_levels",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_9af799bc39ae",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "fight skeleton guards",
+          "meaning": "Combat against monster enemies in adventure areas",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "fight skeleton guards",
+          "meaning": "Combat against monster enemies in adventure areas",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_756546101815",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "discover a hidden key",
+          "meaning": "Collect a key item required for progression",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": 1,
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "discover a hidden key",
+          "meaning": "Collect a key item required for progression",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": null,
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_69b36f99b1e1",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "unlock a sealed chamber",
+          "meaning": "Unlock a door using the discovered key",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "count": 1,
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "unlock a sealed chamber",
+          "meaning": "Unlock a door using the discovered key",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "count": null,
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_f4e69c11133a",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "claim a magical relic",
+          "meaning": "Reach and collect the final treasure to finish",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "count": 1,
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "claim a magical relic",
+          "meaning": "Reach and collect the final treasure to finish",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "count": null,
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_48d3642abef5",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "dungeon decorations",
+          "meaning": "Environmental artwork and visual theme for the dungeon",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": false
+        },
+        "after": {
+          "source": "dungeon decorations",
+          "meaning": "Environmental artwork and visual theme for the dungeon",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": false,
+          "id": "req_a78c8d99e2d0",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "dark top-down dungeon adventure",
+          "meaning": "Top-down movement in a dark dungeon setting",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "biomes": [
+            "dark"
+          ],
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "dark top-down dungeon adventure",
+          "meaning": "Top-down movement in a dark dungeon setting",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "biomes": [
+            "dark"
+          ],
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_574bbd3b4954"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "explore an ancient crypt",
+          "meaning": "Explore interconnected dungeon rooms",
+          "capability": "quest_explore",
+          "status": "planned",
+          "scope": "same_level",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "explore an ancient crypt",
+          "meaning": "Explore interconnected dungeon rooms",
+          "capability": "quest_explore",
+          "status": "planned",
+          "scope": "same_level",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_9af799bc39ae",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "fight skeleton guards",
+          "meaning": "Combat against monster enemies in adventure areas",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "fight skeleton guards",
+          "meaning": "Combat against monster enemies in adventure areas",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_756546101815",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "discover a hidden key",
+          "meaning": "Collect a key item required for progression",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": 1,
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "discover a hidden key",
+          "meaning": "Collect a key item required for progression",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": null,
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_69b36f99b1e1",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "unlock a sealed chamber",
+          "meaning": "Unlock a door using the discovered key",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "count": 1,
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "unlock a sealed chamber",
+          "meaning": "Unlock a door using the discovered key",
+          "capability": "quest_unlock",
+          "status": "planned",
+          "count": null,
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_f4e69c11133a",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "claim a magical relic",
+          "meaning": "Reach and collect the final treasure to finish",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "count": 1,
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "claim a magical relic",
+          "meaning": "Reach and collect the final treasure to finish",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "count": null,
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_48d3642abef5",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "dungeon decorations",
+          "meaning": "Environmental artwork and visual theme for the dungeon",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": false
+        },
+        "after": {
+          "source": "dungeon decorations",
+          "meaning": "Environmental artwork and visual theme for the dungeon",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": false,
+          "id": "req_a78c8d99e2d0",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

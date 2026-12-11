@@ -1,0 +1,53 @@
+{
+  "genre": "adventure",
+  "title": "Whispers of the Wild",
+  "premise": "Create a top-down laboratory survival game. Survive for 60 seconds with three health, chasers and shooters firing projectile volleys. Score survival time.",
+  "theme": "woodland",
+  "art_style": "auto",
+  "areas": [
+    {
+      "layout": "auto",
+      "regions": [],
+      "name": "Whispering Forest",
+      "environment": "forest"
+    }
+  ],
+  "actors": [
+    {
+      "region": null,
+      "id": "vista",
+      "kind": "landmark",
+      "name": "Hidden Sanctuary",
+      "area": 0,
+      "role": "",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "explore",
+      "target": "vista",
+      "count": 1,
+      "text": "Discover the hidden sanctuary",
+      "item": "",
+      "delivery_items": {}
+    }
+  ],
+  "gameplay": null,
+  "combat": false,
+  "unsupported": []
+}

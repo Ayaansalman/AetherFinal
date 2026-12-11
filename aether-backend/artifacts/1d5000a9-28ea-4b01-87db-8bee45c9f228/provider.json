@@ -1,0 +1,280 @@
+{
+  "provider": "OpenAICompatProvider",
+  "model": "gemini-3.5-flash-lite",
+  "live": true,
+  "initial_latency_ms": 6872,
+  "fallbacks": [],
+  "validation_attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "title": "Frozen Mountain Pass",
+        "premise": "Explore the frozen mountain pass, navigate slippery ledges while avoiding falling icicles, and find hidden relics in side paths.",
+        "genre": "platformer",
+        "theme": "ice",
+        "difficulty": "balanced",
+        "objective": "collect_and_exit",
+        "abilities": [
+          "double_jump"
+        ],
+        "checkpoints": true,
+        "moving_platforms": true,
+        "platform_motion": {
+          "axis": "horizontal",
+          "pattern": "sine",
+          "distance": 40,
+          "period_ms": 3000
+        },
+        "player_attack": "stomp",
+        "slippery": true,
+        "falling_icicles": true,
+        "icicle_trigger": "proximity",
+        "hazard_period_ms": 2000,
+        "timed_hazards": false,
+        "exit_indicator": "glow",
+        "exit_style": "shrine",
+        "collectible": "relics",
+        "collectibles_enabled": true,
+        "level_count": 2,
+        "levels": [
+          {
+            "title": "Lower Ridge",
+            "theme": "ice",
+            "topology": "journey",
+            "difficulty": "relaxed",
+            "objective": "collect_and_exit",
+            "slippery": true,
+            "falling_icicles": true,
+            "timed_hazards": false,
+            "moving_platforms": false,
+            "player_attack": "stomp",
+            "checkpoints": true,
+            "icicle_trigger": "proximity",
+            "exit_style": "shrine",
+            "exit_indicator": "glow",
+            "collectible": "relics",
+            "briefing": "Cross the lower slopes where icy patches and falling icicles first appear.",
+            "sections": [
+              {
+                "kind": "meadow",
+                "length": 6,
+                "elevation": 0,
+                "gap": 1,
+                "enemies": false,
+                "hazards": false,
+                "challenge": "traversal"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "patrol",
+                "challenge": "hazards"
+              },
+              {
+                "kind": "terraces",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "patrol",
+                "challenge": "exploration"
+              },
+              {
+                "kind": "cavern",
+                "length": 6,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": false,
+                "hazards": true,
+                "challenge": "traversal"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 2,
+                "gap": 1,
+                "enemies": false,
+                "hazards": false,
+                "challenge": "traversal"
+              }
+            ]
+          },
+          {
+            "title": "Summit Ascent",
+            "theme": "ice",
+            "topology": "ascent",
+            "difficulty": "balanced",
+            "objective": "collect_and_exit",
+            "slippery": true,
+            "falling_icicles": true,
+            "timed_hazards": false,
+            "moving_platforms": true,
+            "player_attack": "stomp",
+            "checkpoints": true,
+            "icicle_trigger": "proximity",
+            "exit_style": "shrine",
+            "exit_indicator": "glow",
+            "collectible": "relics",
+            "briefing": "Scale the upper cliffs using moving platforms while dodging persistent ice hazards.",
+            "sections": [
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": false,
+                "hazards": true,
+                "challenge": "moving"
+              },
+              {
+                "kind": "terraces",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "shooter",
+                "challenge": "combat"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 2,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "chase",
+                "challenge": "moving"
+              },
+              {
+                "kind": "bridge",
+                "length": 6,
+                "elevation": 0,
+                "gap": 3,
+                "enemies": false,
+                "hazards": true,
+                "challenge": "precision"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 1,
+                "gap": 1,
+                "enemies": false,
+                "hazards": false,
+                "challenge": "exploration"
+              }
+            ]
+          }
+        ],
+        "topology": "journey",
+        "sections": [
+          {
+            "kind": "meadow",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "hazards"
+          },
+          {
+            "kind": "terraces",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "exploration"
+          },
+          {
+            "kind": "cavern",
+            "length": 6,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 2,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "challenge": "traversal"
+          }
+        ],
+        "unsupported": [
+          "Relics hidden in side paths implemented as standard level collectibles rather than custom branched spatial side-rooms."
+        ],
+        "design_notes": [],
+        "requested_features": [
+          {
+            "source": "frozen mountain pass",
+            "capability": "ice_environment",
+            "description": "Frozen mountain environment with snow and ice biomes"
+          },
+          {
+            "source": "slippery ledges",
+            "capability": "slippery",
+            "description": "Ledges with slippery momentum affecting player movement"
+          },
+          {
+            "source": "falling icicles",
+            "capability": "falling_icicles",
+            "description": "Hazardous icicles that drop down from above"
+          },
+          {
+            "source": "relics hidden in side paths",
+            "capability": "collectibles",
+            "description": "Collectible relics placed in exploration paths"
+          }
+        ]
+      }
+    }
+  ],
+  "requirement_authority": "semantic_intent.json",
+  "advisory_designer_requirements": [
+    {
+      "source": "frozen mountain pass",
+      "capability": "ice_environment",
+      "description": "Frozen mountain environment with snow and ice biomes"
+    },
+    {
+      "source": "slippery ledges",
+      "capability": "slippery",
+      "description": "Ledges with slippery momentum affecting player movement"
+    },
+    {
+      "source": "falling icicles",
+      "capability": "falling_icicles",
+      "description": "Hazardous icicles that drop down from above"
+    },
+    {
+      "source": "relics hidden in side paths",
+      "capability": "collectibles",
+      "description": "Collectible relics placed in exploration paths"
+    }
+  ],
+  "normalizations": []
+}

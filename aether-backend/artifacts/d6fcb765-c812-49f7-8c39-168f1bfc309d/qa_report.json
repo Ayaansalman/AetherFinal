@@ -1,0 +1,1640 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "genre_assets_gravity",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "snapshot": {
+          "behavior": {
+            "elapsed": 108.33333333333331,
+            "totalShots": 0,
+            "completedSequences": 0,
+            "events": [],
+            "active": 0
+          },
+          "feedback": {},
+          "projectiles": [],
+          "hostileProjectiles": 0,
+          "questMode": true,
+          "score": 0,
+          "localBiome": "crypt_halls",
+          "regions": [
+            {
+              "id": "crypt_halls",
+              "name": "Crypt Halls",
+              "biome": "dark",
+              "x": 1,
+              "y": 1,
+              "width": 46,
+              "height": 30,
+              "slippery": false
+            }
+          ],
+          "ready": true,
+          "generation": 1,
+          "genre": "adventure",
+          "area": 0,
+          "x": 272,
+          "y": 752,
+          "vx": 0,
+          "vy": 0,
+          "gravity": 0,
+          "inventory": {},
+          "quests": [
+            "ACTIVE",
+            "NOT_STARTED",
+            "NOT_STARTED",
+            "NOT_STARTED"
+          ],
+          "objective": "Explore the ancient crypt and navigate its halls.",
+          "health": 5,
+          "won": false,
+          "lost": false,
+          "dialogue": [],
+          "unlocked": [],
+          "activated": [],
+          "actors": [
+            {
+              "id": "crypt_entrance",
+              "kind": "landmark",
+              "x": 784,
+              "y": 528,
+              "health": 2,
+              "role": "Starting point",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 768,
+                "y": 512,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            },
+            {
+              "id": "crypt_key",
+              "kind": "item",
+              "x": 752,
+              "y": 464,
+              "health": 2,
+              "role": "Unlocks the sealed chamber",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 740,
+                "y": 456,
+                "width": 24,
+                "height": 16,
+                "enabled": true
+              }
+            },
+            {
+              "id": "sealed_chamber_door",
+              "kind": "door",
+              "x": 1200,
+              "y": 496,
+              "health": 2,
+              "role": "Blocks the path to the inner sanctum",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 1184,
+                "y": 480,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            },
+            {
+              "id": "magical_relic",
+              "kind": "treasure",
+              "x": 1264,
+              "y": 528,
+              "health": 2,
+              "role": "Final quest objective",
+              "behavior": "chase",
+              "animation": null,
+              "body": {
+                "x": 1248,
+                "y": 512,
+                "width": 32,
+                "height": 32,
+                "enabled": true
+              }
+            }
+          ],
+          "assetPack": "ninja_adventure",
+          "playerTexture": "ninja_ninjablue",
+          "playerFrame": 0,
+          "animation": "ninja_ninjablue:down:idle",
+          "selectedAssets": [
+            "ninja_chest",
+            "ninja_gem",
+            "ninja_hearts",
+            "ninja_herb",
+            "ninja_key",
+            "ninja_ninjablue",
+            "ninja_projectile",
+            "ninja_skull",
+            "ninja_smoke",
+            "ninja_terrain"
+          ],
+          "missingAssets": []
+        },
+        "asset_http_failures": []
+      }
+    },
+    {
+      "id": "biome_regions",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "regions": [
+          {
+            "id": "crypt_halls",
+            "name": "Crypt Halls",
+            "biome": "dark",
+            "x": 1,
+            "y": 1,
+            "width": 46,
+            "height": 30,
+            "slippery": false
+          }
+        ],
+        "same_scene": true
+      }
+    },
+    {
+      "id": "top_down_horizontal_movement",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "before": 272,
+        "after": 295.24999999999983
+      }
+    },
+    {
+      "id": "top_down_vertical_movement",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "before_y": 176,
+        "after_y": 152.74999999999991
+      }
+    },
+    {
+      "id": "registered_animation_frames",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "observed_frames": [
+          7,
+          11,
+          15,
+          7,
+          11,
+          15,
+          7
+        ],
+        "asset": "ninja_ninjablue"
+      }
+    },
+    {
+      "id": "directional_art_and_pack",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "directions": [
+          "ninja_ninjablue:left:idle",
+          "ninja_ninjablue:up:idle",
+          "ninja_ninjablue:down:idle"
+        ],
+        "selected_assets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_terrain"
+        ]
+      }
+    },
+    {
+      "id": "environment_collision",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "adjacent_wall": [
+          3,
+          4,
+          -1,
+          0,
+          "ArrowLeft"
+        ],
+        "after": [
+          106,
+          144
+        ]
+      }
+    },
+    {
+      "id": "locked_door_requires_resources",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 558.333333333333,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {},
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "crypt_halls",
+        "regions": [
+          {
+            "id": "crypt_halls",
+            "name": "Crypt Halls",
+            "biome": "dark",
+            "x": 1,
+            "y": 1,
+            "width": 46,
+            "height": 30,
+            "slippery": false
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 1166,
+        "y": 496,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Explore the ancient crypt and navigate its halls.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [
+          "Sealed Chamber Door\nSealed Chamber Door is sealed. Requires: crypt_key."
+        ],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "crypt_entrance",
+            "kind": "landmark",
+            "x": 784,
+            "y": 528,
+            "health": 2,
+            "role": "Starting point",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 768,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "crypt_key",
+            "kind": "item",
+            "x": 752,
+            "y": 464,
+            "health": 2,
+            "role": "Unlocks the sealed chamber",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 740,
+              "y": 456,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "sealed_chamber_door",
+            "kind": "door",
+            "x": 1200,
+            "y": 496,
+            "health": 2,
+            "role": "Blocks the path to the inner sanctum",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "magical_relic",
+            "kind": "treasure",
+            "x": 1264,
+            "y": 528,
+            "health": 2,
+            "role": "Final quest objective",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1248,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_0_explore",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 1349.9999999999989,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {},
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "crypt_halls",
+        "regions": [
+          {
+            "id": "crypt_halls",
+            "name": "Crypt Halls",
+            "biome": "dark",
+            "x": 1,
+            "y": 1,
+            "width": 46,
+            "height": 30,
+            "slippery": false
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 751,
+        "y": 528,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Discover the hidden key within the crypt. (0/1)",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "crypt_entrance",
+            "kind": "landmark",
+            "x": 784,
+            "y": 528,
+            "health": 2,
+            "role": "Starting point",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 768,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "crypt_key",
+            "kind": "item",
+            "x": 752,
+            "y": 464,
+            "health": 2,
+            "role": "Unlocks the sealed chamber",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 740,
+              "y": 456,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "sealed_chamber_door",
+            "kind": "door",
+            "x": 1200,
+            "y": 496,
+            "health": 2,
+            "role": "Blocks the path to the inner sanctum",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "magical_relic",
+            "kind": "treasure",
+            "x": 1264,
+            "y": 528,
+            "health": 2,
+            "role": "Final quest objective",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1248,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "inventory_1",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "crypt_key": 1
+      }
+    },
+    {
+      "id": "quest_1_collect",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 2883.333333333341,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {
+          "collect": 1
+        },
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "crypt_halls",
+        "regions": [
+          {
+            "id": "crypt_halls",
+            "name": "Crypt Halls",
+            "biome": "dark",
+            "x": 1,
+            "y": 1,
+            "width": 46,
+            "height": 30,
+            "slippery": false
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 752,
+        "y": 464,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "crypt_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED"
+        ],
+        "objective": "Unlock the sealed chamber using the crypt key.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "crypt_entrance",
+            "kind": "landmark",
+            "x": 784,
+            "y": 528,
+            "health": 2,
+            "role": "Starting point",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 768,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "sealed_chamber_door",
+            "kind": "door",
+            "x": 1200,
+            "y": 496,
+            "health": 2,
+            "role": "Blocks the path to the inner sanctum",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "magical_relic",
+            "kind": "treasure",
+            "x": 1264,
+            "y": 528,
+            "health": 2,
+            "role": "Final quest objective",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1248,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "sealed_passage_collision",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 3791.666666666691,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [
+            {
+              "type": "spawn",
+              "id": "spawn_1",
+              "at": 3000.00000000001,
+              "distance": 643.9875775199395
+            }
+          ],
+          "active": 1
+        },
+        "feedback": {
+          "collect": 1
+        },
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "crypt_halls",
+        "regions": [
+          {
+            "id": "crypt_halls",
+            "name": "Crypt Halls",
+            "biome": "dark",
+            "x": 1,
+            "y": 1,
+            "width": 46,
+            "height": 30,
+            "slippery": false
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 1176,
+        "y": 496,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "crypt_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE",
+          "NOT_STARTED"
+        ],
+        "objective": "Unlock the sealed chamber using the crypt key.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "crypt_entrance",
+            "kind": "landmark",
+            "x": 784,
+            "y": 528,
+            "health": 2,
+            "role": "Starting point",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 768,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "sealed_chamber_door",
+            "kind": "door",
+            "x": 1200,
+            "y": 496,
+            "health": 2,
+            "role": "Blocks the path to the inner sanctum",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "magical_relic",
+            "kind": "treasure",
+            "x": 1264,
+            "y": 528,
+            "health": 2,
+            "role": "Final quest objective",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1248,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "spawn_1",
+            "kind": "enemy",
+            "x": 220.94616877960812,
+            "y": 738.7861056300553,
+            "health": 3,
+            "role": "skeleton_guard",
+            "behavior": "chase",
+            "animation": "ninja_skull:right:walk",
+            "body": {
+              "x": 210.94616877960812,
+              "y": 728.7861056300553,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "unlocked_passage_traversal",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 4966.666666666665,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [
+            {
+              "type": "spawn",
+              "id": "spawn_1",
+              "at": 3000.00000000001,
+              "distance": 643.9875775199395
+            }
+          ],
+          "active": 1
+        },
+        "feedback": {
+          "collect": 1,
+          "activate": 1
+        },
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "crypt_halls",
+        "regions": [
+          {
+            "id": "crypt_halls",
+            "name": "Crypt Halls",
+            "biome": "dark",
+            "x": 1,
+            "y": 1,
+            "width": 46,
+            "height": 30,
+            "slippery": false
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 1259.9999999999973,
+        "y": 496,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "crypt_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE"
+        ],
+        "objective": "Claim the magical relic to complete your adventure. (0/1)",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "sealed_chamber_door"
+        ],
+        "activated": [],
+        "actors": [
+          {
+            "id": "crypt_entrance",
+            "kind": "landmark",
+            "x": 784,
+            "y": 528,
+            "health": 2,
+            "role": "Starting point",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 768,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "sealed_chamber_door",
+            "kind": "door",
+            "x": 1200,
+            "y": 496,
+            "health": 2,
+            "role": "Blocks the path to the inner sanctum",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": false
+            }
+          },
+          {
+            "id": "magical_relic",
+            "kind": "treasure",
+            "x": 1264,
+            "y": 528,
+            "health": 2,
+            "role": "Final quest objective",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1248,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "spawn_1",
+            "kind": "enemy",
+            "x": 289.85616571233595,
+            "y": 721.6965579169342,
+            "health": 3,
+            "role": "skeleton_guard",
+            "behavior": "chase",
+            "animation": "ninja_skull:right:walk",
+            "body": {
+              "x": 279.85616571233595,
+              "y": 711.6965579169342,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_2_unlock",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 5058.3333333333285,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [
+            {
+              "type": "spawn",
+              "id": "spawn_1",
+              "at": 3000.00000000001,
+              "distance": 643.9875775199395
+            }
+          ],
+          "active": 1
+        },
+        "feedback": {
+          "collect": 1,
+          "activate": 1
+        },
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "crypt_halls",
+        "regions": [
+          {
+            "id": "crypt_halls",
+            "name": "Crypt Halls",
+            "biome": "dark",
+            "x": 1,
+            "y": 1,
+            "width": 46,
+            "height": 30,
+            "slippery": false
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 1259.9999999999973,
+        "y": 496,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "crypt_key": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "ACTIVE"
+        ],
+        "objective": "Claim the magical relic to complete your adventure. (0/1)",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "sealed_chamber_door"
+        ],
+        "activated": [],
+        "actors": [
+          {
+            "id": "crypt_entrance",
+            "kind": "landmark",
+            "x": 784,
+            "y": 528,
+            "health": 2,
+            "role": "Starting point",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 768,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "sealed_chamber_door",
+            "kind": "door",
+            "x": 1200,
+            "y": 496,
+            "health": 2,
+            "role": "Blocks the path to the inner sanctum",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": false
+            }
+          },
+          {
+            "id": "magical_relic",
+            "kind": "treasure",
+            "x": 1264,
+            "y": 528,
+            "health": 2,
+            "role": "Final quest objective",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1248,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "spawn_1",
+            "kind": "enemy",
+            "x": 294.7261153348778,
+            "y": 720.5636013096866,
+            "health": 3,
+            "role": "skeleton_guard",
+            "behavior": "chase",
+            "animation": "ninja_skull:right:walk",
+            "body": {
+              "x": 284.7261153348778,
+              "y": 710.5636013096866,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_3_collect",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 5724.999999999971,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [
+            {
+              "type": "spawn",
+              "id": "spawn_1",
+              "at": 3000.00000000001,
+              "distance": 643.9875775199395
+            }
+          ],
+          "active": 1
+        },
+        "feedback": {
+          "collect": 1,
+          "activate": 1
+        },
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "crypt_halls",
+        "regions": [
+          {
+            "id": "crypt_halls",
+            "name": "Crypt Halls",
+            "biome": "dark",
+            "x": 1,
+            "y": 1,
+            "width": 46,
+            "height": 30,
+            "slippery": false
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 1231,
+        "y": 528,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "crypt_key": 1,
+          "magical_relic": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED"
+        ],
+        "objective": "All quests complete \u2014 use the glowing exit.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "sealed_chamber_door"
+        ],
+        "activated": [],
+        "actors": [
+          {
+            "id": "crypt_entrance",
+            "kind": "landmark",
+            "x": 784,
+            "y": 528,
+            "health": 2,
+            "role": "Starting point",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 768,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "sealed_chamber_door",
+            "kind": "door",
+            "x": 1200,
+            "y": 496,
+            "health": 2,
+            "role": "Blocks the path to the inner sanctum",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": false
+            }
+          },
+          {
+            "id": "spawn_1",
+            "kind": "enemy",
+            "x": 333.8200126168169,
+            "y": 712.1135003072133,
+            "health": 3,
+            "role": "skeleton_guard",
+            "behavior": "chase",
+            "animation": "ninja_skull:right:walk",
+            "body": {
+              "x": 323.8200126168169,
+              "y": 702.1135003072133,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "quest_collect",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "checks": [
+          "quest_1_collect",
+          "quest_3_collect"
+        ]
+      }
+    },
+    {
+      "id": "quest_unlock",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "checks": [
+          "quest_2_unlock"
+        ]
+      }
+    },
+    {
+      "id": "quest_explore",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "checks": [
+          "quest_0_explore"
+        ]
+      }
+    },
+    {
+      "id": "adventure_completion",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 6024.99999999996,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [
+            {
+              "type": "spawn",
+              "id": "spawn_1",
+              "at": 3000.00000000001,
+              "distance": 643.9875775199395
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_2",
+              "at": 6008.333333333294,
+              "distance": 576.8882040742384
+            }
+          ],
+          "active": 2
+        },
+        "feedback": {
+          "collect": 1,
+          "activate": 1
+        },
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "crypt_halls",
+        "regions": [
+          {
+            "id": "crypt_halls",
+            "name": "Crypt Halls",
+            "biome": "dark",
+            "x": 1,
+            "y": 1,
+            "width": 46,
+            "height": 30,
+            "slippery": false
+          }
+        ],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 1424,
+        "y": 496,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {
+          "crypt_key": 1,
+          "magical_relic": 1
+        },
+        "quests": [
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED",
+          "COMPLETED"
+        ],
+        "objective": "All quests complete \u2014 use the glowing exit.",
+        "health": 5,
+        "won": true,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [
+          "sealed_chamber_door"
+        ],
+        "activated": [],
+        "actors": [
+          {
+            "id": "crypt_entrance",
+            "kind": "landmark",
+            "x": 784,
+            "y": 528,
+            "health": 2,
+            "role": "Starting point",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 768,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "sealed_chamber_door",
+            "kind": "door",
+            "x": 1200,
+            "y": 496,
+            "health": 2,
+            "role": "Blocks the path to the inner sanctum",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": false
+            }
+          },
+          {
+            "id": "spawn_1",
+            "kind": "enemy",
+            "x": 353.41845254853405,
+            "y": 708.1263094491164,
+            "health": 3,
+            "role": "skeleton_guard",
+            "behavior": "chase",
+            "animation": "ninja_skull:right:walk",
+            "body": {
+              "x": 343.41845254853405,
+              "y": 698.1263094491164,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "spawn_2",
+            "kind": "enemy",
+            "x": 881.8859806671658,
+            "y": 687.3343597645298,
+            "health": 3,
+            "role": "skeleton_guard",
+            "behavior": "chase",
+            "animation": "ninja_skull:right:walk",
+            "body": {
+              "x": 871.8859806671658,
+              "y": 677.3343597645298,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "whole_game_restart",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": {
+        "behavior": {
+          "elapsed": 466.6666666666663,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {},
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": true,
+        "score": 0,
+        "localBiome": "crypt_halls",
+        "regions": [
+          {
+            "id": "crypt_halls",
+            "name": "Crypt Halls",
+            "biome": "dark",
+            "x": 1,
+            "y": 1,
+            "width": 46,
+            "height": 30,
+            "slippery": false
+          }
+        ],
+        "ready": true,
+        "generation": 3,
+        "genre": "adventure",
+        "area": 0,
+        "x": 272,
+        "y": 752,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [
+          "ACTIVE",
+          "NOT_STARTED",
+          "NOT_STARTED",
+          "NOT_STARTED"
+        ],
+        "objective": "Explore the ancient crypt and navigate its halls.",
+        "health": 5,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "crypt_entrance",
+            "kind": "landmark",
+            "x": 784,
+            "y": 528,
+            "health": 2,
+            "role": "Starting point",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 768,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "crypt_key",
+            "kind": "item",
+            "x": 752,
+            "y": 464,
+            "health": 2,
+            "role": "Unlocks the sealed chamber",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 740,
+              "y": 456,
+              "width": 24,
+              "height": 16,
+              "enabled": true
+            }
+          },
+          {
+            "id": "sealed_chamber_door",
+            "kind": "door",
+            "x": 1200,
+            "y": 496,
+            "health": 2,
+            "role": "Blocks the path to the inner sanctum",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1184,
+              "y": 480,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          },
+          {
+            "id": "magical_relic",
+            "kind": "treasure",
+            "x": 1264,
+            "y": 528,
+            "health": 2,
+            "role": "Final quest objective",
+            "behavior": "chase",
+            "animation": null,
+            "body": {
+              "x": 1248,
+              "y": 512,
+              "width": 32,
+              "height": 32,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_chest",
+          "ninja_gem",
+          "ninja_hearts",
+          "ninja_herb",
+          "ninja_key",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "category": "adventure",
+      "details": []
+    }
+  ],
+  "page_errors": [],
+  "scope": "Controlled placement, real keyboard movement/collision/interactions/projectiles. Not autonomous navigation or arbitrary prompt fidelity certification."
+}

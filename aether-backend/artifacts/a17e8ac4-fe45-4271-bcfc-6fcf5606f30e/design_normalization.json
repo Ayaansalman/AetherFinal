@@ -1,0 +1,4 @@
+{
+  "changes": [],
+  "original_prompt": "Create a difficult precision-platforming challenge.\nThe player must navigate a series of narrow platforms, moving platforms, and timed hazards.\nInclude:\n* Three distinct sections.\n* Checkpoints between sections.\n* Increasing jump difficulty.\n* A clear finish line.\nDo not add combat, quests, or collectibles. Focus entirely on movement and level design."
+}

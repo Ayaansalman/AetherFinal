@@ -1,0 +1,493 @@
+{
+  "provider": "OpenAICompatProvider",
+  "model": "gemini-3.5-flash-lite",
+  "live": true,
+  "initial_latency_ms": 6879,
+  "fallbacks": [],
+  "validation_attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "model_type",
+          "loc": [
+            "platform_motion"
+          ],
+          "msg": "Input should be a valid dictionary or instance of Motion"
+        }
+      ],
+      "candidate": {
+        "title": "The Last Knight",
+        "premise": "A decisive one-on-one duel against The Last Knight in a closed arena. Learn his charging, volley, and slam patterns, anticipate his telegraphs, and strike when he is vulnerable.",
+        "genre": "platformer",
+        "theme": "industrial",
+        "difficulty": "challenging",
+        "objective": "reach_exit",
+        "abilities": [],
+        "checkpoints": false,
+        "moving_platforms": false,
+        "platform_motion": null,
+        "player_attack": "projectile",
+        "interactions": [],
+        "objectives": [
+          {
+            "kind": "defeat",
+            "count": 1,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "campaign_objectives": [],
+        "slippery": false,
+        "falling_icicles": false,
+        "icicle_trigger": "mixed",
+        "hazard_period_ms": 2200,
+        "timed_hazards": false,
+        "exit_indicator": "none",
+        "exit_style": "shrine",
+        "collectible": "crystals",
+        "collectibles_enabled": false,
+        "level_count": 1,
+        "levels": [],
+        "topology": "cavern",
+        "sections": [
+          {
+            "kind": "gauntlet",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "combat"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "combat"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "combat"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "combat"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "combat"
+          }
+        ],
+        "boss": {
+          "name": "The Last Knight",
+          "health": 20,
+          "telegraph_ms": 800,
+          "cooldown_ms": 1500,
+          "patterns": [
+            "charge",
+            "volley",
+            "slam"
+          ],
+          "victory": "boss_defeat",
+          "ordinary_enemies": 0
+        },
+        "unsupported": [],
+        "design_notes": [
+          "Player projectile attack is used to approximate ranged combat capabilities against the boss.",
+          "No collectibles, quests, NPCs, exit gates, or additional levels are included as per requirements.",
+          "Arena is bounded and dedicated solely to the single-duel boss encounter."
+        ],
+        "requested_features": [
+          {
+            "source": "one-on-one boss fight called The Last Knight",
+            "capability": "boss_duel",
+            "description": "Engage in a dedicated boss duel arena against The Last Knight."
+          },
+          {
+            "source": "The boss has a visible health bar",
+            "capability": "unsupported",
+            "description": "HUD health bar overlay relies on custom UI extension; using standard engine hit feedback."
+          },
+          {
+            "source": "The boss can perform a charging attack, a projectile volley, and a heavy slam",
+            "capability": "boss_duel",
+            "description": "Configure boss patterns including charge and volley in a boss encounter setup."
+          },
+          {
+            "source": "The only way to win is to reduce the boss's health to zero",
+            "capability": "combat_objective",
+            "description": "Victory condition tied strictly to defeating the boss."
+          },
+          {
+            "source": "No collectibles",
+            "capability": "collectibles",
+            "description": "Collectibles explicitly disabled."
+          },
+          {
+            "source": "No quests",
+            "capability": "unsupported",
+            "description": "Quest system excluded."
+          },
+          {
+            "source": "No NPCs",
+            "capability": "unsupported",
+            "description": "NPCs excluded from the arena."
+          },
+          {
+            "source": "No exit gate",
+            "capability": "unsupported",
+            "description": "Exit gate excluded since the encounter concludes upon boss defeat."
+          },
+          {
+            "source": "No additional levels",
+            "capability": "multiple_levels",
+            "description": "Single-level arena experience."
+          }
+        ]
+      }
+    },
+    {
+      "attempt": 2,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "boss": {
+          "name": "The Last Knight",
+          "health": 20,
+          "telegraph_ms": 800,
+          "cooldown_ms": 1500,
+          "patterns": [
+            "charge",
+            "volley",
+            "slam"
+          ],
+          "victory": "boss_defeat",
+          "ordinary_enemies": 0
+        },
+        "collectibles_enabled": false,
+        "title": "The Last Knight",
+        "premise": "A decisive one-on-one duel against The Last Knight in a closed arena. Learn his charging, volley, and slam patterns, anticipate his telegraphs, and strike when he is vulnerable.",
+        "genre": "platformer",
+        "theme": "industrial",
+        "difficulty": "challenging",
+        "objective": "reach_exit",
+        "abilities": [],
+        "checkpoints": false,
+        "moving_platforms": false,
+        "platform_motion": {
+          "axis": "horizontal",
+          "pattern": "sine",
+          "distance": 54,
+          "period_ms": 3000
+        },
+        "player_attack": "projectile",
+        "interactions": [],
+        "objectives": [
+          {
+            "kind": "defeat",
+            "count": 1,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "campaign_objectives": [],
+        "slippery": false,
+        "falling_icicles": false,
+        "icicle_trigger": "mixed",
+        "hazard_period_ms": 2200,
+        "timed_hazards": false,
+        "exit_indicator": "none",
+        "exit_style": "shrine",
+        "collectible": "crystals",
+        "level_count": 1,
+        "levels": [],
+        "topology": "cavern",
+        "sections": [
+          {
+            "kind": "gauntlet",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "combat"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "combat"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "combat"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "combat"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 300
+            },
+            "challenge": "combat"
+          }
+        ],
+        "unsupported": [],
+        "design_notes": [
+          "Player projectile attack is used to approximate ranged combat capabilities against the boss.",
+          "No collectibles, quests, NPCs, exit gates, or additional levels are included as per requirements.",
+          "Arena is bounded and dedicated solely to the single-duel boss encounter."
+        ],
+        "requested_features": [
+          {
+            "source": "one-on-one boss fight called The Last Knight",
+            "capability": "boss_duel",
+            "description": "Engage in a dedicated boss duel arena against The Last Knight."
+          },
+          {
+            "source": "The boss has a visible health bar",
+            "capability": "unsupported",
+            "description": "HUD health bar overlay relies on custom UI extension; using standard engine hit feedback."
+          },
+          {
+            "source": "The boss can perform a charging attack, a projectile volley, and a heavy slam",
+            "capability": "boss_duel",
+            "description": "Configure boss patterns including charge and volley in a boss encounter setup."
+          },
+          {
+            "source": "The only way to win is to reduce the boss's health to zero",
+            "capability": "combat_objective",
+            "description": "Victory condition tied strictly to defeating the boss."
+          },
+          {
+            "source": "No collectibles",
+            "capability": "collectibles",
+            "description": "Collectibles explicitly disabled."
+          },
+          {
+            "source": "No quests",
+            "capability": "unsupported",
+            "description": "Quest system excluded."
+          },
+          {
+            "source": "No NPCs",
+            "capability": "unsupported",
+            "description": "NPCs excluded from the arena."
+          },
+          {
+            "source": "No exit gate",
+            "capability": "unsupported",
+            "description": "Exit gate excluded since the encounter concludes upon boss defeat."
+          },
+          {
+            "source": "No additional levels",
+            "capability": "multiple_levels",
+            "description": "Single-level arena experience."
+          }
+        ]
+      }
+    }
+  ],
+  "requirement_authority": "semantic_intent.json",
+  "advisory_designer_requirements": [
+    {
+      "source": "one-on-one boss fight called The Last Knight",
+      "capability": "boss_duel",
+      "description": "Engage in a dedicated boss duel arena against The Last Knight."
+    },
+    {
+      "source": "The boss has a visible health bar",
+      "capability": "unsupported",
+      "description": "HUD health bar overlay relies on custom UI extension; using standard engine hit feedback."
+    },
+    {
+      "source": "The boss can perform a charging attack, a projectile volley, and a heavy slam",
+      "capability": "boss_duel",
+      "description": "Configure boss patterns including charge and volley in a boss encounter setup."
+    },
+    {
+      "source": "The only way to win is to reduce the boss's health to zero",
+      "capability": "combat_objective",
+      "description": "Victory condition tied strictly to defeating the boss."
+    },
+    {
+      "source": "No collectibles",
+      "capability": "collectibles",
+      "description": "Collectibles explicitly disabled."
+    },
+    {
+      "source": "No quests",
+      "capability": "unsupported",
+      "description": "Quest system excluded."
+    },
+    {
+      "source": "No NPCs",
+      "capability": "unsupported",
+      "description": "NPCs excluded from the arena."
+    },
+    {
+      "source": "No exit gate",
+      "capability": "unsupported",
+      "description": "Exit gate excluded since the encounter concludes upon boss defeat."
+    },
+    {
+      "source": "No additional levels",
+      "capability": "multiple_levels",
+      "description": "Single-level arena experience."
+    },
+    {
+      "source": "one-on-one boss fight called The Last Knight",
+      "capability": "boss_duel",
+      "description": "Engage in a dedicated boss duel arena against The Last Knight."
+    },
+    {
+      "source": "The boss has a visible health bar",
+      "capability": "unsupported",
+      "description": "HUD health bar overlay relies on custom UI extension; using standard engine hit feedback."
+    },
+    {
+      "source": "The boss can perform a charging attack, a projectile volley, and a heavy slam",
+      "capability": "boss_duel",
+      "description": "Configure boss patterns including charge and volley in a boss encounter setup."
+    },
+    {
+      "source": "The only way to win is to reduce the boss's health to zero",
+      "capability": "combat_objective",
+      "description": "Victory condition tied strictly to defeating the boss."
+    },
+    {
+      "source": "No collectibles",
+      "capability": "collectibles",
+      "description": "Collectibles explicitly disabled."
+    },
+    {
+      "source": "No quests",
+      "capability": "unsupported",
+      "description": "Quest system excluded."
+    },
+    {
+      "source": "No NPCs",
+      "capability": "unsupported",
+      "description": "NPCs excluded from the arena."
+    },
+    {
+      "source": "No exit gate",
+      "capability": "unsupported",
+      "description": "Exit gate excluded since the encounter concludes upon boss defeat."
+    },
+    {
+      "source": "No additional levels",
+      "capability": "multiple_levels",
+      "description": "Single-level arena experience."
+    }
+  ],
+  "normalizations": []
+}

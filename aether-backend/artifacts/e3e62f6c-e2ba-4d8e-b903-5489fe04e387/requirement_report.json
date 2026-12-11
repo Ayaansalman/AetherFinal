@@ -1,0 +1,87 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "ice_environment",
+      "source": "frozen",
+      "span": [
+        2,
+        8
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "ice_composition",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "ice_environment",
+        "qa": "ice_composition"
+      }
+    },
+    {
+      "id": "slippery",
+      "source": "slippery",
+      "span": [
+        28,
+        36
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "slippery_momentum",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "slippery",
+        "qa": "slippery_momentum"
+      }
+    },
+    {
+      "id": "falling_icicles",
+      "source": "falling icicles",
+      "span": [
+        45,
+        60
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "falling_icicle_cycle",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "falling_icicles",
+        "qa": "falling_icicle_cycle"
+      }
+    },
+    {
+      "id": "collectibles",
+      "source": "collectible",
+      "span": [
+        81,
+        92
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "collectible_overlap",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "collectibles",
+        "qa": "collectible_overlap"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "field": "topology",
+      "before": "ascent",
+      "after": "cavern",
+      "reason": "Explicit requested capability"
+    }
+  ],
+  "unsupported": [],
+  "overall": "PASS"
+}

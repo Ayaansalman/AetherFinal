@@ -1,0 +1,2962 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "horizontal_movement",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Foothills",
+          "topology": "journey",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 12
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.6605518006520924,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 393.066666666667,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 695.4666666666661,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_13",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1321.866666666668,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 1044,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 1952507730,
+          "time": 3180.6
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Foothills",
+          "topology": "journey",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 12
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.5664977935330621,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 371.4000000000007,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 673.7999999999987,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_13",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1300.2000000000028,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 1044,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 123.00555555555556,
+          "y": 480,
+          "vx": 195.3333333333333,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 1952507730,
+          "time": 3713.9
+        }
+      }
+    },
+    {
+      "id": "jump",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Foothills",
+          "topology": "journey",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 12
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.9677278124603361,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 404.98333333333346,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 707.3833333333332,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_13",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1333.7833333333338,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 1044,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 1952507730,
+          "time": 3963.9
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Foothills",
+          "topology": "journey",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 12
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.6477534057902254,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 390.9000000000004,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 693.2999999999994,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_13",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1319.7000000000014,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 1044,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 410.33333333333337,
+          "vx": 0,
+          "vy": -288.33333333333354,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 1952507730,
+          "time": 4380.5
+        }
+      }
+    },
+    {
+      "id": "environment_composition",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Foothills",
+          "topology": "journey",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 12
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.950612512308493,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 402.81666666666683,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 705.2166666666665,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_13",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1331.6166666666672,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 1044,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 3,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 1952507730,
+          "time": 4680.5
+        }
+      }
+    },
+    {
+      "id": "enemy_patrol",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "method": "Actual decision state, motion or telegraphed projectile attack; controlled player placement",
+        "before": {
+          "id": "L1_enemy_2",
+          "behavior": "patrol",
+          "phase": "idle",
+          "health": 1,
+          "x": 404.98333333333346,
+          "y": 485.3,
+          "vx": -65
+        },
+        "after": {
+          "id": "L1_enemy_2",
+          "behavior": "patrol",
+          "phase": "idle",
+          "health": 1,
+          "x": 396.31666666666695,
+          "y": 485.3,
+          "vx": -65
+        }
+      }
+    },
+    {
+      "id": "environment_composition",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 1,
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 1,
+          "levelCount": 3,
+          "levelTitle": "Glacial Crevasse",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 6,
+            "total": 9
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.9559879242054943,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L2_enemy_1",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 410.01666666666677,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L2_enemy_4",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 662.4,
+              "y": 449.3,
+              "vx": 0
+            },
+            {
+              "id": "L2_enemy_12",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 1173.2166666666672,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L2_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1468.4166666666672,
+              "y": 341.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 716.4,
+              "y": 248,
+              "activations": 0,
+              "trigger": "timer"
+            },
+            {
+              "state": "waiting",
+              "x": 1243.8,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 957.6,
+              "y": 416
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 980.5333333333333,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 5,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 1952507730,
+          "time": 5630.5
+        }
+      }
+    },
+    {
+      "id": "enemy_chase",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 1,
+        "method": "Actual decision state, motion or telegraphed projectile attack; controlled player placement",
+        "before": {
+          "id": "L2_enemy_1",
+          "behavior": "chase",
+          "phase": "idle",
+          "health": 1,
+          "x": 401.6833333333335,
+          "y": 485.3,
+          "vx": -125
+        },
+        "after": {
+          "id": "L2_enemy_1",
+          "behavior": "chase",
+          "phase": "idle",
+          "health": 1,
+          "x": 407.93333333333345,
+          "y": 485.3,
+          "vx": 125
+        }
+      }
+    },
+    {
+      "id": "enemy_patrol",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 1,
+        "method": "Actual decision state, motion or telegraphed projectile attack; controlled player placement",
+        "before": {
+          "id": "L2_enemy_16",
+          "behavior": "patrol",
+          "phase": "idle",
+          "health": 1,
+          "x": 1470.5833333333337,
+          "y": 341.3,
+          "vx": -65
+        },
+        "after": {
+          "id": "L2_enemy_16",
+          "behavior": "patrol",
+          "phase": "idle",
+          "health": 1,
+          "x": 1445.6666666666688,
+          "y": 341.3,
+          "vx": -65
+        }
+      }
+    },
+    {
+      "id": "enemy_shooter",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 1,
+        "method": "Actual decision state, motion or telegraphed projectile attack; controlled player placement",
+        "before": {
+          "ready": true,
+          "levelIndex": 1,
+          "levelCount": 3,
+          "levelTitle": "Glacial Crevasse",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 6,
+            "total": 9
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 2
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.6941124172092983,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L2_enemy_1",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 384.0166666666672,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L2_enemy_4",
+              "behavior": "shooter",
+              "phase": "windup",
+              "health": 1,
+              "x": 625.7333333333326,
+              "y": 449.3,
+              "vx": 0
+            },
+            {
+              "id": "L2_enemy_12",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 1147.216666666669,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L2_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1442.416666666669,
+              "y": 341.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 716.4,
+              "y": 248,
+              "activations": 0,
+              "trigger": "timer"
+            },
+            {
+              "state": "waiting",
+              "x": 1243.8,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 957.6,
+              "y": 416
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 1016.088888888889,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 8,
+          "landedPlatforms": [
+            0,
+            2
+          ],
+          "x": 747.4,
+          "y": 444,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 1952507730,
+          "time": 7397
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 1,
+          "levelCount": 3,
+          "levelTitle": "Glacial Crevasse",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 6,
+            "total": 9
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 2
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.703154671353569,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L2_enemy_1",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 414.35,
+              "y": 485.3,
+              "vx": 65
+            },
+            {
+              "id": "L2_enemy_4",
+              "behavior": "shooter",
+              "phase": "recover",
+              "health": 1,
+              "x": 625.7333333333326,
+              "y": 449.3,
+              "vx": 0
+            },
+            {
+              "id": "L2_enemy_12",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 1099.5500000000056,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L2_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1444.5833333333355,
+              "y": 341.3,
+              "vx": 65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 716.4,
+              "y": 248,
+              "activations": 0,
+              "trigger": "timer"
+            },
+            {
+              "state": "waiting",
+              "x": 1243.8,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 957.6,
+              "y": 416
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 993.3333333333333,
+              "y": 369
+            }
+          ],
+          "shotsFired": 1,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 8,
+          "landedPlatforms": [
+            0,
+            2
+          ],
+          "x": 747.4,
+          "y": 444,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 1952507730,
+          "time": 8130.4
+        }
+      }
+    },
+    {
+      "id": "moving_platform_motion",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 1,
+        "samples": [
+          [
+            {
+              "x": 1006.1333333333333,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 1021.7777777777778,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 1031.7333333333333,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 1014.6666666666667,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 994.7555555555556,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 976.2666666666667,
+              "y": 369
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "timed_hazard_cycle",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 1,
+        "active_samples": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "environment_composition",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 2,
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 2,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Peak",
+          "topology": "ascent",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 6,
+            "total": 9
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 2
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.1789577875851327,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L3_enemy_2",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 426.56666666666644,
+              "y": 449.3,
+              "vx": -85
+            },
+            {
+              "id": "L3_enemy_4",
+              "behavior": "ambusher",
+              "phase": "idle",
+              "health": 1,
+              "x": 763.1999999999999,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "id": "L3_enemy_11",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 1367.2333333333343,
+              "y": 269.3,
+              "vx": -65
+            },
+            {
+              "id": "L3_enemy_16",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1684.8,
+              "y": 233.29999999999998,
+              "vx": 0
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 835.1999999999999,
+              "y": 176,
+              "activations": 0,
+              "trigger": "timer"
+            },
+            {
+              "state": "waiting",
+              "x": 1436.3999999999999,
+              "y": 68,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 1148.3999999999999,
+              "y": 344
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 1135.911111111111,
+              "y": 297
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 11,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 1952507730,
+          "time": 13280.2
+        }
+      }
+    },
+    {
+      "id": "enemy_ambusher",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 2,
+        "method": "Actual decision state, motion or telegraphed projectile attack; controlled player placement",
+        "before": {
+          "ready": true,
+          "levelIndex": 2,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Peak",
+          "topology": "ascent",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 6,
+            "total": 9
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 3
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.18592475575925238,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L3_enemy_2",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 435.06666666666655,
+              "y": 449.3,
+              "vx": 85
+            },
+            {
+              "id": "L3_enemy_4",
+              "behavior": "ambusher",
+              "phase": "windup",
+              "health": 1,
+              "x": 763.1999999999999,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "id": "L3_enemy_11",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 1365.0666666666677,
+              "y": 269.3,
+              "vx": -65
+            },
+            {
+              "id": "L3_enemy_16",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1684.8,
+              "y": 233.29999999999998,
+              "vx": 0
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 835.1999999999999,
+              "y": 176,
+              "activations": 0,
+              "trigger": "timer"
+            },
+            {
+              "state": "waiting",
+              "x": 1436.3999999999999,
+              "y": 68,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 1148.3999999999999,
+              "y": 344
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 1138.7555555555555,
+              "y": 297
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            2
+          ],
+          "x": 848.1999999999999,
+          "y": 372,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 1952507730,
+          "time": 13646.9
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 2,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Peak",
+          "topology": "ascent",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 6,
+            "total": 9
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 3
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.8797810170225595,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L3_enemy_2",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 498.8166666666674,
+              "y": 449.3,
+              "vx": 85
+            },
+            {
+              "id": "L3_enemy_4",
+              "behavior": "ambusher",
+              "phase": "recover",
+              "health": 1,
+              "x": 833.1999999999994,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "id": "L3_enemy_11",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 1316.3166666666712,
+              "y": 269.3,
+              "vx": -65
+            },
+            {
+              "id": "L3_enemy_16",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1684.8,
+              "y": 233.29999999999998,
+              "vx": 0
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 835.1999999999999,
+              "y": 176,
+              "activations": 0,
+              "trigger": "timer"
+            },
+            {
+              "state": "waiting",
+              "x": 1436.3999999999999,
+              "y": 68,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1148.3999999999999,
+              "y": 344
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 1157.2444444444445,
+              "y": 297
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 12,
+          "landedPlatforms": [
+            0,
+            2
+          ],
+          "x": 838.0333333333332,
+          "y": 361.72222222222223,
+          "vx": -148,
+          "vy": -126.66666666666664,
+          "grounded": false,
+          "health": 2,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 1952507730,
+          "time": 14380.1
+        }
+      }
+    },
+    {
+      "id": "enemy_chase",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 2,
+        "method": "Actual decision state, motion or telegraphed projectile attack; controlled player placement",
+        "before": {
+          "id": "L3_enemy_11",
+          "behavior": "chase",
+          "phase": "idle",
+          "health": 1,
+          "x": 1354.9000000000012,
+          "y": 269.3,
+          "vx": -125
+        },
+        "after": {
+          "id": "L3_enemy_11",
+          "behavior": "chase",
+          "phase": "idle",
+          "health": 1,
+          "x": 1369.483333333334,
+          "y": 269.3,
+          "vx": 125
+        }
+      }
+    },
+    {
+      "id": "enemy_shooter",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 2,
+        "method": "Actual decision state, motion or telegraphed projectile attack; controlled player placement",
+        "before": {
+          "ready": true,
+          "levelIndex": 2,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Peak",
+          "topology": "ascent",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 6,
+            "total": 9
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 5
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 540,
+            "y": 413
+          },
+          "exitAlpha": 0.9040101845216101,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L3_enemy_2",
+              "behavior": "shooter",
+              "phase": "windup",
+              "health": 1,
+              "x": 395.5666666666669,
+              "y": 449.3,
+              "vx": 0
+            },
+            {
+              "id": "L3_enemy_4",
+              "behavior": "ambusher",
+              "phase": "idle",
+              "health": 1,
+              "x": 763.1999999999999,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "id": "L3_enemy_11",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 1347.7333333333356,
+              "y": 269.3,
+              "vx": -65
+            },
+            {
+              "id": "L3_enemy_16",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1684.8,
+              "y": 233.29999999999998,
+              "vx": 0
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 835.1999999999999,
+              "y": 176,
+              "activations": 0,
+              "trigger": "timer"
+            },
+            {
+              "state": "waiting",
+              "x": 1436.3999999999999,
+              "y": 68,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 1148.3999999999999,
+              "y": 344
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 1161.5111111111112,
+              "y": 297
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 14,
+          "landedPlatforms": [
+            0,
+            1
+          ],
+          "x": 521.4833333333332,
+          "y": 444,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": 1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 1952507730,
+          "time": 15613.4
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 2,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Peak",
+          "topology": "ascent",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 6,
+            "total": 9
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 5
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 540,
+            "y": 413
+          },
+          "exitAlpha": 0.6294706313964644,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L3_enemy_2",
+              "behavior": "shooter",
+              "phase": "recover",
+              "health": 1,
+              "x": 395.5666666666669,
+              "y": 449.3,
+              "vx": 0
+            },
+            {
+              "id": "L3_enemy_4",
+              "behavior": "ambusher",
+              "phase": "idle",
+              "health": 1,
+              "x": 763.1999999999999,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "id": "L3_enemy_11",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 1321.7333333333374,
+              "y": 269.3,
+              "vx": 65
+            },
+            {
+              "id": "L3_enemy_16",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1684.8,
+              "y": 233.29999999999998,
+              "vx": 0
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 835.1999999999999,
+              "y": 176,
+              "activations": 0,
+              "trigger": "timer"
+            },
+            {
+              "state": "waiting",
+              "x": 1436.3999999999999,
+              "y": 68,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1148.3999999999999,
+              "y": 344
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 1135.911111111111,
+              "y": 297
+            }
+          ],
+          "shotsFired": 1,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 14,
+          "landedPlatforms": [
+            0,
+            1
+          ],
+          "x": 521.4833333333332,
+          "y": 444,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": 1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 1952507730,
+          "time": 16346.8
+        }
+      }
+    },
+    {
+      "id": "moving_platform_motion",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 2,
+        "samples": [
+          [
+            {
+              "x": 1150.1333333333334,
+              "y": 297
+            }
+          ],
+          [
+            {
+              "x": 1168.6222222222223,
+              "y": 297
+            }
+          ],
+          [
+            {
+              "x": 1172.888888888889,
+              "y": 297
+            }
+          ],
+          [
+            {
+              "x": 1158.6666666666667,
+              "y": 297
+            }
+          ],
+          [
+            {
+              "x": 1143.0222222222224,
+              "y": 297
+            }
+          ],
+          [
+            {
+              "x": 1123.111111111111,
+              "y": 297
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "timed_hazard_cycle",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 2,
+        "active_samples": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "objective_conditions",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "stage": 0,
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Foothills",
+          "topology": "journey",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 12
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0",
+              "L1_crystal_1",
+              "L1_crystal_3",
+              "L1_crystal_4",
+              "L1_crystal_5",
+              "L1_crystal_8",
+              "L1_crystal_9",
+              "L1_crystal_10",
+              "L1_crystal_11",
+              "L1_crystal_12",
+              "L1_crystal_14",
+              "L1_crystal_15"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 8
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.6950134105400829,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 346.4833333333345,
+              "y": 485.3,
+              "vx": 65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 633.716666666664,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_13",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1260.1166666666722,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 1044,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 17,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 1674,
+          "y": 360.6111111111111,
+          "vx": 0,
+          "vy": 18.333333333333332,
+          "grounded": false,
+          "health": 3,
+          "crystals": 12,
+          "state": "transitioning",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 1952507730,
+          "time": 22579.8
+        }
+      }
+    },
+    {
+      "id": "level_transitions",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Foothills",
+          "topology": "journey",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 7,
+            "total": 12
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0",
+              "L1_crystal_1",
+              "L1_crystal_3",
+              "L1_crystal_4",
+              "L1_crystal_5",
+              "L1_crystal_8",
+              "L1_crystal_9",
+              "L1_crystal_10",
+              "L1_crystal_11",
+              "L1_crystal_12",
+              "L1_crystal_14",
+              "L1_crystal_15"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 8
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.6950134105400829,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 346.4833333333345,
+              "y": 485.3,
+              "vx": 65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 633.716666666664,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_13",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1260.1166666666722,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 1044,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 17,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 1674,
+          "y": 360.6111111111111,
+          "vx": 0,
+          "vy": 18.333333333333332,
+          "grounded": false,
+          "health": 3,
+          "crystals": 12,
+          "state": "transitioning",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 1952507730,
+          "time": 22579.8
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 1,
+          "levelCount": 3,
+          "levelTitle": "Glacial Crevasse",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 6,
+            "total": 9
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0",
+              "L1_crystal_1",
+              "L1_crystal_3",
+              "L1_crystal_4",
+              "L1_crystal_5",
+              "L1_crystal_8",
+              "L1_crystal_9",
+              "L1_crystal_10",
+              "L1_crystal_11",
+              "L1_crystal_12",
+              "L1_crystal_14",
+              "L1_crystal_15"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 8
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.9483852001849485,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L2_enemy_1",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 402.43333333333356,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L2_enemy_4",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 662.4,
+              "y": 449.3,
+              "vx": 0
+            },
+            {
+              "id": "L2_enemy_12",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 1165.6333333333343,
+              "y": 413.3,
+              "vx": -65
+            },
+            {
+              "id": "L2_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1460.8333333333344,
+              "y": 341.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 716.4,
+              "y": 248,
+              "activations": 0,
+              "trigger": "timer"
+            },
+            {
+              "state": "waiting",
+              "x": 1243.8,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 957.6,
+              "y": 416
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 991.9111111111112,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 18,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 1644,
+          "y": 399.05555555555554,
+          "vx": 0,
+          "vy": 73.33333333333333,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 1952507730,
+          "time": 23046.5
+        }
+      }
+    },
+    {
+      "id": "objective_conditions",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "stage": 1,
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 1,
+          "levelCount": 3,
+          "levelTitle": "Glacial Crevasse",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 6,
+            "total": 9
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0",
+              "L1_crystal_1",
+              "L1_crystal_3",
+              "L1_crystal_4",
+              "L1_crystal_5",
+              "L1_crystal_8",
+              "L1_crystal_9",
+              "L1_crystal_10",
+              "L1_crystal_11",
+              "L1_crystal_12",
+              "L1_crystal_14",
+              "L1_crystal_15",
+              "L2_crystal_0",
+              "L2_crystal_2",
+              "L2_crystal_3",
+              "L2_crystal_7",
+              "L2_crystal_9",
+              "L2_crystal_10",
+              "L2_crystal_11",
+              "L2_crystal_14",
+              "L2_crystal_15"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 9
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.6692392251951509,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L2_enemy_1",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 460.93333333333277,
+              "y": 485.3,
+              "vx": 65
+            },
+            {
+              "id": "L2_enemy_4",
+              "behavior": "shooter",
+              "phase": "recover",
+              "health": 1,
+              "x": 662.4,
+              "y": 449.3,
+              "vx": 0
+            },
+            {
+              "id": "L2_enemy_12",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 1166.9666666666683,
+              "y": 413.3,
+              "vx": 65
+            },
+            {
+              "id": "L2_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1437.0000000000027,
+              "y": 341.3,
+              "vx": 65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 716.4,
+              "y": 248,
+              "activations": 0,
+              "trigger": "timer"
+            },
+            {
+              "state": "waiting",
+              "x": 1243.8,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 957.6,
+              "y": 416
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 1000.4444444444445,
+              "y": 369
+            }
+          ],
+          "shotsFired": 1,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 18,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 1530,
+          "y": 304.6111111111111,
+          "vx": 0,
+          "vy": 18.333333333333332,
+          "grounded": false,
+          "health": 3,
+          "crystals": 9,
+          "state": "transitioning",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 1952507730,
+          "time": 24063.1
+        }
+      }
+    },
+    {
+      "id": "level_transitions",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 1,
+          "levelCount": 3,
+          "levelTitle": "Glacial Crevasse",
+          "topology": "cavern",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 6,
+            "total": 9
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0",
+              "L1_crystal_1",
+              "L1_crystal_3",
+              "L1_crystal_4",
+              "L1_crystal_5",
+              "L1_crystal_8",
+              "L1_crystal_9",
+              "L1_crystal_10",
+              "L1_crystal_11",
+              "L1_crystal_12",
+              "L1_crystal_14",
+              "L1_crystal_15",
+              "L2_crystal_0",
+              "L2_crystal_2",
+              "L2_crystal_3",
+              "L2_crystal_7",
+              "L2_crystal_9",
+              "L2_crystal_10",
+              "L2_crystal_11",
+              "L2_crystal_14",
+              "L2_crystal_15"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 9
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.6692392251951509,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L2_enemy_1",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 460.93333333333277,
+              "y": 485.3,
+              "vx": 65
+            },
+            {
+              "id": "L2_enemy_4",
+              "behavior": "shooter",
+              "phase": "recover",
+              "health": 1,
+              "x": 662.4,
+              "y": 449.3,
+              "vx": 0
+            },
+            {
+              "id": "L2_enemy_12",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 1166.9666666666683,
+              "y": 413.3,
+              "vx": 65
+            },
+            {
+              "id": "L2_enemy_16",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1437.0000000000027,
+              "y": 341.3,
+              "vx": 65
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 716.4,
+              "y": 248,
+              "activations": 0,
+              "trigger": "timer"
+            },
+            {
+              "state": "waiting",
+              "x": 1243.8,
+              "y": 212,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 957.6,
+              "y": 416
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 1000.4444444444445,
+              "y": 369
+            }
+          ],
+          "shotsFired": 1,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 18,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 1530,
+          "y": 304.6111111111111,
+          "vx": 0,
+          "vy": 18.333333333333332,
+          "grounded": false,
+          "health": 3,
+          "crystals": 9,
+          "state": "transitioning",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 1952507730,
+          "time": 24063.1
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 2,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Peak",
+          "topology": "ascent",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 6,
+            "total": 9
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0",
+              "L1_crystal_1",
+              "L1_crystal_3",
+              "L1_crystal_4",
+              "L1_crystal_5",
+              "L1_crystal_8",
+              "L1_crystal_9",
+              "L1_crystal_10",
+              "L1_crystal_11",
+              "L1_crystal_12",
+              "L1_crystal_14",
+              "L1_crystal_15",
+              "L2_crystal_0",
+              "L2_crystal_2",
+              "L2_crystal_3",
+              "L2_crystal_7",
+              "L2_crystal_9",
+              "L2_crystal_10",
+              "L2_crystal_11",
+              "L2_crystal_14",
+              "L2_crystal_15"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 9
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.4208067252259776,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L3_enemy_2",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 436.48333333333323,
+              "y": 449.3,
+              "vx": 0
+            },
+            {
+              "id": "L3_enemy_4",
+              "behavior": "ambusher",
+              "phase": "idle",
+              "health": 1,
+              "x": 763.1999999999999,
+              "y": 377.3,
+              "vx": 0
+            },
+            {
+              "id": "L3_enemy_11",
+              "behavior": "chase",
+              "phase": "idle",
+              "health": 1,
+              "x": 1381.0666666666668,
+              "y": 269.3,
+              "vx": 125
+            },
+            {
+              "id": "L3_enemy_16",
+              "behavior": "shooter",
+              "phase": "idle",
+              "health": 1,
+              "x": 1684.8,
+              "y": 233.29999999999998,
+              "vx": 0
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 835.1999999999999,
+              "y": 176,
+              "activations": 0,
+              "trigger": "timer"
+            },
+            {
+              "state": "waiting",
+              "x": 1436.3999999999999,
+              "y": 68,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": true,
+              "x": 1148.3999999999999,
+              "y": 344
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 1130.2222222222222,
+              "y": 297
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 19,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 1548,
+          "y": 328.5833333333333,
+          "vx": 0,
+          "vy": 91.66666666666666,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 1952507730,
+          "time": 24413.1
+        }
+      }
+    },
+    {
+      "id": "objective_conditions",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "stage": 2,
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 2,
+          "levelCount": 3,
+          "levelTitle": "The Frozen Peak",
+          "topology": "ascent",
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 6,
+            "total": 9
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [
+              "L3_enemy_11"
+            ],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0",
+              "L1_crystal_1",
+              "L1_crystal_3",
+              "L1_crystal_4",
+              "L1_crystal_5",
+              "L1_crystal_8",
+              "L1_crystal_9",
+              "L1_crystal_10",
+              "L1_crystal_11",
+              "L1_crystal_12",
+              "L1_crystal_14",
+              "L1_crystal_15",
+              "L2_crystal_0",
+              "L2_crystal_2",
+              "L2_crystal_3",
+              "L2_crystal_7",
+              "L2_crystal_9",
+              "L2_crystal_10",
+              "L2_crystal_11",
+              "L2_crystal_14",
+              "L2_crystal_15",
+              "L3_crystal_0",
+              "L3_crystal_1",
+              "L3_crystal_3",
+              "L3_crystal_7",
+              "L3_crystal_8",
+              "L3_crystal_10",
+              "L3_crystal_13",
+              "L3_crystal_14",
+              "L3_crystal_15"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "windup": 12,
+            "impact": 1,
+            "defeat": 1
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.4264777236703833,
+          "exitStyle": "beacon",
+          "enemies": [
+            {
+              "id": "L3_enemy_2",
+              "behavior": "shooter",
+              "phase": "recover",
+              "health": 1,
+              "x": 438.31666666666655,
+              "y": 449.3,
+              "vx": 0
+            },
+            {
+              "id": "L3_enemy_4",
+              "behavior": "ambusher",
+              "phase": "attack",
+              "health": 1,
+              "x": 795.8666666666663,
+              "y": 377.3,
+              "vx": 280
+            },
+            {
+              "id": "L3_enemy_16",
+              "behavior": "shooter",
+              "phase": "windup",
+              "health": 1,
+              "x": 1684.8,
+              "y": 233.29999999999998,
+              "vx": 0
+            }
+          ],
+          "icicles": [
+            {
+              "state": "waiting",
+              "x": 835.1999999999999,
+              "y": 176,
+              "activations": 0,
+              "trigger": "timer"
+            },
+            {
+              "state": "waiting",
+              "x": 1436.3999999999999,
+              "y": 68,
+              "activations": 0,
+              "trigger": "timer"
+            }
+          ],
+          "machines": [
+            {
+              "active": false,
+              "x": 1148.3999999999999,
+              "y": 344
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 1150.1333333333334,
+              "y": 297
+            }
+          ],
+          "shotsFired": 1,
+          "slippery": true,
+          "environment": "ice",
+          "terrainTexture": "ice",
+          "generation": 19,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 1782,
+          "y": 176.6111111111111,
+          "vx": 0,
+          "vy": 18.333333333333332,
+          "grounded": false,
+          "health": 2,
+          "crystals": 9,
+          "state": "won",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 1952507730,
+          "time": 25463
+        }
+      }
+    },
+    {
+      "id": "win_condition",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 2,
+        "levelCount": 3,
+        "levelTitle": "The Frozen Peak",
+        "topology": "ascent",
+        "objective": {
+          "type": "collect_and_exit",
+          "required": 6,
+          "total": 9
+        },
+        "goals": [],
+        "progress": {
+          "defeat": [
+            "L3_enemy_11"
+          ],
+          "activate": [],
+          "unlock": [],
+          "collect": [
+            "L1_crystal_0",
+            "L1_crystal_1",
+            "L1_crystal_3",
+            "L1_crystal_4",
+            "L1_crystal_5",
+            "L1_crystal_8",
+            "L1_crystal_9",
+            "L1_crystal_10",
+            "L1_crystal_11",
+            "L1_crystal_12",
+            "L1_crystal_14",
+            "L1_crystal_15",
+            "L2_crystal_0",
+            "L2_crystal_2",
+            "L2_crystal_3",
+            "L2_crystal_7",
+            "L2_crystal_9",
+            "L2_crystal_10",
+            "L2_crystal_11",
+            "L2_crystal_14",
+            "L2_crystal_15",
+            "L3_crystal_0",
+            "L3_crystal_1",
+            "L3_crystal_3",
+            "L3_crystal_7",
+            "L3_crystal_8",
+            "L3_crystal_10",
+            "L3_crystal_13",
+            "L3_crystal_14",
+            "L3_crystal_15"
+          ]
+        },
+        "triggers": [],
+        "doors": [],
+        "feedback": {
+          "windup": 12,
+          "impact": 1,
+          "defeat": 1
+        },
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 476
+        },
+        "exitAlpha": 0.5992627446166765,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "id": "L3_enemy_2",
+            "behavior": "shooter",
+            "phase": "recover",
+            "health": 1,
+            "x": 438.31666666666655,
+            "y": 449.3,
+            "vx": 0
+          },
+          {
+            "id": "L3_enemy_4",
+            "behavior": "ambusher",
+            "phase": "attack",
+            "health": 1,
+            "x": 795.8666666666663,
+            "y": 377.3,
+            "vx": 280
+          },
+          {
+            "id": "L3_enemy_16",
+            "behavior": "shooter",
+            "phase": "windup",
+            "health": 1,
+            "x": 1684.8,
+            "y": 233.29999999999998,
+            "vx": 0
+          }
+        ],
+        "icicles": [
+          {
+            "state": "waiting",
+            "x": 835.1999999999999,
+            "y": 176,
+            "activations": 0,
+            "trigger": "timer"
+          },
+          {
+            "state": "waiting",
+            "x": 1436.3999999999999,
+            "y": 68,
+            "activations": 0,
+            "trigger": "timer"
+          }
+        ],
+        "machines": [
+          {
+            "active": false,
+            "x": 1148.3999999999999,
+            "y": 344
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 1150.1333333333334,
+            "y": 297
+          }
+        ],
+        "shotsFired": 1,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 19,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 1800,
+        "y": 216,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 2,
+        "crystals": 9,
+        "state": "won",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "fall",
+        "seed": 1952507730,
+        "time": 25929.7
+      }
+    },
+    {
+      "id": "restart_reset",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 3,
+        "levelTitle": "The Frozen Foothills",
+        "topology": "journey",
+        "objective": {
+          "type": "collect_and_exit",
+          "required": 7,
+          "total": 12
+        },
+        "goals": [],
+        "progress": {
+          "defeat": [],
+          "activate": [],
+          "unlock": [],
+          "collect": []
+        },
+        "triggers": [],
+        "doors": [],
+        "feedback": {
+          "windup": 12,
+          "impact": 1,
+          "defeat": 1
+        },
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 476
+        },
+        "exitAlpha": 0.9737908228387656,
+        "exitStyle": "beacon",
+        "enemies": [
+          {
+            "id": "L1_enemy_2",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 400.6500000000002,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_6",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 703.0499999999997,
+            "y": 449.3,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_13",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1329.4500000000007,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [],
+        "movingPlatforms": [
+          {
+            "x": 1044,
+            "y": 405
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": true,
+        "environment": "ice",
+        "terrainTexture": "ice",
+        "generation": 20,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 1952507730,
+        "time": 26213
+      }
+    },
+    {
+      "id": "canvas_and_assets",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": {
+        "missing": [],
+        "http_failures": []
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": []
+    }
+  ],
+  "page_errors": [],
+  "screenshot": "gameplay.png",
+  "scope": "Controlled-position functional browser verification, not autonomous completion or enjoyment assessment."
+}

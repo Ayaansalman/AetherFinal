@@ -1,0 +1,44 @@
+{
+  "original_prompt": "Create a peaceful easy forest platformer with no enemies, no hazards and checkpoints.",
+  "genre": "platformer",
+  "setting": "forest",
+  "gameplay": {
+    "objectives": [],
+    "campaign_objectives": [],
+    "interactions": [],
+    "player_attack": "stomp"
+  },
+  "level_count": 1,
+  "progression": [],
+  "requested_mechanics": [
+    {
+      "id": "forest_environment",
+      "source": "forest",
+      "span": [
+        23,
+        29
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "environment_composition"
+    },
+    {
+      "id": "checkpoints",
+      "source": "checkpoints",
+      "span": [
+        73,
+        84
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "checkpoint_respawn"
+    }
+  ],
+  "model_requests": [],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "fixture",
+    "model": null,
+    "live": false
+  }
+}

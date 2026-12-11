@@ -1,0 +1,1773 @@
+{
+  "boss": null,
+  "title": "Ruins of the Ashen Vanguard",
+  "width": 1836,
+  "height": 684,
+  "spawn": {
+    "x": 90.0,
+    "y": 476.0
+  },
+  "objective": {
+    "type": "collect_and_exit",
+    "required": 6,
+    "total": 10
+  },
+  "platforms": [
+    {
+      "activation_sources": [],
+      "x": 0,
+      "y": 14,
+      "width": 8,
+      "kind": "journey",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 9,
+      "y": 14,
+      "width": 5,
+      "kind": "ruins",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 10,
+      "y": 12,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 48,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 16,
+      "y": 13,
+      "width": 8,
+      "kind": "ascent",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 26,
+      "y": 13,
+      "width": 7,
+      "kind": "bridge",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 27,
+      "y": 11,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 48,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 34,
+      "y": 12,
+      "width": 5,
+      "kind": "ruins",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 35,
+      "y": 10,
+      "width": 4,
+      "kind": "bridge",
+      "moving": false,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 41,
+      "y": 12,
+      "width": 8,
+      "kind": "gauntlet",
+      "moving": false,
+      "route": "main",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 54,
+        "period_ms": 3000
+      }
+    },
+    {
+      "activation_sources": [],
+      "x": 42,
+      "y": 10,
+      "width": 4,
+      "kind": "bridge",
+      "moving": true,
+      "route": "optional",
+      "motion": {
+        "axis": "horizontal",
+        "pattern": "sine",
+        "distance": 48,
+        "period_ms": 3000
+      }
+    }
+  ],
+  "entities": [
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_crystal_0",
+      "x": 378.0,
+      "y": 440.0,
+      "kind": "crystal",
+      "platform": 1,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_crystal_1",
+      "x": 450.0,
+      "y": 432.0,
+      "kind": "crystal",
+      "platform": 1,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_enemy_2",
+      "x": 396.0,
+      "y": 482.0,
+      "kind": "enemy",
+      "platform": 1,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 200
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_crystal_3",
+      "x": 630.0,
+      "y": 407.0,
+      "kind": "crystal",
+      "platform": 3,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_crystal_4",
+      "x": 702.0,
+      "y": 397.0,
+      "kind": "crystal",
+      "platform": 3,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_crystal_5",
+      "x": 774.0,
+      "y": 397.0,
+      "kind": "crystal",
+      "platform": 3,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_enemy_6",
+      "x": 691.1999999999999,
+      "y": 446.0,
+      "kind": "enemy",
+      "platform": 3,
+      "behavior": "shooter",
+      "ai": {
+        "health": 2,
+        "cooldown_ms": 2000,
+        "telegraph_ms": 500,
+        "radius": 350
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_checkpoint_7",
+      "x": 468.0,
+      "y": 474.0,
+      "kind": "checkpoint",
+      "platform": 1,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_crystal_8",
+      "x": 1062.0,
+      "y": 394.85714285714283,
+      "kind": "crystal",
+      "platform": 4,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_enemy_9",
+      "x": 1036.8,
+      "y": 446.0,
+      "kind": "enemy",
+      "platform": 4,
+      "behavior": "chase",
+      "ai": {
+        "health": 2,
+        "cooldown_ms": 1200,
+        "telegraph_ms": 300,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_crystal_10",
+      "x": 1278.0,
+      "y": 368.0,
+      "kind": "crystal",
+      "platform": 6,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_crystal_11",
+      "x": 1350.0,
+      "y": 360.0,
+      "kind": "crystal",
+      "platform": 6,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_enemy_12",
+      "x": 1296.0,
+      "y": 410.0,
+      "kind": "enemy",
+      "platform": 6,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 200
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_crystal_13",
+      "x": 1332.0,
+      "y": 315.0,
+      "kind": "crystal",
+      "platform": 7,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_crystal_14",
+      "x": 1638.0,
+      "y": 356.0,
+      "kind": "crystal",
+      "platform": 8,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_enemy_15",
+      "x": 1591.2,
+      "y": 410.0,
+      "kind": "enemy",
+      "platform": 8,
+      "behavior": "shooter",
+      "ai": {
+        "health": 2,
+        "cooldown_ms": 1800,
+        "telegraph_ms": 500,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    },
+    {
+      "disabled_by": [],
+      "boss": null,
+      "id": "L1_exit_16",
+      "x": 1728.0,
+      "y": 396.0,
+      "kind": "exit",
+      "platform": 8,
+      "behavior": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "activation": "interact",
+      "trigger": "proximity",
+      "period_ms": 2200,
+      "radius": 110
+    }
+  ],
+  "camera_mode": "follow",
+  "theme": "industrial",
+  "slippery": false,
+  "exit_style": "gate",
+  "exit_indicator": "glow",
+  "collectible": "relics",
+  "difficulty": "balanced",
+  "briefing": "Infiltrate the outer courtyard and clear out the initial patrols and ranged shooters.",
+  "topology": "journey",
+  "goals": [
+    {
+      "kind": "defeat",
+      "count": 0,
+      "seconds": 30,
+      "enemy_behavior": "patrol",
+      "id": "L1_goal_0",
+      "targets": [
+        "L1_enemy_2",
+        "L1_enemy_12"
+      ]
+    },
+    {
+      "kind": "collect",
+      "count": 0,
+      "seconds": 30,
+      "enemy_behavior": null,
+      "id": "L1_goal_1",
+      "targets": [
+        "L1_crystal_0",
+        "L1_crystal_1",
+        "L1_crystal_3",
+        "L1_crystal_4",
+        "L1_crystal_5",
+        "L1_crystal_8",
+        "L1_crystal_10",
+        "L1_crystal_11",
+        "L1_crystal_13",
+        "L1_crystal_14"
+      ]
+    }
+  ],
+  "links": [],
+  "player_attack": "projectile",
+  "schema_version": "2.0",
+  "genre": "platformer",
+  "seed": 2293711538,
+  "tile_size": 36,
+  "player": {
+    "speed": 250,
+    "jump": 490,
+    "gravity": 1100,
+    "health": 3,
+    "abilities": [
+      "double_jump",
+      "dash"
+    ]
+  },
+  "levels": [
+    {
+      "boss": null,
+      "title": "Outer Bastion",
+      "width": 1836,
+      "height": 684,
+      "spawn": {
+        "x": 90.0,
+        "y": 476.0
+      },
+      "objective": {
+        "type": "collect_and_exit",
+        "required": 6,
+        "total": 10
+      },
+      "platforms": [
+        {
+          "activation_sources": [],
+          "x": 0,
+          "y": 14,
+          "width": 8,
+          "kind": "journey",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 9,
+          "y": 14,
+          "width": 5,
+          "kind": "ruins",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 10,
+          "y": 12,
+          "width": 4,
+          "kind": "bridge",
+          "moving": true,
+          "route": "optional",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 48,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 16,
+          "y": 13,
+          "width": 8,
+          "kind": "ascent",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 26,
+          "y": 13,
+          "width": 7,
+          "kind": "bridge",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 27,
+          "y": 11,
+          "width": 4,
+          "kind": "bridge",
+          "moving": true,
+          "route": "optional",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 48,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 34,
+          "y": 12,
+          "width": 5,
+          "kind": "ruins",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 35,
+          "y": 10,
+          "width": 4,
+          "kind": "bridge",
+          "moving": false,
+          "route": "optional",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 41,
+          "y": 12,
+          "width": 8,
+          "kind": "gauntlet",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 42,
+          "y": 10,
+          "width": 4,
+          "kind": "bridge",
+          "moving": true,
+          "route": "optional",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 48,
+            "period_ms": 3000
+          }
+        }
+      ],
+      "entities": [
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_crystal_0",
+          "x": 378.0,
+          "y": 440.0,
+          "kind": "crystal",
+          "platform": 1,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_crystal_1",
+          "x": 450.0,
+          "y": 432.0,
+          "kind": "crystal",
+          "platform": 1,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_enemy_2",
+          "x": 396.0,
+          "y": 482.0,
+          "kind": "enemy",
+          "platform": 1,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 200
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_crystal_3",
+          "x": 630.0,
+          "y": 407.0,
+          "kind": "crystal",
+          "platform": 3,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_crystal_4",
+          "x": 702.0,
+          "y": 397.0,
+          "kind": "crystal",
+          "platform": 3,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_crystal_5",
+          "x": 774.0,
+          "y": 397.0,
+          "kind": "crystal",
+          "platform": 3,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_enemy_6",
+          "x": 691.1999999999999,
+          "y": 446.0,
+          "kind": "enemy",
+          "platform": 3,
+          "behavior": "shooter",
+          "ai": {
+            "health": 2,
+            "cooldown_ms": 2000,
+            "telegraph_ms": 500,
+            "radius": 350
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_checkpoint_7",
+          "x": 468.0,
+          "y": 474.0,
+          "kind": "checkpoint",
+          "platform": 1,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_crystal_8",
+          "x": 1062.0,
+          "y": 394.85714285714283,
+          "kind": "crystal",
+          "platform": 4,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_enemy_9",
+          "x": 1036.8,
+          "y": 446.0,
+          "kind": "enemy",
+          "platform": 4,
+          "behavior": "chase",
+          "ai": {
+            "health": 2,
+            "cooldown_ms": 1200,
+            "telegraph_ms": 300,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_crystal_10",
+          "x": 1278.0,
+          "y": 368.0,
+          "kind": "crystal",
+          "platform": 6,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_crystal_11",
+          "x": 1350.0,
+          "y": 360.0,
+          "kind": "crystal",
+          "platform": 6,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_enemy_12",
+          "x": 1296.0,
+          "y": 410.0,
+          "kind": "enemy",
+          "platform": 6,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 200
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_crystal_13",
+          "x": 1332.0,
+          "y": 315.0,
+          "kind": "crystal",
+          "platform": 7,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_crystal_14",
+          "x": 1638.0,
+          "y": 356.0,
+          "kind": "crystal",
+          "platform": 8,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_enemy_15",
+          "x": 1591.2,
+          "y": 410.0,
+          "kind": "enemy",
+          "platform": 8,
+          "behavior": "shooter",
+          "ai": {
+            "health": 2,
+            "cooldown_ms": 1800,
+            "telegraph_ms": 500,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L1_exit_16",
+          "x": 1728.0,
+          "y": 396.0,
+          "kind": "exit",
+          "platform": 8,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        }
+      ],
+      "camera_mode": "follow",
+      "theme": "industrial",
+      "slippery": false,
+      "exit_style": "gate",
+      "exit_indicator": "glow",
+      "collectible": "relics",
+      "difficulty": "balanced",
+      "briefing": "Infiltrate the outer courtyard and clear out the initial patrols and ranged shooters.",
+      "topology": "journey",
+      "goals": [
+        {
+          "kind": "defeat",
+          "count": 0,
+          "seconds": 30,
+          "enemy_behavior": "patrol",
+          "id": "L1_goal_0",
+          "targets": [
+            "L1_enemy_2",
+            "L1_enemy_12"
+          ]
+        },
+        {
+          "kind": "collect",
+          "count": 0,
+          "seconds": 30,
+          "enemy_behavior": null,
+          "id": "L1_goal_1",
+          "targets": [
+            "L1_crystal_0",
+            "L1_crystal_1",
+            "L1_crystal_3",
+            "L1_crystal_4",
+            "L1_crystal_5",
+            "L1_crystal_8",
+            "L1_crystal_10",
+            "L1_crystal_11",
+            "L1_crystal_13",
+            "L1_crystal_14"
+          ]
+        }
+      ],
+      "links": [],
+      "player_attack": "projectile"
+    },
+    {
+      "boss": null,
+      "title": "Inner Sanctum",
+      "width": 2052,
+      "height": 684,
+      "spawn": {
+        "x": 90.0,
+        "y": 476.0
+      },
+      "objective": {
+        "type": "collect_and_exit",
+        "required": 6,
+        "total": 9
+      },
+      "platforms": [
+        {
+          "activation_sources": [],
+          "x": 0,
+          "y": 14,
+          "width": 8,
+          "kind": "ascent",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 10,
+          "y": 13,
+          "width": 6,
+          "kind": "ascent",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 11,
+          "y": 11,
+          "width": 4,
+          "kind": "bridge",
+          "moving": true,
+          "route": "optional",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 48,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 18,
+          "y": 12,
+          "width": 8,
+          "kind": "ruins",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 29,
+          "y": 10,
+          "width": 9,
+          "kind": "gauntlet",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 30,
+          "y": 8,
+          "width": 4,
+          "kind": "bridge",
+          "moving": true,
+          "route": "optional",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 48,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 40,
+          "y": 9,
+          "width": 8,
+          "kind": "bridge",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 49,
+          "y": 8,
+          "width": 6,
+          "kind": "ruins",
+          "moving": false,
+          "route": "main",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 54,
+            "period_ms": 3000
+          }
+        },
+        {
+          "activation_sources": [],
+          "x": 50,
+          "y": 6,
+          "width": 4,
+          "kind": "bridge",
+          "moving": true,
+          "route": "optional",
+          "motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 48,
+            "period_ms": 3000
+          }
+        }
+      ],
+      "entities": [
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_crystal_0",
+          "x": 414.0,
+          "y": 402.0,
+          "kind": "crystal",
+          "platform": 1,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_crystal_1",
+          "x": 486.0,
+          "y": 412.0,
+          "kind": "crystal",
+          "platform": 1,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_enemy_2",
+          "x": 446.40000000000003,
+          "y": 446.0,
+          "kind": "enemy",
+          "platform": 1,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1200,
+            "telegraph_ms": 400,
+            "radius": 200
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_crystal_3",
+          "x": 702.0,
+          "y": 366.0,
+          "kind": "crystal",
+          "platform": 3,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_crystal_4",
+          "x": 774.0,
+          "y": 376.0,
+          "kind": "crystal",
+          "platform": 3,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_crystal_5",
+          "x": 846.0,
+          "y": 356.0,
+          "kind": "crystal",
+          "platform": 3,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_enemy_6",
+          "x": 763.1999999999999,
+          "y": 410.0,
+          "kind": "enemy",
+          "platform": 3,
+          "behavior": "chase",
+          "ai": {
+            "health": 3,
+            "cooldown_ms": 1000,
+            "telegraph_ms": 250,
+            "radius": 350
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_checkpoint_7",
+          "x": 540.0,
+          "y": 438.0,
+          "kind": "checkpoint",
+          "platform": 1,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_crystal_8",
+          "x": 1206.0,
+          "y": 294.0,
+          "kind": "crystal",
+          "platform": 4,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_enemy_9",
+          "x": 1173.6000000000001,
+          "y": 338.0,
+          "kind": "enemy",
+          "platform": 4,
+          "behavior": "shooter",
+          "ai": {
+            "health": 2,
+            "cooldown_ms": 1600,
+            "telegraph_ms": 500,
+            "radius": 400
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_crystal_10",
+          "x": 1602.0,
+          "y": 258.0,
+          "kind": "crystal",
+          "platform": 6,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_enemy_11",
+          "x": 1555.2,
+          "y": 302.0,
+          "kind": "enemy",
+          "platform": 6,
+          "behavior": "chase",
+          "ai": {
+            "health": 3,
+            "cooldown_ms": 1000,
+            "telegraph_ms": 250,
+            "radius": 350
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_crystal_12",
+          "x": 1818.0,
+          "y": 222.0,
+          "kind": "crystal",
+          "platform": 7,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_crystal_13",
+          "x": 1890.0,
+          "y": 232.0,
+          "kind": "crystal",
+          "platform": 7,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_enemy_14",
+          "x": 1850.3999999999999,
+          "y": 266.0,
+          "kind": "enemy",
+          "platform": 7,
+          "behavior": "shooter",
+          "ai": {
+            "health": 2,
+            "cooldown_ms": 1500,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        },
+        {
+          "disabled_by": [],
+          "boss": null,
+          "id": "L2_exit_15",
+          "x": 1944.0,
+          "y": 252.0,
+          "kind": "exit",
+          "platform": 7,
+          "behavior": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "activation": "interact",
+          "trigger": "proximity",
+          "period_ms": 2200,
+          "radius": 110
+        }
+      ],
+      "camera_mode": "vertical",
+      "theme": "industrial",
+      "slippery": false,
+      "exit_style": "gate",
+      "exit_indicator": "glow",
+      "collectible": "relics",
+      "difficulty": "challenging",
+      "briefing": "Push deeper into the sanctum against heavy chaser and ranged pressure before reaching the exit.",
+      "topology": "ascent",
+      "goals": [
+        {
+          "kind": "defeat",
+          "count": 0,
+          "seconds": 30,
+          "enemy_behavior": "chase",
+          "id": "L2_goal_0",
+          "targets": [
+            "L2_enemy_6",
+            "L2_enemy_11"
+          ]
+        },
+        {
+          "kind": "defeat",
+          "count": 0,
+          "seconds": 30,
+          "enemy_behavior": "shooter",
+          "id": "L2_goal_1",
+          "targets": [
+            "L2_enemy_9",
+            "L2_enemy_14"
+          ]
+        }
+      ],
+      "links": [],
+      "player_attack": "projectile"
+    }
+  ],
+  "campaign_goals": [
+    {
+      "kind": "defeat",
+      "count": 0,
+      "seconds": 30,
+      "enemy_behavior": "patrol",
+      "id": "campaign_goal_0",
+      "targets": [
+        "L1_enemy_2",
+        "L1_enemy_12",
+        "L2_enemy_2"
+      ]
+    },
+    {
+      "kind": "defeat",
+      "count": 0,
+      "seconds": 30,
+      "enemy_behavior": "chase",
+      "id": "campaign_goal_1",
+      "targets": [
+        "L1_enemy_9",
+        "L2_enemy_6",
+        "L2_enemy_11"
+      ]
+    },
+    {
+      "kind": "defeat",
+      "count": 0,
+      "seconds": 30,
+      "enemy_behavior": "shooter",
+      "id": "campaign_goal_2",
+      "targets": [
+        "L1_enemy_6",
+        "L1_enemy_15",
+        "L2_enemy_9",
+        "L2_enemy_14"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "boss_duel",
+      "source": "boss",
+      "span": [
+        688,
+        692
+      ],
+      "supported": true,
+      "status": "construction_failed",
+      "runtime_check": "boss_duel",
+      "constructed": false,
+      "verified": false,
+      "evidence": {
+        "spec": "boss_duel",
+        "qa": null
+      }
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        141,
+        151
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "enemy_patrol",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "patrol",
+        "qa": null
+      }
+    },
+    {
+      "id": "chase",
+      "source": "chasing",
+      "span": [
+        161,
+        168
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "enemy_chase",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "chase",
+        "qa": null
+      }
+    },
+    {
+      "id": "ranged",
+      "source": "ranged",
+      "span": [
+        182,
+        188
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "enemy_shooter",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "ranged",
+        "qa": null
+      }
+    },
+    {
+      "id": "checkpoints",
+      "source": "checkpoints",
+      "span": [
+        344,
+        355
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "checkpoint_respawn",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "checkpoints",
+        "qa": null
+      }
+    },
+    {
+      "id": "combat_objective",
+      "source": "defeat enemies",
+      "span": [
+        381,
+        395
+      ],
+      "supported": true,
+      "status": "implemented_unverified",
+      "runtime_check": "combat_objective",
+      "constructed": true,
+      "verified": false,
+      "evidence": {
+        "spec": "combat_objective",
+        "qa": null
+      }
+    }
+  ],
+  "asset_pack": "kenney_pixel_platformer"
+}

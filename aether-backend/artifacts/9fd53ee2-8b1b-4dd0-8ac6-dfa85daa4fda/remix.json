@@ -1,0 +1,9 @@
+{
+  "parent": "e3e62f6c-e2ba-4d8e-b903-5489fe04e387",
+  "changes": {
+    "checkpoints": null
+  },
+  "note": "QA recheck after bridge fix",
+  "seed": 486891299,
+  "scope": "Edited through the Game DNA catalog; the designer model was not called."
+}

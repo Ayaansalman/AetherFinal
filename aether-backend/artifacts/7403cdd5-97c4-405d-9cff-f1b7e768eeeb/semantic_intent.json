@@ -1,0 +1,204 @@
+{
+  "genre": "platformer",
+  "loop": "Combat-focused platforming progression through multiple sections with checkpoints and enemy defeat requirements before reaching the final exit.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "combat-focused platformer",
+      "id": "req_e401993688dc",
+      "meaning": "2D manual run/jump platformer with combat mechanics",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "mandatory_route_edges",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "patrolling enemies",
+      "id": "req_f262b08ee3bb",
+      "meaning": "Enemies that patrol platforms",
+      "capability": "patrol_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "enemy_patrol",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Allow the player to attack using the available combat ability",
+      "id": "req_f5e95e9dda5e",
+      "meaning": "Player can attack enemies using projectile attack approximation",
+      "capability": "projectile_attack",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "player_attack_damage",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "combat",
+    "survival",
+    "exploration"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Combat-focused platforming progression through multiple sections with checkpoints and enemy defeat requirements before reaching the final exit.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "combat",
+            "survival",
+            "exploration"
+          ],
+          "gameplay": null,
+          "requirements": [
+            {
+              "source": "combat-focused platformer",
+              "meaning": "2D manual run/jump platformer with combat mechanics",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "patrolling enemies",
+              "meaning": "Enemies that patrol platforms",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "enemy_patrol",
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Allow the player to attack using the available combat ability",
+              "meaning": "Player can attack enemies using projectile attack approximation",
+              "capability": "projectile_attack",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "player_attack_damage",
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            }
+          ]
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "combat-focused platformer",
+          "meaning": "2D manual run/jump platformer with combat mechanics",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "combat-focused platformer",
+          "meaning": "2D manual run/jump platformer with combat mechanics",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_e401993688dc",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "patrolling enemies",
+          "meaning": "Enemies that patrol platforms",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "enemy_patrol",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "patrolling enemies",
+          "meaning": "Enemies that patrol platforms",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "enemy_patrol",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_f262b08ee3bb",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Allow the player to attack using the available combat ability",
+          "meaning": "Player can attack enemies using projectile attack approximation",
+          "capability": "projectile_attack",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "player_attack_damage",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Allow the player to attack using the available combat ability",
+          "meaning": "Player can attack enemies using projectile attack approximation",
+          "capability": "projectile_attack",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "player_attack_damage",
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_f5e95e9dda5e",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "original_prompt": "Create a peaceful top-down village adventure.\nThe player is a courier delivering supplies to different villagers.\nGameplay:\n* Include at least three NPCs.\n* Each NPC has dialogue and a delivery request.\n* The player collects the required items.\n* Items appear in the inventory.\n* Delivering the correct items completes each objective.\n* Show quest progress clearly.\nWorld design:\n* Create a small village with separate houses and outdoor areas.\n* Include paths, buildings, and distinct locations for NPCs.\n* Make exploration worthwhile.\nNo combat or enemies. The game ends when all deliveries are completed.",
+  "genre": "adventure",
+  "routing": "Semantic control selection; modern top-down adapter"
+}

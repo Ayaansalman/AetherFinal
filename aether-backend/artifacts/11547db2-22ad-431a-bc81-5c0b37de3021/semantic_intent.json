@@ -1,0 +1,688 @@
+{
+  "genre": "adventure",
+  "loop": "Survive for 60 seconds inside a dangerous arena against spawning enemies.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "Create a top-down survival arena game called Last Stand.",
+      "id": "req_48492d3037e8",
+      "meaning": "Top-down movement inside an arena.",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "top_down_horizontal_movement",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player must survive for 60 seconds inside a dangerous arena.",
+      "id": "req_f0eb7dbff002",
+      "meaning": "Survival time limit of 60 seconds.",
+      "capability": "survival_time",
+      "status": "planned",
+      "depends_on": [
+        "health_damage"
+      ],
+      "verification": "composition_survival_score",
+      "biomes": [],
+      "count": 60,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player starts with three health points.",
+      "id": "req_783e7fa9ae4b",
+      "meaning": "Player health starts at 3.",
+      "capability": "health_damage",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_health_loss",
+      "biomes": [],
+      "count": 3,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Enemies enter the arena over time.",
+      "id": "req_43d5d303af16",
+      "meaning": "Enemies spawn over time into the arena.",
+      "capability": "enemy_spawning",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement",
+        "health_damage"
+      ],
+      "verification": "composition_safe_spawning",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include chasing enemies and ranged enemies.",
+      "id": "req_0adb0fc5729e",
+      "meaning": "Chasing and ranged enemy roles.",
+      "capability": "enemy_roles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_enemy_roles",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Ranged enemies should fire short bursts of projectiles.",
+      "id": "req_14a7ae22179f",
+      "meaning": "Ranged enemies fire projectile sequences.",
+      "capability": "attack_sequence",
+      "status": "planned",
+      "depends_on": [
+        "enemy_roles",
+        "health_damage"
+      ],
+      "verification": "composition_attack_sequence",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Focus on enemy behavior and survival rather than quests or exploration.",
+      "id": "req_e1d1f1cfdad2",
+      "meaning": "No quests in survival arena.",
+      "capability": "no_quests",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Focus on enemy behavior and survival rather than quests or exploration.",
+      "id": "req_335356e3c1f6",
+      "meaning": "No inventory in survival arena.",
+      "capability": "no_inventory",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Focus on enemy behavior and survival rather than quests or exploration.",
+      "id": "req_fd697ef9c789",
+      "meaning": "No NPCs in survival arena.",
+      "capability": "no_npcs",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "arena",
+  "loops": [
+    "survival",
+    "combat",
+    "avoidance"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 3,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "survive",
+    "duration_seconds": 60,
+    "scoring": "survival_time",
+    "archetypes": [
+      {
+        "id": "chaser",
+        "name": "Chasing Enemy",
+        "behavior": "chase",
+        "speed": 85,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "shooter",
+        "name": "Ranged Enemy",
+        "behavior": "shooter",
+        "speed": 50,
+        "health": 2,
+        "attack": {
+          "interval_ms": 2000,
+          "shots": 3,
+          "windup_ms": 400,
+          "projectile_speed": 160,
+          "after": "repeat"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "arena_spawn",
+        "archetypes": [
+          "chaser",
+          "shooter"
+        ],
+        "interval_ms": 2200,
+        "max_alive": 12,
+        "safe_radius": 200
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Survive for 60 seconds inside a dangerous arena against spawning enemies.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "arena",
+          "loops": [
+            "survival",
+            "combat",
+            "avoidance"
+          ],
+          "requirements": [
+            {
+              "source": "Create a top-down survival arena game called Last Stand.",
+              "meaning": "Top-down movement inside an arena.",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "top_down_horizontal_movement",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The player must survive for 60 seconds inside a dangerous arena.",
+              "meaning": "Survival time limit of 60 seconds.",
+              "capability": "survival_time",
+              "status": "planned",
+              "depends_on": [
+                "health_damage"
+              ],
+              "verification": "composition_survival_score",
+              "biomes": [],
+              "count": 60,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The player starts with three health points.",
+              "meaning": "Player health starts at 3.",
+              "capability": "health_damage",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "composition_health_loss",
+              "biomes": [],
+              "count": 3,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Enemies enter the arena over time.",
+              "meaning": "Enemies spawn over time into the arena.",
+              "capability": "enemy_spawning",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement",
+                "health_damage"
+              ],
+              "verification": "composition_safe_spawning",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include chasing enemies and ranged enemies.",
+              "meaning": "Chasing and ranged enemy roles.",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "composition_enemy_roles",
+              "biomes": [],
+              "count": 2,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Ranged enemies should fire short bursts of projectiles.",
+              "meaning": "Ranged enemies fire projectile sequences.",
+              "capability": "attack_sequence",
+              "status": "planned",
+              "depends_on": [
+                "enemy_roles",
+                "health_damage"
+              ],
+              "verification": "composition_attack_sequence",
+              "biomes": [],
+              "count": 5,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Focus on enemy behavior and survival rather than quests or exploration.",
+              "meaning": "No quests in survival arena.",
+              "capability": "no_quests",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "Focus on enemy behavior and survival rather than quests or exploration.",
+              "meaning": "No inventory in survival arena.",
+              "capability": "no_inventory",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "Focus on enemy behavior and survival rather than quests or exploration.",
+              "meaning": "No NPCs in survival arena.",
+              "capability": "no_npcs",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            }
+          ],
+          "arcade": null,
+          "gameplay": {
+            "feedback": "clear",
+            "health": 3,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "survive",
+            "duration_seconds": 60,
+            "scoring": "survival_time",
+            "archetypes": [
+              {
+                "id": "chaser",
+                "name": "Chasing Enemy",
+                "behavior": "chase",
+                "speed": 85,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "shooter",
+                "name": "Ranged Enemy",
+                "behavior": "shooter",
+                "speed": 50,
+                "health": 2,
+                "attack": {
+                  "interval_ms": 2000,
+                  "shots": 3,
+                  "windup_ms": 400,
+                  "projectile_speed": 160,
+                  "after": "repeat"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "arena_spawn",
+                "archetypes": [
+                  "chaser",
+                  "shooter"
+                ],
+                "interval_ms": 2200,
+                "max_alive": 12,
+                "safe_radius": 200
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "Create a top-down survival arena game called Last Stand.",
+          "meaning": "Top-down movement inside an arena.",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Create a top-down survival arena game called Last Stand.",
+          "meaning": "Top-down movement inside an arena.",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_48492d3037e8"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "The player must survive for 60 seconds inside a dangerous arena.",
+          "meaning": "Survival time limit of 60 seconds.",
+          "capability": "survival_time",
+          "status": "planned",
+          "depends_on": [
+            "health_damage"
+          ],
+          "verification": "composition_survival_score",
+          "biomes": [],
+          "count": 60,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The player must survive for 60 seconds inside a dangerous arena.",
+          "meaning": "Survival time limit of 60 seconds.",
+          "capability": "survival_time",
+          "status": "planned",
+          "depends_on": [
+            "health_damage"
+          ],
+          "verification": "composition_survival_score",
+          "biomes": [],
+          "count": 60,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_f0eb7dbff002"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "The player starts with three health points.",
+          "meaning": "Player health starts at 3.",
+          "capability": "health_damage",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_health_loss",
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The player starts with three health points.",
+          "meaning": "Player health starts at 3.",
+          "capability": "health_damage",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_health_loss",
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_783e7fa9ae4b"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Enemies enter the arena over time.",
+          "meaning": "Enemies spawn over time into the arena.",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement",
+            "health_damage"
+          ],
+          "verification": "composition_safe_spawning",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Enemies enter the arena over time.",
+          "meaning": "Enemies spawn over time into the arena.",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement",
+            "health_damage"
+          ],
+          "verification": "composition_safe_spawning",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_43d5d303af16"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Include chasing enemies and ranged enemies.",
+          "meaning": "Chasing and ranged enemy roles.",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "biomes": [],
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include chasing enemies and ranged enemies.",
+          "meaning": "Chasing and ranged enemy roles.",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_0adb0fc5729e"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Ranged enemies should fire short bursts of projectiles.",
+          "meaning": "Ranged enemies fire projectile sequences.",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "depends_on": [
+            "enemy_roles",
+            "health_damage"
+          ],
+          "verification": "composition_attack_sequence",
+          "biomes": [],
+          "count": 5,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Ranged enemies should fire short bursts of projectiles.",
+          "meaning": "Ranged enemies fire projectile sequences.",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "depends_on": [
+            "enemy_roles",
+            "health_damage"
+          ],
+          "verification": "composition_attack_sequence",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_14a7ae22179f"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "Focus on enemy behavior and survival rather than quests or exploration.",
+          "meaning": "No quests in survival arena.",
+          "capability": "no_quests",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Focus on enemy behavior and survival rather than quests or exploration.",
+          "meaning": "No quests in survival arena.",
+          "capability": "no_quests",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_e1d1f1cfdad2"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "Focus on enemy behavior and survival rather than quests or exploration.",
+          "meaning": "No inventory in survival arena.",
+          "capability": "no_inventory",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Focus on enemy behavior and survival rather than quests or exploration.",
+          "meaning": "No inventory in survival arena.",
+          "capability": "no_inventory",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_335356e3c1f6"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "Focus on enemy behavior and survival rather than quests or exploration.",
+          "meaning": "No NPCs in survival arena.",
+          "capability": "no_npcs",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Focus on enemy behavior and survival rather than quests or exploration.",
+          "meaning": "No NPCs in survival arena.",
+          "capability": "no_npcs",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_fd697ef9c789"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

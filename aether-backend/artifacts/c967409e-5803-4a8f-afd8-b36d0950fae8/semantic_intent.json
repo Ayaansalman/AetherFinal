@@ -1,0 +1,410 @@
+{
+  "genre": "platformer",
+  "loop": "platformer_exploration",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "Run, jump, and double-jump across platforms.",
+      "id": "req_a3f4b8dfe71c",
+      "meaning": "Manual run and jump controls for platformer traversal",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Collect 8 magical crystals.",
+      "id": "req_0e180690b2f5",
+      "meaning": "Collectibles count requirement across the game",
+      "capability": "no_collectibles",
+      "status": "approximated",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 8,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Include patrolling enemies.",
+      "id": "req_34be3ab0a68a",
+      "meaning": "Patrolling enemy entities on platforms",
+      "capability": "patrol_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Add elevated platforms, gaps, and environmental obstacles.",
+      "id": "req_f77cc0130269",
+      "meaning": "Environmental layout featuring elevated platforms and gaps",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Build three connected levels with increasing difficulty.",
+      "id": "req_a928cc2c1320",
+      "meaning": "Three connected levels with progressive difficulty",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 3,
+      "scope": "separate_levels",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Do not add NPC quests or unnecessary combat systems.",
+      "id": "req_fc29529b1e91",
+      "meaning": "Exclusion of NPCs, quests, and combat systems",
+      "capability": "no_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Do not add NPC quests or unnecessary combat systems.",
+      "id": "req_7ad3823b626b",
+      "meaning": "No quests in the game",
+      "capability": "no_quests",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Do not add NPC quests or unnecessary combat systems.",
+      "id": "req_1e39d994294e",
+      "meaning": "No NPCs in the game",
+      "capability": "no_npcs",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "collection",
+    "survival"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "platformer_exploration",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "collection",
+            "survival"
+          ],
+          "requirements": [
+            {
+              "source": "Run, jump, and double-jump across platforms.",
+              "meaning": "Manual run and jump controls for platformer traversal",
+              "capability": "platform_movement",
+              "status": "planned",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Collect 8 magical crystals.",
+              "meaning": "Collectibles count requirement across the game",
+              "capability": "no_collectibles",
+              "status": "approximated",
+              "mandatory": true,
+              "category": "mechanic",
+              "count": 8
+            },
+            {
+              "source": "Include patrolling enemies.",
+              "meaning": "Patrolling enemy entities on platforms",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Add elevated platforms, gaps, and environmental obstacles.",
+              "meaning": "Environmental layout featuring elevated platforms and gaps",
+              "capability": "single_level",
+              "status": "planned",
+              "scope": "same_level",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Build three connected levels with increasing difficulty.",
+              "meaning": "Three connected levels with progressive difficulty",
+              "capability": "single_level",
+              "status": "planned",
+              "scope": "separate_levels",
+              "mandatory": true,
+              "category": "mechanic",
+              "count": 3
+            },
+            {
+              "source": "Do not add NPC quests or unnecessary combat systems.",
+              "meaning": "Exclusion of NPCs, quests, and combat systems",
+              "capability": "no_combat",
+              "status": "planned",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "Do not add NPC quests or unnecessary combat systems.",
+              "meaning": "No quests in the game",
+              "capability": "no_quests",
+              "status": "planned",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "Do not add NPC quests or unnecessary combat systems.",
+              "meaning": "No NPCs in the game",
+              "capability": "no_npcs",
+              "status": "planned",
+              "mandatory": true,
+              "category": "exclusion"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "Run, jump, and double-jump across platforms.",
+          "meaning": "Manual run and jump controls for platformer traversal",
+          "capability": "platform_movement",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Run, jump, and double-jump across platforms.",
+          "meaning": "Manual run and jump controls for platformer traversal",
+          "capability": "platform_movement",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_a3f4b8dfe71c",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Collect 8 magical crystals.",
+          "meaning": "Collectibles count requirement across the game",
+          "capability": "no_collectibles",
+          "status": "approximated",
+          "mandatory": true,
+          "category": "mechanic",
+          "count": 8
+        },
+        "after": {
+          "source": "Collect 8 magical crystals.",
+          "meaning": "Collectibles count requirement across the game",
+          "capability": "no_collectibles",
+          "status": "approximated",
+          "mandatory": true,
+          "category": "exclusion",
+          "count": 8,
+          "id": "req_0e180690b2f5",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Include patrolling enemies.",
+          "meaning": "Patrolling enemy entities on platforms",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include patrolling enemies.",
+          "meaning": "Patrolling enemy entities on platforms",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_34be3ab0a68a",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Add elevated platforms, gaps, and environmental obstacles.",
+          "meaning": "Environmental layout featuring elevated platforms and gaps",
+          "capability": "single_level",
+          "status": "planned",
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Add elevated platforms, gaps, and environmental obstacles.",
+          "meaning": "Environmental layout featuring elevated platforms and gaps",
+          "capability": "single_level",
+          "status": "planned",
+          "scope": "same_level",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_f77cc0130269",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Build three connected levels with increasing difficulty.",
+          "meaning": "Three connected levels with progressive difficulty",
+          "capability": "single_level",
+          "status": "planned",
+          "scope": "separate_levels",
+          "mandatory": true,
+          "category": "mechanic",
+          "count": 3
+        },
+        "after": {
+          "source": "Build three connected levels with increasing difficulty.",
+          "meaning": "Three connected levels with progressive difficulty",
+          "capability": "single_level",
+          "status": "planned",
+          "scope": "separate_levels",
+          "mandatory": true,
+          "category": "mechanic",
+          "count": 3,
+          "id": "req_a928cc2c1320",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Do not add NPC quests or unnecessary combat systems.",
+          "meaning": "Exclusion of NPCs, quests, and combat systems",
+          "capability": "no_combat",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Do not add NPC quests or unnecessary combat systems.",
+          "meaning": "Exclusion of NPCs, quests, and combat systems",
+          "capability": "no_combat",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_fc29529b1e91",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "Do not add NPC quests or unnecessary combat systems.",
+          "meaning": "No quests in the game",
+          "capability": "no_quests",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Do not add NPC quests or unnecessary combat systems.",
+          "meaning": "No quests in the game",
+          "capability": "no_quests",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_7ad3823b626b",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "Do not add NPC quests or unnecessary combat systems.",
+          "meaning": "No NPCs in the game",
+          "capability": "no_npcs",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "Do not add NPC quests or unnecessary combat systems.",
+          "meaning": "No NPCs in the game",
+          "capability": "no_npcs",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_1e39d994294e",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

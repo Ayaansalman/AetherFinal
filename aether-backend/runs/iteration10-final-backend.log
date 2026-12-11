@@ -1,0 +1,5 @@
+[SEED] Seeding database with Ayaan's data...
+[SEED] Created user: Ayaan (ayaan@test.com / test123)
+[SEED] Created 9 games with comments
+[SEED] Ready to go!
+INFO:     127.0.0.1:56477 - "GET /api/v2/games/66483172-ae69-41c6-b8e5-509985a7a738 HTTP/1.1" 200 OK

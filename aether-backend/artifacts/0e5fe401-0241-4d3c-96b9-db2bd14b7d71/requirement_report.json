@@ -1,0 +1,123 @@
+{
+  "scope": "Explicit phrase extraction plus model-reported unsupported requests. Construction and runtime verification are separate; unrecognized wording can require review.",
+  "requirements": [
+    {
+      "id": "factory_environment",
+      "source": "industrial",
+      "span": [
+        12,
+        22
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "environment_composition",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "factory_environment",
+        "qa": "environment_composition"
+      }
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        458,
+        468
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "enemy_patrol",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "patrol",
+        "qa": "enemy_patrol"
+      }
+    },
+    {
+      "id": "moving_platforms",
+      "source": "moving platforms",
+      "span": [
+        272,
+        288
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "moving_platform_motion",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "moving_platforms",
+        "qa": "moving_platform_motion"
+      }
+    },
+    {
+      "id": "timed_hazards",
+      "source": "dangerous machinery",
+      "span": [
+        309,
+        328
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "timed_hazard_cycle",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "timed_hazards",
+        "qa": "timed_hazard_cycle"
+      }
+    },
+    {
+      "id": "switches",
+      "source": "switches",
+      "span": [
+        194,
+        202
+      ],
+      "supported": true,
+      "status": "implemented_verified",
+      "runtime_check": "switch_door",
+      "model_sources": [],
+      "constructed": true,
+      "verified": true,
+      "evidence": {
+        "spec": "switches",
+        "qa": "switch_door"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "field": "game.interactions.0.enable_platforms",
+      "before": false,
+      "after": true,
+      "reason": "Explicit switch-to-world relationship"
+    },
+    {
+      "field": "game.interactions.1.disable_hazards",
+      "before": false,
+      "after": true,
+      "reason": "Explicit switch-to-world relationship"
+    },
+    {
+      "field": "levels.0.interactions.0.enable_platforms",
+      "before": false,
+      "after": true,
+      "reason": "Explicit switch-to-world relationship"
+    },
+    {
+      "field": "levels.0.interactions.1.disable_hazards",
+      "before": false,
+      "after": true,
+      "reason": "Explicit switch-to-world relationship"
+    }
+  ],
+  "unsupported": [],
+  "overall": "PASS"
+}

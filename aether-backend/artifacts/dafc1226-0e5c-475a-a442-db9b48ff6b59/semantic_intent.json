@@ -1,0 +1,504 @@
+{
+  "genre": "adventure",
+  "loop": "Survive for 60 seconds in an arena while avoiding chasing and ranged enemies.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "survive for 60 seconds",
+      "id": "req_b7494b76c168",
+      "meaning": "The player must stay alive for a duration of 60 seconds to win.",
+      "capability": "survival_time",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_survival_score",
+      "biomes": [],
+      "count": 60,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "starts with three health points",
+      "id": "req_fa2a7afca5e7",
+      "meaning": "The player begins the game with 3 health points.",
+      "capability": "health_damage",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_health_loss",
+      "biomes": [],
+      "count": 3,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Enemies enter the arena over time",
+      "id": "req_c689b86bd510",
+      "meaning": "Enemies spawn continuously into the arena during gameplay.",
+      "capability": "enemy_spawning",
+      "status": "planned",
+      "depends_on": [
+        "top_down_movement",
+        "health_damage"
+      ],
+      "verification": "composition_safe_spawning",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include chasing enemies and ranged enemies",
+      "id": "req_9fbb4d252d1c",
+      "meaning": "Enemies feature distinct roles including chasers and ranged attackers.",
+      "capability": "enemy_roles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "composition_enemy_roles",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Ranged enemies should fire short bursts of projectiles",
+      "id": "req_d39c4358a2c2",
+      "meaning": "Ranged enemy archetypes execute timed projectile attack sequences.",
+      "capability": "attack_sequence",
+      "status": "planned",
+      "depends_on": [
+        "enemy_roles",
+        "health_damage"
+      ],
+      "verification": "composition_attack_sequence",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Display remaining health, survival time, and score",
+      "id": "req_c7d1b6651487",
+      "meaning": "UI elements display player health, timer, and score.",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "arena",
+  "loops": [
+    "survival",
+    "combat"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 3,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "survive",
+    "duration_seconds": 60,
+    "scoring": "survival_time",
+    "archetypes": [
+      {
+        "id": "chasing_enemy",
+        "name": "Chaser",
+        "behavior": "chase",
+        "speed": 75,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "ranged_enemy",
+        "name": "Ranged Shooter",
+        "behavior": "shooter",
+        "speed": 50,
+        "health": 2,
+        "attack": {
+          "interval_ms": 2000,
+          "shots": 3,
+          "windup_ms": 350,
+          "projectile_speed": 180,
+          "after": "repeat"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "arena_spawns",
+        "archetypes": [
+          "chasing_enemy",
+          "ranged_enemy"
+        ],
+        "interval_ms": 2000,
+        "max_alive": 16,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Survive for 60 seconds in an arena while avoiding chasing and ranged enemies.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "arena",
+          "loops": [
+            "survival",
+            "combat"
+          ],
+          "gameplay": {
+            "feedback": "clear",
+            "health": 3,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "survive",
+            "duration_seconds": 60,
+            "scoring": "survival_time",
+            "archetypes": [
+              {
+                "id": "chasing_enemy",
+                "name": "Chaser",
+                "behavior": "chase",
+                "speed": 75,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "ranged_enemy",
+                "name": "Ranged Shooter",
+                "behavior": "shooter",
+                "speed": 50,
+                "health": 2,
+                "attack": {
+                  "interval_ms": 2000,
+                  "shots": 3,
+                  "windup_ms": 350,
+                  "projectile_speed": 180,
+                  "after": "repeat"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "arena_spawns",
+                "archetypes": [
+                  "chasing_enemy",
+                  "ranged_enemy"
+                ],
+                "interval_ms": 2000,
+                "max_alive": 16,
+                "safe_radius": 220
+              }
+            ]
+          },
+          "requirements": [
+            {
+              "source": "survive for 60 seconds",
+              "meaning": "The player must stay alive for a duration of 60 seconds to win.",
+              "capability": "survival_time",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "composition_survival_score",
+              "biomes": [],
+              "count": 60,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "starts with three health points",
+              "meaning": "The player begins the game with 3 health points.",
+              "capability": "health_damage",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "composition_health_loss",
+              "biomes": [],
+              "count": 3,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Enemies enter the arena over time",
+              "meaning": "Enemies spawn continuously into the arena during gameplay.",
+              "capability": "enemy_spawning",
+              "status": "planned",
+              "depends_on": [
+                "top_down_movement",
+                "health_damage"
+              ],
+              "verification": "composition_safe_spawning",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include chasing enemies and ranged enemies",
+              "meaning": "Enemies feature distinct roles including chasers and ranged attackers.",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "composition_enemy_roles",
+              "biomes": [],
+              "count": 2,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Ranged enemies should fire short bursts of projectiles",
+              "meaning": "Ranged enemy archetypes execute timed projectile attack sequences.",
+              "capability": "attack_sequence",
+              "status": "planned",
+              "depends_on": [
+                "enemy_roles",
+                "health_damage"
+              ],
+              "verification": "composition_attack_sequence",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Display remaining health, survival time, and score",
+              "meaning": "UI elements display player health, timer, and score.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            }
+          ],
+          "arcade": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "survive for 60 seconds",
+          "meaning": "The player must stay alive for a duration of 60 seconds to win.",
+          "capability": "survival_time",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_survival_score",
+          "biomes": [],
+          "count": 60,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "survive for 60 seconds",
+          "meaning": "The player must stay alive for a duration of 60 seconds to win.",
+          "capability": "survival_time",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_survival_score",
+          "biomes": [],
+          "count": 60,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_b7494b76c168"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "starts with three health points",
+          "meaning": "The player begins the game with 3 health points.",
+          "capability": "health_damage",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_health_loss",
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "starts with three health points",
+          "meaning": "The player begins the game with 3 health points.",
+          "capability": "health_damage",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_health_loss",
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_fa2a7afca5e7"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Enemies enter the arena over time",
+          "meaning": "Enemies spawn continuously into the arena during gameplay.",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement",
+            "health_damage"
+          ],
+          "verification": "composition_safe_spawning",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Enemies enter the arena over time",
+          "meaning": "Enemies spawn continuously into the arena during gameplay.",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "depends_on": [
+            "top_down_movement",
+            "health_damage"
+          ],
+          "verification": "composition_safe_spawning",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_c689b86bd510"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Include chasing enemies and ranged enemies",
+          "meaning": "Enemies feature distinct roles including chasers and ranged attackers.",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "biomes": [],
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include chasing enemies and ranged enemies",
+          "meaning": "Enemies feature distinct roles including chasers and ranged attackers.",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "composition_enemy_roles",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_9fbb4d252d1c"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Ranged enemies should fire short bursts of projectiles",
+          "meaning": "Ranged enemy archetypes execute timed projectile attack sequences.",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "depends_on": [
+            "enemy_roles",
+            "health_damage"
+          ],
+          "verification": "composition_attack_sequence",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Ranged enemies should fire short bursts of projectiles",
+          "meaning": "Ranged enemy archetypes execute timed projectile attack sequences.",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "depends_on": [
+            "enemy_roles",
+            "health_damage"
+          ],
+          "verification": "composition_attack_sequence",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_d39c4358a2c2"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Display remaining health, survival time, and score",
+          "meaning": "UI elements display player health, timer, and score.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Display remaining health, survival time, and score",
+          "meaning": "UI elements display player health, timer, and score.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_c7d1b6651487"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "scope": "Explicit phrase extraction plus model-enumerated requests; subjective style requires human review.",
+  "requirements": [
+    {
+      "id": "forest_environment",
+      "source": "Forest",
+      "span": [
+        45,
+        51
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "environment_composition"
+    },
+    {
+      "id": "collectibles",
+      "source": "Collect 8 magical crystal",
+      "span": [
+        235,
+        260
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "collectible_overlap"
+    },
+    {
+      "id": "patrol",
+      "source": "patrolling",
+      "span": [
+        273,
+        283
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_patrol"
+    },
+    {
+      "id": "checkpoints",
+      "source": "checkpoint",
+      "span": [
+        364,
+        374
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "checkpoint_respawn"
+    },
+    {
+      "id": "multiple_levels",
+      "source": "three connected levels",
+      "span": [
+        125,
+        147
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "level_transitions"
+    },
+    {
+      "id": "double_jump",
+      "source": "double-jump",
+      "span": [
+        203,
+        214
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "double_jump"
+    }
+  ],
+  "changes": [],
+  "unsupported": [],
+  "overall": "PASS"
+}

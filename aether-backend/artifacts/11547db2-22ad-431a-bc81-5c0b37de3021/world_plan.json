@@ -1,0 +1,20 @@
+{
+  "seed": 1352568215,
+  "areas": [
+    {
+      "name": "Arena",
+      "layout": "open",
+      "method": "open survival grammar",
+      "zones": [
+        {
+          "name": "Open survival field",
+          "x": 8,
+          "y": 17
+        }
+      ],
+      "buildings": 0,
+      "trees": 0,
+      "relationships": []
+    }
+  ]
+}

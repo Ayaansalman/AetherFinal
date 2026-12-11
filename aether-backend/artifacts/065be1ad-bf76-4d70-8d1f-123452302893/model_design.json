@@ -1,0 +1,454 @@
+{
+  "boss": null,
+  "collectibles_enabled": true,
+  "title": "Forest Explorer",
+  "premise": "An adventurer explores an ancient forest across three connected levels, collecting magical crystals while avoiding patrolling enemies to reach the ancient forest gate.",
+  "genre": "platformer",
+  "theme": "forest",
+  "difficulty": "balanced",
+  "objective": "collect_and_exit",
+  "abilities": [
+    "double_jump"
+  ],
+  "checkpoints": true,
+  "moving_platforms": false,
+  "platform_motion": {
+    "axis": "horizontal",
+    "pattern": "sine",
+    "distance": 54,
+    "period_ms": 3000
+  },
+  "player_attack": "stomp",
+  "interactions": [],
+  "objectives": [],
+  "campaign_objectives": [
+    {
+      "kind": "collect",
+      "count": 8,
+      "seconds": 30,
+      "enemy_behavior": null
+    },
+    {
+      "kind": "defeat",
+      "count": 0,
+      "seconds": 30,
+      "enemy_behavior": "patrol"
+    }
+  ],
+  "slippery": false,
+  "falling_icicles": false,
+  "icicle_trigger": "mixed",
+  "hazard_period_ms": 2200,
+  "timed_hazards": false,
+  "exit_indicator": "glow",
+  "exit_style": "gate",
+  "collectible": "crystals",
+  "level_count": 3,
+  "levels": [
+    {
+      "title": "Level 1: Open Forest",
+      "theme": "forest",
+      "topology": "journey",
+      "difficulty": "relaxed",
+      "objective": "collect_and_exit",
+      "slippery": null,
+      "falling_icicles": null,
+      "timed_hazards": null,
+      "moving_platforms": null,
+      "platform_motion": null,
+      "player_attack": null,
+      "interactions": null,
+      "objectives": null,
+      "checkpoints": true,
+      "icicle_trigger": null,
+      "hazard_period_ms": null,
+      "exit_style": null,
+      "exit_indicator": null,
+      "collectible": "crystals",
+      "briefing": "A tranquil open forest. Practice your double-jump and collect the first set of crystals.",
+      "sections": [
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        },
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "exploration"
+        },
+        {
+          "kind": "meadow",
+          "length": 7,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        },
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "meadow",
+          "length": 6,
+          "elevation": 0,
+          "gap": 1,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "exploration"
+        }
+      ]
+    },
+    {
+      "title": "Level 2: Dense Forest",
+      "theme": "forest",
+      "topology": "terraces",
+      "difficulty": "balanced",
+      "objective": "collect_and_exit",
+      "slippery": null,
+      "falling_icicles": null,
+      "timed_hazards": null,
+      "moving_platforms": null,
+      "platform_motion": null,
+      "player_attack": null,
+      "interactions": null,
+      "objectives": null,
+      "checkpoints": true,
+      "icicle_trigger": null,
+      "hazard_period_ms": null,
+      "exit_style": null,
+      "exit_indicator": null,
+      "collectible": "crystals",
+      "briefing": "The canopy thickens. Navigate elevated platforms and watch out for patrolling creatures.",
+      "sections": [
+        {
+          "kind": "terraces",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "precision"
+        },
+        {
+          "kind": "terraces",
+          "length": 7,
+          "elevation": 2,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "terraces",
+          "length": 6,
+          "elevation": 1,
+          "gap": 3,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        },
+        {
+          "kind": "terraces",
+          "length": 8,
+          "elevation": 2,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "precision"
+        },
+        {
+          "kind": "terraces",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "exploration"
+        }
+      ]
+    },
+    {
+      "title": "Level 3: Ancient Ruins",
+      "theme": "forest",
+      "topology": "ascent",
+      "difficulty": "challenging",
+      "objective": "collect_and_exit",
+      "slippery": null,
+      "falling_icicles": null,
+      "timed_hazards": null,
+      "moving_platforms": null,
+      "platform_motion": null,
+      "player_attack": null,
+      "interactions": null,
+      "objectives": null,
+      "checkpoints": true,
+      "icicle_trigger": null,
+      "hazard_period_ms": null,
+      "exit_style": null,
+      "exit_indicator": null,
+      "collectible": "crystals",
+      "briefing": "Ascend the crumbling ancient ruins. Reach the ancient forest gate to finish your journey.",
+      "sections": [
+        {
+          "kind": "ruins",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "precision"
+        },
+        {
+          "kind": "ruins",
+          "length": 7,
+          "elevation": 2,
+          "gap": 3,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "combat"
+        },
+        {
+          "kind": "ruins",
+          "length": 6,
+          "elevation": 1,
+          "gap": 2,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "traversal"
+        },
+        {
+          "kind": "ruins",
+          "length": 8,
+          "elevation": 2,
+          "gap": 3,
+          "enemies": true,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "precision"
+        },
+        {
+          "kind": "ruins",
+          "length": 6,
+          "elevation": 0,
+          "gap": 2,
+          "enemies": false,
+          "hazards": false,
+          "encounter": "patrol",
+          "ai": {
+            "health": 1,
+            "cooldown_ms": 1400,
+            "telegraph_ms": 450,
+            "radius": 300
+          },
+          "challenge": "exploration"
+        }
+      ]
+    }
+  ],
+  "topology": "journey",
+  "sections": [
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "traversal"
+    },
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "exploration"
+    },
+    {
+      "kind": "meadow",
+      "length": 7,
+      "elevation": 0,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "traversal"
+    },
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 1,
+      "gap": 2,
+      "enemies": true,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "combat"
+    },
+    {
+      "kind": "meadow",
+      "length": 6,
+      "elevation": 0,
+      "gap": 1,
+      "enemies": false,
+      "hazards": false,
+      "encounter": "patrol",
+      "ai": {
+        "health": 1,
+        "cooldown_ms": 1400,
+        "telegraph_ms": 450,
+        "radius": 300
+      },
+      "challenge": "exploration"
+    }
+  ],
+  "unsupported": [
+    "npc_quests",
+    "complex_combat_systems"
+  ],
+  "design_notes": [
+    "Combat uses stomp mechanics by default to fit platformer standards while keeping the focus on exploration and avoidance.",
+    "NPC quests and complex combat systems are excluded as requested.",
+    "Each level features distinct layouts, increasing difficulty, and a dedicated checkpoint."
+  ],
+  "requested_features": []
+}

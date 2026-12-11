@@ -1,0 +1,21 @@
+
+  VITE v8.3.4  ready in 2088 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+  ➜  press h + enter to show help
+9:24:11 PM [vite] (client) hmr update /src/index.css, /src/components/AdventureCanvas.tsx
+9:24:36 PM [vite] (client) hmr update /src/index.css, /src/components/PlatformerCanvas.tsx
+9:28:49 PM [vite] (client) hmr update /src/index.css, /src/components/PlatformerCanvas.tsx
+9:30:02 PM [vite] (client) hmr update /src/index.css
+9:30:02 PM [vite] (client) hmr update /src/index.css, /src/components/AdventureCanvas.tsx
+9:30:02 PM [vite] (client) hmr update /src/index.css, /src/components/PlatformerCanvas.tsx
+9:30:02 PM [vite] (client) hmr update /src/index.css, /src/components/AdventureCanvas.tsx
+8:28:54 PM [vite] (client) hmr update /src/pages/Studio.tsx, /src/index.css
+8:29:45 PM [vite] (client) hmr update /src/pages/Studio.tsx, /src/index.css
+8:29:45 PM [vite] (client) hmr update /src/pages/studio.css
+8:31:11 PM [vite] (client) hmr update /src/pages/Studio.tsx, /src/index.css
+8:38:37 PM [vite] (client) hmr update /src/pages/Studio.tsx, /src/index.css
+8:38:37 PM [vite] (client) hmr update /src/index.css, /src/components/GenerationProgress.tsx
+8:48:01 PM [vite] (client) hmr update /src/index.css, /src/pages/Studio.tsx
+8:48:01 PM [vite] (client) hmr update /src/pages/Studio.tsx, /src/index.css
+9:06:56 PM [vite] (client) hmr update /src/index.css, /src/pages/Studio.tsx

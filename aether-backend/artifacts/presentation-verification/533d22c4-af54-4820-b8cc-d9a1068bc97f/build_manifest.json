@@ -1,0 +1,25 @@
+{
+  "adapter": "RunnerCanvas",
+  "genre": "runner",
+  "mode": "ground",
+  "art": "selected bundled Kenney CC0 pixel atlases and original pixel compositions",
+  "theme": "forest",
+  "challenge": {
+    "patterns": [
+      "single",
+      "rhythm",
+      "escalation",
+      "mixed",
+      "recovery"
+    ],
+    "recovery": 0.9,
+    "spacing": 2.1,
+    "precision": 0.3,
+    "transition": 30.0,
+    "sequence_length": 3,
+    "rest_every": 2
+  },
+  "difficulty": "easy",
+  "physics": "ballistic jump envelope and bounded flap reachability at speed endpoints",
+  "bounded_active_world": true
+}

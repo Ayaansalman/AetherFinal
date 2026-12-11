@@ -1,0 +1,32 @@
+{
+  "original_prompt": "Create a top-down laboratory survival game. Survive for 60 seconds with three health, chasers and shooters firing projectile volleys. Score survival time.",
+  "genre": "adventure",
+  "setting": "woodland",
+  "gameplay": {
+    "combat": false,
+    "quests": [
+      {
+        "kind": "explore",
+        "target": "vista",
+        "count": 1,
+        "text": "Discover the hidden sanctuary",
+        "item": "",
+        "delivery_items": {}
+      }
+    ]
+  },
+  "areas": [
+    {
+      "layout": "auto",
+      "regions": [],
+      "name": "Whispering Forest",
+      "environment": "forest"
+    }
+  ],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "fixture",
+    "model": null,
+    "live": false
+  }
+}

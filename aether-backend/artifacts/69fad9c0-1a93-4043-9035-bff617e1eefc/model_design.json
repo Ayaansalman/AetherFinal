@@ -1,0 +1,175 @@
+{
+  "genre": "adventure",
+  "title": "Forgotten Crypt",
+  "premise": "Deep beneath the ancient ruins lies the Forgotten Crypt. Navigate interconnected chambers, defeat dark sentinels, uncover the key to the sealed inner sanctum, and recover the lost artifact.",
+  "theme": "dark",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "name": "The Forgotten Crypt",
+      "environment": "dungeon",
+      "layout": "chambers",
+      "regions": [
+        {
+          "id": "outer_chambers",
+          "name": "Outer Vaults",
+          "biome": "dark",
+          "x": 2,
+          "y": 2,
+          "width": 14,
+          "height": 12,
+          "slippery": false
+        },
+        {
+          "id": "archers_den",
+          "name": "Catacomb Gallery",
+          "biome": "dark",
+          "x": 18,
+          "y": 2,
+          "width": 12,
+          "height": 10,
+          "slippery": false
+        },
+        {
+          "id": "final_sanctum",
+          "name": "Inner Sanctum",
+          "biome": "dark",
+          "x": 32,
+          "y": 16,
+          "width": 12,
+          "height": 11,
+          "slippery": false
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "id": "crypt_entrance",
+      "kind": "landmark",
+      "name": "Crypt Entrance",
+      "area": 0,
+      "region": "outer_chambers"
+    },
+    {
+      "id": "crypt_ghoul",
+      "kind": "enemy",
+      "name": "Crypt Ghoul",
+      "area": 0,
+      "behavior": "chase",
+      "region": "outer_chambers"
+    },
+    {
+      "id": "skeletal_patrol",
+      "kind": "enemy",
+      "name": "Skeletal Patrol",
+      "area": 0,
+      "behavior": "patrol",
+      "region": "archers_den"
+    },
+    {
+      "id": "crypt_key",
+      "kind": "item",
+      "name": "Crypt Key",
+      "area": 0,
+      "item": "crypt_key",
+      "quantity": 1,
+      "region": "archers_den"
+    },
+    {
+      "id": "sealed_gate",
+      "kind": "door",
+      "name": "Sealed Gate",
+      "area": 0,
+      "requires": [
+        "crypt_key"
+      ]
+    },
+    {
+      "id": "ancient_artifact",
+      "kind": "item",
+      "name": "Ancient Artifact",
+      "area": 0,
+      "item": "ancient_artifact",
+      "quantity": 1,
+      "region": "final_sanctum"
+    }
+  ],
+  "quests": [
+    {
+      "kind": "explore",
+      "target": "crypt_entrance",
+      "text": "Step into the gloomy depths of the Forgotten Crypt."
+    },
+    {
+      "kind": "defeat",
+      "target": "crypt_ghoul",
+      "text": "Defeat the aggressive ghoul lurking in the outer chambers."
+    },
+    {
+      "kind": "collect",
+      "target": "crypt_key",
+      "count": 1,
+      "item": "crypt_key",
+      "text": "Search the catacomb gallery to find the crypt key."
+    },
+    {
+      "kind": "unlock",
+      "target": "sealed_gate",
+      "text": "Use the crypt key to open the sealed gate leading to the Inner Sanctum."
+    },
+    {
+      "kind": "collect",
+      "target": "ancient_artifact",
+      "count": 1,
+      "item": "ancient_artifact",
+      "text": "Claim the ancient artifact from the final altar to escape."
+    }
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 6,
+    "invulnerability_ms": 1000,
+    "player_attack": true,
+    "outcome": "quests",
+    "scoring": "none",
+    "archetypes": [
+      {
+        "id": "skeletal_archer",
+        "name": "Skeletal Archer",
+        "behavior": "shooter",
+        "speed": 40,
+        "health": 2,
+        "attack": {
+          "interval_ms": 1600,
+          "shots": 5,
+          "windup_ms": 400,
+          "projectile_speed": 210,
+          "after": "repeat"
+        }
+      },
+      {
+        "id": "crypt_crawler",
+        "name": "Crypt Crawler",
+        "behavior": "chase",
+        "speed": 70,
+        "health": 3
+      }
+    ],
+    "spawns": [
+      {
+        "id": "ranged_chamber_spawn",
+        "archetypes": [
+          "skeletal_archer"
+        ],
+        "interval_ms": 3500,
+        "max_alive": 2,
+        "safe_radius": 200
+      }
+    ]
+  },
+  "combat": true,
+  "unsupported": [
+    "environmental_hazards"
+  ]
+}

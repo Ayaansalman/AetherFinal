@@ -1,0 +1,16 @@
+{
+  "events": [
+    {
+      "from_model": "gemini-3.5-flash-lite",
+      "to_model": "gemini-3.5-flash",
+      "reason": "quota or rate limit",
+      "timestamp": "2026-12-11T03:11:02.355037+00:00"
+    },
+    {
+      "from_model": "gemini-3.5-flash",
+      "to_model": "gemini-3.8-flash",
+      "reason": "quota or rate limit",
+      "timestamp": "2026-12-11T03:11:50.258680+00:00"
+    }
+  ]
+}

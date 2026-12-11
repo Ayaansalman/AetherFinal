@@ -1,0 +1,379 @@
+{
+  "provider": "OpenAICompatProvider",
+  "model": "gemini-3.5-flash-lite",
+  "live": true,
+  "initial_latency_ms": 6833,
+  "fallbacks": [],
+  "validation_attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "title": "Frozen Mountain Pass",
+        "premise": "Ascend a treacherous frozen mountain pass, dodging falling icicles and navigating slippery ledges to recover scattered relics.",
+        "genre": "platformer",
+        "theme": "ice",
+        "difficulty": "balanced",
+        "objective": "collect_and_exit",
+        "collectibles_enabled": true,
+        "collectible": "relics",
+        "abilities": [
+          "double_jump"
+        ],
+        "checkpoints": true,
+        "moving_platforms": true,
+        "platform_motion": {
+          "axis": "horizontal",
+          "pattern": "sine",
+          "distance": 48,
+          "period_ms": 3000
+        },
+        "player_attack": "stomp",
+        "slippery": true,
+        "falling_icicles": true,
+        "icicle_trigger": "mixed",
+        "hazard_period_ms": 2000,
+        "timed_hazards": true,
+        "exit_indicator": "glow",
+        "exit_style": "beacon",
+        "level_count": 2,
+        "topology": "ascent",
+        "levels": [
+          {
+            "title": "Lower Slopes",
+            "theme": "ice",
+            "topology": "ascent",
+            "difficulty": "relaxed",
+            "objective": "collect_and_exit",
+            "slippery": true,
+            "falling_icicles": false,
+            "timed_hazards": false,
+            "moving_platforms": false,
+            "player_attack": "stomp",
+            "checkpoints": true,
+            "exit_style": "beacon",
+            "exit_indicator": "glow",
+            "collectible": "relics",
+            "briefing": "Crawl up the base of the frozen pass. Watch your footing on the ice.",
+            "sections": [
+              {
+                "kind": "meadow",
+                "length": 6,
+                "elevation": 0,
+                "gap": 1,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 200
+                },
+                "challenge": "traversal"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 200
+                },
+                "challenge": "exploration"
+              },
+              {
+                "kind": "terraces",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": false,
+                "hazards": false,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 200
+                },
+                "challenge": "precision"
+              },
+              {
+                "kind": "bridge",
+                "length": 6,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "chase",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1200,
+                  "telegraph_ms": 400,
+                  "radius": 250
+                },
+                "challenge": "traversal"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 2,
+                "gap": 2,
+                "enemies": false,
+                "hazards": false,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 200
+                },
+                "challenge": "exploration"
+              }
+            ]
+          },
+          {
+            "title": "Glacial Ridge",
+            "theme": "ice",
+            "topology": "ascent",
+            "difficulty": "balanced",
+            "objective": "collect_and_exit",
+            "slippery": true,
+            "falling_icicles": true,
+            "timed_hazards": true,
+            "moving_platforms": true,
+            "player_attack": "stomp",
+            "checkpoints": true,
+            "exit_style": "beacon",
+            "exit_indicator": "glow",
+            "collectible": "relics",
+            "briefing": "Higher up the pass, falling icicles and moving icy platforms test your agility.",
+            "sections": [
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 200
+                },
+                "challenge": "hazards"
+              },
+              {
+                "kind": "terraces",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "shooter",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1500,
+                  "telegraph_ms": 500,
+                  "radius": 350
+                },
+                "challenge": "combat"
+              },
+              {
+                "kind": "bridge",
+                "length": 6,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": false,
+                "hazards": true,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 200
+                },
+                "challenge": "moving"
+              },
+              {
+                "kind": "cavern",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": true,
+                "encounter": "chase",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1200,
+                  "telegraph_ms": 400,
+                  "radius": 250
+                },
+                "challenge": "hazards"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 2,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 200
+                },
+                "challenge": "precision"
+              }
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "kind": "meadow",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 200
+            },
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 200
+            },
+            "challenge": "exploration"
+          },
+          {
+            "kind": "terraces",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 200
+            },
+            "challenge": "hazards"
+          },
+          {
+            "kind": "bridge",
+            "length": 6,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "shooter",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1500,
+              "telegraph_ms": 500,
+              "radius": 350
+            },
+            "challenge": "combat"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 2,
+            "gap": 2,
+            "enemies": true,
+            "hazards": true,
+            "encounter": "chase",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1200,
+              "telegraph_ms": 400,
+              "radius": 250
+            },
+            "challenge": "moving"
+          }
+        ],
+        "unsupported": [],
+        "design_notes": [
+          "Slippery terrain physics applied to all levels to simulate icy ledges.",
+          "Falling icicles configured as hazards triggered by mixed proximity and timers.",
+          "Relic collection objective integrated across multi-level ascent topology."
+        ],
+        "requested_features": [
+          {
+            "source": "A frozen mountain pass",
+            "capability": "ice_environment",
+            "description": "Ice-themed mountain pass setting across connected levels."
+          },
+          {
+            "source": "slippery ledges",
+            "capability": "slippery",
+            "description": "Slippery platform physics reducing friction and causing sliding momentum."
+          },
+          {
+            "source": "falling icicles",
+            "capability": "falling_icicles",
+            "description": "Hazardous icicles dropping from above on proximity and timed cycles."
+          },
+          {
+            "source": "relic collectibles",
+            "capability": "collectibles",
+            "description": "Relic items scattered throughout sections for collection objectives."
+          }
+        ]
+      }
+    }
+  ],
+  "requirement_authority": "semantic_intent.json",
+  "advisory_designer_requirements": [
+    {
+      "source": "A frozen mountain pass",
+      "capability": "ice_environment",
+      "description": "Ice-themed mountain pass setting across connected levels."
+    },
+    {
+      "source": "slippery ledges",
+      "capability": "slippery",
+      "description": "Slippery platform physics reducing friction and causing sliding momentum."
+    },
+    {
+      "source": "falling icicles",
+      "capability": "falling_icicles",
+      "description": "Hazardous icicles dropping from above on proximity and timed cycles."
+    },
+    {
+      "source": "relic collectibles",
+      "capability": "collectibles",
+      "description": "Relic items scattered throughout sections for collection objectives."
+    }
+  ],
+  "normalizations": []
+}

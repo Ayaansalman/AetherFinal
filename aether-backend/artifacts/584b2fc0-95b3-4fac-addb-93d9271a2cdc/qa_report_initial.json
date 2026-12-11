@@ -1,0 +1,2008 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "horizontal_movement",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Industrial Infiltration",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "activate",
+              "amount": 0,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 867.6,
+              "y": 660,
+              "active": false
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1803.6000000000001,
+              "y": 588,
+              "active": false
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 2430,
+              "y": 522,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 692
+          },
+          "exitAlpha": 0.5069615494186263,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 663.416666666666,
+              "y": 665.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1196.216666666668,
+              "y": 629.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1815.416666666668,
+              "y": 593.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2355.416666666664,
+              "y": 593.3000000000001,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 968.4,
+              "y": 668
+            },
+            {
+              "active": true,
+              "x": 1881,
+              "y": 596
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 467.2671151375484,
+              "y": 657
+            },
+            {
+              "x": 971.2671151375484,
+              "y": 621
+            },
+            {
+              "x": 1583.2671151375484,
+              "y": 585
+            },
+            {
+              "x": 2159.2671151375484,
+              "y": 549
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 696,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 7,
+          "time": 3440.2
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Industrial Infiltration",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "activate",
+              "amount": 0,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 867.6,
+              "y": 660,
+              "active": false
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1803.6000000000001,
+              "y": 588,
+              "active": false
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 2430,
+              "y": 522,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 692
+          },
+          "exitAlpha": 0.8839566987447491,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 644.9999999999986,
+              "y": 665.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1177.8000000000027,
+              "y": 629.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1797.0000000000027,
+              "y": 593.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2336.9999999999945,
+              "y": 593.3000000000001,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 968.4,
+              "y": 668
+            },
+            {
+              "active": false,
+              "x": 1881,
+              "y": 596
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 488.3815572471545,
+              "y": 657
+            },
+            {
+              "x": 992.3815572471545,
+              "y": 621
+            },
+            {
+              "x": 1604.3815572471544,
+              "y": 585
+            },
+            {
+              "x": 2180.3815572471544,
+              "y": 549
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 133.3888888888889,
+          "y": 696,
+          "vx": 216.66666666666666,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 7,
+          "time": 4056.8
+        }
+      }
+    },
+    {
+      "id": "jump",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Industrial Infiltration",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "activate",
+              "amount": 0,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 867.6,
+              "y": 660,
+              "active": false
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1803.6000000000001,
+              "y": 588,
+              "active": false
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 2430,
+              "y": 522,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 692
+          },
+          "exitAlpha": 0.9432159720584686,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 677.4999999999998,
+              "y": 665.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1210.3000000000004,
+              "y": 629.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1829.5000000000005,
+              "y": 593.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2369.499999999999,
+              "y": 593.3000000000001,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 968.4,
+              "y": 668
+            },
+            {
+              "active": true,
+              "x": 1881,
+              "y": 596
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 442.41889066001585,
+              "y": 657
+            },
+            {
+              "x": 946.4188906600158,
+              "y": 621
+            },
+            {
+              "x": 1558.418890660016,
+              "y": 585
+            },
+            {
+              "x": 2134.4188906600157,
+              "y": 549
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 696,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 7,
+          "time": 4473.4
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Industrial Infiltration",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "activate",
+              "amount": 0,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 867.6,
+              "y": 660,
+              "active": false
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1803.6000000000001,
+              "y": 588,
+              "active": false
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 2430,
+              "y": 522,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 692
+          },
+          "exitAlpha": 0.5207452171474759,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 661.2499999999992,
+              "y": 665.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1194.0500000000015,
+              "y": 629.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1813.2500000000016,
+              "y": 593.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2353.249999999997,
+              "y": 593.3000000000001,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 968.4,
+              "y": 668
+            },
+            {
+              "active": true,
+              "x": 1881,
+              "y": 596
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 470.56725658119234,
+              "y": 657
+            },
+            {
+              "x": 974.5672565811924,
+              "y": 621
+            },
+            {
+              "x": 1586.5672565811924,
+              "y": 585
+            },
+            {
+              "x": 2162.5672565811924,
+              "y": 549
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 617.6388888888889,
+          "vx": 0,
+          "vy": -251.66666666666688,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 7,
+          "time": 5023.4
+        }
+      }
+    },
+    {
+      "id": "environment_composition",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Industrial Infiltration",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "activate",
+              "amount": 0,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 867.6,
+              "y": 660,
+              "active": false
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1803.6000000000001,
+              "y": 588,
+              "active": false
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 2430,
+              "y": 522,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 692
+          },
+          "exitAlpha": 0.9170536366244072,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 676.4166666666664,
+              "y": 665.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1209.2166666666672,
+              "y": 629.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1828.4166666666672,
+              "y": 593.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2368.4166666666656,
+              "y": 593.3000000000001,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 968.4,
+              "y": 668
+            },
+            {
+              "active": true,
+              "x": 1881,
+              "y": 596
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 444.47470144906555,
+              "y": 657
+            },
+            {
+              "x": 948.4747014490656,
+              "y": 621
+            },
+            {
+              "x": 1560.4747014490656,
+              "y": 585
+            },
+            {
+              "x": 2136.4747014490654,
+              "y": 549
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 3,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 696,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 7,
+          "time": 5440.1
+        }
+      }
+    },
+    {
+      "id": "enemy_patrol",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "method": "Actual decision state, motion or telegraphed projectile attack; controlled player placement",
+        "before": {
+          "id": "L1_enemy_0",
+          "behavior": "patrol",
+          "phase": "idle",
+          "health": 1,
+          "x": 678.5833333333331,
+          "y": 665.3000000000001,
+          "vx": -65
+        },
+        "after": {
+          "id": "L1_enemy_0",
+          "behavior": "patrol",
+          "phase": "idle",
+          "health": 1,
+          "x": 664.4999999999993,
+          "y": 665.3000000000001,
+          "vx": -65
+        }
+      }
+    },
+    {
+      "id": "moving_platform_motion",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "before": [
+          {
+            "x": 440.35038605760394,
+            "y": 657
+          },
+          {
+            "x": 944.3503860576039,
+            "y": 621
+          },
+          {
+            "x": 1556.3503860576038,
+            "y": 585
+          },
+          {
+            "x": 2132.350386057604,
+            "y": 549
+          }
+        ],
+        "after": [
+          {
+            "x": 473.67950222753984,
+            "y": 657
+          },
+          {
+            "x": 977.6795022275398,
+            "y": 621
+          },
+          {
+            "x": 1589.6795022275398,
+            "y": 585
+          },
+          {
+            "x": 2165.67950222754,
+            "y": 549
+          }
+        ]
+      }
+    },
+    {
+      "id": "timed_hazard_cycle",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "active_samples": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "shared_gate_dependency",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "method": "Real E/pressure/projectile activation, physical door body state and early exit overlap; controlled positions only",
+        "sequence": [
+          {
+            "activated": "L1_trigger_0",
+            "open": false,
+            "collidable": true,
+            "expected_open": false,
+            "exit_blocked": true
+          },
+          {
+            "activated": "L1_trigger_1",
+            "open": true,
+            "collidable": false,
+            "expected_open": true
+          }
+        ],
+        "feedback": {
+          "activate": 2,
+          "impact": 1,
+          "defeat": 1
+        }
+      }
+    },
+    {
+      "id": "switch_door",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "method": "Actual pressure/contact/proximity/key or projectile activation and linked door body removal",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Industrial Infiltration",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "activate",
+              "amount": 1,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [],
+            "activate": [
+              "L1_trigger_0"
+            ],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 867.6,
+              "y": 660,
+              "active": true
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1803.6000000000001,
+              "y": 588,
+              "active": false
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 2430,
+              "y": 522,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {
+            "activate": 3,
+            "impact": 1,
+            "defeat": 1
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 692
+          },
+          "exitAlpha": 0.6869329861467711,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 649.3333333333321,
+              "y": 665.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1182.1333333333357,
+              "y": 629.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_4",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1801.3333333333358,
+              "y": 593.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2341.3333333333285,
+              "y": 593.3000000000001,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 968.4,
+              "y": 668
+            },
+            {
+              "active": true,
+              "x": 1881,
+              "y": 596
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 485.92764277795004,
+              "y": 657
+            },
+            {
+              "x": 989.92764277795,
+              "y": 621
+            },
+            {
+              "x": 1601.92764277795,
+              "y": 585
+            },
+            {
+              "x": 2177.92764277795,
+              "y": 549
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 8,
+          "landedPlatforms": [
+            0,
+            4
+          ],
+          "x": 867.6,
+          "y": 660,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 7,
+          "time": 12923.2
+        }
+      }
+    },
+    {
+      "id": "switch_door",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "method": "Actual pressure/contact/proximity/key or projectile activation and linked door body removal",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Industrial Infiltration",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "activate",
+              "amount": 1,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [
+              "L1_enemy_4"
+            ],
+            "activate": [
+              "L1_trigger_1"
+            ],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 867.6,
+              "y": 660,
+              "active": false
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1803.6000000000001,
+              "y": 588,
+              "active": true
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 2430,
+              "y": 522,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {
+            "activate": 4,
+            "impact": 2,
+            "defeat": 2
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 692
+          },
+          "exitAlpha": 0.6631457364077772,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 647.1666666666654,
+              "y": 665.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1179.9666666666692,
+              "y": 629.3000000000001,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2339.1666666666615,
+              "y": 593.3000000000001,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 968.4,
+              "y": 668
+            },
+            {
+              "active": true,
+              "x": 1881,
+              "y": 596
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 487.6310312740072,
+              "y": 657
+            },
+            {
+              "x": 991.6310312740072,
+              "y": 621
+            },
+            {
+              "x": 1603.6310312740072,
+              "y": 585
+            },
+            {
+              "x": 2179.6310312740075,
+              "y": 549
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 9,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 1798.488888888889,
+          "y": 539.7222222222223,
+          "vx": 0,
+          "vy": -134.99999999999997,
+          "grounded": false,
+          "health": 2,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 7,
+          "time": 13656.4
+        }
+      }
+    },
+    {
+      "id": "objective_locked_exit",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "levelTitle": "Industrial Infiltration",
+        "topology": "terraces",
+        "objective": {
+          "type": "reach_exit",
+          "required": 0,
+          "total": 0
+        },
+        "goals": [
+          {
+            "id": "L1_goal_0",
+            "kind": "unlock",
+            "amount": 0,
+            "needed": 1,
+            "complete": false,
+            "failed": false
+          },
+          {
+            "id": "L1_goal_1",
+            "kind": "activate",
+            "amount": 0,
+            "needed": 2,
+            "complete": false,
+            "failed": false
+          }
+        ],
+        "progress": {
+          "defeat": [],
+          "activate": [],
+          "unlock": [],
+          "collect": []
+        },
+        "triggers": [
+          {
+            "id": "L1_trigger_0",
+            "activation": "interact",
+            "x": 867.6,
+            "y": 660,
+            "active": false
+          },
+          {
+            "id": "L1_trigger_1",
+            "activation": "interact",
+            "x": 1803.6000000000001,
+            "y": 588,
+            "active": false
+          }
+        ],
+        "doors": [
+          {
+            "id": "L1_door_0",
+            "x": 2430,
+            "y": 522,
+            "open": false,
+            "collidable": true
+          }
+        ],
+        "feedback": {
+          "activate": 4,
+          "impact": 2,
+          "defeat": 2
+        },
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 692
+        },
+        "exitAlpha": 0.7886522387938153,
+        "exitStyle": "gate",
+        "enemies": [
+          {
+            "id": "L1_enemy_0",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 656.9166666666657,
+            "y": 665.3000000000001,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_2",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1189.7166666666685,
+            "y": 629.3000000000001,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_4",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1808.9166666666686,
+            "y": 593.3000000000001,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_6",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 2348.916666666663,
+            "y": 593.3000000000001,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [
+          {
+            "active": true,
+            "x": 968.4,
+            "y": 668
+          },
+          {
+            "active": true,
+            "x": 1881,
+            "y": 596
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 479.28064521640334,
+            "y": 657
+          },
+          {
+            "x": 983.2806452164033,
+            "y": 621
+          },
+          {
+            "x": 1595.2806452164034,
+            "y": 585
+          },
+          {
+            "x": 2171.280645216403,
+            "y": 549
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "industrial",
+        "terrainTexture": "industrial",
+        "generation": 10,
+        "landedPlatforms": [
+          0,
+          12
+        ],
+        "x": 2448,
+        "y": 588,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 7,
+        "time": 14173.1
+      }
+    },
+    {
+      "id": "objective_conditions",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "stage": 0,
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Industrial Infiltration",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "unlock",
+              "amount": 1,
+              "needed": 1,
+              "complete": true,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "activate",
+              "amount": 2,
+              "needed": 2,
+              "complete": true,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [
+              "L1_enemy_4"
+            ],
+            "activate": [
+              "L1_trigger_0",
+              "L1_trigger_1"
+            ],
+            "unlock": [
+              "L1_door_0"
+            ],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 867.6,
+              "y": 660,
+              "active": true
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1803.6000000000001,
+              "y": 588,
+              "active": true
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 2430,
+              "y": 522,
+              "open": true,
+              "collidable": false
+            }
+          ],
+          "feedback": {
+            "activate": 6,
+            "impact": 3,
+            "defeat": 3
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 692
+          },
+          "exitAlpha": 0.7785813031330474,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 657.9999999999991,
+              "y": 665.3000000000001,
+              "vx": 65
+            },
+            {
+              "id": "L1_enemy_2",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1130.1333333333394,
+              "y": 629.3000000000001,
+              "vx": 65
+            },
+            {
+              "id": "L1_enemy_6",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2349.9999999999964,
+              "y": 593.3000000000001,
+              "vx": 65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 968.4,
+              "y": 668
+            },
+            {
+              "active": false,
+              "x": 1881,
+              "y": 596
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 450.54101966249675,
+              "y": 657
+            },
+            {
+              "x": 954.5410196624968,
+              "y": 621
+            },
+            {
+              "x": 1566.5410196624969,
+              "y": 585
+            },
+            {
+              "x": 2142.5410196624966,
+              "y": 549
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 10,
+          "landedPlatforms": [
+            0,
+            12,
+            4
+          ],
+          "x": 1798.488888888889,
+          "y": 539.7222222222223,
+          "vx": 0,
+          "vy": -134.99999999999997,
+          "grounded": false,
+          "health": 2,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 7,
+          "time": 15089.7
+        }
+      }
+    },
+    {
+      "id": "win_condition",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "levelTitle": "Industrial Infiltration",
+        "topology": "terraces",
+        "objective": {
+          "type": "reach_exit",
+          "required": 0,
+          "total": 0
+        },
+        "goals": [
+          {
+            "id": "L1_goal_0",
+            "kind": "unlock",
+            "amount": 1,
+            "needed": 1,
+            "complete": true,
+            "failed": false
+          },
+          {
+            "id": "L1_goal_1",
+            "kind": "activate",
+            "amount": 2,
+            "needed": 2,
+            "complete": true,
+            "failed": false
+          }
+        ],
+        "progress": {
+          "defeat": [
+            "L1_enemy_4"
+          ],
+          "activate": [
+            "L1_trigger_0",
+            "L1_trigger_1"
+          ],
+          "unlock": [
+            "L1_door_0"
+          ],
+          "collect": []
+        },
+        "triggers": [
+          {
+            "id": "L1_trigger_0",
+            "activation": "interact",
+            "x": 867.6,
+            "y": 660,
+            "active": true
+          },
+          {
+            "id": "L1_trigger_1",
+            "activation": "interact",
+            "x": 1803.6000000000001,
+            "y": 588,
+            "active": true
+          }
+        ],
+        "doors": [
+          {
+            "id": "L1_door_0",
+            "x": 2430,
+            "y": 522,
+            "open": true,
+            "collidable": false
+          }
+        ],
+        "feedback": {
+          "activate": 6,
+          "impact": 3,
+          "defeat": 3
+        },
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 692
+        },
+        "exitAlpha": 0.9478215780233632,
+        "exitStyle": "gate",
+        "enemies": [
+          {
+            "id": "L1_enemy_0",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 691.5833333333336,
+            "y": 665.3000000000001,
+            "vx": 65
+          },
+          {
+            "id": "L1_enemy_2",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1163.7166666666703,
+            "y": 629.3000000000001,
+            "vx": 65
+          },
+          {
+            "id": "L1_enemy_6",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 2383.5833333333344,
+            "y": 593.3000000000001,
+            "vx": 65
+          }
+        ],
+        "icicles": [],
+        "machines": [
+          {
+            "active": false,
+            "x": 968.4,
+            "y": 668
+          },
+          {
+            "active": false,
+            "x": 1881,
+            "y": 596
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 390.32049777245993,
+            "y": 657
+          },
+          {
+            "x": 894.3204977724599,
+            "y": 621
+          },
+          {
+            "x": 1506.32049777246,
+            "y": 585
+          },
+          {
+            "x": 2082.32049777246,
+            "y": 549
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "industrial",
+        "terrainTexture": "industrial",
+        "generation": 10,
+        "landedPlatforms": [
+          0,
+          12,
+          4,
+          9
+        ],
+        "x": 2448,
+        "y": 576.6111111111111,
+        "vx": 0,
+        "vy": 18.333333333333332,
+        "grounded": false,
+        "health": 2,
+        "crystals": 0,
+        "state": "won",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 7,
+        "time": 15673
+      }
+    },
+    {
+      "id": "restart_reset",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "levelTitle": "Industrial Infiltration",
+        "topology": "terraces",
+        "objective": {
+          "type": "reach_exit",
+          "required": 0,
+          "total": 0
+        },
+        "goals": [
+          {
+            "id": "L1_goal_0",
+            "kind": "unlock",
+            "amount": 0,
+            "needed": 1,
+            "complete": false,
+            "failed": false
+          },
+          {
+            "id": "L1_goal_1",
+            "kind": "activate",
+            "amount": 0,
+            "needed": 2,
+            "complete": false,
+            "failed": false
+          }
+        ],
+        "progress": {
+          "defeat": [],
+          "activate": [],
+          "unlock": [],
+          "collect": []
+        },
+        "triggers": [
+          {
+            "id": "L1_trigger_0",
+            "activation": "interact",
+            "x": 867.6,
+            "y": 660,
+            "active": false
+          },
+          {
+            "id": "L1_trigger_1",
+            "activation": "interact",
+            "x": 1803.6000000000001,
+            "y": 588,
+            "active": false
+          }
+        ],
+        "doors": [
+          {
+            "id": "L1_door_0",
+            "x": 2430,
+            "y": 522,
+            "open": false,
+            "collidable": true
+          }
+        ],
+        "feedback": {
+          "activate": 6,
+          "impact": 3,
+          "defeat": 3
+        },
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 692
+        },
+        "exitAlpha": 0.9668136926805508,
+        "exitStyle": "gate",
+        "enemies": [
+          {
+            "id": "L1_enemy_0",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 672.0833333333329,
+            "y": 665.3000000000001,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_2",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1204.8833333333341,
+            "y": 629.3000000000001,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_4",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1824.0833333333342,
+            "y": 593.3000000000001,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_6",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 2364.0833333333317,
+            "y": 593.3000000000001,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [
+          {
+            "active": true,
+            "x": 968.4,
+            "y": 668
+          },
+          {
+            "active": true,
+            "x": 1881,
+            "y": 596
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 456.404198584548,
+            "y": 657
+          },
+          {
+            "x": 960.404198584548,
+            "y": 621
+          },
+          {
+            "x": 1572.404198584548,
+            "y": 585
+          },
+          {
+            "x": 2148.404198584548,
+            "y": 549
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "industrial",
+        "terrainTexture": "industrial",
+        "generation": 11,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 696,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 7,
+        "time": 16023
+      }
+    },
+    {
+      "id": "canvas_and_assets",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": {
+        "missing": [],
+        "http_failures": []
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": []
+    }
+  ],
+  "page_errors": [],
+  "screenshot": "gameplay.png",
+  "scope": "Controlled-position functional browser verification, not autonomous completion or enjoyment assessment."
+}

@@ -1,0 +1,79 @@
+{
+  "design_hash": "d558a840b8c5647b",
+  "source": "model",
+  "cards": [
+    {
+      "id": "setting_and_style",
+      "title": "Setting",
+      "icon": "setting",
+      "summary": "Explore dark shadowy halls and forgotten crypts in this atmospheric platformer.",
+      "tags": [
+        "dark",
+        "crypt",
+        "atmospheric"
+      ],
+      "controls": [
+        "theme",
+        "level_count",
+        "difficulty",
+        "topology"
+      ]
+    },
+    {
+      "id": "movement_and_traversal",
+      "title": "Traversal",
+      "icon": "traversal",
+      "summary": "Navigate treacherous chasms and ancient platforms with agile movement abilities.",
+      "tags": [
+        "platforming",
+        "agility",
+        "navigation"
+      ],
+      "controls": [
+        "double_jump",
+        "dash",
+        "gap_size",
+        "moving_platforms",
+        "slippery"
+      ]
+    },
+    {
+      "id": "dangers_and_combat",
+      "title": "Hazards",
+      "icon": "hazards",
+      "summary": "Fight relentless skeleton guards and dodge deadly traps lurking in the dark.",
+      "tags": [
+        "combat",
+        "skeletons",
+        "traps"
+      ],
+      "controls": [
+        "enemy_density",
+        "enemy_types",
+        "player_attack",
+        "spikes",
+        "falling_icicles",
+        "timed_hazards"
+      ]
+    },
+    {
+      "id": "quest_and_rewards",
+      "title": "Rewards",
+      "icon": "rewards",
+      "summary": "Collect precious treasures and secure the crypt key to unlock the burial chamber.",
+      "tags": [
+        "keys",
+        "relics",
+        "loot"
+      ],
+      "controls": [
+        "collectibles_enabled",
+        "collectible",
+        "objective",
+        "checkpoints",
+        "exit_style",
+        "exit_indicator"
+      ]
+    }
+  ]
+}

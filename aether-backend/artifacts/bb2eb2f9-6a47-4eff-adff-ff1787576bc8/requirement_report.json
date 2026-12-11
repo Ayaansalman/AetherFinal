@@ -1,0 +1,103 @@
+{
+  "scope": "Explicit phrase extraction plus model-enumerated requests; subjective style requires human review.",
+  "requirements": [
+    {
+      "id": "boss_duel",
+      "source": "boss",
+      "span": [
+        214,
+        218
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "boss_duel"
+    },
+    {
+      "id": "collectibles",
+      "source": "Collectible",
+      "span": [
+        133,
+        144
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "collectible_overlap"
+    },
+    {
+      "id": "patrol",
+      "source": "Patrolling",
+      "span": [
+        100,
+        110
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_patrol"
+    },
+    {
+      "id": "ranged",
+      "source": "ranged",
+      "span": [
+        115,
+        121
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "enemy_shooter"
+    },
+    {
+      "id": "moving_platforms",
+      "source": "Moving platforms",
+      "span": [
+        154,
+        170
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "moving_platform_motion"
+    },
+    {
+      "id": "timed_hazards",
+      "source": "Timed hazards",
+      "span": [
+        174,
+        187
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "timed_hazard_cycle"
+    },
+    {
+      "id": "checkpoints",
+      "source": "Checkpoints",
+      "span": [
+        191,
+        202
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "checkpoint_respawn"
+    },
+    {
+      "id": "multiple_levels",
+      "source": "multi-level",
+      "span": [
+        9,
+        20
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "level_transitions"
+    }
+  ],
+  "changes": [
+    {
+      "field": "collectible",
+      "before": "relics",
+      "after": "crystals",
+      "reason": "Explicit requested capability"
+    }
+  ],
+  "unsupported": [],
+  "overall": "PASS"
+}

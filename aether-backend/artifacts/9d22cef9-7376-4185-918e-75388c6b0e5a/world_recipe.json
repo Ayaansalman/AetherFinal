@@ -1,0 +1,86 @@
+{
+  "design_hash": "2cb0e1548b4eef7e",
+  "source": "rules",
+  "cards": [
+    {
+      "id": "setting",
+      "title": "Setting",
+      "icon": "setting",
+      "summary": "A forest journey across 1 stage.",
+      "tags": [
+        "Forest",
+        "Journey"
+      ],
+      "controls": [
+        "theme",
+        "topology",
+        "level_count"
+      ]
+    },
+    {
+      "id": "traversal",
+      "title": "Traversal",
+      "icon": "traversal",
+      "summary": "Run, Jump, over medium gaps.",
+      "tags": [
+        "Run & jump"
+      ],
+      "controls": [
+        "double_jump",
+        "dash",
+        "gap_size",
+        "moving_platforms",
+        "slippery"
+      ]
+    },
+    {
+      "id": "hazards",
+      "title": "Hazards",
+      "icon": "hazards",
+      "summary": "Some enemies (patroller), plus spikes.",
+      "tags": [
+        "Spikes",
+        "Some enemies"
+      ],
+      "controls": [
+        "enemy_density",
+        "enemy_types",
+        "player_attack",
+        "spikes",
+        "falling_icicles",
+        "timed_hazards"
+      ]
+    },
+    {
+      "id": "rewards",
+      "title": "Rewards",
+      "icon": "rewards",
+      "summary": "Collect crystals, then reach the gate.",
+      "tags": [
+        "Crystals",
+        "Checkpoints",
+        "Gate"
+      ],
+      "controls": [
+        "collectibles_enabled",
+        "collectible",
+        "objective",
+        "checkpoints",
+        "exit_style",
+        "exit_indicator"
+      ]
+    },
+    {
+      "id": "mood",
+      "title": "Mood",
+      "icon": "mood",
+      "summary": "Create a dual themed top-down dungeon adventure with one half of the dungeon in dark themed and the other half in flower greenish garden themed area where I explore ancient ruins, fight monsters, coll",
+      "tags": [
+        "Balanced"
+      ],
+      "controls": [
+        "difficulty"
+      ]
+    }
+  ]
+}

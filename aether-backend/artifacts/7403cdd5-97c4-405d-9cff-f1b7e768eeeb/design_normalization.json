@@ -1,0 +1,45 @@
+{
+  "changes": [
+    {
+      "field": "gameplay",
+      "before": {
+        "objectives": [
+          {
+            "kind": "defeat",
+            "count": 6,
+            "seconds": 30,
+            "enemy_behavior": "patrol"
+          },
+          {
+            "kind": "collect",
+            "count": 5,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [],
+        "player_attack": "projectile"
+      },
+      "after": {
+        "objectives": [
+          {
+            "kind": "defeat",
+            "count": 6,
+            "seconds": 30,
+            "enemy_behavior": "patrol"
+          },
+          {
+            "kind": "collect",
+            "count": 5,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [],
+        "player_attack": "projectile"
+      },
+      "reason": "Explicit gameplay requirements composed into registered components"
+    }
+  ],
+  "original_prompt": "Create a 2D combat-focused platformer.\nThe player is a warrior exploring dangerous ruins populated by hostile creatures.\nGameplay:\n* Include patrolling enemies, chasing enemies, and ranged enemies.\n* Give enemies different health values.\n* Allow the player to attack using the available combat ability.\n* The player has three hearts.\n* Include checkpoints.\n* Require the player to defeat enemies before reaching the final exit.\nLevel design:\n* Create multiple sections with different platform arrangements.\n* Include combat encounters in some areas and platforming challenges in others.\n* Make ranged enemies create pressure while melee enemies pursue the player.\nDo not turn this into a boss fight. Focus on regular enemy encounters."
+}

@@ -1,0 +1,424 @@
+{
+  "genre": "platformer",
+  "loop": "Navigate through three distinct precision-platforming sections with increasing jump difficulty, moving platforms, and timed hazards, reaching a finish line without combat or collectibles.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "precision-platforming challenge",
+      "id": "req_d2eb86a28c57",
+      "meaning": "Manual run and jump controls for precision platforming",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "mandatory_route_edges",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "moving platforms",
+      "id": "req_95a49c38e30f",
+      "meaning": "Platforms that move horizontally or vertically to challenge timing",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "moving_platform_motion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Three distinct sections",
+      "id": "req_104bc4247b2b",
+      "meaning": "Three sequential level sections forming the course",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 3,
+      "scope": "separate_levels",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Checkpoints between sections",
+      "id": "req_3ad50d713dfa",
+      "meaning": "Checkpoint respawn points between the sections",
+      "capability": "restart",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "rapid_restart",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Do not add combat",
+      "id": "req_6717938fb12e",
+      "meaning": "No ordinary enemies or combat mechanics",
+      "capability": "no_ordinary_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Do not add combat, quests, or collectibles.",
+      "id": "req_802b7087f8aa",
+      "meaning": "No items or collectibles present in the level",
+      "capability": "no_collectibles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "Do not add combat",
+      "id": "req_5dd642fc2d3e",
+      "meaning": "Completely devoid of combat systems",
+      "capability": "no_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "finite",
+  "loops": [
+    "exploration",
+    "avoidance"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Navigate through three distinct precision-platforming sections with increasing jump difficulty, moving platforms, and timed hazards, reaching a finish line without combat or collectibles.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "finite",
+          "loops": [
+            "exploration",
+            "avoidance"
+          ],
+          "gameplay": null,
+          "arcade": null,
+          "requirements": [
+            {
+              "source": "precision-platforming challenge",
+              "meaning": "Manual run and jump controls for precision platforming",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "moving platforms",
+              "meaning": "Platforms that move horizontally or vertically to challenge timing",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "moving_platform_motion",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "Three distinct sections",
+              "meaning": "Three sequential level sections forming the course",
+              "capability": "single_level",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "count": 3,
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "separate_levels"
+            },
+            {
+              "source": "Checkpoints between sections",
+              "meaning": "Checkpoint respawn points between the sections",
+              "capability": "restart",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "rapid_restart",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "Do not add combat",
+              "meaning": "No ordinary enemies or combat mechanics",
+              "capability": "no_ordinary_enemies",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "category": "exclusion",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "Do not add ... collectibles",
+              "meaning": "No items or collectibles present in the level",
+              "capability": "no_collectibles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "category": "exclusion",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "Do not add combat",
+              "meaning": "Completely devoid of combat systems",
+              "capability": "no_combat",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "category": "exclusion",
+              "mandatory": true,
+              "scope": "game"
+            }
+          ]
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "precision-platforming challenge",
+          "meaning": "Manual run and jump controls for precision platforming",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "precision-platforming challenge",
+          "meaning": "Manual run and jump controls for precision platforming",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_d2eb86a28c57",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "moving platforms",
+          "meaning": "Platforms that move horizontally or vertically to challenge timing",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "moving_platform_motion",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "moving platforms",
+          "meaning": "Platforms that move horizontally or vertically to challenge timing",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "moving_platform_motion",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_95a49c38e30f",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Three distinct sections",
+          "meaning": "Three sequential level sections forming the course",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "count": 3,
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "separate_levels"
+        },
+        "after": {
+          "source": "Three distinct sections",
+          "meaning": "Three sequential level sections forming the course",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "count": 3,
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "separate_levels",
+          "id": "req_104bc4247b2b",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Checkpoints between sections",
+          "meaning": "Checkpoint respawn points between the sections",
+          "capability": "restart",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "rapid_restart",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "Checkpoints between sections",
+          "meaning": "Checkpoint respawn points between the sections",
+          "capability": "restart",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "rapid_restart",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_3ad50d713dfa",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Do not add combat",
+          "meaning": "No ordinary enemies or combat mechanics",
+          "capability": "no_ordinary_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "category": "exclusion",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "Do not add combat",
+          "meaning": "No ordinary enemies or combat mechanics",
+          "capability": "no_ordinary_enemies",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "category": "exclusion",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_6717938fb12e",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Do not add ... collectibles",
+          "meaning": "No items or collectibles present in the level",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "category": "exclusion",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "Do not add ... collectibles",
+          "meaning": "No items or collectibles present in the level",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "category": "exclusion",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_802b7087f8aa",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "Do not add combat",
+          "meaning": "Completely devoid of combat systems",
+          "capability": "no_combat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "category": "exclusion",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "Do not add combat",
+          "meaning": "Completely devoid of combat systems",
+          "capability": "no_combat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "category": "exclusion",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_5dd642fc2d3e",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5.source",
+        "before": "Do not add ... collectibles",
+        "after": "Do not add combat, quests, or collectibles.",
+        "reason": "Expanded ordered quote tokens to their original source sentence"
+      }
+    ]
+  }
+}

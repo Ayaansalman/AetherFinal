@@ -1,0 +1,185 @@
+{
+  "genre": "adventure",
+  "title": "Expedition for the Ancient Relic",
+  "premise": "Venture into the ancient woodland ruins, evade lurking beasts and guards, and gather three scattered relic fragments to return to the expedition leader.",
+  "theme": "woodland",
+  "art_style": "ninja_adventure",
+  "combat": true,
+  "unsupported": [
+    "inventory system",
+    "checkpoint"
+  ],
+  "areas": [
+    {
+      "name": "Expedition Camp & Outer Grove",
+      "environment": "forest",
+      "layout": "chambers",
+      "regions": [
+        {
+          "id": "camp_region",
+          "name": "Base Camp",
+          "biome": "garden",
+          "x": 2,
+          "y": 2,
+          "width": 14,
+          "height": 14
+        },
+        {
+          "id": "grove_region",
+          "name": "Outer Grove",
+          "biome": "forest",
+          "x": 18,
+          "y": 2,
+          "width": 26,
+          "height": 26
+        }
+      ]
+    },
+    {
+      "name": "Ruined Sanctuary",
+      "environment": "ruins",
+      "layout": "cover",
+      "regions": [
+        {
+          "id": "crypt_region",
+          "name": "Sanctuary Ruins",
+          "biome": "dark",
+          "x": 2,
+          "y": 2,
+          "width": 44,
+          "height": 26
+        }
+      ]
+    }
+  ],
+  "actors": [
+    {
+      "id": "elder_bram",
+      "kind": "npc",
+      "name": "Elder Bram",
+      "area": 0,
+      "region": "camp_region",
+      "role": "Expedition Leader",
+      "dialogue": {
+        "greeting": [
+          "Welcome to our camp, traveler.",
+          "We seek the three lost relic fragments hidden across these lands."
+        ],
+        "active": [
+          "Have you found any of the relic fragments yet?",
+          "Search the outer grove and the ruined sanctuary beyond."
+        ],
+        "completed": [
+          "Incredible! You have recovered all three fragments!",
+          "Our expedition is saved thanks to your bravery."
+        ]
+      }
+    },
+    {
+      "id": "fragment_one",
+      "kind": "item",
+      "name": "Relic Fragment A",
+      "area": 0,
+      "region": "grove_region",
+      "item": "fragment_a",
+      "quantity": 1
+    },
+    {
+      "id": "fragment_two",
+      "kind": "item",
+      "name": "Relic Fragment B",
+      "area": 1,
+      "region": "crypt_region",
+      "item": "fragment_b",
+      "quantity": 1
+    },
+    {
+      "id": "fragment_three",
+      "kind": "item",
+      "name": "Relic Fragment C",
+      "area": 1,
+      "region": "crypt_region",
+      "item": "fragment_c",
+      "quantity": 1
+    }
+  ],
+  "quests": [
+    {
+      "kind": "talk",
+      "target": "elder_bram",
+      "text": "Speak with Elder Bram at the base camp to learn about the expedition."
+    },
+    {
+      "kind": "collect",
+      "target": "fragment_one",
+      "item": "fragment_a",
+      "count": 1,
+      "text": "Search the outer grove for Relic Fragment A."
+    },
+    {
+      "kind": "collect",
+      "target": "fragment_two",
+      "item": "fragment_b",
+      "count": 1,
+      "text": "Explore the ruined sanctuary to find Relic Fragment B."
+    },
+    {
+      "kind": "collect",
+      "target": "fragment_three",
+      "item": "fragment_c",
+      "count": 1,
+      "text": "Recover the final Relic Fragment C deep within the ruins."
+    },
+    {
+      "kind": "deliver",
+      "target": "elder_bram",
+      "item": "fragment_a",
+      "count": 1,
+      "delivery_items": {
+        "fragment_a": 1,
+        "fragment_b": 1,
+        "fragment_c": 1
+      },
+      "text": "Return all three relic fragments to Elder Bram at the camp."
+    }
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 5,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "quests",
+    "duration_seconds": null,
+    "scoring": "none",
+    "archetypes": [
+      {
+        "id": "patrol_guard",
+        "name": "Patrol Guard",
+        "behavior": "patrol",
+        "speed": 60,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "chase_beast",
+        "name": "Chase Beast",
+        "behavior": "chase",
+        "speed": 80,
+        "health": 3,
+        "attack": null
+      }
+    ],
+    "spawns": [
+      {
+        "id": "zone_spawns",
+        "archetypes": [
+          "patrol_guard",
+          "chase_beast"
+        ],
+        "interval_ms": 3000,
+        "max_alive": 6,
+        "safe_radius": 220
+      }
+    ]
+  }
+}

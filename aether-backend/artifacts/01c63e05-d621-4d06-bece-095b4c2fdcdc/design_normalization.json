@@ -1,0 +1,115 @@
+{
+  "changes": [
+    {
+      "field": "gameplay",
+      "before": {
+        "feedback": "clear",
+        "health": 5,
+        "invulnerability_ms": 1000,
+        "player_attack": true,
+        "outcome": "quests",
+        "scoring": "none",
+        "archetypes": [
+          {
+            "id": "crypt_patroller",
+            "name": "Crypt Patroller",
+            "behavior": "patrol",
+            "speed": 60,
+            "health": 2,
+            "attack": null
+          },
+          {
+            "id": "crypt_chaser",
+            "name": "Crypt Chaser",
+            "behavior": "chase",
+            "speed": 75,
+            "health": 2,
+            "attack": null
+          },
+          {
+            "id": "crypt_shooter",
+            "name": "Crypt Shooter",
+            "behavior": "shooter",
+            "speed": 40,
+            "health": 3,
+            "attack": {
+              "interval_ms": 1800,
+              "shots": 3,
+              "windup_ms": 300,
+              "projectile_speed": 160,
+              "after": "repeat"
+            }
+          }
+        ],
+        "spawns": [
+          {
+            "id": "dungeon_spawner",
+            "archetypes": [
+              "crypt_patroller",
+              "crypt_chaser",
+              "crypt_shooter"
+            ],
+            "interval_ms": 3000,
+            "max_alive": 6,
+            "safe_radius": 220
+          }
+        ]
+      },
+      "after": {
+        "feedback": "clear",
+        "health": 5,
+        "invulnerability_ms": 1000,
+        "player_attack": true,
+        "outcome": "quests",
+        "duration_seconds": null,
+        "scoring": "none",
+        "archetypes": [
+          {
+            "id": "crypt_patroller",
+            "name": "Crypt Patroller",
+            "behavior": "patrol",
+            "speed": 60,
+            "health": 2,
+            "attack": null
+          },
+          {
+            "id": "crypt_chaser",
+            "name": "Crypt Chaser",
+            "behavior": "chase",
+            "speed": 75,
+            "health": 2,
+            "attack": null
+          },
+          {
+            "id": "crypt_shooter",
+            "name": "Crypt Shooter",
+            "behavior": "shooter",
+            "speed": 40,
+            "health": 3,
+            "attack": {
+              "interval_ms": 1800,
+              "shots": 3,
+              "windup_ms": 300,
+              "projectile_speed": 160,
+              "after": "repeat"
+            }
+          }
+        ],
+        "spawns": [
+          {
+            "id": "dungeon_spawner",
+            "archetypes": [
+              "crypt_patroller",
+              "crypt_chaser",
+              "crypt_shooter"
+            ],
+            "interval_ms": 3000,
+            "max_alive": 6,
+            "safe_radius": 220
+          }
+        ]
+      },
+      "reason": "Typed semantic behavior contract binds construction"
+    }
+  ]
+}

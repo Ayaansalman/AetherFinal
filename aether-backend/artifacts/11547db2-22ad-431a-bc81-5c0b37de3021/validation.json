@@ -1,0 +1,18 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "Arena",
+      "passed": true,
+      "reachable_tiles": 1364,
+      "destinations": 1
+    },
+    {
+      "id": "spawn_clearance",
+      "passed": true,
+      "valid_positions": 1168,
+      "scope": "Connected 3x3 body clearance and initial spawn exclusion radius; runtime rechecks player/enemy distance"
+    }
+  ],
+  "scope": "Flood-fill destinations and ordered resource prerequisites; browser verifies actual gameplay."
+}

@@ -1,0 +1,10 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "captured-gemini-3.5-flash-lite"
+    }
+  ],
+  "maximum_corrections": 1
+}

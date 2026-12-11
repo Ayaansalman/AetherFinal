@@ -1,0 +1,39 @@
+{
+  "seed": 2233143010,
+  "areas": [
+    {
+      "name": "Alien Laboratory",
+      "method": "connected room graph",
+      "zones": [
+        {
+          "name": "Entrance hall",
+          "x": 8,
+          "y": 23
+        },
+        {
+          "name": "Guard chamber",
+          "x": 9,
+          "y": 7
+        },
+        {
+          "name": "Forgotten archive",
+          "x": 24,
+          "y": 7
+        },
+        {
+          "name": "Reliquary approach",
+          "x": 23,
+          "y": 23
+        },
+        {
+          "name": "Sealed sanctum",
+          "x": 39,
+          "y": 23
+        }
+      ],
+      "buildings": 0,
+      "trees": 0,
+      "relationships": []
+    }
+  ]
+}

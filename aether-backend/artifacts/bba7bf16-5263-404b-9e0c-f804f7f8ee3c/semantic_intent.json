@@ -1,0 +1,596 @@
+{
+  "genre": "adventure",
+  "loop": "Explore the forest village and surrounding woodland to gather three magical flowers for the healer Elena, then return to deliver them to complete the quest.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "The Woodland Remedy",
+      "id": "req_cbecfd7d13b8",
+      "meaning": "Top-down adventure genre for the woodland setting",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "top_down_horizontal_movement",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "healer named Elena needs help",
+      "id": "req_78f0f1595e8a",
+      "meaning": "NPC dialogue and interaction present in the village",
+      "capability": "quest_delivery",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "adventure_completion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "needs three magical flowers",
+      "id": "req_308606008c31",
+      "meaning": "Collect three magical flower items in the world",
+      "capability": "quest_collect",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "quest_collect",
+      "biomes": [],
+      "count": 3,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Collected items appear in the inventory",
+      "id": "req_5b247cb52f06",
+      "meaning": "Inventory system tracking the gathered magical flowers",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "returns to Elena and delivers the flowers",
+      "id": "req_b39f871857e4",
+      "meaning": "Return items to NPC to finish quest",
+      "capability": "quest_delivery",
+      "status": "planned",
+      "depends_on": [
+        "quest_collect"
+      ],
+      "verification": "adventure_completion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include NPC dialogue and a clear quest objective",
+      "id": "req_67d9fd21bcb1",
+      "meaning": "Display NPC dialogue box and active quest tracker",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "Add environmental details and distinct areas to explore",
+      "id": "req_09f75af2973b",
+      "meaning": "Distinct forest and garden biomes with varied scenery",
+      "capability": "biome_regions",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "biome_regions",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "There should be no enemies or combat",
+      "id": "req_d805222a341e",
+      "meaning": "Exclude all enemies and combat mechanics",
+      "capability": "no_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "The game ends when the player successfully delivers the flowers to Elena",
+      "id": "req_d1cded04f232",
+      "meaning": "Game completion upon quest item delivery to Elena",
+      "capability": "treasure_finish",
+      "status": "planned",
+      "depends_on": [
+        "quest_delivery"
+      ],
+      "verification": "adventure_completion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "quest",
+    "interaction"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore the forest village and surrounding woodland to gather three magical flowers for the healer Elena, then return to deliver them to complete the quest.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "quest",
+            "interaction"
+          ],
+          "requirements": [
+            {
+              "source": "The Woodland Remedy",
+              "meaning": "Top-down adventure genre for the woodland setting",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "top_down_horizontal_movement",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "healer named Elena needs help",
+              "meaning": "NPC dialogue and interaction present in the village",
+              "capability": "quest_delivery",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "adventure_completion",
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "needs three magical flowers",
+              "meaning": "Collect three magical flower items in the world",
+              "capability": "quest_collect",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "quest_collect",
+              "biomes": [
+                "forest",
+                "garden"
+              ],
+              "count": 3,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Collected items appear in the inventory",
+              "meaning": "Inventory system tracking the gathered magical flowers",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "returns to Elena and delivers the flowers",
+              "meaning": "Return items to NPC to finish quest",
+              "capability": "quest_delivery",
+              "status": "planned",
+              "depends_on": [
+                "quest_collect"
+              ],
+              "verification": "adventure_completion",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include NPC dialogue and a clear quest objective",
+              "meaning": "Display NPC dialogue box and active quest tracker",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "Add environmental details and distinct areas to explore",
+              "meaning": "Distinct forest and garden biomes with varied scenery",
+              "capability": "biome_regions",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "biome_regions",
+              "biomes": [
+                "forest",
+                "garden"
+              ],
+              "count": 2,
+              "scope": "game",
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "There should be no enemies or combat",
+              "meaning": "Exclude all enemies and combat mechanics",
+              "capability": "no_combat",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "The game ends when the player successfully delivers the flowers to Elena",
+              "meaning": "Game completion upon quest item delivery to Elena",
+              "capability": "treasure_finish",
+              "status": "planned",
+              "depends_on": [
+                "quest_delivery"
+              ],
+              "verification": "adventure_completion",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "The Woodland Remedy",
+          "meaning": "Top-down adventure genre for the woodland setting",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The Woodland Remedy",
+          "meaning": "Top-down adventure genre for the woodland setting",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "top_down_horizontal_movement",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_cbecfd7d13b8"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "healer named Elena needs help",
+          "meaning": "NPC dialogue and interaction present in the village",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": 1,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "healer named Elena needs help",
+          "meaning": "NPC dialogue and interaction present in the village",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_78f0f1595e8a"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "needs three magical flowers",
+          "meaning": "Collect three magical flower items in the world",
+          "capability": "quest_collect",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "quest_collect",
+          "biomes": [
+            "forest",
+            "garden"
+          ],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "needs three magical flowers",
+          "meaning": "Collect three magical flower items in the world",
+          "capability": "quest_collect",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "quest_collect",
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_308606008c31"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Collected items appear in the inventory",
+          "meaning": "Inventory system tracking the gathered magical flowers",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Collected items appear in the inventory",
+          "meaning": "Inventory system tracking the gathered magical flowers",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_5b247cb52f06"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "returns to Elena and delivers the flowers",
+          "meaning": "Return items to NPC to finish quest",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "depends_on": [
+            "quest_collect"
+          ],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "returns to Elena and delivers the flowers",
+          "meaning": "Return items to NPC to finish quest",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "depends_on": [
+            "quest_collect"
+          ],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_b39f871857e4"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Include NPC dialogue and a clear quest objective",
+          "meaning": "Display NPC dialogue box and active quest tracker",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Include NPC dialogue and a clear quest objective",
+          "meaning": "Display NPC dialogue box and active quest tracker",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_67d9fd21bcb1"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "Add environmental details and distinct areas to explore",
+          "meaning": "Distinct forest and garden biomes with varied scenery",
+          "capability": "biome_regions",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "biome_regions",
+          "biomes": [
+            "forest",
+            "garden"
+          ],
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Add environmental details and distinct areas to explore",
+          "meaning": "Distinct forest and garden biomes with varied scenery",
+          "capability": "biome_regions",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "biome_regions",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_09f75af2973b"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "There should be no enemies or combat",
+          "meaning": "Exclude all enemies and combat mechanics",
+          "capability": "no_combat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "There should be no enemies or combat",
+          "meaning": "Exclude all enemies and combat mechanics",
+          "capability": "no_combat",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_d805222a341e"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "The game ends when the player successfully delivers the flowers to Elena",
+          "meaning": "Game completion upon quest item delivery to Elena",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "depends_on": [
+            "quest_delivery"
+          ],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The game ends when the player successfully delivers the flowers to Elena",
+          "meaning": "Game completion upon quest item delivery to Elena",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "depends_on": [
+            "quest_delivery"
+          ],
+          "verification": "adventure_completion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_d1cded04f232"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

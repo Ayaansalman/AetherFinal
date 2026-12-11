@@ -1,0 +1,4 @@
+{
+  "changes": [],
+  "original_prompt": "Create a vertical 2D platformer.\nThe player must climb an ancient tower using platforms at different heights.\nInclude:\n* Moving platforms.\n* Gaps requiring accurate jumps.\n* Timed hazards.\n* Checkpoints.\n* Increasing difficulty across three sections.\nAvoid a long flat horizontal level. The main challenge should be vertical traversal."
+}

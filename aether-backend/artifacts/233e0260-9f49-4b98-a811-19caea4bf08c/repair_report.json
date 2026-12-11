@@ -1,0 +1,23 @@
+{
+  "attempts": [
+    {
+      "category": "dependency_order",
+      "changes": [
+        {
+          "field": "boss.patterns",
+          "before": [
+            "charge",
+            "volley"
+          ],
+          "after": [
+            "charge",
+            "volley",
+            "slam"
+          ],
+          "reason": "Preserved requested three distinct attacks using registered charge, volley and slam"
+        }
+      ]
+    }
+  ],
+  "maximum": 2
+}

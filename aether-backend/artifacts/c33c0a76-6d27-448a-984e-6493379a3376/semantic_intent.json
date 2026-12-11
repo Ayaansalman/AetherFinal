@@ -1,0 +1,951 @@
+{
+  "genre": "adventure",
+  "loop": "Survive for 60 seconds inside a dangerous arena against incoming enemies while managing health and increasing pressure.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "survive for 60 seconds",
+      "id": "req_b7494b76c168",
+      "meaning": "The player must stay alive for a duration of 60 seconds to win the game.",
+      "capability": "survival_time",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "starts with three health points",
+      "id": "req_fa2a7afca5e7",
+      "meaning": "Player begins with 3 health units.",
+      "capability": "health_damage",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 3,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Enemies enter the arena over time",
+      "id": "req_c689b86bd510",
+      "meaning": "Enemies spawn continuously into the arena.",
+      "capability": "enemy_spawning",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include chasing enemies and ranged enemies",
+      "id": "req_9fbb4d252d1c",
+      "meaning": "Enemies feature chase and shooter behaviors.",
+      "capability": "enemy_roles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Ranged enemies should fire short bursts of projectiles",
+      "id": "req_d39c4358a2c2",
+      "meaning": "Ranged enemies execute structured projectile attack sequences.",
+      "capability": "attack_sequence",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Display remaining health, survival time, and score",
+      "id": "req_c7d1b6651487",
+      "meaning": "UI displays health, timer, and score statistics clearly.",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": false,
+      "category": "presentation"
+    },
+    {
+      "source": "The player loses when health reaches zero.",
+      "id": "req_2797b3242fc7",
+      "meaning": "No inventory mechanics present.",
+      "capability": "no_inventory",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "The player loses when health reaches zero.",
+      "id": "req_69a38a207f8a",
+      "meaning": "No quests present.",
+      "capability": "no_quests",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "The player loses when health reaches zero.",
+      "id": "req_d0d7c24afb24",
+      "meaning": "No NPCs present.",
+      "capability": "no_npcs",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "The player loses when health reaches zero.",
+      "id": "req_eb441ad57f99",
+      "meaning": "No level exit door required.",
+      "capability": "no_exit",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "arena",
+  "loops": [
+    "survival",
+    "combat",
+    "avoidance"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 3,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "survive",
+    "duration_seconds": 60,
+    "scoring": "survival_time",
+    "archetypes": [
+      {
+        "id": "chaser",
+        "name": "Chasing Enemy",
+        "behavior": "chase",
+        "speed": 75,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "ranged",
+        "name": "Ranged Enemy",
+        "behavior": "shooter",
+        "speed": 50,
+        "health": 2,
+        "attack": {
+          "interval_ms": 2000,
+          "shots": 3,
+          "windup_ms": 400,
+          "projectile_speed": 160,
+          "after": "repeat"
+        }
+      }
+    ],
+    "spawns": [
+      {
+        "id": "arena_spawn",
+        "archetypes": [
+          "chaser",
+          "ranged"
+        ],
+        "interval_ms": 2500,
+        "max_alive": 12,
+        "safe_radius": 200
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "requirements.6.source must quote an exact contiguous substring of the original prompt; invalid source: 'no inventory required'"
+          }
+        ],
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Survive for 60 seconds inside a dangerous arena against incoming enemies while managing health and increasing pressure.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "arena",
+          "loops": [
+            "survival",
+            "combat",
+            "avoidance"
+          ],
+          "requirements": [
+            {
+              "source": "survive for 60 seconds",
+              "meaning": "The player must stay alive for a duration of 60 seconds to win the game.",
+              "capability": "survival_time",
+              "status": "planned",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "starts with three health points",
+              "meaning": "Player begins with 3 health units.",
+              "capability": "health_damage",
+              "status": "planned",
+              "count": 3,
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Enemies enter the arena over time",
+              "meaning": "Enemies spawn continuously into the arena.",
+              "capability": "enemy_spawning",
+              "status": "planned",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include chasing enemies and ranged enemies",
+              "meaning": "Enemies feature chase and shooter behaviors.",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Ranged enemies should fire short bursts of projectiles",
+              "meaning": "Ranged enemies execute structured projectile attack sequences.",
+              "capability": "attack_sequence",
+              "status": "planned",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Display remaining health, survival time, and score",
+              "meaning": "UI displays health, timer, and score statistics clearly.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "mandatory": false,
+              "category": "presentation"
+            },
+            {
+              "source": "no inventory required",
+              "meaning": "No inventory mechanics present.",
+              "capability": "no_inventory",
+              "status": "planned",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "no quests required",
+              "meaning": "No quests present.",
+              "capability": "no_quests",
+              "status": "planned",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "no NPCs present",
+              "meaning": "No NPCs present.",
+              "capability": "no_npcs",
+              "status": "planned",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "no exit door",
+              "meaning": "No level exit door required.",
+              "capability": "no_exit",
+              "status": "planned",
+              "mandatory": true,
+              "category": "exclusion"
+            }
+          ],
+          "arcade": null,
+          "gameplay": {
+            "feedback": "clear",
+            "health": 3,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "survive",
+            "duration_seconds": 60,
+            "scoring": "survival_time",
+            "archetypes": [
+              {
+                "id": "chaser",
+                "name": "Chasing Enemy",
+                "behavior": "chase",
+                "speed": 75,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "ranged",
+                "name": "Ranged Enemy",
+                "behavior": "shooter",
+                "speed": 50,
+                "health": 2,
+                "attack": {
+                  "interval_ms": 2000,
+                  "shots": 3,
+                  "windup_ms": 400,
+                  "projectile_speed": 160,
+                  "after": "repeat"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "arena_spawn",
+                "archetypes": [
+                  "chaser",
+                  "ranged"
+                ],
+                "interval_ms": 2500,
+                "max_alive": 12,
+                "safe_radius": 200
+              }
+            ]
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Survive for 60 seconds inside a dangerous arena against incoming enemies while managing health and increasing pressure.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "arena",
+          "loops": [
+            "survival",
+            "combat",
+            "avoidance"
+          ],
+          "requirements": [
+            {
+              "source": "survive for 60 seconds",
+              "meaning": "The player must stay alive for a duration of 60 seconds to win the game.",
+              "capability": "survival_time",
+              "status": "planned",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "starts with three health points",
+              "meaning": "Player begins with 3 health units.",
+              "capability": "health_damage",
+              "status": "planned",
+              "count": 3,
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Enemies enter the arena over time",
+              "meaning": "Enemies spawn continuously into the arena.",
+              "capability": "enemy_spawning",
+              "status": "planned",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include chasing enemies and ranged enemies",
+              "meaning": "Enemies feature chase and shooter behaviors.",
+              "capability": "enemy_roles",
+              "status": "planned",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Ranged enemies should fire short bursts of projectiles",
+              "meaning": "Ranged enemies execute structured projectile attack sequences.",
+              "capability": "attack_sequence",
+              "status": "planned",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Display remaining health, survival time, and score",
+              "meaning": "UI displays health, timer, and score statistics clearly.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "mandatory": false,
+              "category": "presentation"
+            },
+            {
+              "source": "The player loses when health reaches zero.",
+              "meaning": "No inventory mechanics present.",
+              "capability": "no_inventory",
+              "status": "planned",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "The player loses when health reaches zero.",
+              "meaning": "No quests present.",
+              "capability": "no_quests",
+              "status": "planned",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "The player loses when health reaches zero.",
+              "meaning": "No NPCs present.",
+              "capability": "no_npcs",
+              "status": "planned",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "The player loses when health reaches zero.",
+              "meaning": "No level exit door required.",
+              "capability": "no_exit",
+              "status": "planned",
+              "mandatory": true,
+              "category": "exclusion"
+            }
+          ],
+          "arcade": null,
+          "gameplay": {
+            "feedback": "clear",
+            "health": 3,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "survive",
+            "duration_seconds": 60,
+            "scoring": "survival_time",
+            "archetypes": [
+              {
+                "id": "chaser",
+                "name": "Chasing Enemy",
+                "behavior": "chase",
+                "speed": 75,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "ranged",
+                "name": "Ranged Enemy",
+                "behavior": "shooter",
+                "speed": 50,
+                "health": 2,
+                "attack": {
+                  "interval_ms": 2000,
+                  "shots": 3,
+                  "windup_ms": 400,
+                  "projectile_speed": 160,
+                  "after": "repeat"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "arena_spawn",
+                "archetypes": [
+                  "chaser",
+                  "ranged"
+                ],
+                "interval_ms": 2500,
+                "max_alive": 12,
+                "safe_radius": 200
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "survive for 60 seconds",
+          "meaning": "The player must stay alive for a duration of 60 seconds to win the game.",
+          "capability": "survival_time",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "survive for 60 seconds",
+          "meaning": "The player must stay alive for a duration of 60 seconds to win the game.",
+          "capability": "survival_time",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_b7494b76c168",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "starts with three health points",
+          "meaning": "Player begins with 3 health units.",
+          "capability": "health_damage",
+          "status": "planned",
+          "count": 3,
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "starts with three health points",
+          "meaning": "Player begins with 3 health units.",
+          "capability": "health_damage",
+          "status": "planned",
+          "count": 3,
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_fa2a7afca5e7",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Enemies enter the arena over time",
+          "meaning": "Enemies spawn continuously into the arena.",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Enemies enter the arena over time",
+          "meaning": "Enemies spawn continuously into the arena.",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_c689b86bd510",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Include chasing enemies and ranged enemies",
+          "meaning": "Enemies feature chase and shooter behaviors.",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include chasing enemies and ranged enemies",
+          "meaning": "Enemies feature chase and shooter behaviors.",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_9fbb4d252d1c",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Ranged enemies should fire short bursts of projectiles",
+          "meaning": "Ranged enemies execute structured projectile attack sequences.",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Ranged enemies should fire short bursts of projectiles",
+          "meaning": "Ranged enemies execute structured projectile attack sequences.",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_d39c4358a2c2",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Display remaining health, survival time, and score",
+          "meaning": "UI displays health, timer, and score statistics clearly.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "mandatory": false,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Display remaining health, survival time, and score",
+          "meaning": "UI displays health, timer, and score statistics clearly.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "mandatory": false,
+          "category": "presentation",
+          "id": "req_c7d1b6651487",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "no inventory required",
+          "meaning": "No inventory mechanics present.",
+          "capability": "no_inventory",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "no inventory required",
+          "meaning": "No inventory mechanics present.",
+          "capability": "no_inventory",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_698f8cbc3683",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "no quests required",
+          "meaning": "No quests present.",
+          "capability": "no_quests",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "no quests required",
+          "meaning": "No quests present.",
+          "capability": "no_quests",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_9c49465eafa4",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "no NPCs present",
+          "meaning": "No NPCs present.",
+          "capability": "no_npcs",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "no NPCs present",
+          "meaning": "No NPCs present.",
+          "capability": "no_npcs",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_ca8a71c58ec8",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.9",
+        "before": {
+          "source": "no exit door",
+          "meaning": "No level exit door required.",
+          "capability": "no_exit",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "no exit door",
+          "meaning": "No level exit door required.",
+          "capability": "no_exit",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_a044bd77484a",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "survive for 60 seconds",
+          "meaning": "The player must stay alive for a duration of 60 seconds to win the game.",
+          "capability": "survival_time",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "survive for 60 seconds",
+          "meaning": "The player must stay alive for a duration of 60 seconds to win the game.",
+          "capability": "survival_time",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_b7494b76c168",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "starts with three health points",
+          "meaning": "Player begins with 3 health units.",
+          "capability": "health_damage",
+          "status": "planned",
+          "count": 3,
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "starts with three health points",
+          "meaning": "Player begins with 3 health units.",
+          "capability": "health_damage",
+          "status": "planned",
+          "count": 3,
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_fa2a7afca5e7",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Enemies enter the arena over time",
+          "meaning": "Enemies spawn continuously into the arena.",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Enemies enter the arena over time",
+          "meaning": "Enemies spawn continuously into the arena.",
+          "capability": "enemy_spawning",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_c689b86bd510",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Include chasing enemies and ranged enemies",
+          "meaning": "Enemies feature chase and shooter behaviors.",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include chasing enemies and ranged enemies",
+          "meaning": "Enemies feature chase and shooter behaviors.",
+          "capability": "enemy_roles",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_9fbb4d252d1c",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Ranged enemies should fire short bursts of projectiles",
+          "meaning": "Ranged enemies execute structured projectile attack sequences.",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Ranged enemies should fire short bursts of projectiles",
+          "meaning": "Ranged enemies execute structured projectile attack sequences.",
+          "capability": "attack_sequence",
+          "status": "planned",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_d39c4358a2c2",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Display remaining health, survival time, and score",
+          "meaning": "UI displays health, timer, and score statistics clearly.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "mandatory": false,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Display remaining health, survival time, and score",
+          "meaning": "UI displays health, timer, and score statistics clearly.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "mandatory": false,
+          "category": "presentation",
+          "id": "req_c7d1b6651487",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "The player loses when health reaches zero.",
+          "meaning": "No inventory mechanics present.",
+          "capability": "no_inventory",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "The player loses when health reaches zero.",
+          "meaning": "No inventory mechanics present.",
+          "capability": "no_inventory",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_2797b3242fc7",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "The player loses when health reaches zero.",
+          "meaning": "No quests present.",
+          "capability": "no_quests",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "The player loses when health reaches zero.",
+          "meaning": "No quests present.",
+          "capability": "no_quests",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_69a38a207f8a",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "The player loses when health reaches zero.",
+          "meaning": "No NPCs present.",
+          "capability": "no_npcs",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "The player loses when health reaches zero.",
+          "meaning": "No NPCs present.",
+          "capability": "no_npcs",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_d0d7c24afb24",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.9",
+        "before": {
+          "source": "The player loses when health reaches zero.",
+          "meaning": "No level exit door required.",
+          "capability": "no_exit",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "The player loses when health reaches zero.",
+          "meaning": "No level exit door required.",
+          "capability": "no_exit",
+          "status": "planned",
+          "mandatory": true,
+          "category": "exclusion",
+          "id": "req_eb441ad57f99",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

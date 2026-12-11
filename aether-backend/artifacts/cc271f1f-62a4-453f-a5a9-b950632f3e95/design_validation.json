@@ -1,0 +1,424 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "type": "literal_error",
+          "loc": [
+            "objectives",
+            1,
+            "kind"
+          ],
+          "msg": "Input should be 'defeat', 'activate', 'unlock', 'collect', 'survive' or 'time_limit'"
+        }
+      ],
+      "candidate": {
+        "title": "Factory Lockdown",
+        "premise": "Trapped inside an automated factory, the player must navigate machinery rooms, activate security switches, and bypass timed hazards to escape through the locked final gate.",
+        "genre": "platformer",
+        "theme": "industrial",
+        "difficulty": "balanced",
+        "objective": "collect_and_exit",
+        "collectibles_enabled": false,
+        "abilities": [],
+        "checkpoints": true,
+        "moving_platforms": true,
+        "platform_motion": {
+          "axis": "horizontal",
+          "pattern": "sine",
+          "distance": 48,
+          "period_ms": 3000
+        },
+        "player_attack": "stomp",
+        "interactions": [
+          {
+            "trigger": "interact",
+            "section": 2,
+            "door_section": 4,
+            "gate": "alpha_gate",
+            "enable_platforms": false,
+            "disable_hazards": false
+          },
+          {
+            "trigger": "pressure",
+            "section": 6,
+            "door_section": 9,
+            "gate": "beta_gate",
+            "enable_platforms": false,
+            "disable_hazards": false
+          }
+        ],
+        "objectives": [
+          {
+            "kind": "activate",
+            "count": 2,
+            "seconds": 30,
+            "enemy_behavior": null
+          },
+          {
+            "kind": "reach_exit",
+            "count": 1,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "campaign_objectives": [],
+        "slippery": false,
+        "falling_icicles": false,
+        "icicle_trigger": "mixed",
+        "hazard_period_ms": 2000,
+        "timed_hazards": true,
+        "exit_indicator": "pulse",
+        "exit_style": "gate",
+        "collectible": "crystals",
+        "level_count": 1,
+        "topology": "journey",
+        "sections": [
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "hazards"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "exploration"
+          },
+          {
+            "kind": "bridge",
+            "length": 5,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "moving"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "hazards"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 7,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "precision"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "exploration"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 2,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "moving"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 8,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "hazards"
+          }
+        ],
+        "unsupported": [],
+        "design_notes": [
+          "Sword melee combat is approximated using stomp mechanics.",
+          "Multiple sections within the single level layout represent interconnected factory rooms and corridors."
+        ],
+        "requested_features": [
+          {
+            "source": "automated factory",
+            "capability": "factory_environment",
+            "description": "Visual theme set in an industrial automated factory."
+          },
+          {
+            "source": "find and activate two switches",
+            "capability": "switches",
+            "description": "Two functional switches that must be activated to open security doors."
+          },
+          {
+            "source": "Each switch opens its corresponding security door",
+            "capability": "switches",
+            "description": "Linked interaction system connecting switches in earlier sections to doors in later sections."
+          },
+          {
+            "source": "moving platforms",
+            "capability": "moving_platforms",
+            "description": "Platforms traversing paths for puzzle-platformer navigation."
+          },
+          {
+            "source": "timed machinery hazards",
+            "capability": "timed_hazards",
+            "description": "Timed industrial hazard cycles obstructing player progression."
+          },
+          {
+            "source": "pressure plates",
+            "capability": "pressure_plates",
+            "description": "Pressure plate trigger mechanisms used for puzzle activation."
+          },
+          {
+            "source": "No boss fight",
+            "capability": "unsupported",
+            "description": "No boss encounter included in the game design."
+          },
+          {
+            "source": "collectibles",
+            "capability": "collectibles",
+            "description": "Collectibles disabled as requested."
+          }
+        ],
+        "boss": null
+      }
+    },
+    {
+      "attempt": 2,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "title": "Factory Lockdown",
+        "premise": "Trapped inside an automated factory, the player must navigate machinery rooms, activate security switches, and bypass timed hazards to escape through the locked final gate.",
+        "genre": "platformer",
+        "theme": "industrial",
+        "difficulty": "balanced",
+        "objective": "reach_exit",
+        "collectibles_enabled": false,
+        "abilities": [],
+        "checkpoints": true,
+        "moving_platforms": true,
+        "platform_motion": {
+          "axis": "horizontal",
+          "pattern": "sine",
+          "distance": 48,
+          "period_ms": 3000
+        },
+        "player_attack": "stomp",
+        "interactions": [
+          {
+            "trigger": "interact",
+            "section": 2,
+            "door_section": 4,
+            "gate": "alpha_gate",
+            "enable_platforms": false,
+            "disable_hazards": false
+          },
+          {
+            "trigger": "pressure",
+            "section": 6,
+            "door_section": 8,
+            "gate": "beta_gate",
+            "enable_platforms": false,
+            "disable_hazards": false
+          }
+        ],
+        "objectives": [
+          {
+            "kind": "activate",
+            "count": 2,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "campaign_objectives": [],
+        "slippery": false,
+        "falling_icicles": false,
+        "icicle_trigger": "mixed",
+        "hazard_period_ms": 2000,
+        "timed_hazards": true,
+        "exit_indicator": "pulse",
+        "exit_style": "gate",
+        "collectible": "crystals",
+        "level_count": 1,
+        "topology": "journey",
+        "sections": [
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "hazards"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "exploration"
+          },
+          {
+            "kind": "bridge",
+            "length": 5,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "moving"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "hazards"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 7,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "precision"
+          },
+          {
+            "kind": "factory",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": false,
+            "hazards": false,
+            "encounter": "patrol",
+            "challenge": "exploration"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 2,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "moving"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 8,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": false,
+            "hazards": true,
+            "encounter": "patrol",
+            "challenge": "hazards"
+          }
+        ],
+        "unsupported": [],
+        "design_notes": [
+          "Sword melee combat is approximated using stomp mechanics.",
+          "Multiple sections within the single level layout represent interconnected factory rooms and corridors."
+        ],
+        "requested_features": [
+          {
+            "source": "automated factory",
+            "capability": "factory_environment",
+            "description": "Visual theme set in an industrial automated factory."
+          },
+          {
+            "source": "find and activate two switches",
+            "capability": "switches",
+            "description": "Two functional switches that must be activated to open security doors."
+          },
+          {
+            "source": "Each switch opens its corresponding security door",
+            "capability": "switches",
+            "description": "Linked interaction system connecting switches in earlier sections to doors in later sections."
+          },
+          {
+            "source": "moving platforms",
+            "capability": "moving_platforms",
+            "description": "Platforms traversing paths for puzzle-platformer navigation."
+          },
+          {
+            "source": "timed machinery hazards",
+            "capability": "timed_hazards",
+            "description": "Timed industrial hazard cycles obstructing player progression."
+          },
+          {
+            "source": "pressure plates",
+            "capability": "pressure_plates",
+            "description": "Pressure plate trigger mechanisms used for puzzle activation."
+          },
+          {
+            "source": "No boss fight",
+            "capability": "unsupported",
+            "description": "No boss encounter included in the game design."
+          },
+          {
+            "source": "collectibles",
+            "capability": "collectibles",
+            "description": "Collectibles disabled as requested."
+          }
+        ],
+        "boss": null
+      }
+    }
+  ],
+  "maximum_corrections": 1
+}

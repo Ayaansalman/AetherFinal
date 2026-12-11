@@ -1,0 +1,1909 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "horizontal_movement",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Factory Lockdown",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "activate",
+              "amount": 0,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 651.6,
+              "y": 444,
+              "active": false
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1299.6000000000001,
+              "y": 408,
+              "active": false
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 1674,
+              "y": 342,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.586411819101118,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 707.6999999999992,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1341.3000000000013,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1112.3999999999999,
+              "y": 452
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 441
+            },
+            {
+              "x": 1080,
+              "y": 405
+            },
+            {
+              "x": 1656,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 7,
+          "time": 2936.6
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Factory Lockdown",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "activate",
+              "amount": 0,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 651.6,
+              "y": 444,
+              "active": false
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1299.6000000000001,
+              "y": 408,
+              "active": false
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 1674,
+              "y": 342,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.6385654110558656,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 689.2833333333319,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1322.883333333336,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 1112.3999999999999,
+              "y": 452
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 441
+            },
+            {
+              "x": 1080,
+              "y": 405
+            },
+            {
+              "x": 1656,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 137.55555555555557,
+          "y": 480,
+          "vx": 216.66666666666666,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 7,
+          "time": 3453.2
+        }
+      }
+    },
+    {
+      "id": "jump",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Factory Lockdown",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "activate",
+              "amount": 0,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 651.6,
+              "y": 444,
+              "active": false
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1299.6000000000001,
+              "y": 408,
+              "active": false
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 1674,
+              "y": 342,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.9620664110772924,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 721.7833333333331,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1355.3833333333337,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1112.3999999999999,
+              "y": 452
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 441
+            },
+            {
+              "x": 1080,
+              "y": 405
+            },
+            {
+              "x": 1656,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 7,
+          "time": 3803.2
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Factory Lockdown",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "activate",
+              "amount": 0,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 651.6,
+              "y": 444,
+              "active": false
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1299.6000000000001,
+              "y": 408,
+              "active": false
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 1674,
+              "y": 342,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.6596895834532117,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 708.7833333333326,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1342.3833333333346,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1112.3999999999999,
+              "y": 452
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 441
+            },
+            {
+              "x": 1080,
+              "y": 405
+            },
+            {
+              "x": 1656,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 415.1388888888889,
+          "vx": 0,
+          "vy": -306.66666666666686,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 7,
+          "time": 4169.9
+        }
+      }
+    },
+    {
+      "id": "environment_composition",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Factory Lockdown",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "activate",
+              "amount": 0,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 651.6,
+              "y": 444,
+              "active": false
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1299.6000000000001,
+              "y": 408,
+              "active": false
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 1674,
+              "y": 342,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.9384414569144561,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 719.6166666666663,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1353.2166666666672,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1112.3999999999999,
+              "y": 452
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 441
+            },
+            {
+              "x": 1080,
+              "y": 405
+            },
+            {
+              "x": 1656,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 3,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 7,
+          "time": 4503.2
+        }
+      }
+    },
+    {
+      "id": "enemy_patrol",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "method": "Actual decision state, motion or telegraphed projectile attack; controlled player placement",
+        "before": {
+          "id": "L1_enemy_0",
+          "behavior": "patrol",
+          "phase": "idle",
+          "health": 1,
+          "x": 721.7833333333331,
+          "y": 449.3,
+          "vx": -65
+        },
+        "after": {
+          "id": "L1_enemy_0",
+          "behavior": "patrol",
+          "phase": "idle",
+          "health": 1,
+          "x": 708.7833333333326,
+          "y": 449.3,
+          "vx": -65
+        }
+      }
+    },
+    {
+      "id": "moving_platform_motion",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "samples": [
+          [
+            {
+              "x": 481.0268443596146,
+              "y": 441
+            },
+            {
+              "x": 1129.0268443596146,
+              "y": 405
+            },
+            {
+              "x": 1705.0268443596146,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 490.4669092891265,
+              "y": 441
+            },
+            {
+              "x": 1138.4669092891265,
+              "y": 405
+            },
+            {
+              "x": 1714.4669092891265,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 495.84409921662876,
+              "y": 441
+            },
+            {
+              "x": 1143.8440992166288,
+              "y": 405
+            },
+            {
+              "x": 1719.8440992166288,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 492.14032773029817,
+              "y": 441
+            },
+            {
+              "x": 1140.1403277302982,
+              "y": 405
+            },
+            {
+              "x": 1716.1403277302982,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 476.4581357093759,
+              "y": 441
+            },
+            {
+              "x": 1124.458135709376,
+              "y": 405
+            },
+            {
+              "x": 1700.458135709376,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 451.7770876399966,
+              "y": 441
+            },
+            {
+              "x": 1099.7770876399966,
+              "y": 405
+            },
+            {
+              "x": 1675.7770876399966,
+              "y": 369
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "switch_world_effects",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "sources": [
+          "L1_trigger_0"
+        ],
+        "dormant": [
+          {
+            "x": 432,
+            "y": 441
+          },
+          {
+            "x": 1080,
+            "y": 405
+          },
+          {
+            "x": 1656,
+            "y": 369
+          }
+        ],
+        "still": [
+          {
+            "x": 432,
+            "y": 441
+          },
+          {
+            "x": 1080,
+            "y": 405
+          },
+          {
+            "x": 1656,
+            "y": 369
+          }
+        ],
+        "samples": [
+          [
+            {
+              "x": 481.0268443596146,
+              "y": 441
+            },
+            {
+              "x": 1129.0268443596146,
+              "y": 405
+            },
+            {
+              "x": 1705.0268443596146,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 490.4669092891265,
+              "y": 441
+            },
+            {
+              "x": 1138.4669092891265,
+              "y": 405
+            },
+            {
+              "x": 1714.4669092891265,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 495.84409921662876,
+              "y": 441
+            },
+            {
+              "x": 1143.8440992166288,
+              "y": 405
+            },
+            {
+              "x": 1719.8440992166288,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 492.14032773029817,
+              "y": 441
+            },
+            {
+              "x": 1140.1403277302982,
+              "y": 405
+            },
+            {
+              "x": 1716.1403277302982,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 476.4581357093759,
+              "y": 441
+            },
+            {
+              "x": 1124.458135709376,
+              "y": 405
+            },
+            {
+              "x": 1700.458135709376,
+              "y": 369
+            }
+          ],
+          [
+            {
+              "x": 451.7770876399966,
+              "y": 441
+            },
+            {
+              "x": 1099.7770876399966,
+              "y": 405
+            },
+            {
+              "x": 1675.7770876399966,
+              "y": 369
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "timed_hazard_cycle",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "active_samples": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "id": "switch_world_effects",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "source": "L1_trigger_1",
+        "disabled_samples": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": "shared_gate_dependency",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "method": "Real E/pressure/projectile activation, physical door body state and early exit overlap; controlled positions only",
+        "sequence": [
+          {
+            "activated": "L1_trigger_0",
+            "open": false,
+            "collidable": true,
+            "expected_open": false,
+            "exit_blocked": true
+          },
+          {
+            "activated": "L1_trigger_1",
+            "open": true,
+            "collidable": false,
+            "expected_open": true
+          }
+        ],
+        "feedback": {
+          "activate": 4,
+          "impact": 2,
+          "defeat": 2
+        }
+      }
+    },
+    {
+      "id": "switch_door",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "method": "Actual pressure/contact/proximity/key or projectile activation and linked door body removal",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Factory Lockdown",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "activate",
+              "amount": 1,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [],
+            "activate": [
+              "L1_trigger_0"
+            ],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 651.6,
+              "y": 444,
+              "active": true
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1299.6000000000001,
+              "y": 408,
+              "active": false
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 1674,
+              "y": 342,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {
+            "activate": 5,
+            "impact": 2,
+            "defeat": 2
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.7086115309539675,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 693.6166666666654,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1327.216666666669,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": true,
+              "x": 1112.3999999999999,
+              "y": 452
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 488.5086459429713,
+              "y": 441
+            },
+            {
+              "x": 1136.5086459429713,
+              "y": 405
+            },
+            {
+              "x": 1712.5086459429713,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 8,
+          "landedPlatforms": [
+            0,
+            3
+          ],
+          "x": 651.6,
+          "y": 444,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 7,
+          "time": 15302.8
+        }
+      }
+    },
+    {
+      "id": "switch_door",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "method": "Actual pressure/contact/proximity/key or projectile activation and linked door body removal",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Factory Lockdown",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "activate",
+              "amount": 1,
+              "needed": 2,
+              "complete": false,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "unlock",
+              "amount": 0,
+              "needed": 1,
+              "complete": false,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [],
+            "activate": [
+              "L1_trigger_1"
+            ],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 651.6,
+              "y": 444,
+              "active": false
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1299.6000000000001,
+              "y": 408,
+              "active": true
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 1674,
+              "y": 342,
+              "open": false,
+              "collidable": true
+            }
+          ],
+          "feedback": {
+            "activate": 6,
+            "impact": 2,
+            "defeat": 2
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.7223368295271249,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 693.6166666666654,
+              "y": 449.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1327.216666666669,
+              "y": 413.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 1112.3999999999999,
+              "y": 452
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 432,
+              "y": 441
+            },
+            {
+              "x": 1080,
+              "y": 405
+            },
+            {
+              "x": 1656,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 9,
+          "landedPlatforms": [
+            0,
+            6
+          ],
+          "x": 1299.6000000000001,
+          "y": 408,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 7,
+          "time": 15936.1
+        }
+      }
+    },
+    {
+      "id": "objective_locked_exit",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "levelTitle": "Factory Lockdown",
+        "topology": "terraces",
+        "objective": {
+          "type": "reach_exit",
+          "required": 0,
+          "total": 0
+        },
+        "goals": [
+          {
+            "id": "L1_goal_0",
+            "kind": "activate",
+            "amount": 0,
+            "needed": 2,
+            "complete": false,
+            "failed": false
+          },
+          {
+            "id": "L1_goal_1",
+            "kind": "unlock",
+            "amount": 0,
+            "needed": 1,
+            "complete": false,
+            "failed": false
+          }
+        ],
+        "progress": {
+          "defeat": [],
+          "activate": [],
+          "unlock": [],
+          "collect": []
+        },
+        "triggers": [
+          {
+            "id": "L1_trigger_0",
+            "activation": "interact",
+            "x": 651.6,
+            "y": 444,
+            "active": false
+          },
+          {
+            "id": "L1_trigger_1",
+            "activation": "interact",
+            "x": 1299.6000000000001,
+            "y": 408,
+            "active": false
+          }
+        ],
+        "doors": [
+          {
+            "id": "L1_door_0",
+            "x": 1674,
+            "y": 342,
+            "open": false,
+            "collidable": true
+          }
+        ],
+        "feedback": {
+          "activate": 6,
+          "impact": 2,
+          "defeat": 2
+        },
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 476
+        },
+        "exitAlpha": 0.8420311381711696,
+        "exitStyle": "gate",
+        "enemies": [
+          {
+            "id": "L1_enemy_0",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 703.3666666666658,
+            "y": 449.3,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_3",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1336.9666666666683,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [
+          {
+            "active": true,
+            "x": 1112.3999999999999,
+            "y": 452
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 432,
+            "y": 441
+          },
+          {
+            "x": 1080,
+            "y": 405
+          },
+          {
+            "x": 1656,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "industrial",
+        "terrainTexture": "industrial",
+        "generation": 10,
+        "landedPlatforms": [
+          0,
+          7
+        ],
+        "x": 1692,
+        "y": 408,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 7,
+        "time": 16386.1
+      }
+    },
+    {
+      "id": "objective_conditions",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "stage": 0,
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "Factory Lockdown",
+          "topology": "terraces",
+          "objective": {
+            "type": "reach_exit",
+            "required": 0,
+            "total": 0
+          },
+          "goals": [
+            {
+              "id": "L1_goal_0",
+              "kind": "activate",
+              "amount": 2,
+              "needed": 2,
+              "complete": true,
+              "failed": false
+            },
+            {
+              "id": "L1_goal_1",
+              "kind": "unlock",
+              "amount": 1,
+              "needed": 1,
+              "complete": true,
+              "failed": false
+            }
+          ],
+          "progress": {
+            "defeat": [
+              "L1_enemy_3"
+            ],
+            "activate": [
+              "L1_trigger_0",
+              "L1_trigger_1"
+            ],
+            "unlock": [
+              "L1_door_0"
+            ],
+            "collect": []
+          },
+          "triggers": [
+            {
+              "id": "L1_trigger_0",
+              "activation": "interact",
+              "x": 651.6,
+              "y": 444,
+              "active": true
+            },
+            {
+              "id": "L1_trigger_1",
+              "activation": "interact",
+              "x": 1299.6000000000001,
+              "y": 408,
+              "active": true
+            }
+          ],
+          "doors": [
+            {
+              "id": "L1_door_0",
+              "x": 1674,
+              "y": 342,
+              "open": true,
+              "collidable": false
+            }
+          ],
+          "feedback": {
+            "activate": 8,
+            "impact": 3,
+            "defeat": 3
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.5815760890883608,
+          "exitStyle": "gate",
+          "enemies": [
+            {
+              "id": "L1_enemy_0",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 654.6166666666641,
+              "y": 449.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [
+            {
+              "active": false,
+              "x": 1112.3999999999999,
+              "y": 452
+            }
+          ],
+          "movingPlatforms": [
+            {
+              "x": 478.0377472216737,
+              "y": 441
+            },
+            {
+              "x": 1126.0377472216737,
+              "y": 405
+            },
+            {
+              "x": 1702.0377472216737,
+              "y": 369
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "industrial",
+          "terrainTexture": "industrial",
+          "generation": 10,
+          "landedPlatforms": [
+            0,
+            7,
+            3
+          ],
+          "x": 1294.488888888889,
+          "y": 370.55555555555554,
+          "vx": 0,
+          "vy": -208.33333333333334,
+          "grounded": false,
+          "health": 2,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 7,
+          "time": 17136.1
+        }
+      }
+    },
+    {
+      "id": "win_condition",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "levelTitle": "Factory Lockdown",
+        "topology": "terraces",
+        "objective": {
+          "type": "reach_exit",
+          "required": 0,
+          "total": 0
+        },
+        "goals": [
+          {
+            "id": "L1_goal_0",
+            "kind": "activate",
+            "amount": 2,
+            "needed": 2,
+            "complete": true,
+            "failed": false
+          },
+          {
+            "id": "L1_goal_1",
+            "kind": "unlock",
+            "amount": 1,
+            "needed": 1,
+            "complete": true,
+            "failed": false
+          }
+        ],
+        "progress": {
+          "defeat": [
+            "L1_enemy_3"
+          ],
+          "activate": [
+            "L1_trigger_0",
+            "L1_trigger_1"
+          ],
+          "unlock": [
+            "L1_door_0"
+          ],
+          "collect": []
+        },
+        "triggers": [
+          {
+            "id": "L1_trigger_0",
+            "activation": "interact",
+            "x": 651.6,
+            "y": 444,
+            "active": true
+          },
+          {
+            "id": "L1_trigger_1",
+            "activation": "interact",
+            "x": 1299.6000000000001,
+            "y": 408,
+            "active": true
+          }
+        ],
+        "doors": [
+          {
+            "id": "L1_door_0",
+            "x": 1674,
+            "y": 342,
+            "open": true,
+            "collidable": false
+          }
+        ],
+        "feedback": {
+          "activate": 8,
+          "impact": 3,
+          "defeat": 3
+        },
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 476
+        },
+        "exitAlpha": 0.9729609936900132,
+        "exitStyle": "gate",
+        "enemies": [
+          {
+            "id": "L1_enemy_0",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 626.4499999999964,
+            "y": 449.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [
+          {
+            "active": false,
+            "x": 1112.3999999999999,
+            "y": 452
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 425.31017835087,
+            "y": 441
+          },
+          {
+            "x": 1073.31017835087,
+            "y": 405
+          },
+          {
+            "x": 1649.31017835087,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "industrial",
+        "terrainTexture": "industrial",
+        "generation": 10,
+        "landedPlatforms": [
+          0,
+          7,
+          3
+        ],
+        "x": 1692,
+        "y": 396.6111111111111,
+        "vx": 0,
+        "vy": 18.333333333333332,
+        "grounded": false,
+        "health": 2,
+        "crystals": 0,
+        "state": "won",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "fall",
+        "seed": 7,
+        "time": 17636.1
+      }
+    },
+    {
+      "id": "restart_reset",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "levelTitle": "Factory Lockdown",
+        "topology": "terraces",
+        "objective": {
+          "type": "reach_exit",
+          "required": 0,
+          "total": 0
+        },
+        "goals": [
+          {
+            "id": "L1_goal_0",
+            "kind": "activate",
+            "amount": 0,
+            "needed": 2,
+            "complete": false,
+            "failed": false
+          },
+          {
+            "id": "L1_goal_1",
+            "kind": "unlock",
+            "amount": 0,
+            "needed": 1,
+            "complete": false,
+            "failed": false
+          }
+        ],
+        "progress": {
+          "defeat": [],
+          "activate": [],
+          "unlock": [],
+          "collect": []
+        },
+        "triggers": [
+          {
+            "id": "L1_trigger_0",
+            "activation": "interact",
+            "x": 651.6,
+            "y": 444,
+            "active": false
+          },
+          {
+            "id": "L1_trigger_1",
+            "activation": "interact",
+            "x": 1299.6000000000001,
+            "y": 408,
+            "active": false
+          }
+        ],
+        "doors": [
+          {
+            "id": "L1_door_0",
+            "x": 1674,
+            "y": 342,
+            "open": false,
+            "collidable": true
+          }
+        ],
+        "feedback": {
+          "activate": 8,
+          "impact": 3,
+          "defeat": 3
+        },
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 476
+        },
+        "exitAlpha": 0.9837792553891278,
+        "exitStyle": "gate",
+        "enemies": [
+          {
+            "id": "L1_enemy_0",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 718.533333333333,
+            "y": 449.3,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_3",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1352.133333333334,
+            "y": 413.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [
+          {
+            "active": true,
+            "x": 1112.3999999999999,
+            "y": 452
+          }
+        ],
+        "movingPlatforms": [
+          {
+            "x": 432,
+            "y": 441
+          },
+          {
+            "x": 1080,
+            "y": 405
+          },
+          {
+            "x": 1656,
+            "y": 369
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "industrial",
+        "terrainTexture": "industrial",
+        "generation": 11,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 7,
+        "time": 17902.7
+      }
+    },
+    {
+      "id": "canvas_and_assets",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": {
+        "missing": [],
+        "http_failures": []
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": []
+    }
+  ],
+  "page_errors": [],
+  "screenshot": "gameplay.png",
+  "scope": "Controlled-position functional browser verification, not autonomous completion or enjoyment assessment."
+}

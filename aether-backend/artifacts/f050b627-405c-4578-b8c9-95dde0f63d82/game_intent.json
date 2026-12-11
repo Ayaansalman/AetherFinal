@@ -1,0 +1,189 @@
+{
+  "original_prompt": "Create a Flappy Bird-style game called Neon Flap.\nGameplay:\n* The player controls a flying character.\n* Pressing Space or tapping applies an upward impulse.\n* Gravity continuously pulls the player down.\n* The player must navigate through gaps between obstacles.\n* Each successfully crossed gap increases the score.\n* Collision ends the game.\n* The player can restart immediately.\nVisual design:\n* Neon futuristic environment.\n* Distinct obstacle colors and background elements.\n* Make the obstacle spacing and difficulty progressively more challenging.\nKeep the controls simple and responsive.",
+  "genre": "runner",
+  "control": "flap",
+  "endless": true,
+  "semantic": {
+    "genre": "runner",
+    "loop": "flap through obstacles in a neon futuristic environment, scoring per gap crossed, with rapid restart upon collision",
+    "control": "flap",
+    "requirements": [
+      {
+        "source": "The player controls a flying character.",
+        "id": "req_ae53b537e796",
+        "meaning": "Flying character with flap impulse capability",
+        "capability": "flap",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "repeatable_flap",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Pressing Space or tapping applies an upward impulse.",
+        "id": "req_bed9a15ca34f",
+        "meaning": "Flap input applies upward impulse",
+        "capability": "auto_run",
+        "status": "planned",
+        "depends_on": [
+          "flap"
+        ],
+        "verification": "runner_input",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Gravity continuously pulls the player down.",
+        "id": "req_36e17432ab4f",
+        "meaning": "Constant downward gravity pulling the player character",
+        "capability": "endless_obstacles",
+        "status": "planned",
+        "depends_on": [
+          "flap"
+        ],
+        "verification": "endless_bounded_state",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "The player must navigate through gaps between obstacles.",
+        "id": "req_dc0fd23d3fd9",
+        "meaning": "Endless obstacles with gaps for navigation",
+        "capability": "endless_obstacles",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "endless_bounded_state",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Each successfully crossed gap increases the score.",
+        "id": "req_fa8cb28a932b",
+        "meaning": "Gap crossing awards score increment",
+        "capability": "gap_score",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "score_once",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Collision ends the game.",
+        "id": "req_17cc8c472ade",
+        "meaning": "Collision with obstacles results in game over state",
+        "capability": "restart",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "rapid_restart",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "The player can restart immediately.",
+        "id": "req_10781a6763ec",
+        "meaning": "Rapid restart capability after game over",
+        "capability": "restart",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "rapid_restart",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Neon futuristic environment.",
+        "id": "req_8f6937beb737",
+        "meaning": "Neon visual theme presentation",
+        "capability": "visual_theme",
+        "status": "planned",
+        "depends_on": [],
+        "verification": null,
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "presentation"
+      },
+      {
+        "source": "Distinct obstacle colors and background elements.",
+        "id": "req_a8f14df75394",
+        "meaning": "Distinct colors for obstacles and background",
+        "capability": "visual_theme",
+        "status": "planned",
+        "depends_on": [],
+        "verification": null,
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": false,
+        "category": "presentation"
+      },
+      {
+        "source": "Make the obstacle spacing and difficulty progressively more challenging.",
+        "id": "req_476994909882",
+        "meaning": "Progressive difficulty scaling for obstacle spacing",
+        "capability": "endless_obstacles",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "endless_bounded_state",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      },
+      {
+        "source": "Keep the controls simple and responsive.",
+        "id": "req_f866e6c253a4",
+        "meaning": "Responsive input handling for flap controls",
+        "capability": "flap",
+        "status": "planned",
+        "depends_on": [],
+        "verification": "repeatable_flap",
+        "biomes": [],
+        "count": null,
+        "scope": "game",
+        "mandatory": true,
+        "category": "mechanic"
+      }
+    ],
+    "arcade": {
+      "difficulty": "medium",
+      "progression": "gradual",
+      "theme": "neon",
+      "player": "bird",
+      "endless": true,
+      "exclusions": [
+        "spike"
+      ]
+    },
+    "perspective": "side_scrolling",
+    "structure": "endless",
+    "loops": [
+      "survival",
+      "avoidance",
+      "collection"
+    ],
+    "gameplay": null
+  }
+}

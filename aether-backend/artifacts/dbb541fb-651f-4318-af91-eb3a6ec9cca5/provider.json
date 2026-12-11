@@ -1,0 +1,57 @@
+{
+  "provider": "OpenAICompatProvider",
+  "model": "gemini-3.5-flash-lite",
+  "live": true,
+  "intent_bindings": [],
+  "validation_attempts": [
+    {
+      "attempt": 1,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "genre": "runner",
+        "title": "Neon Overdrive",
+        "mode": "ground",
+        "theme": "neon",
+        "player": "robot",
+        "visual_style": "pixel",
+        "difficulty": "hard",
+        "progression": "gradual",
+        "challenge": {
+          "patterns": [
+            "single",
+            "rhythm",
+            "escalation",
+            "mixed",
+            "recovery"
+          ],
+          "recovery": 0.5,
+          "spacing": 1.4,
+          "precision": 0.6,
+          "transition": 50.0,
+          "sequence_length": 5,
+          "rest_every": 4
+        },
+        "exclusions": [
+          "barrier"
+        ],
+        "endless": true,
+        "finish_distance": 10000.0,
+        "speed": 300.0,
+        "max_speed": 420.0,
+        "acceleration": 2.0,
+        "gravity": 1600.0,
+        "jump_impulse": 600.0,
+        "flap_impulse": 310.0,
+        "gap_height": 200.0,
+        "obstacles": [
+          "spike",
+          "gap",
+          "laser"
+        ],
+        "scoring": "distance",
+        "unsupported": []
+      }
+    }
+  ]
+}

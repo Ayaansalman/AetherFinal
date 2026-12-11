@@ -1,0 +1,11 @@
+{
+  "changes": [
+    {
+      "field": "quest.text",
+      "before": "Find the iron wrench near the north cottages.",
+      "after": "Find Iron Wrench",
+      "reason": "Removed spatial claim not represented by a placed actor"
+    }
+  ],
+  "scope": "Bounded explicit feature/resource guards, not general semantic fidelity certification"
+}

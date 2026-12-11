@@ -1,0 +1,188 @@
+{
+  "genre": "adventure",
+  "title": "Crypt of the Ancient Relic",
+  "premise": "Explore the ancient crypt, defeat skeleton guards, collect the hidden key to unlock the sealed chamber, and retrieve the magical relic.",
+  "theme": "dark",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "layout": "chambers",
+      "regions": [
+        {
+          "id": "crypt_halls",
+          "name": "Crypt Halls",
+          "biome": "dark",
+          "x": 1,
+          "y": 1,
+          "width": 46,
+          "height": 30,
+          "slippery": false
+        }
+      ],
+      "name": "Ancient Crypt",
+      "environment": "dungeon"
+    }
+  ],
+  "actors": [
+    {
+      "region": "crypt_halls",
+      "id": "crypt_entrance",
+      "kind": "landmark",
+      "name": "Crypt Entrance",
+      "area": 0,
+      "role": "Starting point",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "region": "crypt_halls",
+      "id": "crypt_key",
+      "kind": "item",
+      "name": "Crypt Key",
+      "area": 0,
+      "role": "Unlocks the sealed chamber",
+      "item": "crypt_key",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "region": "crypt_halls",
+      "id": "sealed_chamber_door",
+      "kind": "door",
+      "name": "Sealed Chamber Door",
+      "area": 0,
+      "role": "Blocks the path to the inner sanctum",
+      "item": "crypt_key",
+      "quantity": 1,
+      "requires": [
+        "crypt_key"
+      ],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "region": "crypt_halls",
+      "id": "magical_relic",
+      "kind": "treasure",
+      "name": "Magical Relic",
+      "area": 0,
+      "role": "Final quest objective",
+      "item": "magical_relic",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "explore",
+      "target": "crypt_entrance",
+      "count": 1,
+      "text": "Explore the ancient crypt and navigate its halls.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "crypt_key",
+      "count": 1,
+      "text": "Discover the hidden key within the crypt.",
+      "item": "crypt_key",
+      "delivery_items": {}
+    },
+    {
+      "kind": "unlock",
+      "target": "sealed_chamber_door",
+      "count": 1,
+      "text": "Unlock the sealed chamber using the crypt key.",
+      "item": "crypt_key",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "magical_relic",
+      "count": 1,
+      "text": "Claim the magical relic to complete your adventure.",
+      "item": "magical_relic",
+      "delivery_items": {}
+    }
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 5,
+    "invulnerability_ms": 1000,
+    "player_attack": true,
+    "outcome": "quests",
+    "duration_seconds": null,
+    "scoring": "none",
+    "archetypes": [
+      {
+        "id": "skeleton_guard",
+        "name": "Skeleton Guard",
+        "behavior": "chase",
+        "speed": 60,
+        "health": 3,
+        "attack": null
+      }
+    ],
+    "spawns": [
+      {
+        "id": "crypt_spawns",
+        "archetypes": [
+          "skeleton_guard"
+        ],
+        "interval_ms": 3000,
+        "max_alive": 6,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "combat": true,
+  "unsupported": []
+}

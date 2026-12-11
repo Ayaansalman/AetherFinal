@@ -1,0 +1,670 @@
+{
+  "genre": "platformer",
+  "loop": "Boss battle against The Last Knight in a single arena",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "one-on-one boss fight called The Last Knight",
+      "id": "req_c5cb8e38749f",
+      "meaning": "Boss duel against The Last Knight",
+      "capability": "boss_duel",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "boss_duel",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The boss has a visible health bar",
+      "id": "req_438e39faf57c",
+      "meaning": "Boss health bar displayed during combat",
+      "capability": "boss_health_bar",
+      "status": "planned",
+      "depends_on": [
+        "boss_duel"
+      ],
+      "verification": "boss_arena",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The boss can perform a charging attack, a projectile volley, and a heavy slam",
+      "id": "req_c945b56a4924",
+      "meaning": "Boss executes charging, projectile volley, and slam patterns",
+      "capability": "boss_patterns",
+      "status": "planned",
+      "depends_on": [
+        "boss_duel"
+      ],
+      "verification": "boss_volley",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The only way to win is to reduce the boss's health to zero",
+      "id": "req_8009165cc314",
+      "meaning": "Victory achieved by depleting boss health",
+      "capability": "boss_defeat",
+      "status": "planned",
+      "depends_on": [
+        "boss_health_bar"
+      ],
+      "verification": "boss_duel",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player has an attack ability using the available combat controls",
+      "id": "req_facb7fec588e",
+      "meaning": "Player can attack the boss using combat controls",
+      "capability": "projectile_attack",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "player_attack_damage",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "No collectibles",
+      "id": "req_e322084faa34",
+      "meaning": "Exclusion of all collectibles",
+      "capability": "no_collectibles",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 0,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "No quests",
+      "id": "req_a31d6aa97f5a",
+      "meaning": "Exclusion of all quests",
+      "capability": "no_quests",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 0,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "No NPCs",
+      "id": "req_3ef492d8a0ce",
+      "meaning": "Exclusion of all non-player characters",
+      "capability": "no_npcs",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 0,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "No exit gate",
+      "id": "req_f71c0dad01a9",
+      "meaning": "Exclusion of exit gates",
+      "capability": "no_exit",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 0,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "No additional levels",
+      "id": "req_6201e01d180f",
+      "meaning": "Single level arena gameplay",
+      "capability": "single_level",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "arena",
+  "loops": [
+    "combat",
+    "boss",
+    "survival"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Boss battle against The Last Knight in a single arena",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "arena",
+          "loops": [
+            "combat",
+            "boss",
+            "survival"
+          ],
+          "gameplay": null,
+          "arcade": null,
+          "requirements": [
+            {
+              "source": "one-on-one boss fight called The Last Knight",
+              "id": null,
+              "meaning": "Boss duel against The Last Knight",
+              "capability": "boss_duel",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "boss_duel",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The boss has a visible health bar",
+              "id": null,
+              "meaning": "Boss health bar displayed during combat",
+              "capability": "boss_health_bar",
+              "status": "planned",
+              "depends_on": [
+                "boss_duel"
+              ],
+              "verification": "boss_arena",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The boss can perform a charging attack, a projectile volley, and a heavy slam",
+              "id": null,
+              "meaning": "Boss executes charging, projectile volley, and slam patterns",
+              "capability": "boss_patterns",
+              "status": "planned",
+              "depends_on": [
+                "boss_duel"
+              ],
+              "verification": "boss_volley",
+              "biomes": [],
+              "count": 3,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The only way to win is to reduce the boss's health to zero",
+              "id": null,
+              "meaning": "Victory achieved by depleting boss health",
+              "capability": "boss_defeat",
+              "status": "planned",
+              "depends_on": [
+                "boss_health_bar"
+              ],
+              "verification": "boss_duel",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The player has an attack ability using the available combat controls",
+              "id": null,
+              "meaning": "Player can attack the boss using combat controls",
+              "capability": "projectile_attack",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "player_attack_damage",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "No collectibles",
+              "id": null,
+              "meaning": "Exclusion of all collectibles",
+              "capability": "no_collectibles",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": 0,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "No quests",
+              "id": null,
+              "meaning": "Exclusion of all quests",
+              "capability": "no_quests",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": 0,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "No NPCs",
+              "id": null,
+              "meaning": "Exclusion of all non-player characters",
+              "capability": "no_npcs",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": 0,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "No exit gate",
+              "id": null,
+              "meaning": "Exclusion of exit gates",
+              "capability": "no_exit",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": 0,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            },
+            {
+              "source": "No additional levels",
+              "id": null,
+              "meaning": "Single level arena gameplay",
+              "capability": "single_level",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [],
+              "count": 1,
+              "scope": "game",
+              "mandatory": true,
+              "category": "exclusion"
+            }
+          ]
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "one-on-one boss fight called The Last Knight",
+          "id": null,
+          "meaning": "Boss duel against The Last Knight",
+          "capability": "boss_duel",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "boss_duel",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "one-on-one boss fight called The Last Knight",
+          "id": "req_c5cb8e38749f",
+          "meaning": "Boss duel against The Last Knight",
+          "capability": "boss_duel",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "boss_duel",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "The boss has a visible health bar",
+          "id": null,
+          "meaning": "Boss health bar displayed during combat",
+          "capability": "boss_health_bar",
+          "status": "planned",
+          "depends_on": [
+            "boss_duel"
+          ],
+          "verification": "boss_arena",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The boss has a visible health bar",
+          "id": "req_438e39faf57c",
+          "meaning": "Boss health bar displayed during combat",
+          "capability": "boss_health_bar",
+          "status": "planned",
+          "depends_on": [
+            "boss_duel"
+          ],
+          "verification": "boss_arena",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "The boss can perform a charging attack, a projectile volley, and a heavy slam",
+          "id": null,
+          "meaning": "Boss executes charging, projectile volley, and slam patterns",
+          "capability": "boss_patterns",
+          "status": "planned",
+          "depends_on": [
+            "boss_duel"
+          ],
+          "verification": "boss_volley",
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The boss can perform a charging attack, a projectile volley, and a heavy slam",
+          "id": "req_c945b56a4924",
+          "meaning": "Boss executes charging, projectile volley, and slam patterns",
+          "capability": "boss_patterns",
+          "status": "planned",
+          "depends_on": [
+            "boss_duel"
+          ],
+          "verification": "boss_volley",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "The only way to win is to reduce the boss's health to zero",
+          "id": null,
+          "meaning": "Victory achieved by depleting boss health",
+          "capability": "boss_defeat",
+          "status": "planned",
+          "depends_on": [
+            "boss_health_bar"
+          ],
+          "verification": "boss_duel",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The only way to win is to reduce the boss's health to zero",
+          "id": "req_8009165cc314",
+          "meaning": "Victory achieved by depleting boss health",
+          "capability": "boss_defeat",
+          "status": "planned",
+          "depends_on": [
+            "boss_health_bar"
+          ],
+          "verification": "boss_duel",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "The player has an attack ability using the available combat controls",
+          "id": null,
+          "meaning": "Player can attack the boss using combat controls",
+          "capability": "projectile_attack",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "player_attack_damage",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The player has an attack ability using the available combat controls",
+          "id": "req_facb7fec588e",
+          "meaning": "Player can attack the boss using combat controls",
+          "capability": "projectile_attack",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "player_attack_damage",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "No collectibles",
+          "id": null,
+          "meaning": "Exclusion of all collectibles",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 0,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "No collectibles",
+          "id": "req_e322084faa34",
+          "meaning": "Exclusion of all collectibles",
+          "capability": "no_collectibles",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 0,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "No quests",
+          "id": null,
+          "meaning": "Exclusion of all quests",
+          "capability": "no_quests",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 0,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "No quests",
+          "id": "req_a31d6aa97f5a",
+          "meaning": "Exclusion of all quests",
+          "capability": "no_quests",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 0,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "No NPCs",
+          "id": null,
+          "meaning": "Exclusion of all non-player characters",
+          "capability": "no_npcs",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 0,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "No NPCs",
+          "id": "req_3ef492d8a0ce",
+          "meaning": "Exclusion of all non-player characters",
+          "capability": "no_npcs",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 0,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "No exit gate",
+          "id": null,
+          "meaning": "Exclusion of exit gates",
+          "capability": "no_exit",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 0,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "No exit gate",
+          "id": "req_f71c0dad01a9",
+          "meaning": "Exclusion of exit gates",
+          "capability": "no_exit",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 0,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.9",
+        "before": {
+          "source": "No additional levels",
+          "id": null,
+          "meaning": "Single level arena gameplay",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": 1,
+          "scope": "game",
+          "mandatory": true,
+          "category": "exclusion"
+        },
+        "after": {
+          "source": "No additional levels",
+          "id": "req_6201e01d180f",
+          "meaning": "Single level arena gameplay",
+          "capability": "single_level",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

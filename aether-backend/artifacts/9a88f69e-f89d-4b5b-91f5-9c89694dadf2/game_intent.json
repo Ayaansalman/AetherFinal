@@ -1,0 +1,202 @@
+{
+  "original_prompt": "Create a top-down bullet-survival game called Last Stand.\n\nI control a character with exactly 3 health points. Enemies continuously spawn at random valid locations around the arena.\n\nEach enemy is randomly assigned one of two behaviors:\n\n- Chaser: Pursues me and deals damage on contact.\n- Shooter: Stays at a distance, fires exactly 5 bullets with 1 second between shots, and disappears immediately after firing the fifth bullet.\n\nI must dodge enemies and projectiles for as long as possible. My score is the number of seconds I survive.\n\nMake enemies gradually spawn more frequently as time passes.\n\nThe game ends only when my health reaches zero.\n\nDo not include inventory, quests, collectibles, NPC conversations, or exit gates.\n\nUse proper animated sprites, projectile effects, damage feedback, and a visually appealing futuristic arena.",
+  "genre": "adventure",
+  "setting": "dark",
+  "gameplay": {
+    "combat": true,
+    "quests": []
+  },
+  "areas": [
+    {
+      "layout": "open",
+      "regions": [],
+      "name": "Futuristic Arena",
+      "environment": "dungeon"
+    }
+  ],
+  "unsupported": [
+    "inventory",
+    "quests",
+    "collectibles",
+    "npc conversations",
+    "exit gates"
+  ],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "initial_latency_ms": 2404,
+    "normalizations": [
+      {
+        "field": "gameplay",
+        "before": {
+          "feedback": "clear",
+          "health": 3,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "endless",
+          "duration_seconds": null,
+          "scoring": "survival_time",
+          "archetypes": [
+            {
+              "id": "chaser",
+              "name": "Chaser",
+              "behavior": "chase",
+              "speed": 85,
+              "health": 1,
+              "attack": null
+            },
+            {
+              "id": "shooter",
+              "name": "Shooter",
+              "behavior": "shooter",
+              "speed": 40,
+              "health": 1,
+              "attack": {
+                "interval_ms": 1000,
+                "shots": 5,
+                "windup_ms": 300,
+                "projectile_speed": 200,
+                "after": "despawn"
+              }
+            }
+          ],
+          "spawns": [
+            {
+              "id": "arena_spawn",
+              "archetypes": [
+                "chaser",
+                "shooter"
+              ],
+              "interval_ms": 2000,
+              "max_alive": 25,
+              "safe_radius": 200
+            }
+          ]
+        },
+        "after": {
+          "feedback": "clear",
+          "health": 3,
+          "invulnerability_ms": 1000,
+          "player_attack": false,
+          "outcome": "endless",
+          "duration_seconds": null,
+          "scoring": "survival_time",
+          "archetypes": [
+            {
+              "id": "chaser",
+              "name": "Chaser",
+              "behavior": "chase",
+              "speed": 85,
+              "health": 1,
+              "attack": null
+            },
+            {
+              "id": "shooter",
+              "name": "Shooter",
+              "behavior": "shooter",
+              "speed": 40,
+              "health": 1,
+              "attack": {
+                "interval_ms": 1000,
+                "shots": 5,
+                "windup_ms": 300,
+                "projectile_speed": 200,
+                "after": "despawn"
+              }
+            }
+          ],
+          "spawns": [
+            {
+              "id": "arena_spawn",
+              "archetypes": [
+                "chaser",
+                "shooter"
+              ],
+              "interval_ms": 2500,
+              "max_alive": 20,
+              "safe_radius": 200
+            }
+          ]
+        },
+        "reason": "Typed semantic behavior contract binds construction"
+      }
+    ],
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "title": "Last Stand",
+          "premise": "Survive as long as possible by dodging continuously spawning chasers and shooters in a futuristic arena, accumulating a survival time score until health reaches zero.",
+          "theme": "dark",
+          "art_style": "ninja_adventure",
+          "areas": [
+            {
+              "name": "Futuristic Arena",
+              "environment": "dungeon",
+              "layout": "open"
+            }
+          ],
+          "actors": [],
+          "quests": [],
+          "combat": true,
+          "gameplay": {
+            "feedback": "clear",
+            "health": 3,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "endless",
+            "duration_seconds": null,
+            "scoring": "survival_time",
+            "archetypes": [
+              {
+                "id": "chaser",
+                "name": "Chaser",
+                "behavior": "chase",
+                "speed": 85,
+                "health": 1,
+                "attack": null
+              },
+              {
+                "id": "shooter",
+                "name": "Shooter",
+                "behavior": "shooter",
+                "speed": 40,
+                "health": 1,
+                "attack": {
+                  "interval_ms": 1000,
+                  "shots": 5,
+                  "windup_ms": 300,
+                  "projectile_speed": 200,
+                  "after": "despawn"
+                }
+              }
+            ],
+            "spawns": [
+              {
+                "id": "arena_spawn",
+                "archetypes": [
+                  "chaser",
+                  "shooter"
+                ],
+                "interval_ms": 2000,
+                "max_alive": 25,
+                "safe_radius": 200
+              }
+            ]
+          },
+          "unsupported": [
+            "inventory",
+            "quests",
+            "collectibles",
+            "npc conversations",
+            "exit gates"
+          ]
+        }
+      }
+    ]
+  }
+}

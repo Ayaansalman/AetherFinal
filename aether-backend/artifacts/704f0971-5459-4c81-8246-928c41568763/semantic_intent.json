@@ -1,0 +1,481 @@
+{
+  "genre": "platformer",
+  "loop": "Industrial puzzle-platforming with switch-activated doors, moving platforms, pressure plates, and timed hazards leading to a difficult final section.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "Create a 2D industrial puzzle-platformer.",
+      "id": "req_c5045a11b8a7",
+      "meaning": "Manual run and jump platformer controls in an industrial setting",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "mandatory_route_edges",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player must activate multiple switches.",
+      "id": "req_ea2463d356c2",
+      "meaning": "Multiple switches linked to corresponding gates",
+      "capability": "switch_gate",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "shared_gate_dependency",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include pressure plates and moving platforms.",
+      "id": "req_40341c1b114e",
+      "meaning": "Moving platforms traversing routes for traversal",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "moving_platform_motion",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Add timed machinery hazards.",
+      "id": "req_02f7761f161c",
+      "meaning": "Timed industrial hazard cycles",
+      "capability": "falling_icicles",
+      "status": "approximated",
+      "depends_on": [],
+      "verification": "falling_icicle_cycle",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "avoidance",
+    "interaction"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "requirements.1.source must quote an exact contiguous substring of the original prompt; invalid source: 'The player must activate multiple switches. Switches control different doors'"
+          }
+        ],
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Industrial puzzle-platforming with switch-activated doors, moving platforms, pressure plates, and timed hazards leading to a difficult final section.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "avoidance",
+            "interaction"
+          ],
+          "requirements": [
+            {
+              "source": "Create a 2D industrial puzzle-platformer",
+              "meaning": "Manual run and jump platformer controls in an industrial setting",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The player must activate multiple switches. Switches control different doors",
+              "meaning": "Multiple switches linked to corresponding gates",
+              "capability": "switch_gate",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "shared_gate_dependency",
+              "biomes": [],
+              "count": 3,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include pressure plates and moving platforms",
+              "meaning": "Moving platforms traversing routes for traversal",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "moving_platform_motion",
+              "biomes": [],
+              "count": 2,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Add timed machinery hazards",
+              "meaning": "Timed industrial hazard cycles",
+              "capability": "falling_icicles",
+              "status": "approximated",
+              "depends_on": [],
+              "verification": "falling_icicle_cycle",
+              "biomes": [],
+              "count": 4,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Industrial puzzle-platforming with switch-activated doors, moving platforms, pressure plates, and timed hazards leading to a difficult final section.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "avoidance",
+            "interaction"
+          ],
+          "requirements": [
+            {
+              "source": "Create a 2D industrial puzzle-platformer.",
+              "meaning": "Manual run and jump platformer controls in an industrial setting",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "biomes": [],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The player must activate multiple switches.",
+              "meaning": "Multiple switches linked to corresponding gates",
+              "capability": "switch_gate",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "shared_gate_dependency",
+              "biomes": [],
+              "count": 3,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Include pressure plates and moving platforms.",
+              "meaning": "Moving platforms traversing routes for traversal",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "moving_platform_motion",
+              "biomes": [],
+              "count": 2,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Add timed machinery hazards.",
+              "meaning": "Timed industrial hazard cycles",
+              "capability": "falling_icicles",
+              "status": "approximated",
+              "depends_on": [],
+              "verification": "falling_icicle_cycle",
+              "biomes": [],
+              "count": 4,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            }
+          ],
+          "arcade": null,
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "Create a 2D industrial puzzle-platformer",
+          "meaning": "Manual run and jump platformer controls in an industrial setting",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Create a 2D industrial puzzle-platformer",
+          "meaning": "Manual run and jump platformer controls in an industrial setting",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_5f81e89bf509"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "The player must activate multiple switches. Switches control different doors",
+          "meaning": "Multiple switches linked to corresponding gates",
+          "capability": "switch_gate",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "shared_gate_dependency",
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The player must activate multiple switches. Switches control different doors",
+          "meaning": "Multiple switches linked to corresponding gates",
+          "capability": "switch_gate",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "shared_gate_dependency",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_8993eb504f23"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Include pressure plates and moving platforms",
+          "meaning": "Moving platforms traversing routes for traversal",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include pressure plates and moving platforms",
+          "meaning": "Moving platforms traversing routes for traversal",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_9b82ad324209"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Add timed machinery hazards",
+          "meaning": "Timed industrial hazard cycles",
+          "capability": "falling_icicles",
+          "status": "approximated",
+          "depends_on": [],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": 4,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Add timed machinery hazards",
+          "meaning": "Timed industrial hazard cycles",
+          "capability": "falling_icicles",
+          "status": "approximated",
+          "depends_on": [],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_85437fb976d1"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "Create a 2D industrial puzzle-platformer.",
+          "meaning": "Manual run and jump platformer controls in an industrial setting",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Create a 2D industrial puzzle-platformer.",
+          "meaning": "Manual run and jump platformer controls in an industrial setting",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_c5045a11b8a7"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "The player must activate multiple switches.",
+          "meaning": "Multiple switches linked to corresponding gates",
+          "capability": "switch_gate",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "shared_gate_dependency",
+          "biomes": [],
+          "count": 3,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The player must activate multiple switches.",
+          "meaning": "Multiple switches linked to corresponding gates",
+          "capability": "switch_gate",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "shared_gate_dependency",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_ea2463d356c2"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Include pressure plates and moving platforms.",
+          "meaning": "Moving platforms traversing routes for traversal",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": 2,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Include pressure plates and moving platforms.",
+          "meaning": "Moving platforms traversing routes for traversal",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "moving_platform_motion",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_40341c1b114e"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Add timed machinery hazards.",
+          "meaning": "Timed industrial hazard cycles",
+          "capability": "falling_icicles",
+          "status": "approximated",
+          "depends_on": [],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": 4,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Add timed machinery hazards.",
+          "meaning": "Timed industrial hazard cycles",
+          "capability": "falling_icicles",
+          "status": "approximated",
+          "depends_on": [],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_02f7761f161c"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

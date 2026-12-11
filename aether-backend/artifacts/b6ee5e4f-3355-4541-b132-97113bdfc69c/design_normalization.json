@@ -1,0 +1,163 @@
+{
+  "changes": [
+    {
+      "field": "game.interactions.0",
+      "before": {
+        "trigger": "interact",
+        "section": 2,
+        "door_section": 5,
+        "gate": "factory_gate",
+        "enable_platforms": true,
+        "disable_hazards": false
+      },
+      "after": {
+        "trigger": "interact",
+        "section": 2,
+        "door_section": 8,
+        "gate": "factory_gate",
+        "enable_platforms": true,
+        "disable_hazards": false
+      },
+      "invariant": "0 <= switch.section < shared door.section < section count",
+      "reason": "Relocated prerequisite before its gate on the forward traversal route"
+    },
+    {
+      "field": "game.interactions.1",
+      "before": {
+        "trigger": "interact",
+        "section": 7,
+        "door_section": 9,
+        "gate": "factory_gate",
+        "enable_platforms": false,
+        "disable_hazards": true
+      },
+      "after": {
+        "trigger": "interact",
+        "section": 6,
+        "door_section": 8,
+        "gate": "factory_gate",
+        "enable_platforms": false,
+        "disable_hazards": true
+      },
+      "invariant": "0 <= switch.section < shared door.section < section count",
+      "reason": "Corrected one-based section indices"
+    },
+    {
+      "field": "levels.0.interactions.0",
+      "before": {
+        "trigger": "interact",
+        "section": 2,
+        "door_section": 5,
+        "gate": "factory_gate",
+        "enable_platforms": true,
+        "disable_hazards": false
+      },
+      "after": {
+        "trigger": "interact",
+        "section": 2,
+        "door_section": 8,
+        "gate": "factory_gate",
+        "enable_platforms": true,
+        "disable_hazards": false
+      },
+      "invariant": "0 <= switch.section < shared door.section < section count",
+      "reason": "Relocated prerequisite before its gate on the forward traversal route"
+    },
+    {
+      "field": "levels.0.interactions.1",
+      "before": {
+        "trigger": "interact",
+        "section": 7,
+        "door_section": 9,
+        "gate": "factory_gate",
+        "enable_platforms": false,
+        "disable_hazards": true
+      },
+      "after": {
+        "trigger": "interact",
+        "section": 6,
+        "door_section": 8,
+        "gate": "factory_gate",
+        "enable_platforms": false,
+        "disable_hazards": true
+      },
+      "invariant": "0 <= switch.section < shared door.section < section count",
+      "reason": "Corrected one-based section indices"
+    },
+    {
+      "field": "topology",
+      "before": "journey",
+      "after": "terraces",
+      "reason": "Explicit requested capability"
+    },
+    {
+      "field": "gameplay",
+      "before": {
+        "objectives": [
+          {
+            "kind": "activate",
+            "count": 2,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [
+          {
+            "enable_platforms": true,
+            "disable_hazards": false,
+            "trigger": "interact",
+            "section": 2,
+            "door_section": 8,
+            "gate": "factory_gate"
+          },
+          {
+            "enable_platforms": false,
+            "disable_hazards": true,
+            "trigger": "interact",
+            "section": 6,
+            "door_section": 8,
+            "gate": "factory_gate"
+          }
+        ],
+        "player_attack": "stomp"
+      },
+      "after": {
+        "objectives": [
+          {
+            "kind": "activate",
+            "count": 2,
+            "seconds": 30,
+            "enemy_behavior": null
+          },
+          {
+            "kind": "unlock",
+            "count": 0,
+            "seconds": 30,
+            "enemy_behavior": null
+          }
+        ],
+        "interactions": [
+          {
+            "enable_platforms": true,
+            "disable_hazards": false,
+            "trigger": "interact",
+            "section": 2,
+            "door_section": 8,
+            "gate": "factory_gate"
+          },
+          {
+            "enable_platforms": false,
+            "disable_hazards": true,
+            "trigger": "interact",
+            "section": 6,
+            "door_section": 8,
+            "gate": "factory_gate"
+          }
+        ],
+        "player_attack": "stomp"
+      },
+      "reason": "Explicit gameplay requirements composed into registered components"
+    }
+  ],
+  "original_prompt": "Create a 2D industrial puzzle-platformer called Factory Lockdown.\n\nI am trapped inside a dangerous automated factory.\n\nThe final security gate is locked. To escape, I must activate TWO separate switches located in different parts of the level.\n\nThe first switch activates moving platforms that let me cross a dangerous machinery pit.\n\nThe second switch disables a laser barrier.\n\nThe final gate should open ONLY after both switches have been activated.\n\nAdd patrolling robot guards and environmental hazards, but keep combat optional. I should be able to avoid enemies instead of fighting them.\n\nInclude industrial machinery, animated warning lights, moving parts, distinct environmental areas, and clear visual feedback whenever a switch changes something.\n\nNo collectible requirements. My objective is to solve the factory mechanisms and escape."
+}

@@ -1,0 +1,453 @@
+{
+  "genre": "adventure",
+  "loop": "Explore multiple areas to collect relic fragments and return them to the NPC.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "Include an NPC who explains the objective.",
+      "id": "req_cd5f5d1945e1",
+      "meaning": "NPC provides the quest introduction and objective briefing.",
+      "capability": "quest_delivery",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player must collect three relic fragments.",
+      "id": "req_c67388a006f5",
+      "meaning": "Collect three specific items required for quest completion.",
+      "capability": "quest_collect",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 3,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Add an inventory system.",
+      "id": "req_339cddd828c4",
+      "meaning": "Player can store and track collected relic fragments.",
+      "capability": "quest_collect",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Include patrolling and chasing enemies.",
+      "id": "req_3eaade942774",
+      "meaning": "Enemies patrol areas and chase the player on sight.",
+      "capability": "adventure_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Add a checkpoint.",
+      "id": "req_aa75a20dc1b6",
+      "meaning": "Respawn point for the player upon defeat.",
+      "capability": "top_down_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The final objective is to deliver the fragments to the NPC.",
+      "id": "req_405c730c8909",
+      "meaning": "Return the collected items to the NPC to complete the quest.",
+      "capability": "treasure_finish",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Create multiple distinct exploration areas instead of one open rectangular room.",
+      "id": "req_609e7db77c91",
+      "meaning": "World is split into multiple distinct exploration zones.",
+      "capability": "biome_regions",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "quest",
+    "combat"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 5,
+    "invulnerability_ms": 1000,
+    "player_attack": true,
+    "outcome": "quests",
+    "duration_seconds": null,
+    "scoring": "none",
+    "archetypes": [
+      {
+        "id": "patrol_guard",
+        "name": "Patrol Guard",
+        "behavior": "patrol",
+        "speed": 55,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "chase_stalker",
+        "name": "Chase Stalker",
+        "behavior": "chase",
+        "speed": 75,
+        "health": 2,
+        "attack": null
+      }
+    ],
+    "spawns": [
+      {
+        "id": "spawn_zone_1",
+        "archetypes": [
+          "patrol_guard",
+          "chase_stalker"
+        ],
+        "interval_ms": 3000,
+        "max_alive": 6,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore multiple areas to collect relic fragments and return them to the NPC.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "quest",
+            "combat"
+          ],
+          "requirements": [
+            {
+              "source": "Include an NPC who explains the objective.",
+              "meaning": "NPC provides the quest introduction and objective briefing.",
+              "capability": "quest_delivery",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "The player must collect three relic fragments.",
+              "meaning": "Collect three specific items required for quest completion.",
+              "capability": "quest_collect",
+              "status": "planned",
+              "count": 3,
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "Add an inventory system.",
+              "meaning": "Player can store and track collected relic fragments.",
+              "capability": "quest_collect",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "Include patrolling and chasing enemies.",
+              "meaning": "Enemies patrol areas and chase the player on sight.",
+              "capability": "adventure_combat",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "Add a checkpoint.",
+              "meaning": "Respawn point for the player upon defeat.",
+              "capability": "top_down_movement",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "The final objective is to deliver the fragments to the NPC.",
+              "meaning": "Return the collected items to the NPC to complete the quest.",
+              "capability": "treasure_finish",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "Create multiple distinct exploration areas instead of one open rectangular room.",
+              "meaning": "World is split into multiple distinct exploration zones.",
+              "capability": "biome_regions",
+              "status": "planned",
+              "category": "presentation",
+              "mandatory": true,
+              "scope": "game"
+            }
+          ],
+          "gameplay": {
+            "feedback": "clear",
+            "health": 5,
+            "invulnerability_ms": 1000,
+            "player_attack": true,
+            "outcome": "quests",
+            "duration_seconds": null,
+            "scoring": "none",
+            "archetypes": [
+              {
+                "id": "patrol_guard",
+                "name": "Patrol Guard",
+                "behavior": "patrol",
+                "speed": 55,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "chase_stalker",
+                "name": "Chase Stalker",
+                "behavior": "chase",
+                "speed": 75,
+                "health": 2,
+                "attack": null
+              }
+            ],
+            "spawns": [
+              {
+                "id": "spawn_zone_1",
+                "archetypes": [
+                  "patrol_guard",
+                  "chase_stalker"
+                ],
+                "interval_ms": 3000,
+                "max_alive": 6,
+                "safe_radius": 220
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "Include an NPC who explains the objective.",
+          "meaning": "NPC provides the quest introduction and objective briefing.",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "Include an NPC who explains the objective.",
+          "meaning": "NPC provides the quest introduction and objective briefing.",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_cd5f5d1945e1",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "The player must collect three relic fragments.",
+          "meaning": "Collect three specific items required for quest completion.",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": 3,
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "The player must collect three relic fragments.",
+          "meaning": "Collect three specific items required for quest completion.",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": 3,
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_c67388a006f5",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Add an inventory system.",
+          "meaning": "Player can store and track collected relic fragments.",
+          "capability": "quest_collect",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "Add an inventory system.",
+          "meaning": "Player can store and track collected relic fragments.",
+          "capability": "quest_collect",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_339cddd828c4",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Include patrolling and chasing enemies.",
+          "meaning": "Enemies patrol areas and chase the player on sight.",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "Include patrolling and chasing enemies.",
+          "meaning": "Enemies patrol areas and chase the player on sight.",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_3eaade942774",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Add a checkpoint.",
+          "meaning": "Respawn point for the player upon defeat.",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "Add a checkpoint.",
+          "meaning": "Respawn point for the player upon defeat.",
+          "capability": "top_down_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_aa75a20dc1b6",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "The final objective is to deliver the fragments to the NPC.",
+          "meaning": "Return the collected items to the NPC to complete the quest.",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "The final objective is to deliver the fragments to the NPC.",
+          "meaning": "Return the collected items to the NPC to complete the quest.",
+          "capability": "treasure_finish",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_405c730c8909",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "Create multiple distinct exploration areas instead of one open rectangular room.",
+          "meaning": "World is split into multiple distinct exploration zones.",
+          "capability": "biome_regions",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "Create multiple distinct exploration areas instead of one open rectangular room.",
+          "meaning": "World is split into multiple distinct exploration zones.",
+          "capability": "biome_regions",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_609e7db77c91",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

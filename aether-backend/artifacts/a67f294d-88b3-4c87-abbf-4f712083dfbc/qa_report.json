@@ -1,0 +1,2054 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "composition_contract",
+      "passed": true,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "behavior": {
+          "elapsed": 308.3333333333333,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {},
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": false,
+        "score": 0.3083333333333333,
+        "localBiome": null,
+        "regions": [],
+        "ready": true,
+        "generation": 1,
+        "genre": "adventure",
+        "area": 0,
+        "x": 272,
+        "y": 752,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [],
+        "objective": "Dodge and survive",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_hearts",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "top_down_horizontal_movement",
+      "passed": true,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "before": 272,
+        "after": 295.24999999999983
+      }
+    },
+    {
+      "id": "composition_safe_spawning",
+      "passed": true,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "spawns": [
+          {
+            "type": "spawn",
+            "id": "spawn_1",
+            "at": 1000.0000000000017,
+            "distance": 512.5276212068965
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_2",
+            "at": 2008.3333333333262,
+            "distance": 1063.7292888700583
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_3",
+            "at": 2008.3333333333262,
+            "distance": 1130.9182110126267
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_4",
+            "at": 3008.3333333333435,
+            "distance": 1025.9980506804095
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_5",
+            "at": 4008.3333333333617,
+            "distance": 825.8232256360922
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_6",
+            "at": 4008.3333333333617,
+            "distance": 837.5201490113536
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_7",
+            "at": 5016.666666666663,
+            "distance": 576
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_8",
+            "at": 6016.666666666627,
+            "distance": 1060.354657649977
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_9",
+            "at": 6024.99999999996,
+            "distance": 704.7268974574476
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_10",
+            "at": 7033.333333333257,
+            "distance": 1124.106756496019
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_11",
+            "at": 8024.999999999887,
+            "distance": 770.6620530427068
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_12",
+            "at": 8041.666666666553,
+            "distance": 1011.9288512538814
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_13",
+            "at": 9041.66666666661,
+            "distance": 583.945202908629
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_14",
+            "at": 10025.000000000015,
+            "distance": 1088.4704865084766
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_15",
+            "at": 10041.666666666682,
+            "distance": 656.5851049178622
+          },
+          {
+            "type": "spawn",
+            "id": "spawn_16",
+            "at": 11041.666666666755,
+            "distance": 640
+          }
+        ],
+        "world_validation": "PASS"
+      }
+    },
+    {
+      "id": "composition_enemy_roles",
+      "passed": true,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "roles": [
+          "blaster",
+          "hunter"
+        ],
+        "chaser_moved": true
+      }
+    },
+    {
+      "id": "composition_attack_sequence",
+      "passed": true,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "completed_sequences": [
+          [
+            {
+              "type": "shot",
+              "id": "spawn_3",
+              "at": 2308.333333333326,
+              "shot": 1
+            },
+            {
+              "type": "shot",
+              "id": "spawn_3",
+              "at": 2808.333333333326,
+              "shot": 2
+            },
+            {
+              "type": "shot",
+              "id": "spawn_3",
+              "at": 3308.333333333326,
+              "shot": 3
+            }
+          ],
+          [
+            {
+              "type": "shot",
+              "id": "spawn_6",
+              "at": 4308.333333333361,
+              "shot": 1
+            },
+            {
+              "type": "shot",
+              "id": "spawn_6",
+              "at": 4808.333333333361,
+              "shot": 2
+            },
+            {
+              "type": "shot",
+              "id": "spawn_6",
+              "at": 5308.333333333361,
+              "shot": 3
+            }
+          ],
+          [
+            {
+              "type": "shot",
+              "id": "spawn_7",
+              "at": 5316.666666666663,
+              "shot": 1
+            },
+            {
+              "type": "shot",
+              "id": "spawn_7",
+              "at": 5816.666666666663,
+              "shot": 2
+            },
+            {
+              "type": "shot",
+              "id": "spawn_7",
+              "at": 6316.666666666663,
+              "shot": 3
+            }
+          ],
+          [
+            {
+              "type": "shot",
+              "id": "spawn_8",
+              "at": 6316.666666666627,
+              "shot": 1
+            },
+            {
+              "type": "shot",
+              "id": "spawn_8",
+              "at": 6816.666666666627,
+              "shot": 2
+            },
+            {
+              "type": "shot",
+              "id": "spawn_8",
+              "at": 7316.666666666627,
+              "shot": 3
+            }
+          ],
+          [
+            {
+              "type": "shot",
+              "id": "spawn_9",
+              "at": 6324.99999999996,
+              "shot": 1
+            },
+            {
+              "type": "shot",
+              "id": "spawn_9",
+              "at": 6824.99999999996,
+              "shot": 2
+            },
+            {
+              "type": "shot",
+              "id": "spawn_9",
+              "at": 7324.99999999996,
+              "shot": 3
+            }
+          ],
+          [
+            {
+              "type": "shot",
+              "id": "spawn_10",
+              "at": 7333.333333333257,
+              "shot": 1
+            },
+            {
+              "type": "shot",
+              "id": "spawn_10",
+              "at": 7833.333333333257,
+              "shot": 2
+            },
+            {
+              "type": "shot",
+              "id": "spawn_10",
+              "at": 8333.333333333256,
+              "shot": 3
+            }
+          ],
+          [
+            {
+              "type": "shot",
+              "id": "spawn_12",
+              "at": 8341.666666666553,
+              "shot": 1
+            },
+            {
+              "type": "shot",
+              "id": "spawn_12",
+              "at": 8841.666666666553,
+              "shot": 2
+            },
+            {
+              "type": "shot",
+              "id": "spawn_12",
+              "at": 9341.666666666553,
+              "shot": 3
+            }
+          ],
+          [
+            {
+              "type": "shot",
+              "id": "spawn_13",
+              "at": 9341.66666666661,
+              "shot": 1
+            },
+            {
+              "type": "shot",
+              "id": "spawn_13",
+              "at": 9841.66666666661,
+              "shot": 2
+            },
+            {
+              "type": "shot",
+              "id": "spawn_13",
+              "at": 10341.66666666661,
+              "shot": 3
+            }
+          ],
+          [
+            {
+              "type": "shot",
+              "id": "spawn_15",
+              "at": 10341.666666666682,
+              "shot": 1
+            },
+            {
+              "type": "shot",
+              "id": "spawn_15",
+              "at": 10841.666666666682,
+              "shot": 2
+            },
+            {
+              "type": "shot",
+              "id": "spawn_15",
+              "at": 11341.666666666682,
+              "shot": 3
+            }
+          ]
+        ],
+        "expected": [
+          {
+            "interval_ms": 500,
+            "shots": 3,
+            "windup_ms": 300,
+            "projectile_speed": 200,
+            "after": "despawn"
+          }
+        ],
+        "method": "Real-time scheduler; player teleports to evade. No attack clocks/counters changed."
+      }
+    },
+    {
+      "id": "composition_feedback",
+      "passed": true,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "events": {
+          "windup": 29,
+          "impact": 25,
+          "defeat": 9
+        },
+        "asset_attack_animation_observed": false
+      }
+    },
+    {
+      "id": "composition_survival_score",
+      "passed": true,
+      "critical": true,
+      "category": "composition",
+      "details": 12.016666666666826
+    },
+    {
+      "id": "composition_projectile_damage",
+      "passed": true,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "method": "Controlled player overlap with actual emitted projectile",
+        "snapshot": {
+          "behavior": {
+            "elapsed": 15583.333333333752,
+            "totalShots": 40,
+            "completedSequences": 13,
+            "events": [
+              {
+                "type": "shot",
+                "id": "spawn_6",
+                "at": 4808.333333333361,
+                "shot": 2
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_7",
+                "at": 5016.666666666663,
+                "distance": 576
+              },
+              {
+                "type": "windup",
+                "id": "spawn_6",
+                "at": 5016.666666666663
+              },
+              {
+                "type": "windup",
+                "id": "spawn_7",
+                "at": 5016.666666666663
+              },
+              {
+                "type": "shot",
+                "id": "spawn_6",
+                "at": 5308.333333333361,
+                "shot": 3
+              },
+              {
+                "type": "despawn",
+                "id": "spawn_6",
+                "at": 5308.333333333361
+              },
+              {
+                "type": "shot",
+                "id": "spawn_7",
+                "at": 5316.666666666663,
+                "shot": 1
+              },
+              {
+                "type": "windup",
+                "id": "spawn_7",
+                "at": 5524.999999999978
+              },
+              {
+                "type": "shot",
+                "id": "spawn_7",
+                "at": 5816.666666666663,
+                "shot": 2
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_8",
+                "at": 6016.666666666627,
+                "distance": 1060.354657649977
+              },
+              {
+                "type": "windup",
+                "id": "spawn_8",
+                "at": 6016.666666666627
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_9",
+                "at": 6024.99999999996,
+                "distance": 704.7268974574476
+              },
+              {
+                "type": "windup",
+                "id": "spawn_7",
+                "at": 6024.99999999996
+              },
+              {
+                "type": "windup",
+                "id": "spawn_9",
+                "at": 6024.99999999996
+              },
+              {
+                "type": "shot",
+                "id": "spawn_7",
+                "at": 6316.666666666663,
+                "shot": 3
+              },
+              {
+                "type": "despawn",
+                "id": "spawn_7",
+                "at": 6316.666666666663
+              },
+              {
+                "type": "shot",
+                "id": "spawn_8",
+                "at": 6316.666666666627,
+                "shot": 1
+              },
+              {
+                "type": "shot",
+                "id": "spawn_9",
+                "at": 6324.99999999996,
+                "shot": 1
+              },
+              {
+                "type": "windup",
+                "id": "spawn_8",
+                "at": 6524.999999999942
+              },
+              {
+                "type": "windup",
+                "id": "spawn_9",
+                "at": 6533.333333333275
+              },
+              {
+                "type": "shot",
+                "id": "spawn_8",
+                "at": 6816.666666666627,
+                "shot": 2
+              },
+              {
+                "type": "shot",
+                "id": "spawn_9",
+                "at": 6824.99999999996,
+                "shot": 2
+              },
+              {
+                "type": "windup",
+                "id": "spawn_8",
+                "at": 7024.999999999924
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_10",
+                "at": 7033.333333333257,
+                "distance": 1124.106756496019
+              },
+              {
+                "type": "windup",
+                "id": "spawn_9",
+                "at": 7033.333333333257
+              },
+              {
+                "type": "windup",
+                "id": "spawn_10",
+                "at": 7033.333333333257
+              },
+              {
+                "type": "shot",
+                "id": "spawn_8",
+                "at": 7316.666666666627,
+                "shot": 3
+              },
+              {
+                "type": "despawn",
+                "id": "spawn_8",
+                "at": 7316.666666666627
+              },
+              {
+                "type": "shot",
+                "id": "spawn_9",
+                "at": 7324.99999999996,
+                "shot": 3
+              },
+              {
+                "type": "despawn",
+                "id": "spawn_9",
+                "at": 7324.99999999996
+              },
+              {
+                "type": "shot",
+                "id": "spawn_10",
+                "at": 7333.333333333257,
+                "shot": 1
+              },
+              {
+                "type": "windup",
+                "id": "spawn_10",
+                "at": 7541.6666666665715
+              },
+              {
+                "type": "shot",
+                "id": "spawn_10",
+                "at": 7833.333333333257,
+                "shot": 2
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_11",
+                "at": 8024.999999999887,
+                "distance": 770.6620530427068
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_12",
+                "at": 8041.666666666553,
+                "distance": 1011.9288512538814
+              },
+              {
+                "type": "windup",
+                "id": "spawn_10",
+                "at": 8041.666666666553
+              },
+              {
+                "type": "windup",
+                "id": "spawn_12",
+                "at": 8041.666666666553
+              },
+              {
+                "type": "shot",
+                "id": "spawn_10",
+                "at": 8333.333333333256,
+                "shot": 3
+              },
+              {
+                "type": "despawn",
+                "id": "spawn_10",
+                "at": 8333.333333333256
+              },
+              {
+                "type": "shot",
+                "id": "spawn_12",
+                "at": 8341.666666666553,
+                "shot": 1
+              },
+              {
+                "type": "windup",
+                "id": "spawn_12",
+                "at": 8541.666666666573
+              },
+              {
+                "type": "shot",
+                "id": "spawn_12",
+                "at": 8841.666666666553,
+                "shot": 2
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_13",
+                "at": 9041.66666666661,
+                "distance": 583.945202908629
+              },
+              {
+                "type": "windup",
+                "id": "spawn_12",
+                "at": 9041.66666666661
+              },
+              {
+                "type": "windup",
+                "id": "spawn_13",
+                "at": 9041.66666666661
+              },
+              {
+                "type": "shot",
+                "id": "spawn_12",
+                "at": 9341.666666666553,
+                "shot": 3
+              },
+              {
+                "type": "despawn",
+                "id": "spawn_12",
+                "at": 9341.666666666553
+              },
+              {
+                "type": "shot",
+                "id": "spawn_13",
+                "at": 9341.66666666661,
+                "shot": 1
+              },
+              {
+                "type": "windup",
+                "id": "spawn_13",
+                "at": 9541.666666666646
+              },
+              {
+                "type": "shot",
+                "id": "spawn_13",
+                "at": 9841.66666666661,
+                "shot": 2
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_14",
+                "at": 10025.000000000015,
+                "distance": 1088.4704865084766
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_15",
+                "at": 10041.666666666682,
+                "distance": 656.5851049178622
+              },
+              {
+                "type": "windup",
+                "id": "spawn_13",
+                "at": 10041.666666666682
+              },
+              {
+                "type": "windup",
+                "id": "spawn_15",
+                "at": 10041.666666666682
+              },
+              {
+                "type": "shot",
+                "id": "spawn_13",
+                "at": 10341.66666666661,
+                "shot": 3
+              },
+              {
+                "type": "despawn",
+                "id": "spawn_13",
+                "at": 10341.66666666661
+              },
+              {
+                "type": "shot",
+                "id": "spawn_15",
+                "at": 10341.666666666682,
+                "shot": 1
+              },
+              {
+                "type": "windup",
+                "id": "spawn_15",
+                "at": 10541.666666666719
+              },
+              {
+                "type": "shot",
+                "id": "spawn_15",
+                "at": 10841.666666666682,
+                "shot": 2
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_16",
+                "at": 11041.666666666755,
+                "distance": 640
+              },
+              {
+                "type": "windup",
+                "id": "spawn_15",
+                "at": 11041.666666666755
+              },
+              {
+                "type": "windup",
+                "id": "spawn_16",
+                "at": 11041.666666666755
+              },
+              {
+                "type": "shot",
+                "id": "spawn_15",
+                "at": 11341.666666666682,
+                "shot": 3
+              },
+              {
+                "type": "despawn",
+                "id": "spawn_15",
+                "at": 11341.666666666682
+              },
+              {
+                "type": "shot",
+                "id": "spawn_16",
+                "at": 11341.666666666755,
+                "shot": 1
+              },
+              {
+                "type": "windup",
+                "id": "spawn_16",
+                "at": 11541.666666666792
+              },
+              {
+                "type": "shot",
+                "id": "spawn_16",
+                "at": 11841.666666666755,
+                "shot": 2
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_17",
+                "at": 12025.00000000016,
+                "distance": 1184
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_18",
+                "at": 12041.666666666828,
+                "distance": 1088.4704865084768
+              },
+              {
+                "type": "windup",
+                "id": "spawn_16",
+                "at": 12041.666666666828
+              },
+              {
+                "type": "windup",
+                "id": "spawn_18",
+                "at": 12041.666666666828
+              },
+              {
+                "type": "shot",
+                "id": "spawn_16",
+                "at": 12341.666666666755,
+                "shot": 3
+              },
+              {
+                "type": "despawn",
+                "id": "spawn_16",
+                "at": 12341.666666666755
+              },
+              {
+                "type": "shot",
+                "id": "spawn_18",
+                "at": 12341.666666666828,
+                "shot": 1
+              },
+              {
+                "type": "windup",
+                "id": "spawn_18",
+                "at": 12541.666666666864
+              },
+              {
+                "type": "shot",
+                "id": "spawn_18",
+                "at": 12841.666666666828,
+                "shot": 2
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_19",
+                "at": 13041.6666666669,
+                "distance": 1088
+              },
+              {
+                "type": "windup",
+                "id": "spawn_18",
+                "at": 13041.6666666669
+              },
+              {
+                "type": "shot",
+                "id": "spawn_18",
+                "at": 13341.666666666828,
+                "shot": 3
+              },
+              {
+                "type": "despawn",
+                "id": "spawn_18",
+                "at": 13341.666666666828
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_20",
+                "at": 14025.000000000306,
+                "distance": 532.7171910775311
+              },
+              {
+                "type": "windup",
+                "id": "spawn_20",
+                "at": 14025.000000000306
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_21",
+                "at": 14041.666666666973,
+                "distance": 284.84025056011427
+              },
+              {
+                "type": "windup",
+                "id": "spawn_21",
+                "at": 14041.666666666973
+              },
+              {
+                "type": "shot",
+                "id": "spawn_20",
+                "at": 14325.000000000306,
+                "shot": 1
+              },
+              {
+                "type": "shot",
+                "id": "spawn_21",
+                "at": 14341.666666666973,
+                "shot": 1
+              },
+              {
+                "type": "windup",
+                "id": "spawn_20",
+                "at": 14525.000000000342
+              },
+              {
+                "type": "windup",
+                "id": "spawn_21",
+                "at": 14541.66666666701
+              },
+              {
+                "type": "shot",
+                "id": "spawn_20",
+                "at": 14825.000000000306,
+                "shot": 2
+              },
+              {
+                "type": "shot",
+                "id": "spawn_21",
+                "at": 14841.666666666973,
+                "shot": 2
+              },
+              {
+                "type": "windup",
+                "id": "spawn_20",
+                "at": 15025.000000000378
+              },
+              {
+                "type": "spawn",
+                "id": "spawn_22",
+                "at": 15041.666666667046,
+                "distance": 559.8184421768069
+              },
+              {
+                "type": "windup",
+                "id": "spawn_21",
+                "at": 15041.666666667046
+              },
+              {
+                "type": "windup",
+                "id": "spawn_22",
+                "at": 15041.666666667046
+              },
+              {
+                "type": "shot",
+                "id": "spawn_20",
+                "at": 15325.000000000306,
+                "shot": 3
+              },
+              {
+                "type": "despawn",
+                "id": "spawn_20",
+                "at": 15325.000000000306
+              },
+              {
+                "type": "shot",
+                "id": "spawn_21",
+                "at": 15341.666666666973,
+                "shot": 3
+              },
+              {
+                "type": "despawn",
+                "id": "spawn_21",
+                "at": 15341.666666666973
+              },
+              {
+                "type": "shot",
+                "id": "spawn_22",
+                "at": 15341.666666667046,
+                "shot": 1
+              },
+              {
+                "type": "windup",
+                "id": "spawn_22",
+                "at": 15541.666666667083
+              }
+            ],
+            "active": 9
+          },
+          "feedback": {
+            "windup": 41,
+            "impact": 38,
+            "defeat": 13
+          },
+          "projectiles": [
+            {
+              "x": 715.1417044791949,
+              "y": 706.9664204564913
+            },
+            {
+              "x": 425.7935858945152,
+              "y": 242.8205213125831
+            },
+            {
+              "x": 1284.6875993438741,
+              "y": 689.3467468882167
+            }
+          ],
+          "hostileProjectiles": 3,
+          "questMode": false,
+          "score": 15.583333333333753,
+          "localBiome": null,
+          "regions": [],
+          "ready": true,
+          "generation": 1,
+          "genre": "adventure",
+          "area": 0,
+          "x": 858.4130826190836,
+          "y": 702.7525563935524,
+          "vx": 0,
+          "vy": 0,
+          "gravity": 0,
+          "inventory": {},
+          "quests": [],
+          "objective": "Dodge and survive",
+          "health": 2,
+          "won": false,
+          "lost": false,
+          "dialogue": [],
+          "unlocked": [],
+          "activated": [],
+          "actors": [
+            {
+              "id": "spawn_1",
+              "kind": "enemy",
+              "x": 438,
+              "y": 374,
+              "health": 2,
+              "role": "hunter",
+              "behavior": "chase",
+              "animation": "ninja_skull:right:walk",
+              "body": {
+                "x": 428,
+                "y": 364,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            },
+            {
+              "id": "spawn_2",
+              "kind": "enemy",
+              "x": 783.7230258667047,
+              "y": 704.8189075424607,
+              "health": 2,
+              "role": "hunter",
+              "behavior": "chase",
+              "animation": "ninja_skull:right:walk",
+              "body": {
+                "x": 773.7230258667047,
+                "y": 694.8189075424607,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            },
+            {
+              "id": "spawn_4",
+              "kind": "enemy",
+              "x": 899.4923586219722,
+              "y": 746,
+              "health": 2,
+              "role": "hunter",
+              "behavior": "chase",
+              "animation": "ninja_skull:up:walk",
+              "body": {
+                "x": 889.4923586219722,
+                "y": 736,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            },
+            {
+              "id": "spawn_5",
+              "kind": "enemy",
+              "x": 792.8357133674748,
+              "y": 691.6811597339522,
+              "health": 2,
+              "role": "hunter",
+              "behavior": "chase",
+              "animation": "ninja_skull:right:walk",
+              "body": {
+                "x": 782.8357133674748,
+                "y": 681.6811597339522,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            },
+            {
+              "id": "spawn_11",
+              "kind": "enemy",
+              "x": 784.3832096011969,
+              "y": 705.319381587047,
+              "health": 2,
+              "role": "hunter",
+              "behavior": "chase",
+              "animation": "ninja_skull:right:walk",
+              "body": {
+                "x": 774.3832096011969,
+                "y": 695.319381587047,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            },
+            {
+              "id": "spawn_14",
+              "kind": "enemy",
+              "x": 438,
+              "y": 374,
+              "health": 2,
+              "role": "hunter",
+              "behavior": "chase",
+              "animation": "ninja_skull:right:walk",
+              "body": {
+                "x": 428,
+                "y": 364,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            },
+            {
+              "id": "spawn_17",
+              "kind": "enemy",
+              "x": 406,
+              "y": 695.7092480755203,
+              "health": 2,
+              "role": "hunter",
+              "behavior": "chase",
+              "animation": "ninja_skull:right:walk",
+              "body": {
+                "x": 396,
+                "y": 685.7092480755203,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            },
+            {
+              "id": "spawn_19",
+              "kind": "enemy",
+              "x": 513.70741666933,
+              "y": 278,
+              "health": 2,
+              "role": "hunter",
+              "behavior": "chase",
+              "animation": "ninja_skull:down:walk",
+              "body": {
+                "x": 503.70741666933,
+                "y": 268,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            },
+            {
+              "id": "spawn_22",
+              "kind": "enemy",
+              "x": 1328,
+              "y": 688,
+              "health": 2,
+              "role": "blaster",
+              "behavior": "shooter",
+              "animation": "ninja_spirit:down:idle",
+              "body": {
+                "x": 1318,
+                "y": 678,
+                "width": 20,
+                "height": 20,
+                "enabled": true
+              }
+            }
+          ],
+          "assetPack": "ninja_adventure",
+          "playerTexture": "ninja_ninjablue",
+          "playerFrame": 3,
+          "animation": "ninja_ninjablue:right:idle",
+          "selectedAssets": [
+            "ninja_hearts",
+            "ninja_ninjablue",
+            "ninja_projectile",
+            "ninja_skull",
+            "ninja_smoke",
+            "ninja_spirit",
+            "ninja_terrain"
+          ],
+          "missingAssets": []
+        }
+      }
+    },
+    {
+      "id": "composition_health_loss",
+      "passed": true,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "behavior": {
+          "elapsed": 17358.33333333367,
+          "totalShots": 49,
+          "completedSequences": 16,
+          "events": [
+            {
+              "type": "spawn",
+              "id": "spawn_10",
+              "at": 7033.333333333257,
+              "distance": 1124.106756496019
+            },
+            {
+              "type": "windup",
+              "id": "spawn_9",
+              "at": 7033.333333333257
+            },
+            {
+              "type": "windup",
+              "id": "spawn_10",
+              "at": 7033.333333333257
+            },
+            {
+              "type": "shot",
+              "id": "spawn_8",
+              "at": 7316.666666666627,
+              "shot": 3
+            },
+            {
+              "type": "despawn",
+              "id": "spawn_8",
+              "at": 7316.666666666627
+            },
+            {
+              "type": "shot",
+              "id": "spawn_9",
+              "at": 7324.99999999996,
+              "shot": 3
+            },
+            {
+              "type": "despawn",
+              "id": "spawn_9",
+              "at": 7324.99999999996
+            },
+            {
+              "type": "shot",
+              "id": "spawn_10",
+              "at": 7333.333333333257,
+              "shot": 1
+            },
+            {
+              "type": "windup",
+              "id": "spawn_10",
+              "at": 7541.6666666665715
+            },
+            {
+              "type": "shot",
+              "id": "spawn_10",
+              "at": 7833.333333333257,
+              "shot": 2
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_11",
+              "at": 8024.999999999887,
+              "distance": 770.6620530427068
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_12",
+              "at": 8041.666666666553,
+              "distance": 1011.9288512538814
+            },
+            {
+              "type": "windup",
+              "id": "spawn_10",
+              "at": 8041.666666666553
+            },
+            {
+              "type": "windup",
+              "id": "spawn_12",
+              "at": 8041.666666666553
+            },
+            {
+              "type": "shot",
+              "id": "spawn_10",
+              "at": 8333.333333333256,
+              "shot": 3
+            },
+            {
+              "type": "despawn",
+              "id": "spawn_10",
+              "at": 8333.333333333256
+            },
+            {
+              "type": "shot",
+              "id": "spawn_12",
+              "at": 8341.666666666553,
+              "shot": 1
+            },
+            {
+              "type": "windup",
+              "id": "spawn_12",
+              "at": 8541.666666666573
+            },
+            {
+              "type": "shot",
+              "id": "spawn_12",
+              "at": 8841.666666666553,
+              "shot": 2
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_13",
+              "at": 9041.66666666661,
+              "distance": 583.945202908629
+            },
+            {
+              "type": "windup",
+              "id": "spawn_12",
+              "at": 9041.66666666661
+            },
+            {
+              "type": "windup",
+              "id": "spawn_13",
+              "at": 9041.66666666661
+            },
+            {
+              "type": "shot",
+              "id": "spawn_12",
+              "at": 9341.666666666553,
+              "shot": 3
+            },
+            {
+              "type": "despawn",
+              "id": "spawn_12",
+              "at": 9341.666666666553
+            },
+            {
+              "type": "shot",
+              "id": "spawn_13",
+              "at": 9341.66666666661,
+              "shot": 1
+            },
+            {
+              "type": "windup",
+              "id": "spawn_13",
+              "at": 9541.666666666646
+            },
+            {
+              "type": "shot",
+              "id": "spawn_13",
+              "at": 9841.66666666661,
+              "shot": 2
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_14",
+              "at": 10025.000000000015,
+              "distance": 1088.4704865084766
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_15",
+              "at": 10041.666666666682,
+              "distance": 656.5851049178622
+            },
+            {
+              "type": "windup",
+              "id": "spawn_13",
+              "at": 10041.666666666682
+            },
+            {
+              "type": "windup",
+              "id": "spawn_15",
+              "at": 10041.666666666682
+            },
+            {
+              "type": "shot",
+              "id": "spawn_13",
+              "at": 10341.66666666661,
+              "shot": 3
+            },
+            {
+              "type": "despawn",
+              "id": "spawn_13",
+              "at": 10341.66666666661
+            },
+            {
+              "type": "shot",
+              "id": "spawn_15",
+              "at": 10341.666666666682,
+              "shot": 1
+            },
+            {
+              "type": "windup",
+              "id": "spawn_15",
+              "at": 10541.666666666719
+            },
+            {
+              "type": "shot",
+              "id": "spawn_15",
+              "at": 10841.666666666682,
+              "shot": 2
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_16",
+              "at": 11041.666666666755,
+              "distance": 640
+            },
+            {
+              "type": "windup",
+              "id": "spawn_15",
+              "at": 11041.666666666755
+            },
+            {
+              "type": "windup",
+              "id": "spawn_16",
+              "at": 11041.666666666755
+            },
+            {
+              "type": "shot",
+              "id": "spawn_15",
+              "at": 11341.666666666682,
+              "shot": 3
+            },
+            {
+              "type": "despawn",
+              "id": "spawn_15",
+              "at": 11341.666666666682
+            },
+            {
+              "type": "shot",
+              "id": "spawn_16",
+              "at": 11341.666666666755,
+              "shot": 1
+            },
+            {
+              "type": "windup",
+              "id": "spawn_16",
+              "at": 11541.666666666792
+            },
+            {
+              "type": "shot",
+              "id": "spawn_16",
+              "at": 11841.666666666755,
+              "shot": 2
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_17",
+              "at": 12025.00000000016,
+              "distance": 1184
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_18",
+              "at": 12041.666666666828,
+              "distance": 1088.4704865084768
+            },
+            {
+              "type": "windup",
+              "id": "spawn_16",
+              "at": 12041.666666666828
+            },
+            {
+              "type": "windup",
+              "id": "spawn_18",
+              "at": 12041.666666666828
+            },
+            {
+              "type": "shot",
+              "id": "spawn_16",
+              "at": 12341.666666666755,
+              "shot": 3
+            },
+            {
+              "type": "despawn",
+              "id": "spawn_16",
+              "at": 12341.666666666755
+            },
+            {
+              "type": "shot",
+              "id": "spawn_18",
+              "at": 12341.666666666828,
+              "shot": 1
+            },
+            {
+              "type": "windup",
+              "id": "spawn_18",
+              "at": 12541.666666666864
+            },
+            {
+              "type": "shot",
+              "id": "spawn_18",
+              "at": 12841.666666666828,
+              "shot": 2
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_19",
+              "at": 13041.6666666669,
+              "distance": 1088
+            },
+            {
+              "type": "windup",
+              "id": "spawn_18",
+              "at": 13041.6666666669
+            },
+            {
+              "type": "shot",
+              "id": "spawn_18",
+              "at": 13341.666666666828,
+              "shot": 3
+            },
+            {
+              "type": "despawn",
+              "id": "spawn_18",
+              "at": 13341.666666666828
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_20",
+              "at": 14025.000000000306,
+              "distance": 532.7171910775311
+            },
+            {
+              "type": "windup",
+              "id": "spawn_20",
+              "at": 14025.000000000306
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_21",
+              "at": 14041.666666666973,
+              "distance": 284.84025056011427
+            },
+            {
+              "type": "windup",
+              "id": "spawn_21",
+              "at": 14041.666666666973
+            },
+            {
+              "type": "shot",
+              "id": "spawn_20",
+              "at": 14325.000000000306,
+              "shot": 1
+            },
+            {
+              "type": "shot",
+              "id": "spawn_21",
+              "at": 14341.666666666973,
+              "shot": 1
+            },
+            {
+              "type": "windup",
+              "id": "spawn_20",
+              "at": 14525.000000000342
+            },
+            {
+              "type": "windup",
+              "id": "spawn_21",
+              "at": 14541.66666666701
+            },
+            {
+              "type": "shot",
+              "id": "spawn_20",
+              "at": 14825.000000000306,
+              "shot": 2
+            },
+            {
+              "type": "shot",
+              "id": "spawn_21",
+              "at": 14841.666666666973,
+              "shot": 2
+            },
+            {
+              "type": "windup",
+              "id": "spawn_20",
+              "at": 15025.000000000378
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_22",
+              "at": 15041.666666667046,
+              "distance": 559.8184421768069
+            },
+            {
+              "type": "windup",
+              "id": "spawn_21",
+              "at": 15041.666666667046
+            },
+            {
+              "type": "windup",
+              "id": "spawn_22",
+              "at": 15041.666666667046
+            },
+            {
+              "type": "shot",
+              "id": "spawn_20",
+              "at": 15325.000000000306,
+              "shot": 3
+            },
+            {
+              "type": "despawn",
+              "id": "spawn_20",
+              "at": 15325.000000000306
+            },
+            {
+              "type": "shot",
+              "id": "spawn_21",
+              "at": 15341.666666666973,
+              "shot": 3
+            },
+            {
+              "type": "despawn",
+              "id": "spawn_21",
+              "at": 15341.666666666973
+            },
+            {
+              "type": "shot",
+              "id": "spawn_22",
+              "at": 15341.666666667046,
+              "shot": 1
+            },
+            {
+              "type": "windup",
+              "id": "spawn_22",
+              "at": 15541.666666667083
+            },
+            {
+              "type": "shot",
+              "id": "spawn_22",
+              "at": 15841.666666667046,
+              "shot": 2
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_23",
+              "at": 16025.000000000451,
+              "distance": 422.4973372697158
+            },
+            {
+              "type": "windup",
+              "id": "spawn_23",
+              "at": 16025.000000000451
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_24",
+              "at": 16041.666666667119,
+              "distance": 446.3630809105968
+            },
+            {
+              "type": "windup",
+              "id": "spawn_22",
+              "at": 16041.666666667119
+            },
+            {
+              "type": "windup",
+              "id": "spawn_24",
+              "at": 16041.666666667119
+            },
+            {
+              "type": "shot",
+              "id": "spawn_23",
+              "at": 16325.000000000451,
+              "shot": 1
+            },
+            {
+              "type": "shot",
+              "id": "spawn_22",
+              "at": 16341.666666667046,
+              "shot": 3
+            },
+            {
+              "type": "despawn",
+              "id": "spawn_22",
+              "at": 16341.666666667046
+            },
+            {
+              "type": "shot",
+              "id": "spawn_24",
+              "at": 16341.666666667119,
+              "shot": 1
+            },
+            {
+              "type": "windup",
+              "id": "spawn_23",
+              "at": 16525.00000000046
+            },
+            {
+              "type": "windup",
+              "id": "spawn_24",
+              "at": 16541.666666667123
+            },
+            {
+              "type": "shot",
+              "id": "spawn_23",
+              "at": 16825.00000000045,
+              "shot": 2
+            },
+            {
+              "type": "shot",
+              "id": "spawn_24",
+              "at": 16841.66666666712,
+              "shot": 2
+            },
+            {
+              "type": "windup",
+              "id": "spawn_23",
+              "at": 17033.333333333718
+            },
+            {
+              "type": "spawn",
+              "id": "spawn_25",
+              "at": 17050.000000000382,
+              "distance": 229.24222996647018
+            },
+            {
+              "type": "windup",
+              "id": "spawn_24",
+              "at": 17050.000000000382
+            },
+            {
+              "type": "windup",
+              "id": "spawn_25",
+              "at": 17050.000000000382
+            },
+            {
+              "type": "shot",
+              "id": "spawn_23",
+              "at": 17325.00000000045,
+              "shot": 3
+            },
+            {
+              "type": "despawn",
+              "id": "spawn_23",
+              "at": 17325.00000000045
+            },
+            {
+              "type": "shot",
+              "id": "spawn_24",
+              "at": 17341.66666666712,
+              "shot": 3
+            },
+            {
+              "type": "despawn",
+              "id": "spawn_24",
+              "at": 17341.66666666712
+            },
+            {
+              "type": "shot",
+              "id": "spawn_25",
+              "at": 17350.000000000382,
+              "shot": 1
+            }
+          ],
+          "active": 9
+        },
+        "feedback": {
+          "windup": 49,
+          "impact": 47,
+          "defeat": 16
+        },
+        "projectiles": [
+          {
+            "x": 741.2537651208694,
+            "y": 298.5563803845636
+          },
+          {
+            "x": 650.5050051704137,
+            "y": 634.7330914502246
+          },
+          {
+            "x": 835.0610624388933,
+            "y": 275.2189551981289
+          },
+          {
+            "x": 715.7881821315402,
+            "y": 714.8323085727409
+          },
+          {
+            "x": 307.8968968913973,
+            "y": 554.5908744641797
+          }
+        ],
+        "hostileProjectiles": 5,
+        "questMode": false,
+        "score": 17.358333333333672,
+        "localBiome": null,
+        "regions": [],
+        "ready": true,
+        "generation": 1,
+        "genre": "adventure",
+        "area": 0,
+        "x": 438,
+        "y": 374,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [],
+        "objective": "Dodge and survive",
+        "health": 0,
+        "won": false,
+        "lost": true,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [
+          {
+            "id": "spawn_1",
+            "kind": "enemy",
+            "x": 438,
+            "y": 374,
+            "health": 2,
+            "role": "hunter",
+            "behavior": "chase",
+            "animation": "ninja_skull:right:walk",
+            "body": {
+              "x": 428,
+              "y": 364,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "spawn_2",
+            "kind": "enemy",
+            "x": 703.6935640002887,
+            "y": 618,
+            "health": 2,
+            "role": "hunter",
+            "behavior": "chase",
+            "animation": "ninja_skull:left:walk",
+            "body": {
+              "x": 693.6935640002887,
+              "y": 608,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "spawn_4",
+            "kind": "enemy",
+            "x": 783.0216082195989,
+            "y": 660.0978036205104,
+            "health": 2,
+            "role": "hunter",
+            "behavior": "chase",
+            "animation": "ninja_skull:left:walk",
+            "body": {
+              "x": 773.0216082195989,
+              "y": 650.0978036205104,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "spawn_5",
+            "kind": "enemy",
+            "x": 714,
+            "y": 607.3806833085542,
+            "health": 2,
+            "role": "hunter",
+            "behavior": "chase",
+            "animation": "ninja_skull:left:walk",
+            "body": {
+              "x": 704,
+              "y": 597.3806833085542,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "spawn_11",
+            "kind": "enemy",
+            "x": 704.3175106810099,
+            "y": 618,
+            "health": 2,
+            "role": "hunter",
+            "behavior": "chase",
+            "animation": "ninja_skull:left:walk",
+            "body": {
+              "x": 694.3175106810099,
+              "y": 608,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "spawn_14",
+            "kind": "enemy",
+            "x": 438,
+            "y": 374,
+            "health": 2,
+            "role": "hunter",
+            "behavior": "chase",
+            "animation": "ninja_skull:right:walk",
+            "body": {
+              "x": 428,
+              "y": 364,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "spawn_17",
+            "kind": "enemy",
+            "x": 406,
+            "y": 650,
+            "health": 2,
+            "role": "hunter",
+            "behavior": "chase",
+            "animation": "ninja_skull:up:walk",
+            "body": {
+              "x": 396,
+              "y": 640,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "spawn_19",
+            "kind": "enemy",
+            "x": 462.81768702668995,
+            "y": 278,
+            "health": 2,
+            "role": "hunter",
+            "behavior": "chase",
+            "animation": "ninja_skull:down:walk",
+            "body": {
+              "x": 452.81768702668995,
+              "y": 268,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          },
+          {
+            "id": "spawn_25",
+            "kind": "enemy",
+            "x": 304,
+            "y": 560,
+            "health": 2,
+            "role": "blaster",
+            "behavior": "shooter",
+            "animation": "ninja_spirit:down:idle",
+            "body": {
+              "x": 294,
+              "y": 550,
+              "width": 20,
+              "height": 20,
+              "enabled": true
+            }
+          }
+        ],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 3,
+        "animation": "ninja_ninjablue:right:idle",
+        "selectedAssets": [
+          "ninja_hearts",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "composition_score_stops",
+      "passed": true,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "at_loss": 17.358333333333672,
+        "later": 17.358333333333672
+      }
+    },
+    {
+      "id": "whole_game_restart",
+      "passed": true,
+      "critical": true,
+      "category": "composition",
+      "details": {
+        "behavior": {
+          "elapsed": 116.66666666666664,
+          "totalShots": 0,
+          "completedSequences": 0,
+          "events": [],
+          "active": 0
+        },
+        "feedback": {},
+        "projectiles": [],
+        "hostileProjectiles": 0,
+        "questMode": false,
+        "score": 0.11666666666666664,
+        "localBiome": null,
+        "regions": [],
+        "ready": true,
+        "generation": 2,
+        "genre": "adventure",
+        "area": 0,
+        "x": 272,
+        "y": 752,
+        "vx": 0,
+        "vy": 0,
+        "gravity": 0,
+        "inventory": {},
+        "quests": [],
+        "objective": "Dodge and survive",
+        "health": 4,
+        "won": false,
+        "lost": false,
+        "dialogue": [],
+        "unlocked": [],
+        "activated": [],
+        "actors": [],
+        "assetPack": "ninja_adventure",
+        "playerTexture": "ninja_ninjablue",
+        "playerFrame": 0,
+        "animation": "ninja_ninjablue:down:idle",
+        "selectedAssets": [
+          "ninja_hearts",
+          "ninja_ninjablue",
+          "ninja_projectile",
+          "ninja_skull",
+          "ninja_smoke",
+          "ninja_spirit",
+          "ninja_terrain"
+        ],
+        "missingAssets": []
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "category": "composition",
+      "details": []
+    }
+  ],
+  "page_errors": [],
+  "scope": "Actual Phaser timers/AI/projectiles and collision. Controlled player repositioning for evasion and damage; not autonomous full playthrough or subjective quality assessment."
+}

@@ -1,0 +1,5 @@
+{
+  "original_prompt": "Create a top-down dungeon with five connected chambers.\nEach chamber should have a different layout and purpose:\n* An introductory chamber.\n* A chamber containing patrol enemies.\n* A chamber containing a ranged enemy.\n* A chamber with a switch-and-door puzzle.\n* A final treasure chamber.\nThe player must explore the dungeon and reach the treasure.\nDo not simply duplicate the same room five times.",
+  "genre": "adventure",
+  "routing": "Semantic control selection; modern top-down adapter"
+}

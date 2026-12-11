@@ -1,0 +1,45 @@
+{
+  "scope": "Explicit phrase extraction plus model-enumerated requests; subjective style requires human review.",
+  "requirements": [
+    {
+      "id": "moving_platforms",
+      "source": "moving platforms",
+      "span": [
+        107,
+        123
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "moving_platform_motion"
+    },
+    {
+      "id": "timed_hazards",
+      "source": "timed hazards",
+      "span": [
+        129,
+        142
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "timed_hazard_cycle"
+    },
+    {
+      "id": "checkpoints",
+      "source": "Checkpoints",
+      "span": [
+        182,
+        193
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "checkpoint_respawn"
+    }
+  ],
+  "changes": [],
+  "unsupported": [
+    "combat",
+    "quests",
+    "collectibles"
+  ],
+  "overall": "WARN"
+}

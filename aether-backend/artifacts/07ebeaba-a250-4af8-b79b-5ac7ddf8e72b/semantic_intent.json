@@ -1,0 +1,444 @@
+{
+  "genre": "adventure",
+  "loop": "Explore multiple distinct areas, collect three relic fragments avoiding patrolling and chasing enemies, and return them to the NPC to complete the expedition.",
+  "control": "top_down",
+  "requirements": [
+    {
+      "source": "an NPC who explains the objective",
+      "id": "req_815ff42d555c",
+      "meaning": "An NPC provides the initial quest context and objective.",
+      "capability": "unsupported",
+      "status": "unsupported",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "collect three relic fragments",
+      "id": "req_59af81f449f8",
+      "meaning": "The player must find and collect three distinct relic fragment items across the areas.",
+      "capability": "quest_collect",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 3,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "inventory system",
+      "id": "req_98c09d77bb00",
+      "meaning": "The player can hold collected items such as the relic fragments.",
+      "capability": "unsupported",
+      "status": "unsupported",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "patrolling and chasing enemies",
+      "id": "req_80529e918d3e",
+      "meaning": "Enemies patrol routes and chase the player when in range.",
+      "capability": "adventure_combat",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "checkpoint",
+      "id": "req_83e0d91c972f",
+      "meaning": "Save progress at a checkpoint location upon defeat.",
+      "capability": "unsupported",
+      "status": "unsupported",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "deliver the fragments to the NPC",
+      "id": "req_50005c3d68da",
+      "meaning": "Return the collected relic fragments to the NPC to finish the quest.",
+      "capability": "quest_delivery",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "multiple distinct exploration areas instead of one open rectangular room",
+      "id": "req_9537ff6f58b9",
+      "meaning": "The game world consists of multiple connected exploration zones.",
+      "capability": "biome_regions",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "top_down",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "quest",
+    "avoidance",
+    "combat"
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 5,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "quests",
+    "duration_seconds": null,
+    "scoring": "none",
+    "archetypes": [
+      {
+        "id": "patrol_guard",
+        "name": "Patrol Guard",
+        "behavior": "patrol",
+        "speed": 60,
+        "health": 2,
+        "attack": null
+      },
+      {
+        "id": "chase_beast",
+        "name": "Chase Beast",
+        "behavior": "chase",
+        "speed": 80,
+        "health": 3,
+        "attack": null
+      }
+    ],
+    "spawns": [
+      {
+        "id": "zone_spawns",
+        "archetypes": [
+          "patrol_guard",
+          "chase_beast"
+        ],
+        "interval_ms": 3000,
+        "max_alive": 6,
+        "safe_radius": 220
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "adventure",
+          "loop": "Explore multiple distinct areas, collect three relic fragments avoiding patrolling and chasing enemies, and return them to the NPC to complete the expedition.",
+          "control": "top_down",
+          "perspective": "top_down",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "quest",
+            "avoidance",
+            "combat"
+          ],
+          "requirements": [
+            {
+              "source": "an NPC who explains the objective",
+              "meaning": "An NPC provides the initial quest context and objective.",
+              "capability": "unsupported",
+              "status": "unsupported",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "collect three relic fragments",
+              "meaning": "The player must find and collect three distinct relic fragment items across the areas.",
+              "capability": "quest_collect",
+              "status": "planned",
+              "count": 3,
+              "scope": "game",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "inventory system",
+              "meaning": "The player can hold collected items such as the relic fragments.",
+              "capability": "unsupported",
+              "status": "unsupported",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "patrolling and chasing enemies",
+              "meaning": "Enemies patrol routes and chase the player when in range.",
+              "capability": "adventure_combat",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "checkpoint",
+              "meaning": "Save progress at a checkpoint location upon defeat.",
+              "capability": "unsupported",
+              "status": "unsupported",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "deliver the fragments to the NPC",
+              "meaning": "Return the collected relic fragments to the NPC to finish the quest.",
+              "capability": "quest_delivery",
+              "status": "planned",
+              "scope": "game",
+              "category": "mechanic",
+              "mandatory": true
+            },
+            {
+              "source": "multiple distinct exploration areas instead of one open rectangular room",
+              "meaning": "The game world consists of multiple connected exploration zones.",
+              "capability": "biome_regions",
+              "status": "planned",
+              "scope": "game",
+              "category": "mechanic",
+              "mandatory": true
+            }
+          ],
+          "arcade": null,
+          "gameplay": {
+            "feedback": "clear",
+            "health": 5,
+            "invulnerability_ms": 1000,
+            "player_attack": false,
+            "outcome": "quests",
+            "duration_seconds": null,
+            "scoring": "none",
+            "archetypes": [
+              {
+                "id": "patrol_guard",
+                "name": "Patrol Guard",
+                "behavior": "patrol",
+                "speed": 60,
+                "health": 2,
+                "attack": null
+              },
+              {
+                "id": "chase_beast",
+                "name": "Chase Beast",
+                "behavior": "chase",
+                "speed": 80,
+                "health": 3,
+                "attack": null
+              }
+            ],
+            "spawns": [
+              {
+                "id": "zone_spawns",
+                "archetypes": [
+                  "patrol_guard",
+                  "chase_beast"
+                ],
+                "interval_ms": 3000,
+                "max_alive": 6,
+                "safe_radius": 220
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "an NPC who explains the objective",
+          "meaning": "An NPC provides the initial quest context and objective.",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "an NPC who explains the objective",
+          "meaning": "An NPC provides the initial quest context and objective.",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_815ff42d555c",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "collect three relic fragments",
+          "meaning": "The player must find and collect three distinct relic fragment items across the areas.",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": 3,
+          "scope": "game",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "collect three relic fragments",
+          "meaning": "The player must find and collect three distinct relic fragment items across the areas.",
+          "capability": "quest_collect",
+          "status": "planned",
+          "count": 3,
+          "scope": "game",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_59af81f449f8",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "inventory system",
+          "meaning": "The player can hold collected items such as the relic fragments.",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "inventory system",
+          "meaning": "The player can hold collected items such as the relic fragments.",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_98c09d77bb00",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "patrolling and chasing enemies",
+          "meaning": "Enemies patrol routes and chase the player when in range.",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "patrolling and chasing enemies",
+          "meaning": "Enemies patrol routes and chase the player when in range.",
+          "capability": "adventure_combat",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_80529e918d3e",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "checkpoint",
+          "meaning": "Save progress at a checkpoint location upon defeat.",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "checkpoint",
+          "meaning": "Save progress at a checkpoint location upon defeat.",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_83e0d91c972f",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "deliver the fragments to the NPC",
+          "meaning": "Return the collected relic fragments to the NPC to finish the quest.",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "scope": "game",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "deliver the fragments to the NPC",
+          "meaning": "Return the collected relic fragments to the NPC to finish the quest.",
+          "capability": "quest_delivery",
+          "status": "planned",
+          "scope": "game",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_50005c3d68da",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "multiple distinct exploration areas instead of one open rectangular room",
+          "meaning": "The game world consists of multiple connected exploration zones.",
+          "capability": "biome_regions",
+          "status": "planned",
+          "scope": "game",
+          "category": "mechanic",
+          "mandatory": true
+        },
+        "after": {
+          "source": "multiple distinct exploration areas instead of one open rectangular room",
+          "meaning": "The game world consists of multiple connected exploration zones.",
+          "capability": "biome_regions",
+          "status": "planned",
+          "scope": "game",
+          "category": "mechanic",
+          "mandatory": true,
+          "id": "req_9537ff6f58b9",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

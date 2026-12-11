@@ -1,0 +1,189 @@
+{
+  "genre": "adventure",
+  "title": "The Flowers of Frost and Fern",
+  "premise": "Travel between the lush forest and the slippery winter reach to gather rare magical flora for Herbalist Elanor.",
+  "theme": "woodland",
+  "art_style": "ninja_adventure",
+  "areas": [
+    {
+      "layout": "woodland",
+      "regions": [
+        {
+          "id": "forest_region",
+          "name": "Verdant Woods",
+          "biome": "forest",
+          "x": 1,
+          "y": 1,
+          "width": 22,
+          "height": 28,
+          "slippery": false
+        },
+        {
+          "id": "snow_region",
+          "name": "Frost Valley",
+          "biome": "snow",
+          "x": 23,
+          "y": 1,
+          "width": 23,
+          "height": 28,
+          "slippery": true
+        }
+      ],
+      "name": "Realm of Two Seasons",
+      "environment": "forest"
+    }
+  ],
+  "actors": [
+    {
+      "region": "forest_region",
+      "id": "herbalist_elanor",
+      "kind": "npc",
+      "name": "Herbalist Elanor",
+      "area": 0,
+      "role": "Botanist",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Greetings, traveler! I am preparing a restorative elixir.",
+          "I need two rare flowers: a Sunbloom from this forest and a Frostlily from the icy valley."
+        ],
+        "active": [
+          "Please find the Sunbloom in the woods and the Frostlily beyond the frozen pass."
+        ],
+        "completed": [
+          "Splendid! These specimens are immaculate. Thank you for braving the cold!"
+        ]
+      }
+    },
+    {
+      "region": "forest_region",
+      "id": "sunbloom",
+      "kind": "item",
+      "name": "Sunbloom",
+      "area": 0,
+      "role": "",
+      "item": "sunbloom",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "region": null,
+      "id": "frost_pass",
+      "kind": "landmark",
+      "name": "Frost Pass",
+      "area": 0,
+      "role": "",
+      "item": "",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    },
+    {
+      "region": "snow_region",
+      "id": "frostlily",
+      "kind": "item",
+      "name": "Frostlily",
+      "area": 0,
+      "role": "",
+      "item": "frostlily",
+      "quantity": 1,
+      "requires": [],
+      "behavior": "chase",
+      "dialogue": {
+        "greeting": [
+          "Welcome, traveler."
+        ],
+        "active": [
+          "Your journey is still ahead."
+        ],
+        "completed": [
+          "Thank you for your help!"
+        ]
+      }
+    }
+  ],
+  "quests": [
+    {
+      "kind": "talk",
+      "target": "herbalist_elanor",
+      "count": 1,
+      "text": "Speak with Herbalist Elanor in the forest.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "sunbloom",
+      "count": 1,
+      "text": "Gather the golden Sunbloom flower in the forest.",
+      "item": "sunbloom",
+      "delivery_items": {}
+    },
+    {
+      "kind": "explore",
+      "target": "frost_pass",
+      "count": 1,
+      "text": "Follow the trail into the frozen valley.",
+      "item": "",
+      "delivery_items": {}
+    },
+    {
+      "kind": "collect",
+      "target": "frostlily",
+      "count": 1,
+      "text": "Gather the icy Frostlily flower on the slippery ice.",
+      "item": "frostlily",
+      "delivery_items": {}
+    },
+    {
+      "kind": "deliver",
+      "target": "herbalist_elanor",
+      "count": 1,
+      "text": "Deliver both magical flowers to Herbalist Elanor.",
+      "item": "",
+      "delivery_items": {
+        "sunbloom": 1,
+        "frostlily": 1
+      }
+    }
+  ],
+  "gameplay": {
+    "feedback": "clear",
+    "health": 5,
+    "invulnerability_ms": 1000,
+    "player_attack": false,
+    "outcome": "quests",
+    "duration_seconds": null,
+    "scoring": "none",
+    "archetypes": [],
+    "spawns": []
+  },
+  "combat": false,
+  "unsupported": []
+}

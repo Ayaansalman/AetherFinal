@@ -1,0 +1,50 @@
+{
+  "scope": "Explicit phrase extraction plus model-enumerated requests; subjective style requires human review.",
+  "requirements": [
+    {
+      "id": "ice_environment",
+      "source": "frozen",
+      "span": [
+        2,
+        8
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "ice_composition"
+    },
+    {
+      "id": "slippery",
+      "source": "slippery",
+      "span": [
+        28,
+        36
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "slippery_momentum"
+    },
+    {
+      "id": "falling_icicles",
+      "source": "falling icicles",
+      "span": [
+        45,
+        60
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "falling_icicle_cycle"
+    }
+  ],
+  "changes": [
+    {
+      "field": "topology",
+      "before": "journey",
+      "after": "cavern",
+      "reason": "Explicit requested capability"
+    }
+  ],
+  "unsupported": [
+    "Relics hidden in side paths implemented as standard level collectibles rather than custom branched spatial side-rooms."
+  ],
+  "overall": "WARN"
+}

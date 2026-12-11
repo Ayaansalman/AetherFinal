@@ -1,0 +1,569 @@
+{
+  "genre": "platformer",
+  "loop": "Activate two switches to open the security gate and escape the factory.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "Create a 2D industrial puzzle-platformer called Factory Lockdown.",
+      "id": "req_24e7416fc4c7",
+      "meaning": "Manual run and jump controls for platformer gameplay.",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The final security gate is locked. To escape, I must activate TWO separate switches located in different parts of the level.",
+      "id": "req_e0b3a058c24f",
+      "meaning": "Two switches required to open the security gate.",
+      "capability": "switch_gate",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": 2,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The first switch activates moving platforms that let me cross a dangerous machinery pit.",
+      "id": "req_3a45c7622833",
+      "meaning": "Moving platforms activated by the first switch.",
+      "capability": "moving_platforms",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Add patrolling robot guards",
+      "id": "req_79682ec99a3e",
+      "meaning": "Patrolling robot guards in the factory level.",
+      "capability": "patrol_enemies",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "same_level",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "No collectible requirements.",
+      "id": "req_2af3da2214d2",
+      "meaning": "No collectibles in the game.",
+      "capability": "unsupported",
+      "status": "unsupported",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "exclusion"
+    },
+    {
+      "source": "industrial",
+      "id": "req_ad0b67452b01",
+      "meaning": "Industrial theme for the factory setting.",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": false,
+      "category": "presentation"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "interaction",
+    "avoidance"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "Provider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": false,
+        "model": "gemini-3.5-flash-lite",
+        "errors": [
+          {
+            "loc": [],
+            "msg": "requirements.0.source must quote an exact contiguous substring of the original prompt; invalid source: 'manual run/jump or boss arenas'"
+          }
+        ],
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Activate two switches to open the security gate and escape the factory.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "interaction",
+            "avoidance"
+          ],
+          "gameplay": null,
+          "requirements": [
+            {
+              "source": "manual run/jump or boss arenas",
+              "meaning": "Manual run and jump controls for platformer gameplay.",
+              "capability": "platform_movement",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "The final security gate is locked. To escape, I must activate TWO separate switches located in different parts of the level.",
+              "meaning": "Two switches required to open the security gate.",
+              "capability": "switch_gate",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "same_level",
+              "count": 2
+            },
+            {
+              "source": "The first switch activates moving platforms that let me cross a dangerous machinery pit.",
+              "meaning": "Moving platforms activated by the first switch.",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "same_level",
+              "count": 1
+            },
+            {
+              "source": "Add patrolling robot guards",
+              "meaning": "Patrolling robot guards in the factory level.",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "same_level"
+            },
+            {
+              "source": "No collectible requirements.",
+              "meaning": "No collectibles in the game.",
+              "capability": "unsupported",
+              "status": "unsupported",
+              "category": "exclusion",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "industrial",
+              "meaning": "Industrial theme for the factory setting.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "category": "presentation",
+              "mandatory": false,
+              "scope": "game",
+              "biomes": []
+            }
+          ],
+          "arcade": null
+        }
+      },
+      {
+        "attempt": 2,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Activate two switches to open the security gate and escape the factory.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "interaction",
+            "avoidance"
+          ],
+          "gameplay": null,
+          "requirements": [
+            {
+              "source": "Create a 2D industrial puzzle-platformer called Factory Lockdown.",
+              "meaning": "Manual run and jump controls for platformer gameplay.",
+              "capability": "platform_movement",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "The final security gate is locked. To escape, I must activate TWO separate switches located in different parts of the level.",
+              "meaning": "Two switches required to open the security gate.",
+              "capability": "switch_gate",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "same_level",
+              "count": 2
+            },
+            {
+              "source": "The first switch activates moving platforms that let me cross a dangerous machinery pit.",
+              "meaning": "Moving platforms activated by the first switch.",
+              "capability": "moving_platforms",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "same_level",
+              "count": 1
+            },
+            {
+              "source": "Add patrolling robot guards",
+              "meaning": "Patrolling robot guards in the factory level.",
+              "capability": "patrol_enemies",
+              "status": "planned",
+              "category": "mechanic",
+              "mandatory": true,
+              "scope": "same_level"
+            },
+            {
+              "source": "No collectible requirements.",
+              "meaning": "No collectibles in the game.",
+              "capability": "unsupported",
+              "status": "unsupported",
+              "category": "exclusion",
+              "mandatory": true,
+              "scope": "game"
+            },
+            {
+              "source": "industrial",
+              "meaning": "Industrial theme for the factory setting.",
+              "capability": "visual_theme",
+              "status": "planned",
+              "category": "presentation",
+              "mandatory": false,
+              "scope": "game",
+              "biomes": []
+            }
+          ],
+          "arcade": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "manual run/jump or boss arenas",
+          "meaning": "Manual run and jump controls for platformer gameplay.",
+          "capability": "platform_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "manual run/jump or boss arenas",
+          "meaning": "Manual run and jump controls for platformer gameplay.",
+          "capability": "platform_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_2a4bcf00b553",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "The final security gate is locked. To escape, I must activate TWO separate switches located in different parts of the level.",
+          "meaning": "Two switches required to open the security gate.",
+          "capability": "switch_gate",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "same_level",
+          "count": 2
+        },
+        "after": {
+          "source": "The final security gate is locked. To escape, I must activate TWO separate switches located in different parts of the level.",
+          "meaning": "Two switches required to open the security gate.",
+          "capability": "switch_gate",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "same_level",
+          "count": 2,
+          "id": "req_e0b3a058c24f",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "The first switch activates moving platforms that let me cross a dangerous machinery pit.",
+          "meaning": "Moving platforms activated by the first switch.",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "same_level",
+          "count": 1
+        },
+        "after": {
+          "source": "The first switch activates moving platforms that let me cross a dangerous machinery pit.",
+          "meaning": "Moving platforms activated by the first switch.",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "same_level",
+          "count": null,
+          "id": "req_3a45c7622833",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Add patrolling robot guards",
+          "meaning": "Patrolling robot guards in the factory level.",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "same_level"
+        },
+        "after": {
+          "source": "Add patrolling robot guards",
+          "meaning": "Patrolling robot guards in the factory level.",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "same_level",
+          "id": "req_79682ec99a3e",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "No collectible requirements.",
+          "meaning": "No collectibles in the game.",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "category": "exclusion",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "No collectible requirements.",
+          "meaning": "No collectibles in the game.",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "category": "exclusion",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_2af3da2214d2",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "industrial",
+          "meaning": "Industrial theme for the factory setting.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": false,
+          "scope": "game",
+          "biomes": []
+        },
+        "after": {
+          "source": "industrial",
+          "meaning": "Industrial theme for the factory setting.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": false,
+          "scope": "game",
+          "biomes": [],
+          "id": "req_ad0b67452b01"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "Create a 2D industrial puzzle-platformer called Factory Lockdown.",
+          "meaning": "Manual run and jump controls for platformer gameplay.",
+          "capability": "platform_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "Create a 2D industrial puzzle-platformer called Factory Lockdown.",
+          "meaning": "Manual run and jump controls for platformer gameplay.",
+          "capability": "platform_movement",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_24e7416fc4c7",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "The final security gate is locked. To escape, I must activate TWO separate switches located in different parts of the level.",
+          "meaning": "Two switches required to open the security gate.",
+          "capability": "switch_gate",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "same_level",
+          "count": 2
+        },
+        "after": {
+          "source": "The final security gate is locked. To escape, I must activate TWO separate switches located in different parts of the level.",
+          "meaning": "Two switches required to open the security gate.",
+          "capability": "switch_gate",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "same_level",
+          "count": 2,
+          "id": "req_e0b3a058c24f",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "The first switch activates moving platforms that let me cross a dangerous machinery pit.",
+          "meaning": "Moving platforms activated by the first switch.",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "same_level",
+          "count": 1
+        },
+        "after": {
+          "source": "The first switch activates moving platforms that let me cross a dangerous machinery pit.",
+          "meaning": "Moving platforms activated by the first switch.",
+          "capability": "moving_platforms",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "same_level",
+          "count": null,
+          "id": "req_3a45c7622833",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "Add patrolling robot guards",
+          "meaning": "Patrolling robot guards in the factory level.",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "same_level"
+        },
+        "after": {
+          "source": "Add patrolling robot guards",
+          "meaning": "Patrolling robot guards in the factory level.",
+          "capability": "patrol_enemies",
+          "status": "planned",
+          "category": "mechanic",
+          "mandatory": true,
+          "scope": "same_level",
+          "id": "req_79682ec99a3e",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "No collectible requirements.",
+          "meaning": "No collectibles in the game.",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "category": "exclusion",
+          "mandatory": true,
+          "scope": "game"
+        },
+        "after": {
+          "source": "No collectible requirements.",
+          "meaning": "No collectibles in the game.",
+          "capability": "unsupported",
+          "status": "unsupported",
+          "category": "exclusion",
+          "mandatory": true,
+          "scope": "game",
+          "id": "req_2af3da2214d2",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "industrial",
+          "meaning": "Industrial theme for the factory setting.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": false,
+          "scope": "game",
+          "biomes": []
+        },
+        "after": {
+          "source": "industrial",
+          "meaning": "Industrial theme for the factory setting.",
+          "capability": "visual_theme",
+          "status": "planned",
+          "category": "presentation",
+          "mandatory": false,
+          "scope": "game",
+          "biomes": [],
+          "id": "req_ad0b67452b01"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

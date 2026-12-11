@@ -1,0 +1,213 @@
+{
+  "original_prompt": "Create a difficult precision-platforming challenge.\nThe player must navigate a series of narrow platforms, moving platforms, and timed hazards.\nInclude:\n* Three distinct sections.\n* Checkpoints between sections.\n* Increasing jump difficulty.\n* A clear finish line.\nDo not add combat, quests, or collectibles. Focus entirely on movement and level design.",
+  "genre": "platformer",
+  "setting": "twilight",
+  "gameplay": {
+    "objectives": [],
+    "campaign_objectives": [],
+    "interactions": [],
+    "player_attack": "stomp"
+  },
+  "level_count": 1,
+  "progression": [],
+  "requested_mechanics": [
+    {
+      "id": "moving_platforms",
+      "source": "moving platforms",
+      "span": [
+        107,
+        123
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "moving_platform_motion"
+    },
+    {
+      "id": "timed_hazards",
+      "source": "timed hazards",
+      "span": [
+        129,
+        142
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "timed_hazard_cycle"
+    },
+    {
+      "id": "checkpoints",
+      "source": "Checkpoints",
+      "span": [
+        182,
+        193
+      ],
+      "supported": true,
+      "status": "pending",
+      "runtime_check": "checkpoint_respawn"
+    }
+  ],
+  "model_requests": [],
+  "unsupported": [],
+  "interpretation_source": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "initial_latency_ms": 6055,
+    "fallbacks": [],
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "title": "Precision Summit",
+          "premise": "A pure movement challenge across narrow ruins, moving platforms, and relentless timed hazards without any combat or collectibles.",
+          "genre": "platformer",
+          "theme": "twilight",
+          "difficulty": "challenging",
+          "objective": "reach_exit",
+          "abilities": [
+            "double_jump"
+          ],
+          "checkpoints": true,
+          "moving_platforms": true,
+          "platform_motion": {
+            "axis": "horizontal",
+            "pattern": "sine",
+            "distance": 48,
+            "period_ms": 2500
+          },
+          "player_attack": "stomp",
+          "slippery": false,
+          "falling_icicles": false,
+          "timed_hazards": true,
+          "hazard_period_ms": 1500,
+          "exit_indicator": "glow",
+          "exit_style": "gate",
+          "collectible": "crystals",
+          "collectibles_enabled": false,
+          "level_count": 1,
+          "topology": "ascent",
+          "sections": [
+            {
+              "kind": "ruins",
+              "length": 6,
+              "elevation": 0,
+              "gap": 1,
+              "enemies": false,
+              "hazards": false,
+              "challenge": "traversal"
+            },
+            {
+              "kind": "ascent",
+              "length": 6,
+              "elevation": 1,
+              "gap": 2,
+              "enemies": false,
+              "hazards": false,
+              "challenge": "precision"
+            },
+            {
+              "kind": "terraces",
+              "length": 6,
+              "elevation": 1,
+              "gap": 2,
+              "enemies": false,
+              "hazards": true,
+              "challenge": "moving"
+            },
+            {
+              "kind": "gauntlet",
+              "length": 6,
+              "elevation": 2,
+              "gap": 3,
+              "enemies": false,
+              "hazards": true,
+              "challenge": "hazards"
+            },
+            {
+              "kind": "ascent",
+              "length": 6,
+              "elevation": 2,
+              "gap": 3,
+              "enemies": false,
+              "hazards": true,
+              "challenge": "precision"
+            }
+          ],
+          "requested_features": [
+            {
+              "source": "Three distinct sections",
+              "capability": "multiple_levels",
+              "description": "Constructed as a rigorous sequential progression of challenging traversal sections."
+            },
+            {
+              "source": "Checkpoints between sections",
+              "capability": "checkpoints",
+              "description": "Checkpoints enabled between sections for smooth respawning."
+            },
+            {
+              "source": "moving platforms",
+              "capability": "moving_platforms",
+              "description": "Horizontal moving platforms require precise timing."
+            },
+            {
+              "source": "timed hazards",
+              "capability": "timed_hazards",
+              "description": "Timed hazards add rhythmic danger across the course."
+            },
+            {
+              "source": "Do not add combat",
+              "capability": "unsupported",
+              "description": "Combat systems omitted entirely as requested."
+            },
+            {
+              "source": "Do not add collectibles",
+              "capability": "collectibles",
+              "description": "Collectibles disabled completely for a pure movement experience."
+            }
+          ],
+          "design_notes": [
+            "Sword melee attack capability is approximated via stomp/base controls.",
+            "No combat encounters or enemies are spawned in any section.",
+            "Collectibles are strictly disabled across the entire experience."
+          ],
+          "unsupported": []
+        }
+      }
+    ],
+    "requirement_authority": "semantic_intent.json",
+    "advisory_designer_requirements": [
+      {
+        "source": "Three distinct sections",
+        "capability": "multiple_levels",
+        "description": "Constructed as a rigorous sequential progression of challenging traversal sections."
+      },
+      {
+        "source": "Checkpoints between sections",
+        "capability": "checkpoints",
+        "description": "Checkpoints enabled between sections for smooth respawning."
+      },
+      {
+        "source": "moving platforms",
+        "capability": "moving_platforms",
+        "description": "Horizontal moving platforms require precise timing."
+      },
+      {
+        "source": "timed hazards",
+        "capability": "timed_hazards",
+        "description": "Timed hazards add rhythmic danger across the course."
+      },
+      {
+        "source": "Do not add combat",
+        "capability": "unsupported",
+        "description": "Combat systems omitted entirely as requested."
+      },
+      {
+        "source": "Do not add collectibles",
+        "capability": "collectibles",
+        "description": "Collectibles disabled completely for a pure movement experience."
+      }
+    ],
+    "normalizations": []
+  }
+}

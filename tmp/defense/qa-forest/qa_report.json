@@ -1,0 +1,2645 @@
+{
+  "overall": "PASS",
+  "checks": [
+    {
+      "id": "canvas_and_assets",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": {
+        "missing": [],
+        "http_failures": []
+      }
+    },
+    {
+      "id": "horizontal_movement",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "The Verdant Passage",
+          "topology": null,
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 12,
+            "total": 19
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.8976928376579048,
+          "exitStyle": "shrine",
+          "enemies": [
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 665.1666666666654,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1241.1666666666692,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_18",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1853.1666666666692,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_25",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2393.1666666666615,
+              "y": 521.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 936,
+              "y": 405
+            },
+            {
+              "x": 1836,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 726278652,
+          "time": 4019.6
+        },
+        "after": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "The Verdant Passage",
+          "topology": null,
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 12,
+            "total": 19
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.5434898912658921,
+          "exitStyle": "shrine",
+          "enemies": [
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 646.7499999999981,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1222.7500000000039,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_18",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1834.7500000000039,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_25",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2374.7499999999923,
+              "y": 521.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 936,
+              "y": 405
+            },
+            {
+              "x": 1836,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 1,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 129.22222222222223,
+          "y": 480,
+          "vx": 216.66666666666666,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "run",
+          "seed": 726278652,
+          "time": 4969.5
+        }
+      }
+    },
+    {
+      "id": "jump_gravity_landing",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "before": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "The Verdant Passage",
+          "topology": null,
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 12,
+            "total": 19
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.7995652871178739,
+          "exitStyle": "shrine",
+          "enemies": [
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 691.1666666666663,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1267.1666666666674,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_18",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1879.1666666666674,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_25",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2419.166666666665,
+              "y": 521.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 936,
+              "y": 405
+            },
+            {
+              "x": 1836,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 726278652,
+          "time": 5786.2
+        },
+        "airborne": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "The Verdant Passage",
+          "topology": null,
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 12,
+            "total": 19
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.5116713099104571,
+          "exitStyle": "shrine",
+          "enemies": [
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 674.9166666666657,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1250.9166666666686,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_18",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1862.9166666666686,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_25",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2402.916666666663,
+              "y": 521.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 936,
+              "y": 405
+            },
+            {
+              "x": 1836,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 405.83333333333337,
+          "vx": 0,
+          "vy": -270.0000000000002,
+          "grounded": false,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 726278652,
+          "time": 6352.8
+        },
+        "landed": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "The Verdant Passage",
+          "topology": null,
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 12,
+            "total": 19
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {},
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.5192962029107524,
+          "exitStyle": "shrine",
+          "enemies": [
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 627.2499999999974,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1203.2500000000052,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_18",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1815.2500000000052,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_25",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2355.2499999999895,
+              "y": 521.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 936,
+              "y": 405
+            },
+            {
+              "x": 1836,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 2,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 726278652,
+          "time": 7852.7
+        }
+      }
+    },
+    {
+      "id": "environment_composition",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "theme": "forest",
+        "method": "Runtime theme/asset witness; screenshots require human visual review"
+      }
+    },
+    {
+      "id": "exit_indicator_animation",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "mode": "glow",
+        "style": "shrine",
+        "observed_alpha": [
+          0.5105812856836565,
+          0.6571103809089667,
+          0.8581140160120513,
+          0.9948524419003415,
+          0.9703985938574728,
+          0.7840814614723423,
+          0.5283065785199844,
+          0.5189418158164012
+        ]
+      }
+    },
+    {
+      "id": "enemy_patrol",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "method": "Controlled player positioning; real enemy simulation and projectile collisions",
+        "before": {
+          "id": "L1_enemy_3",
+          "behavior": "patrol",
+          "phase": "idle",
+          "health": 1,
+          "x": 683.5833333333327,
+          "y": 521.3,
+          "vx": -65
+        },
+        "after": {
+          "id": "L1_enemy_3",
+          "behavior": "patrol",
+          "phase": "idle",
+          "health": 1,
+          "x": 648.9166666666648,
+          "y": 521.3,
+          "vx": -65
+        }
+      }
+    },
+    {
+      "id": "enemy_behaviors",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "behaviors": [
+          "patrol"
+        ]
+      }
+    },
+    {
+      "id": "mandatory_route_edges",
+      "passed": true,
+      "critical": true,
+      "category": "level_layout",
+      "details": {
+        "method": "Isolated launch positions; actual keyboard jumps, physics, observed landings or an actual destination exit collision. Registered alternate surfaces are included. This is not a full autonomous playthrough.",
+        "edges": [
+          {
+            "from": 0,
+            "to": 10,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "levelTitle": "The Verdant Passage",
+              "topology": null,
+              "objective": {
+                "type": "collect_and_exit",
+                "required": 12,
+                "total": 19
+              },
+              "goals": [],
+              "progress": {
+                "defeat": [],
+                "activate": [],
+                "unlock": [],
+                "collect": []
+              },
+              "triggers": [],
+              "doors": [],
+              "feedback": {},
+              "playerShotsFired": 0,
+              "playerAttack": "stomp",
+              "respawn": {
+                "x": 90,
+                "y": 476
+              },
+              "exitAlpha": 0.9142857794088008,
+              "exitStyle": "shrine",
+              "enemies": [
+                {
+                  "id": "L1_enemy_3",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 608.8333333333301,
+                  "y": 521.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_11",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1184.8333333333399,
+                  "y": 521.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_18",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1760.000000000009,
+                  "y": 485.3,
+                  "vx": -65
+                },
+                {
+                  "id": "L1_enemy_25",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 2299.999999999982,
+                  "y": 521.3,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [],
+              "movingPlatforms": [
+                {
+                  "x": 936,
+                  "y": 405
+                },
+                {
+                  "x": 1836,
+                  "y": 405
+                }
+              ],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "forest",
+              "terrainTexture": "terrain",
+              "generation": 5,
+              "landedPlatforms": [
+                0,
+                1
+              ],
+              "x": 452.2222222222228,
+              "y": 516,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 3,
+              "crystals": 0,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 726278652,
+              "time": 14269.1
+            }
+          },
+          {
+            "from": 10,
+            "to": 16,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "levelTitle": "The Verdant Passage",
+              "topology": null,
+              "objective": {
+                "type": "collect_and_exit",
+                "required": 12,
+                "total": 19
+              },
+              "goals": [],
+              "progress": {
+                "defeat": [],
+                "activate": [],
+                "unlock": [],
+                "collect": [
+                  "L1_crystal_1"
+                ]
+              },
+              "triggers": [],
+              "doors": [],
+              "feedback": {},
+              "playerShotsFired": 0,
+              "playerAttack": "stomp",
+              "respawn": {
+                "x": 90,
+                "y": 476
+              },
+              "exitAlpha": 0.8359872296584816,
+              "exitStyle": "shrine",
+              "enemies": [
+                {
+                  "id": "L1_enemy_3",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 614.2499999999969,
+                  "y": 521.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_11",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1190.2500000000061,
+                  "y": 521.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_18",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1754.5833333333428,
+                  "y": 485.3,
+                  "vx": -65
+                },
+                {
+                  "id": "L1_enemy_25",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 2294.5833333333144,
+                  "y": 521.3,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [],
+              "movingPlatforms": [
+                {
+                  "x": 936,
+                  "y": 405
+                },
+                {
+                  "x": 1836,
+                  "y": 405
+                }
+              ],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "forest",
+              "terrainTexture": "terrain",
+              "generation": 6,
+              "landedPlatforms": [
+                0,
+                1,
+                2
+              ],
+              "x": 659.8888888888882,
+              "y": 516,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 3,
+              "crystals": 1,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 726278652,
+              "time": 16619
+            }
+          },
+          {
+            "from": 16,
+            "to": 23,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "levelTitle": "The Verdant Passage",
+              "topology": null,
+              "objective": {
+                "type": "collect_and_exit",
+                "required": 12,
+                "total": 19
+              },
+              "goals": [],
+              "progress": {
+                "defeat": [
+                  "L1_enemy_3"
+                ],
+                "activate": [],
+                "unlock": [],
+                "collect": [
+                  "L1_crystal_4",
+                  "L1_crystal_5"
+                ]
+              },
+              "triggers": [],
+              "doors": [],
+              "feedback": {
+                "impact": 1,
+                "defeat": 1
+              },
+              "playerShotsFired": 0,
+              "playerAttack": "stomp",
+              "respawn": {
+                "x": 90,
+                "y": 476
+              },
+              "exitAlpha": 0.5935091236660321,
+              "exitStyle": "shrine",
+              "enemies": [
+                {
+                  "id": "L1_enemy_11",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1241.1666666666692,
+                  "y": 521.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_18",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1781.6666666666742,
+                  "y": 485.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_25",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 2250.1666666666415,
+                  "y": 521.3,
+                  "vx": 65
+                }
+              ],
+              "icicles": [],
+              "machines": [],
+              "movingPlatforms": [
+                {
+                  "x": 936,
+                  "y": 405
+                },
+                {
+                  "x": 1836,
+                  "y": 405
+                }
+              ],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "forest",
+              "terrainTexture": "terrain",
+              "generation": 7,
+              "landedPlatforms": [
+                0,
+                2,
+                3
+              ],
+              "x": 930.8333333333313,
+              "y": 480,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 1,
+              "crystals": 2,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 726278652,
+              "time": 19668.9
+            }
+          },
+          {
+            "from": 23,
+            "to": 32,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "levelTitle": "The Verdant Passage",
+              "topology": null,
+              "objective": {
+                "type": "collect_and_exit",
+                "required": 12,
+                "total": 19
+              },
+              "goals": [],
+              "progress": {
+                "defeat": [],
+                "activate": [],
+                "unlock": [],
+                "collect": [
+                  "L1_crystal_10"
+                ]
+              },
+              "triggers": [],
+              "doors": [],
+              "feedback": {
+                "impact": 1,
+                "defeat": 1
+              },
+              "playerShotsFired": 0,
+              "playerAttack": "stomp",
+              "respawn": {
+                "x": 90,
+                "y": 476
+              },
+              "exitAlpha": 0.9402514323753474,
+              "exitStyle": "shrine",
+              "enemies": [
+                {
+                  "id": "L1_enemy_3",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 610.9999999999968,
+                  "y": 521.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_11",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1187.0000000000064,
+                  "y": 521.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_18",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1760.000000000009,
+                  "y": 485.3,
+                  "vx": -65
+                },
+                {
+                  "id": "L1_enemy_25",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 2299.999999999982,
+                  "y": 521.3,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [],
+              "movingPlatforms": [
+                {
+                  "x": 936,
+                  "y": 405
+                },
+                {
+                  "x": 1836,
+                  "y": 405
+                }
+              ],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "forest",
+              "terrainTexture": "terrain",
+              "generation": 8,
+              "landedPlatforms": [
+                0,
+                3,
+                5
+              ],
+              "x": 1256.7222222222258,
+              "y": 516,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 3,
+              "crystals": 1,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 726278652,
+              "time": 22002.1
+            }
+          },
+          {
+            "from": 32,
+            "to": 39,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "levelTitle": "The Verdant Passage",
+              "topology": null,
+              "objective": {
+                "type": "collect_and_exit",
+                "required": 12,
+                "total": 19
+              },
+              "goals": [],
+              "progress": {
+                "defeat": [
+                  "L1_enemy_11"
+                ],
+                "activate": [],
+                "unlock": [],
+                "collect": [
+                  "L1_crystal_13"
+                ]
+              },
+              "triggers": [],
+              "doors": [],
+              "feedback": {
+                "impact": 2,
+                "defeat": 2
+              },
+              "playerShotsFired": 0,
+              "playerAttack": "stomp",
+              "respawn": {
+                "x": 90,
+                "y": 476
+              },
+              "exitAlpha": 0.636090925049976,
+              "exitStyle": "shrine",
+              "enemies": [
+                {
+                  "id": "L1_enemy_3",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 628.3333333333308,
+                  "y": 521.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_18",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1747.00000000001,
+                  "y": 485.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_25",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 2280.499999999979,
+                  "y": 521.3,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [],
+              "movingPlatforms": [
+                {
+                  "x": 936,
+                  "y": 405
+                },
+                {
+                  "x": 1836,
+                  "y": 405
+                }
+              ],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "forest",
+              "terrainTexture": "terrain",
+              "generation": 9,
+              "landedPlatforms": [
+                0,
+                5,
+                6
+              ],
+              "x": 1474.4444444444482,
+              "y": 516,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 2,
+              "crystals": 1,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 726278652,
+              "time": 24385.4
+            }
+          },
+          {
+            "from": 39,
+            "to": 48,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "levelTitle": "The Verdant Passage",
+              "topology": null,
+              "objective": {
+                "type": "collect_and_exit",
+                "required": 12,
+                "total": 19
+              },
+              "goals": [],
+              "progress": {
+                "defeat": [
+                  "L1_enemy_18"
+                ],
+                "activate": [],
+                "unlock": [],
+                "collect": [
+                  "L1_crystal_16"
+                ]
+              },
+              "triggers": [],
+              "doors": [],
+              "feedback": {
+                "impact": 3,
+                "defeat": 3
+              },
+              "playerShotsFired": 0,
+              "playerAttack": "stomp",
+              "respawn": {
+                "x": 90,
+                "y": 476
+              },
+              "exitAlpha": 0.9372219220023603,
+              "exitStyle": "shrine",
+              "enemies": [
+                {
+                  "id": "L1_enemy_3",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 607.7499999999967,
+                  "y": 521.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_11",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1183.7500000000066,
+                  "y": 521.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_25",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 2303.2499999999823,
+                  "y": 521.3,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [],
+              "movingPlatforms": [
+                {
+                  "x": 936,
+                  "y": 405
+                },
+                {
+                  "x": 1836,
+                  "y": 405
+                }
+              ],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "forest",
+              "terrainTexture": "terrain",
+              "generation": 10,
+              "landedPlatforms": [
+                0,
+                6,
+                7
+              ],
+              "x": 1791.055555555559,
+              "y": 480,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 3,
+              "crystals": 1,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 726278652,
+              "time": 26402
+            }
+          },
+          {
+            "from": 48,
+            "to": 56,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "levelTitle": "The Verdant Passage",
+              "topology": null,
+              "objective": {
+                "type": "collect_and_exit",
+                "required": 12,
+                "total": 19
+              },
+              "goals": [],
+              "progress": {
+                "defeat": [
+                  "L1_enemy_18"
+                ],
+                "activate": [],
+                "unlock": [],
+                "collect": [
+                  "L1_crystal_17",
+                  "L1_crystal_21"
+                ]
+              },
+              "triggers": [],
+              "doors": [],
+              "feedback": {
+                "impact": 4,
+                "defeat": 4
+              },
+              "playerShotsFired": 0,
+              "playerAttack": "stomp",
+              "respawn": {
+                "x": 90,
+                "y": 476
+              },
+              "exitAlpha": 0.6168243716046602,
+              "exitStyle": "shrine",
+              "enemies": [
+                {
+                  "id": "L1_enemy_3",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 631.5833333333309,
+                  "y": 521.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_11",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1207.5833333333383,
+                  "y": 521.3,
+                  "vx": 65
+                },
+                {
+                  "id": "L1_enemy_25",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 2279.4166666666456,
+                  "y": 521.3,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [],
+              "movingPlatforms": [
+                {
+                  "x": 936,
+                  "y": 405
+                },
+                {
+                  "x": 1836,
+                  "y": 405
+                }
+              ],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "forest",
+              "terrainTexture": "terrain",
+              "generation": 11,
+              "landedPlatforms": [
+                0,
+                7,
+                9
+              ],
+              "x": 2086.4444444444475,
+              "y": 516,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 2,
+              "crystals": 2,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 726278652,
+              "time": 28801.9
+            }
+          },
+          {
+            "from": 56,
+            "to": 62,
+            "landed": true,
+            "route": "static floor",
+            "snapshot": {
+              "ready": true,
+              "levelIndex": 0,
+              "levelCount": 1,
+              "levelTitle": "The Verdant Passage",
+              "topology": null,
+              "objective": {
+                "type": "collect_and_exit",
+                "required": 12,
+                "total": 19
+              },
+              "goals": [],
+              "progress": {
+                "defeat": [],
+                "activate": [],
+                "unlock": [],
+                "collect": [
+                  "L1_crystal_22"
+                ]
+              },
+              "triggers": [],
+              "doors": [],
+              "feedback": {
+                "impact": 4,
+                "defeat": 4
+              },
+              "playerShotsFired": 0,
+              "playerAttack": "stomp",
+              "respawn": {
+                "x": 90,
+                "y": 476
+              },
+              "exitAlpha": 0.8954472521204642,
+              "exitStyle": "shrine",
+              "enemies": [
+                {
+                  "id": "L1_enemy_3",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 605.58333333333,
+                  "y": 521.3,
+                  "vx": -65
+                },
+                {
+                  "id": "L1_enemy_11",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1181.58333333334,
+                  "y": 521.3,
+                  "vx": -65
+                },
+                {
+                  "id": "L1_enemy_18",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 1793.58333333334,
+                  "y": 485.3,
+                  "vx": -65
+                },
+                {
+                  "id": "L1_enemy_25",
+                  "behavior": "patrol",
+                  "phase": "idle",
+                  "health": 1,
+                  "x": 2333.58333333332,
+                  "y": 521.3,
+                  "vx": -65
+                }
+              ],
+              "icicles": [],
+              "machines": [],
+              "movingPlatforms": [
+                {
+                  "x": 936,
+                  "y": 405
+                },
+                {
+                  "x": 1836,
+                  "y": 405
+                }
+              ],
+              "shotsFired": 0,
+              "slippery": false,
+              "environment": "forest",
+              "terrainTexture": "terrain",
+              "generation": 12,
+              "landedPlatforms": [
+                0,
+                9,
+                10
+              ],
+              "x": 2307.5555555555484,
+              "y": 516,
+              "vx": 0,
+              "vy": 0,
+              "grounded": true,
+              "health": 3,
+              "crystals": 1,
+              "state": "playing",
+              "checkpoint": -1,
+              "missingAssets": [],
+              "animation": "idle",
+              "seed": 726278652,
+              "time": 30368.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "collectible_overlap",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled placement into a real crystal overlap",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "The Verdant Passage",
+          "topology": null,
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 12,
+            "total": 19
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "impact": 4,
+            "defeat": 4
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.8420311381711696,
+          "exitStyle": "shrine",
+          "enemies": [
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 678.1666666666658,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1254.1666666666683,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_18",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1866.1666666666683,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_25",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2406.1666666666633,
+              "y": 521.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 936,
+              "y": 405
+            },
+            {
+              "x": 1836,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 13,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 414,
+          "y": 501.80555555555554,
+          "vx": 0,
+          "vy": 238.33333333333337,
+          "grounded": false,
+          "health": 3,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 726278652,
+          "time": 30818.5
+        }
+      }
+    },
+    {
+      "id": "checkpoint_respawn",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled overlap and fall; actual checkpoint/respawn logic",
+        "activated": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "The Verdant Passage",
+          "topology": null,
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 12,
+            "total": 19
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "impact": 4,
+            "defeat": 4
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 1180.8,
+            "y": 485
+          },
+          "exitAlpha": 0.664880978889756,
+          "exitStyle": "shrine",
+          "enemies": [
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 665.1666666666654,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1241.1666666666692,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_18",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1853.1666666666692,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_25",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2393.1666666666615,
+              "y": 521.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 936,
+              "y": 405
+            },
+            {
+              "x": 1836,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 13,
+          "landedPlatforms": [
+            0,
+            5
+          ],
+          "x": 1180.8,
+          "y": 516,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": 5,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 726278652,
+          "time": 31018.4
+        },
+        "respawn": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "The Verdant Passage",
+          "topology": null,
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 12,
+            "total": 19
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0",
+              "L1_crystal_9"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "impact": 4,
+            "defeat": 4
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 1180.8,
+            "y": 485
+          },
+          "exitAlpha": 0.5,
+          "exitStyle": "shrine",
+          "enemies": [
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 643.499999999998,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1219.500000000004,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_18",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1831.500000000004,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_25",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2371.499999999992,
+              "y": 521.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 936,
+              "y": 405
+            },
+            {
+              "x": 1836,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 13,
+          "landedPlatforms": [
+            0,
+            5
+          ],
+          "x": 1180.8,
+          "y": 516,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 2,
+          "crystals": 2,
+          "state": "playing",
+          "checkpoint": 5,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 726278652,
+          "time": 31351.8
+        }
+      }
+    },
+    {
+      "id": "locked_exit",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled exit overlap without required crystals",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "The Verdant Passage",
+          "topology": null,
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 12,
+            "total": 19
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_24"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "impact": 5,
+            "defeat": 5
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.9028614512175859,
+          "exitStyle": "shrine",
+          "enemies": [
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 682.4999999999993,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1258.5000000000014,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_18",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1870.5000000000014,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_25",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2410.4999999999973,
+              "y": 521.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 936,
+              "y": 405
+            },
+            {
+              "x": 1836,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 15,
+          "landedPlatforms": [
+            0,
+            10
+          ],
+          "x": 2448,
+          "y": 516,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 726278652,
+          "time": 33585
+        }
+      }
+    },
+    {
+      "id": "level_settings",
+      "passed": true,
+      "critical": true,
+      "category": "fidelity",
+      "details": {
+        "stage": 0,
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "The Verdant Passage",
+          "topology": null,
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 12,
+            "total": 19
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "impact": 5,
+            "defeat": 5
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.988328690089543,
+          "exitStyle": "shrine",
+          "enemies": [
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 694.4166666666664,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1270.4166666666672,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_18",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1882.4166666666672,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_25",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2422.4166666666656,
+              "y": 521.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 936,
+              "y": 405
+            },
+            {
+              "x": 1836,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 16,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 90,
+          "y": 480,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 0,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "idle",
+          "seed": 726278652,
+          "time": 33785
+        }
+      }
+    },
+    {
+      "id": "win_condition",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled collection and gate overlaps through all stages, not an autonomous completion",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "The Verdant Passage",
+          "topology": null,
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 12,
+            "total": 19
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_0",
+              "L1_crystal_1",
+              "L1_crystal_2",
+              "L1_crystal_4",
+              "L1_crystal_5",
+              "L1_crystal_6",
+              "L1_crystal_8",
+              "L1_crystal_9",
+              "L1_crystal_10",
+              "L1_crystal_13",
+              "L1_crystal_14",
+              "L1_crystal_15",
+              "L1_crystal_16",
+              "L1_crystal_17",
+              "L1_crystal_20",
+              "L1_crystal_21",
+              "L1_crystal_22",
+              "L1_crystal_23",
+              "L1_crystal_24"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "impact": 5,
+            "defeat": 5
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 1180.8,
+            "y": 485
+          },
+          "exitAlpha": 0.5125230252802558,
+          "exitStyle": "shrine",
+          "enemies": [
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 629.4166666666641,
+              "y": 521.3,
+              "vx": 65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1205.4166666666717,
+              "y": 521.3,
+              "vx": 65
+            },
+            {
+              "id": "L1_enemy_18",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1748.0833333333433,
+              "y": 485.3,
+              "vx": 65
+            },
+            {
+              "id": "L1_enemy_25",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2279.4166666666456,
+              "y": 521.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 936,
+              "y": 405
+            },
+            {
+              "x": 1836,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 16,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 2448,
+          "y": 504,
+          "vx": 0,
+          "vy": 0,
+          "grounded": true,
+          "health": 3,
+          "crystals": 19,
+          "state": "won",
+          "checkpoint": 5,
+          "missingAssets": [],
+          "animation": "fall",
+          "seed": 726278652,
+          "time": 36334.9
+        }
+      }
+    },
+    {
+      "id": "restart_after_victory",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "levelTitle": "The Verdant Passage",
+        "topology": null,
+        "objective": {
+          "type": "collect_and_exit",
+          "required": 12,
+          "total": 19
+        },
+        "goals": [],
+        "progress": {
+          "defeat": [],
+          "activate": [],
+          "unlock": [],
+          "collect": []
+        },
+        "triggers": [],
+        "doors": [],
+        "feedback": {
+          "impact": 5,
+          "defeat": 5
+        },
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 476
+        },
+        "exitAlpha": 0.8924253703402719,
+        "exitStyle": "shrine",
+        "enemies": [
+          {
+            "id": "L1_enemy_3",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 682.4999999999993,
+            "y": 521.3,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_11",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1258.5000000000014,
+            "y": 521.3,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_18",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1870.5000000000014,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_25",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 2410.4999999999973,
+            "y": 521.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [],
+        "movingPlatforms": [
+          {
+            "x": 936,
+            "y": 405
+          },
+          {
+            "x": 1836,
+            "y": 405
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "forest",
+        "terrainTexture": "terrain",
+        "generation": 17,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 726278652,
+        "time": 36768.3
+      }
+    },
+    {
+      "id": "hazard_damage",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Controlled overlap with real hazard or enemy",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "The Verdant Passage",
+          "topology": null,
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 12,
+            "total": 19
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [
+              "L1_enemy_3"
+            ],
+            "activate": [],
+            "unlock": [],
+            "collect": [
+              "L1_crystal_2"
+            ]
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "impact": 6,
+            "defeat": 6
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.8103808520078619,
+          "exitStyle": "shrine",
+          "enemies": [
+            {
+              "id": "L1_enemy_11",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1252.0000000000018,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_18",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1864.0000000000018,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_25",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2403.9999999999964,
+              "y": 521.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 936,
+              "y": 405
+            },
+            {
+              "x": 1836,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 18,
+          "landedPlatforms": [
+            0,
+            2
+          ],
+          "x": 696.8888888888889,
+          "y": 497.9722222222222,
+          "vx": 0,
+          "vy": -281.6666666666667,
+          "grounded": false,
+          "health": 2,
+          "crystals": 1,
+          "state": "playing",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 726278652,
+          "time": 37284.8
+        }
+      }
+    },
+    {
+      "id": "loss_condition",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "method": "Test hook invokes damage on final level to exercise health exhaustion",
+        "snapshot": {
+          "ready": true,
+          "levelIndex": 0,
+          "levelCount": 1,
+          "levelTitle": "The Verdant Passage",
+          "topology": null,
+          "objective": {
+            "type": "collect_and_exit",
+            "required": 12,
+            "total": 19
+          },
+          "goals": [],
+          "progress": {
+            "defeat": [],
+            "activate": [],
+            "unlock": [],
+            "collect": []
+          },
+          "triggers": [],
+          "doors": [],
+          "feedback": {
+            "impact": 6,
+            "defeat": 6
+          },
+          "playerShotsFired": 0,
+          "playerAttack": "stomp",
+          "respawn": {
+            "x": 90,
+            "y": 476
+          },
+          "exitAlpha": 0.9107755359145362,
+          "exitStyle": "shrine",
+          "enemies": [
+            {
+              "id": "L1_enemy_3",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 691.1666666666663,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_11",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1267.1666666666674,
+              "y": 521.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_18",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 1879.1666666666674,
+              "y": 485.3,
+              "vx": -65
+            },
+            {
+              "id": "L1_enemy_25",
+              "behavior": "patrol",
+              "phase": "idle",
+              "health": 1,
+              "x": 2419.166666666665,
+              "y": 521.3,
+              "vx": -65
+            }
+          ],
+          "icicles": [],
+          "machines": [],
+          "movingPlatforms": [
+            {
+              "x": 936,
+              "y": 405
+            },
+            {
+              "x": 1836,
+              "y": 405
+            }
+          ],
+          "shotsFired": 0,
+          "slippery": false,
+          "environment": "forest",
+          "terrainTexture": "terrain",
+          "generation": 19,
+          "landedPlatforms": [
+            0
+          ],
+          "x": 84.22222222222221,
+          "y": 471.22222222222223,
+          "vx": 0,
+          "vy": 0,
+          "grounded": false,
+          "health": 0,
+          "crystals": 0,
+          "state": "lost",
+          "checkpoint": -1,
+          "missingAssets": [],
+          "animation": "jump",
+          "seed": 726278652,
+          "time": 37684.9
+        }
+      }
+    },
+    {
+      "id": "restart_reset",
+      "passed": true,
+      "critical": true,
+      "category": "gameplay",
+      "details": {
+        "ready": true,
+        "levelIndex": 0,
+        "levelCount": 1,
+        "levelTitle": "The Verdant Passage",
+        "topology": null,
+        "objective": {
+          "type": "collect_and_exit",
+          "required": 12,
+          "total": 19
+        },
+        "goals": [],
+        "progress": {
+          "defeat": [],
+          "activate": [],
+          "unlock": [],
+          "collect": []
+        },
+        "triggers": [],
+        "doors": [],
+        "feedback": {
+          "impact": 6,
+          "defeat": 6
+        },
+        "playerShotsFired": 0,
+        "playerAttack": "stomp",
+        "respawn": {
+          "x": 90,
+          "y": 476
+        },
+        "exitAlpha": 0.9121862894301754,
+        "exitStyle": "shrine",
+        "enemies": [
+          {
+            "id": "L1_enemy_3",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 684.6666666666661,
+            "y": 521.3,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_11",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1260.6666666666679,
+            "y": 521.3,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_18",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 1872.6666666666679,
+            "y": 485.3,
+            "vx": -65
+          },
+          {
+            "id": "L1_enemy_25",
+            "behavior": "patrol",
+            "phase": "idle",
+            "health": 1,
+            "x": 2412.6666666666642,
+            "y": 521.3,
+            "vx": -65
+          }
+        ],
+        "icicles": [],
+        "machines": [],
+        "movingPlatforms": [
+          {
+            "x": 936,
+            "y": 405
+          },
+          {
+            "x": 1836,
+            "y": 405
+          }
+        ],
+        "shotsFired": 0,
+        "slippery": false,
+        "environment": "forest",
+        "terrainTexture": "terrain",
+        "generation": 20,
+        "landedPlatforms": [
+          0
+        ],
+        "x": 90,
+        "y": 480,
+        "vx": 0,
+        "vy": 0,
+        "grounded": true,
+        "health": 3,
+        "crystals": 0,
+        "state": "playing",
+        "checkpoint": -1,
+        "missingAssets": [],
+        "animation": "idle",
+        "seed": 726278652,
+        "time": 38068.1
+      }
+    },
+    {
+      "id": "no_runtime_exceptions",
+      "passed": true,
+      "critical": true,
+      "category": "runtime",
+      "details": []
+    }
+  ],
+  "page_errors": [],
+  "screenshot": "gameplay.png",
+  "scope": "Controlled-position functional browser verification, not autonomous completion or enjoyment assessment."
+}

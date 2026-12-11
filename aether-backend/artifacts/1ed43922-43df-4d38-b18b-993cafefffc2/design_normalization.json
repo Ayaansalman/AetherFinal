@@ -1,0 +1,85 @@
+{
+  "changes": [
+    {
+      "field": "gameplay",
+      "before": {
+        "feedback": "clear",
+        "health": 5,
+        "invulnerability_ms": 1000,
+        "player_attack": true,
+        "outcome": "quests",
+        "scoring": "none",
+        "archetypes": [
+          {
+            "id": "patrol_guard",
+            "name": "Forest Patroller",
+            "behavior": "patrol",
+            "speed": 55,
+            "health": 2,
+            "attack": null
+          },
+          {
+            "id": "chase_stalker",
+            "name": "Ruin Stalker",
+            "behavior": "chase",
+            "speed": 75,
+            "health": 2,
+            "attack": null
+          }
+        ],
+        "spawns": [
+          {
+            "id": "forest_spawn",
+            "archetypes": [
+              "patrol_guard",
+              "chase_stalker"
+            ],
+            "interval_ms": 3500,
+            "max_alive": 5,
+            "safe_radius": 220
+          }
+        ]
+      },
+      "after": {
+        "feedback": "clear",
+        "health": 5,
+        "invulnerability_ms": 1000,
+        "player_attack": true,
+        "outcome": "quests",
+        "duration_seconds": null,
+        "scoring": "none",
+        "archetypes": [
+          {
+            "id": "patrol_guard",
+            "name": "Patrol Guard",
+            "behavior": "patrol",
+            "speed": 55,
+            "health": 2,
+            "attack": null
+          },
+          {
+            "id": "chase_stalker",
+            "name": "Chase Stalker",
+            "behavior": "chase",
+            "speed": 75,
+            "health": 2,
+            "attack": null
+          }
+        ],
+        "spawns": [
+          {
+            "id": "spawn_zone_1",
+            "archetypes": [
+              "patrol_guard",
+              "chase_stalker"
+            ],
+            "interval_ms": 3000,
+            "max_alive": 6,
+            "safe_radius": 220
+          }
+        ]
+      },
+      "reason": "Typed semantic behavior contract binds construction"
+    }
+  ]
+}

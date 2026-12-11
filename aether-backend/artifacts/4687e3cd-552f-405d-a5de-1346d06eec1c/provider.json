@@ -1,0 +1,416 @@
+{
+  "provider": "OpenAICompatProvider",
+  "model": "gemini-3.5-flash-lite",
+  "live": true,
+  "initial_latency_ms": 9758,
+  "fallbacks": [],
+  "validation_attempts": [
+    {
+      "attempt": 1,
+      "valid": false,
+      "model": "gemini-3.5-flash-lite",
+      "errors": [
+        {
+          "loc": [],
+          "msg": "Expecting value: line 339 column 20 (char 7923)"
+        }
+      ],
+      "candidate": null,
+      "response_text": "```json\n{\n  \"title\": \"Ruins of the Ashen Vanguard\",\n  \"premise\": \"A warrior ventures deep into decaying ancient ruins swarming with hostile patrols and ranged sentinels, fighting through tactical chambers to reach the exit.\",\n  \"genre\": \"platformer\",\n  \"theme\": \"industrial\",\n  \"difficulty\": \"balanced\",\n  \"objective\": \"collect_and_exit\",\n  \"collectibles_enabled\": true,\n  \"collectible\": \"relics\",\n  \"abilities\": [\n    \"double_jump\",\n    \"dash\"\n  ],\n  \"checkpoints\": true,\n  \"moving_platforms\": true,\n  \"platform_motion\": {\n    \"axis\": \"horizontal\",\n    \"pattern\": \"sine\",\n    \"distance\": 48,\n    \"period_ms\": 3000\n  },\n  \"player_attack\": \"projectile\",\n  \"exit_indicator\": \"glow\",\n  \"exit_style\": \"gate\",\n  \"level_count\": 2,\n  \"levels\": [\n    {\n      \"title\": \"Outer Bastion\",\n      \"theme\": \"industrial\",\n      \"topology\": \"journey\",\n      \"difficulty\": \"balanced\",\n      \"objective\": \"collect_and_exit\",\n      \"player_attack\": \"projectile\",\n      \"checkpoints\": true,\n      \"moving_platforms\": true,\n      \"collectible\": \"relics\",\n      \"briefing\": \"Infiltrate the outer courtyard and clear out the initial patrols and ranged shooters.\",\n      \"objectives\": [\n        {\n          \"kind\": \"defeat\",\n          \"count\": 0,\n          \"enemy_behavior\": \"patrol\"\n        },\n        {\n          \"kind\": \"collect\",\n          \"count\": 0\n        }\n      ],\n      \"sections\": [\n        {\n          \"kind\": \"ruins\",\n          \"length\": 6,\n          \"elevation\": 0,\n          \"gap\": 1,\n          \"enemies\": true,\n          \"hazards\": false,\n          \"encounter\": \"patrol\",\n          \"ai\": {\n            \"health\": 1,\n            \"cooldown_ms\": 1400,\n            \"telegraph_ms\": 450,\n            \"radius\": 200\n          },\n          \"challenge\": \"traversal\"\n        },\n        {\n          \"kind\": \"ascent\",\n          \"length\": 6,\n          \"elevation\": 1,\n          \"gap\": 2,\n          \"enemies\": true,\n          \"hazards\": false,\n          \"encounter\": \"shooter\",\n          \"ai\": {\n            \"health\": 2,\n            \"cooldown_ms\": 2000,\n            \"telegraph_ms\": 500,\n            \"radius\": 350\n          },\n          \"challenge\": \"combat\"\n        },\n        {\n          \"kind\": \"bridge\",\n          \"length\": 8,\n          \"elevation\": 0,\n          \"gap\": 2,\n          \"enemies\": true,\n          \"hazards\": false,\n          \"encounter\": \"chase\",\n          \"ai\": {\n            \"health\": 2,\n            \"cooldown_ms\": 1200,\n            \"telegraph_ms\": 300,\n            \"radius\": 300\n          },\n          \"challenge\": \"moving\"\n        },\n        {\n          \"kind\": \"ruins\",\n          \"length\": 6,\n          \"elevation\": 1,\n          \"gap\": 1,\n          \"enemies\": true,\n          \"hazards\": false,\n          \"encounter\": \"patrol\",\n          \"ai\": {\n            \"health\": 1,\n            \"cooldown_ms\": 1400,\n            \"telegraph_ms\": 450,\n            \"radius\": 200\n          },\n          \"challenge\": \"exploration\"\n        },\n        {\n          \"kind\": \"gauntlet\",\n          \"length\": 7,\n          \"elevation\": 0,\n          \"gap\": 2,\n          \"enemies\": true,\n          \"hazards\": false,\n          \"encounter\": \"shooter\",\n          \"ai\": {\n            \"health\": 2,\n            \"cooldown_ms\": 1800,\n            \"telegraph_ms\": 500,\n            \"radius\": 300\n          },\n          \"challenge\": \"combat\"\n        }\n      ]\n    },\n    {\n      \"title\": \"Inner Sanctum\",\n      \"theme\": \"industrial\",\n      \"topology\": \"ascent\",\n      \"difficulty\": \"challenging\",\n      \"objective\": \"collect_and_exit\",\n      \"player_attack\": \"projectile\",\n      \"checkpoints\": true,\n      \"moving_platforms\": true,\n      \"collectible\": \"relics\",\n      \"briefing\": \"Push deeper into the sanctum against heavy chaser and ranged pressure before reaching the exit.\",\n      \"objectives\": [\n        {\n          \"kind\": \"defeat\",\n          \"count\": 0,\n          \"enemy_behavior\": \"chase\"\n        },\n        {\n          \"kind\": \"defeat\",\n          \"count\": 0,\n          \"enemy_behavior\": \"shooter\"\n        }\n      ],\n      \"sections\": [\n        {\n          \"kind\": \"ascent\",\n          \"length\": 6,\n          \"elevation\": 1,\n          \"gap\": 2,\n          \"enemies\": true,\n          \"hazards\": false,\n          \"encounter\": \"patrol\",\n          \"ai\": {\n            \"health\": 1,\n            \"cooldown_ms\": 1200,\n            \"telegraph_ms\": 400,\n            \"radius\": 200\n          },\n          \"challenge\": \"precision\"\n        },\n        {\n          \"kind\": \"ruins\",\n          \"length\": 7,\n          \"elevation\": 1,\n          \"gap\": 2,\n          \"enemies\": true,\n          \"hazards\": false,\n          \"encounter\": \"chase\",\n          \"ai\": {\n            \"health\": 3,\n            \"cooldown_ms\": 1000,\n            \"telegraph_ms\": 250,\n            \"radius\": 350\n          },\n          \"challenge\": \"combat\"\n        },\n        {\n          \"kind\": \"gauntlet\",\n          \"length\": 8,\n          \"elevation\": 2,\n          \"gap\": 3,\n          \"enemies\": true,\n          \"hazards\": false,\n          \"encounter\": \"shooter\",\n          \"ai\": {\n            \"health\": 2,\n            \"cooldown_ms\": 1600,\n            \"telegraph_ms\": 500,\n            \"radius\": 400\n          },\n          \"challenge\": \"moving\"\n        },\n        {\n          \"kind\": \"bridge\",\n          \"length\": 6,\n          \"elevation\": 0,\n          \"gap\": 2,\n          \"enemies\": true,\n          \"hazards\": false,\n          \"encounter\": \"chase\",\n          \"ai\": {\n            \"health\": 3,\n            \"cooldown_ms\": 1000,\n            \"telegraph_ms\": 250,\n            \"radius\": 350\n          },\n          \"challenge\": \"combat\"\n        },\n        {\n          \"kind\": \"ruins\",\n          \"length\": 6,\n          \"elevation\": 0,\n          \"gap\": 1,\n          \"enemies\": true,\n          \"hazards\": false,\n          \"encounter\": \"shooter\",\n          \"ai\": {\n            \"health\": 2,\n            \"cooldown_ms\": 1500,\n            \"telegraph_ms\": 450,\n            \"radius\": 300\n          },\n          \"challenge\": \"exploration\"\n        }\n      ]\n    }\n  ],\n  \"sections\": [\n    {\n      \"kind\": \"ruins\",\n      \"length\": 6,\n      \"elevation\": 0,\n      \"gap\": 1,\n      \"enemies\": true,\n      \"hazards\": false,\n      \"encounter\": \"patrol\",\n      \"ai\": {\n        \"health\": 1,\n        \"cooldown_ms\": 1400,\n        \"telegraph_ms\": 450,\n        \"radius\": 200\n      },\n      \"challenge\": \"traversal\"\n    },\n    {\n      \"kind\": \"ascent\",\n      \"length\": 6,\n      \"elevation\": 1,\n      \"gap\": 2,\n      \"enemies\": true,\n      \"hazards\": false,\n      \"encounter\": \"shooter\",\n      \"ai\": {\n        \"health\": 2,\n        \"cooldown_ms\": 2000,\n        \"telegraph_ms\": 500,\n        \"radius\": 350\n      },\n      \"challenge\": \"combat\"\n    },\n    {\n      \"kind\": \"bridge\",\n      \"length\": 8,\n      \"elevation\": 0,\n      \"gap\": 2,\n      \"enemies\": true,\n      \"hazards\": false,\n      \"encounter\": \"chase\",\n      \"ai\": {\n        \"health\": 2,\n        \"cooldown_ms\": 1200,\n        \"telegraph_ms\": 300,\n        \"radius\": 300\n      },\n      \"challenge\": \"moving\"\n    },\n    {\n      \"kind\": \"ruins\",\n      \"length\": 6,\n      \"elevation\": 1,\n      \"gap\": 1,\n      \"enemies\": true,\n      \"hazards\": false,\n      \"encounter\": \"patrol\",\n      \"ai\": {\n        \"health\": 1,\n        \"cooldown_ms\": 1400,\n        \"telegraph_ms\": 450,\n        \"radius\": 200\n      },\n      \"challenge\": \"exploration\"\n    },\n    {\n      \"kind\": \"gauntlet\",\n      \"length\": 7,\n      \"elevation\": 0,\n      \"gap\": 2,\n      \"enemies\": true,\n      \"hazards\": false,\n      \"encounter\": \"shooter\",\n      \"ai\": {\n        \"health\": 2,\n        \"cooldown_ms\": 1800,\n        \"telegraph_ms\": 500,\n        \"radius\": 300\n      },\n      \"challenge\": \"combat\"\n    }\n  ],\n  \"campaign_objectives\": [\n    {\n      \"kind\": \"defeat\",\n      \"count\": 0,\n      \"enemy_behavior\": \"patrol\"\n    },\n    {\n      \"kind\": \"defeat\",\n      \"count\": 0,\n      \"enemy_behavior\": \"chase\"\n    },\n    {\n      \"kind\": \"defeat\",\n      \"count\": 0,\n      \"enemy_behavior\": \"shooter\"\n    }\n  ],\n  \"unsupported\": [],\n  \"design_notes\": [\n  "
+    },
+    {
+      "attempt": 2,
+      "valid": true,
+      "model": "gemini-3.5-flash-lite",
+      "candidate": {
+        "title": "Ruins of the Ashen Vanguard",
+        "premise": "A warrior ventures deep into decaying ancient ruins swarming with hostile patrols and ranged sentinels, fighting through tactical chambers to reach the exit.",
+        "genre": "platformer",
+        "theme": "industrial",
+        "difficulty": "balanced",
+        "objective": "collect_and_exit",
+        "collectibles_enabled": true,
+        "collectible": "relics",
+        "abilities": [
+          "double_jump",
+          "dash"
+        ],
+        "checkpoints": true,
+        "moving_platforms": true,
+        "platform_motion": {
+          "axis": "horizontal",
+          "pattern": "sine",
+          "distance": 48,
+          "period_ms": 3000
+        },
+        "player_attack": "projectile",
+        "exit_indicator": "glow",
+        "exit_style": "gate",
+        "level_count": 2,
+        "levels": [
+          {
+            "title": "Outer Bastion",
+            "theme": "industrial",
+            "topology": "journey",
+            "difficulty": "balanced",
+            "objective": "collect_and_exit",
+            "player_attack": "projectile",
+            "checkpoints": true,
+            "moving_platforms": true,
+            "collectible": "relics",
+            "briefing": "Infiltrate the outer courtyard and clear out the initial patrols and ranged shooters.",
+            "objectives": [
+              {
+                "kind": "defeat",
+                "count": 0,
+                "enemy_behavior": "patrol"
+              },
+              {
+                "kind": "collect",
+                "count": 0
+              }
+            ],
+            "sections": [
+              {
+                "kind": "ruins",
+                "length": 6,
+                "elevation": 0,
+                "gap": 1,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 200
+                },
+                "challenge": "traversal"
+              },
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "shooter",
+                "ai": {
+                  "health": 2,
+                  "cooldown_ms": 2000,
+                  "telegraph_ms": 500,
+                  "radius": 350
+                },
+                "challenge": "combat"
+              },
+              {
+                "kind": "bridge",
+                "length": 8,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "chase",
+                "ai": {
+                  "health": 2,
+                  "cooldown_ms": 1200,
+                  "telegraph_ms": 300,
+                  "radius": 300
+                },
+                "challenge": "moving"
+              },
+              {
+                "kind": "ruins",
+                "length": 6,
+                "elevation": 1,
+                "gap": 1,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1400,
+                  "telegraph_ms": 450,
+                  "radius": 200
+                },
+                "challenge": "exploration"
+              },
+              {
+                "kind": "gauntlet",
+                "length": 7,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "shooter",
+                "ai": {
+                  "health": 2,
+                  "cooldown_ms": 1800,
+                  "telegraph_ms": 500,
+                  "radius": 300
+                },
+                "challenge": "combat"
+              }
+            ]
+          },
+          {
+            "title": "Inner Sanctum",
+            "theme": "industrial",
+            "topology": "ascent",
+            "difficulty": "challenging",
+            "objective": "collect_and_exit",
+            "player_attack": "projectile",
+            "checkpoints": true,
+            "moving_platforms": true,
+            "collectible": "relics",
+            "briefing": "Push deeper into the sanctum against heavy chaser and ranged pressure before reaching the exit.",
+            "objectives": [
+              {
+                "kind": "defeat",
+                "count": 0,
+                "enemy_behavior": "chase"
+              },
+              {
+                "kind": "defeat",
+                "count": 0,
+                "enemy_behavior": "shooter"
+              }
+            ],
+            "sections": [
+              {
+                "kind": "ascent",
+                "length": 6,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "patrol",
+                "ai": {
+                  "health": 1,
+                  "cooldown_ms": 1200,
+                  "telegraph_ms": 400,
+                  "radius": 200
+                },
+                "challenge": "precision"
+              },
+              {
+                "kind": "ruins",
+                "length": 7,
+                "elevation": 1,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "chase",
+                "ai": {
+                  "health": 3,
+                  "cooldown_ms": 1000,
+                  "telegraph_ms": 250,
+                  "radius": 350
+                },
+                "challenge": "combat"
+              },
+              {
+                "kind": "gauntlet",
+                "length": 8,
+                "elevation": 2,
+                "gap": 3,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "shooter",
+                "ai": {
+                  "health": 2,
+                  "cooldown_ms": 1600,
+                  "telegraph_ms": 500,
+                  "radius": 400
+                },
+                "challenge": "moving"
+              },
+              {
+                "kind": "bridge",
+                "length": 6,
+                "elevation": 0,
+                "gap": 2,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "chase",
+                "ai": {
+                  "health": 3,
+                  "cooldown_ms": 1000,
+                  "telegraph_ms": 250,
+                  "radius": 350
+                },
+                "challenge": "combat"
+              },
+              {
+                "kind": "ruins",
+                "length": 6,
+                "elevation": 0,
+                "gap": 1,
+                "enemies": true,
+                "hazards": false,
+                "encounter": "shooter",
+                "ai": {
+                  "health": 2,
+                  "cooldown_ms": 1500,
+                  "telegraph_ms": 450,
+                  "radius": 300
+                },
+                "challenge": "exploration"
+              }
+            ]
+          }
+        ],
+        "sections": [
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 0,
+            "gap": 1,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 200
+            },
+            "challenge": "traversal"
+          },
+          {
+            "kind": "ascent",
+            "length": 6,
+            "elevation": 1,
+            "gap": 2,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "shooter",
+            "ai": {
+              "health": 2,
+              "cooldown_ms": 2000,
+              "telegraph_ms": 500,
+              "radius": 350
+            },
+            "challenge": "combat"
+          },
+          {
+            "kind": "bridge",
+            "length": 8,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "chase",
+            "ai": {
+              "health": 2,
+              "cooldown_ms": 1200,
+              "telegraph_ms": 300,
+              "radius": 300
+            },
+            "challenge": "moving"
+          },
+          {
+            "kind": "ruins",
+            "length": 6,
+            "elevation": 1,
+            "gap": 1,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "patrol",
+            "ai": {
+              "health": 1,
+              "cooldown_ms": 1400,
+              "telegraph_ms": 450,
+              "radius": 200
+            },
+            "challenge": "exploration"
+          },
+          {
+            "kind": "gauntlet",
+            "length": 7,
+            "elevation": 0,
+            "gap": 2,
+            "enemies": true,
+            "hazards": false,
+            "encounter": "shooter",
+            "ai": {
+              "health": 2,
+              "cooldown_ms": 1800,
+              "telegraph_ms": 500,
+              "radius": 300
+            },
+            "challenge": "combat"
+          }
+        ],
+        "campaign_objectives": [
+          {
+            "kind": "defeat",
+            "count": 0,
+            "enemy_behavior": "patrol"
+          },
+          {
+            "kind": "defeat",
+            "count": 0,
+            "enemy_behavior": "chase"
+          },
+          {
+            "kind": "defeat",
+            "count": 0,
+            "enemy_behavior": "shooter"
+          }
+        ],
+        "unsupported": [],
+        "design_notes": [
+          "Projectile combat ability approximates sword melee combat as required by the engine capability.",
+          "Player health is set to 3 hearts via the default game system limits."
+        ],
+        "requested_features": [
+          {
+            "source": "patrolling enemies, chasing enemies, and ranged enemies",
+            "capability": "patrol",
+            "description": "Patrolling, chasing and ranged enemies populate the industrial ruins."
+          },
+          {
+            "source": "Allow the player to attack using the available combat ability",
+            "capability": "player_projectiles",
+            "description": "Player is equipped with projectile attacks to handle enemies."
+          },
+          {
+            "source": "Include checkpoints",
+            "capability": "checkpoints",
+            "description": "Checkpoints enabled across levels for progression saving."
+          },
+          {
+            "source": "Create multiple sections with different platform arrangements",
+            "capability": "multiple_levels",
+            "description": "Multi-level campaign with diverse section topologies."
+          }
+        ]
+      }
+    }
+  ],
+  "requirement_authority": "semantic_intent.json",
+  "advisory_designer_requirements": [
+    {
+      "source": "patrolling enemies, chasing enemies, and ranged enemies",
+      "capability": "patrol",
+      "description": "Patrolling, chasing and ranged enemies populate the industrial ruins."
+    },
+    {
+      "source": "Allow the player to attack using the available combat ability",
+      "capability": "player_projectiles",
+      "description": "Player is equipped with projectile attacks to handle enemies."
+    },
+    {
+      "source": "Include checkpoints",
+      "capability": "checkpoints",
+      "description": "Checkpoints enabled across levels for progression saving."
+    },
+    {
+      "source": "Create multiple sections with different platform arrangements",
+      "capability": "multiple_levels",
+      "description": "Multi-level campaign with diverse section topologies."
+    }
+  ],
+  "normalizations": []
+}

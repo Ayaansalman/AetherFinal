@@ -1,0 +1,636 @@
+{
+  "genre": "runner",
+  "loop": "flap through cave gaps and survive as long as possible while avoiding obstacles",
+  "control": "flap",
+  "requirements": [
+    {
+      "source": "The player continuously moves forward.",
+      "id": "req_601e7b43984c",
+      "meaning": "Automatic horizontal movement",
+      "capability": "auto_run",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "runner_input",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Space applies an upward impulse.",
+      "id": "req_59e55ab783fe",
+      "meaning": "Flap input adds vertical velocity",
+      "capability": "flap",
+      "status": "planned",
+      "depends_on": [
+        "auto_run"
+      ],
+      "verification": "repeatable_flap",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Gravity pulls the character downward.",
+      "id": "req_4e2f95e0b37e",
+      "meaning": "Constant downward acceleration",
+      "capability": "endless_obstacles",
+      "status": "planned",
+      "depends_on": [
+        "flap"
+      ],
+      "verification": "endless_bounded_state",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "The player must fly through gaps between cave obstacles.",
+      "id": "req_aeb14a21932d",
+      "meaning": "Endless obstacles with passable gaps",
+      "capability": "endless_obstacles",
+      "status": "planned",
+      "depends_on": [
+        "auto_run"
+      ],
+      "verification": "endless_bounded_state",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Score increases for every successful passage.",
+      "id": "req_bea1dda6b761",
+      "meaning": "Score increments on successfully passing obstacles",
+      "capability": "gap_score",
+      "status": "planned",
+      "depends_on": [
+        "endless_obstacles"
+      ],
+      "verification": "score_once",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Increase difficulty over time.",
+      "id": "req_7c703f929c2d",
+      "meaning": "Gradual ramp up of obstacle density or speed",
+      "capability": "restart",
+      "status": "planned",
+      "depends_on": [
+        "endless_obstacles"
+      ],
+      "verification": "rapid_restart",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Collision ends the run.",
+      "id": "req_d0968d6fed39",
+      "meaning": "Instant run failure on hitting obstacles or boundaries",
+      "capability": "restart",
+      "status": "planned",
+      "depends_on": [
+        "endless_obstacles"
+      ],
+      "verification": "rapid_restart",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "Dark cave environment.",
+      "id": "req_fd2f524ca98c",
+      "meaning": "Dark subterranean visual theme",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [
+        "dark"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "Stone formations and underground scenery.",
+      "id": "req_feaeeb89749f",
+      "meaning": "Cavern themed background scenery",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    },
+    {
+      "source": "Use a visual theme distinct from the neon flying game.",
+      "id": "req_1d76a18e8e14",
+      "meaning": "Natural stone and dark cave styling instead of neon",
+      "capability": "visual_theme",
+      "status": "planned",
+      "depends_on": [],
+      "verification": null,
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "presentation"
+    }
+  ],
+  "arcade": {
+    "difficulty": "hard",
+    "progression": "gradual",
+    "theme": "ice",
+    "player": "creature",
+    "endless": true,
+    "exclusions": [
+      "spike",
+      "laser",
+      "barrier"
+    ]
+  },
+  "perspective": "side_scrolling",
+  "structure": "endless",
+  "loops": [
+    "survival",
+    "avoidance"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "runner",
+          "loop": "flap through cave gaps and survive as long as possible while avoiding obstacles",
+          "control": "flap",
+          "perspective": "side_scrolling",
+          "structure": "endless",
+          "loops": [
+            "survival",
+            "avoidance"
+          ],
+          "arcade": {
+            "difficulty": "hard",
+            "progression": "gradual",
+            "theme": "ice",
+            "player": "creature",
+            "endless": true,
+            "exclusions": [
+              "spike",
+              "laser",
+              "barrier"
+            ]
+          },
+          "requirements": [
+            {
+              "source": "The player continuously moves forward.",
+              "meaning": "Automatic horizontal movement",
+              "capability": "auto_run",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "runner_input",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Space applies an upward impulse.",
+              "meaning": "Flap input adds vertical velocity",
+              "capability": "flap",
+              "status": "planned",
+              "depends_on": [
+                "auto_run"
+              ],
+              "verification": "repeatable_flap",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Gravity pulls the character downward.",
+              "meaning": "Constant downward acceleration",
+              "capability": "endless_obstacles",
+              "status": "planned",
+              "depends_on": [
+                "flap"
+              ],
+              "verification": "endless_bounded_state",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "The player must fly through gaps between cave obstacles.",
+              "meaning": "Endless obstacles with passable gaps",
+              "capability": "endless_obstacles",
+              "status": "planned",
+              "depends_on": [
+                "auto_run"
+              ],
+              "verification": "endless_bounded_state",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Score increases for every successful passage.",
+              "meaning": "Score increments on successfully passing obstacles",
+              "capability": "gap_score",
+              "status": "planned",
+              "depends_on": [
+                "endless_obstacles"
+              ],
+              "verification": "score_once",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Increase difficulty over time.",
+              "meaning": "Gradual ramp up of obstacle density or speed",
+              "capability": "restart",
+              "status": "planned",
+              "depends_on": [
+                "endless_obstacles"
+              ],
+              "verification": "rapid_restart",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Collision ends the run.",
+              "meaning": "Instant run failure on hitting obstacles or boundaries",
+              "capability": "restart",
+              "status": "planned",
+              "depends_on": [
+                "endless_obstacles"
+              ],
+              "verification": "rapid_restart",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "Dark cave environment.",
+              "meaning": "Dark subterranean visual theme",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [
+                "dark"
+              ],
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "Stone formations and underground scenery.",
+              "meaning": "Cavern themed background scenery",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [
+                "dark"
+              ],
+              "mandatory": true,
+              "category": "presentation"
+            },
+            {
+              "source": "Use a visual theme distinct from the neon flying game.",
+              "meaning": "Natural stone and dark cave styling instead of neon",
+              "capability": "visual_theme",
+              "status": "planned",
+              "depends_on": [],
+              "verification": null,
+              "biomes": [
+                "dark"
+              ],
+              "mandatory": true,
+              "category": "presentation"
+            }
+          ],
+          "gameplay": null
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "The player continuously moves forward.",
+          "meaning": "Automatic horizontal movement",
+          "capability": "auto_run",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "runner_input",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The player continuously moves forward.",
+          "meaning": "Automatic horizontal movement",
+          "capability": "auto_run",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "runner_input",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_601e7b43984c",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "Space applies an upward impulse.",
+          "meaning": "Flap input adds vertical velocity",
+          "capability": "flap",
+          "status": "planned",
+          "depends_on": [
+            "auto_run"
+          ],
+          "verification": "repeatable_flap",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Space applies an upward impulse.",
+          "meaning": "Flap input adds vertical velocity",
+          "capability": "flap",
+          "status": "planned",
+          "depends_on": [
+            "auto_run"
+          ],
+          "verification": "repeatable_flap",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_59e55ab783fe",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "Gravity pulls the character downward.",
+          "meaning": "Constant downward acceleration",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "depends_on": [
+            "flap"
+          ],
+          "verification": "endless_bounded_state",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Gravity pulls the character downward.",
+          "meaning": "Constant downward acceleration",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "depends_on": [
+            "flap"
+          ],
+          "verification": "endless_bounded_state",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_4e2f95e0b37e",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.3",
+        "before": {
+          "source": "The player must fly through gaps between cave obstacles.",
+          "meaning": "Endless obstacles with passable gaps",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "depends_on": [
+            "auto_run"
+          ],
+          "verification": "endless_bounded_state",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "The player must fly through gaps between cave obstacles.",
+          "meaning": "Endless obstacles with passable gaps",
+          "capability": "endless_obstacles",
+          "status": "planned",
+          "depends_on": [
+            "auto_run"
+          ],
+          "verification": "endless_bounded_state",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_aeb14a21932d",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.4",
+        "before": {
+          "source": "Score increases for every successful passage.",
+          "meaning": "Score increments on successfully passing obstacles",
+          "capability": "gap_score",
+          "status": "planned",
+          "depends_on": [
+            "endless_obstacles"
+          ],
+          "verification": "score_once",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Score increases for every successful passage.",
+          "meaning": "Score increments on successfully passing obstacles",
+          "capability": "gap_score",
+          "status": "planned",
+          "depends_on": [
+            "endless_obstacles"
+          ],
+          "verification": "score_once",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_bea1dda6b761",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.5",
+        "before": {
+          "source": "Increase difficulty over time.",
+          "meaning": "Gradual ramp up of obstacle density or speed",
+          "capability": "restart",
+          "status": "planned",
+          "depends_on": [
+            "endless_obstacles"
+          ],
+          "verification": "rapid_restart",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Increase difficulty over time.",
+          "meaning": "Gradual ramp up of obstacle density or speed",
+          "capability": "restart",
+          "status": "planned",
+          "depends_on": [
+            "endless_obstacles"
+          ],
+          "verification": "rapid_restart",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_7c703f929c2d",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.6",
+        "before": {
+          "source": "Collision ends the run.",
+          "meaning": "Instant run failure on hitting obstacles or boundaries",
+          "capability": "restart",
+          "status": "planned",
+          "depends_on": [
+            "endless_obstacles"
+          ],
+          "verification": "rapid_restart",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "Collision ends the run.",
+          "meaning": "Instant run failure on hitting obstacles or boundaries",
+          "capability": "restart",
+          "status": "planned",
+          "depends_on": [
+            "endless_obstacles"
+          ],
+          "verification": "rapid_restart",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_d0968d6fed39",
+          "biomes": []
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.7",
+        "before": {
+          "source": "Dark cave environment.",
+          "meaning": "Dark subterranean visual theme",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [
+            "dark"
+          ],
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Dark cave environment.",
+          "meaning": "Dark subterranean visual theme",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [
+            "dark"
+          ],
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_fd2f524ca98c"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.8",
+        "before": {
+          "source": "Stone formations and underground scenery.",
+          "meaning": "Cavern themed background scenery",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [
+            "dark"
+          ],
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Stone formations and underground scenery.",
+          "meaning": "Cavern themed background scenery",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_feaeeb89749f"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.9",
+        "before": {
+          "source": "Use a visual theme distinct from the neon flying game.",
+          "meaning": "Natural stone and dark cave styling instead of neon",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [
+            "dark"
+          ],
+          "mandatory": true,
+          "category": "presentation"
+        },
+        "after": {
+          "source": "Use a visual theme distinct from the neon flying game.",
+          "meaning": "Natural stone and dark cave styling instead of neon",
+          "capability": "visual_theme",
+          "status": "planned",
+          "depends_on": [],
+          "verification": null,
+          "biomes": [],
+          "mandatory": true,
+          "category": "presentation",
+          "id": "req_1d76a18e8e14"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}

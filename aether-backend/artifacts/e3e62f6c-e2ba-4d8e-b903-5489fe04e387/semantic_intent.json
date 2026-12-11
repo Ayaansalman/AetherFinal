@@ -1,0 +1,252 @@
+{
+  "genre": "platformer",
+  "loop": "Platformer traversal with slippery movement, falling hazards, and collectible relics on a frozen mountain pass.",
+  "control": "platform",
+  "requirements": [
+    {
+      "source": "A frozen mountain pass with slippery ledges",
+      "id": "req_a83180902871",
+      "meaning": "Platform movement mechanics through the mountain pass",
+      "capability": "platform_movement",
+      "status": "planned",
+      "depends_on": [],
+      "verification": "mandatory_route_edges",
+      "biomes": [
+        "snow"
+      ],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "slippery ledges",
+      "id": "req_2310b791aa37",
+      "meaning": "Platforms have reduced friction causing ice momentum",
+      "capability": "slippery_platforms",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "slippery_momentum",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    },
+    {
+      "source": "falling icicles",
+      "id": "req_bd5da6a60185",
+      "meaning": "Hazards fall from above periodically",
+      "capability": "falling_icicles",
+      "status": "planned",
+      "depends_on": [
+        "platform_movement"
+      ],
+      "verification": "falling_icicle_cycle",
+      "biomes": [],
+      "count": null,
+      "scope": "game",
+      "mandatory": true,
+      "category": "mechanic"
+    }
+  ],
+  "arcade": null,
+  "perspective": "side_scrolling",
+  "structure": "connected_levels",
+  "loops": [
+    "exploration",
+    "collection",
+    "avoidance"
+  ],
+  "gameplay": null,
+  "provenance": {
+    "provider": "OpenAICompatProvider",
+    "model": "gemini-3.5-flash-lite",
+    "live": true,
+    "validation_attempts": [
+      {
+        "attempt": 1,
+        "valid": true,
+        "model": "gemini-3.5-flash-lite",
+        "candidate": {
+          "genre": "platformer",
+          "loop": "Platformer traversal with slippery movement, falling hazards, and collectible relics on a frozen mountain pass.",
+          "control": "platform",
+          "perspective": "side_scrolling",
+          "structure": "connected_levels",
+          "loops": [
+            "exploration",
+            "collection",
+            "avoidance"
+          ],
+          "gameplay": null,
+          "arcade": null,
+          "requirements": [
+            {
+              "source": "A frozen mountain pass with slippery ledges",
+              "meaning": "Platform movement mechanics through the mountain pass",
+              "capability": "platform_movement",
+              "status": "planned",
+              "depends_on": [],
+              "verification": "mandatory_route_edges",
+              "biomes": [
+                "snow"
+              ],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "slippery ledges",
+              "meaning": "Platforms have reduced friction causing ice momentum",
+              "capability": "slippery_platforms",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "slippery_momentum",
+              "biomes": [
+                "snow"
+              ],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            },
+            {
+              "source": "falling icicles",
+              "meaning": "Hazards fall from above periodically",
+              "capability": "falling_icicles",
+              "status": "planned",
+              "depends_on": [
+                "platform_movement"
+              ],
+              "verification": "falling_icicle_cycle",
+              "biomes": [
+                "snow"
+              ],
+              "count": null,
+              "scope": "game",
+              "mandatory": true,
+              "category": "mechanic"
+            }
+          ]
+        }
+      }
+    ],
+    "source_grounding": [
+      {
+        "field": "requirements.0",
+        "before": {
+          "source": "A frozen mountain pass with slippery ledges",
+          "meaning": "Platform movement mechanics through the mountain pass",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [
+            "snow"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "A frozen mountain pass with slippery ledges",
+          "meaning": "Platform movement mechanics through the mountain pass",
+          "capability": "platform_movement",
+          "status": "planned",
+          "depends_on": [],
+          "verification": "mandatory_route_edges",
+          "biomes": [
+            "snow"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_a83180902871"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.1",
+        "before": {
+          "source": "slippery ledges",
+          "meaning": "Platforms have reduced friction causing ice momentum",
+          "capability": "slippery_platforms",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "slippery_momentum",
+          "biomes": [
+            "snow"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "slippery ledges",
+          "meaning": "Platforms have reduced friction causing ice momentum",
+          "capability": "slippery_platforms",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "slippery_momentum",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_2310b791aa37"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      },
+      {
+        "field": "requirements.2",
+        "before": {
+          "source": "falling icicles",
+          "meaning": "Hazards fall from above periodically",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "falling_icicle_cycle",
+          "biomes": [
+            "snow"
+          ],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic"
+        },
+        "after": {
+          "source": "falling icicles",
+          "meaning": "Hazards fall from above periodically",
+          "capability": "falling_icicles",
+          "status": "planned",
+          "depends_on": [
+            "platform_movement"
+          ],
+          "verification": "falling_icicle_cycle",
+          "biomes": [],
+          "count": null,
+          "scope": "game",
+          "mandatory": true,
+          "category": "mechanic",
+          "id": "req_bd5da6a60185"
+        },
+        "reason": "Source-grounded capability and biome metadata; stable requirement identity"
+      }
+    ]
+  }
+}
